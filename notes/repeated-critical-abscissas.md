@@ -49,3 +49,5 @@ For a shared increasing infinite endpoint, the loop kernel identity integrates t
 This reduction uses simple turns and positive ordinate derivative along the full finite parameter pieces. It proves an invariant after inverse sheet changes are canceled. It does not assert that the erased turns can be individually recovered by this continuation argument.
 
 Lean proves the [one-sided signed-germ identity and its twice-reflected consequence](../InverseScattering/FoldSheetReturn.lean) and [uniform positivity on compact charts from the scattered estimate](../InverseScattering/FoldCompactChart.lean). The finite-path identification and physical bounds used to apply these lemmas are paper arguments. A [local solution of the actual gauged equation](local-visible-return.md) exhibits a visible outward switch followed by its inverse. A [bounded physical obstacle](equal-minima-meridian.md) realizes two equal geometric fold minima and gives explicit distinct far fields under dilation.
+
+For higher-order geometric turns and stationary inflections, the [primitive real Puiseux chart](finite-order-meridian.md) gives the analogous terminal-sheet comparison.

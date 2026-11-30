@@ -59,8 +59,10 @@ public import InverseScattering.InwardRadialODE
 public import InverseScattering.InwardRay
 public import InverseScattering.LemniscateFocus
 public import InverseScattering.LocalizedRows
+public import InverseScattering.MeridianContactOrder
 public import InverseScattering.MeridianCuspOrder
 public import InverseScattering.MeridianPhaseJet
+public import InverseScattering.MeridianRamification
 public import InverseScattering.MeridianSlices
 public import InverseScattering.MirrorShellModes
 public import InverseScattering.MirrorVariationalModes
