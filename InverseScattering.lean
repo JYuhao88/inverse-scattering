@@ -87,6 +87,7 @@ public import InverseScattering.IrrationalRadialOrbit
 public import InverseScattering.LemniscateFocus
 public import InverseScattering.LobedMeridianClearance
 public import InverseScattering.LocalizedRows
+public import InverseScattering.LocalizedOuterSpeed
 public import InverseScattering.MeridianContactOrder
 public import InverseScattering.MeridianContactStability
 public import InverseScattering.MeridianCriticalLimit
@@ -105,6 +106,8 @@ public import InverseScattering.MirrorVariationalModes
 public import InverseScattering.MixedParityJet
 public import InverseScattering.NestedFoldOrder
 public import InverseScattering.NodalCandidates
+public import InverseScattering.NodalJetRank
+public import InverseScattering.NodalResidualCores
 public import InverseScattering.NodalContactClearance
 public import InverseScattering.NodalCutoff
 public import InverseScattering.NodalPersistence
@@ -138,8 +141,10 @@ public import InverseScattering.RelativeScattering
 public import InverseScattering.ResonantIncidences
 public import InverseScattering.ResonantScatteringChannel
 public import InverseScattering.ResonantShapeDirections
+public import InverseScattering.ResonantTraceOrders
 public import InverseScattering.ScaleFiniteness
 public import InverseScattering.QuarticContact
+public import InverseScattering.QuadraticTraceMoments
 public import InverseScattering.SchwarzConeBarrier
 public import InverseScattering.SchwarzGoursatIdentity
 public import InverseScattering.SchwarzLogBarrier
