@@ -43,6 +43,31 @@ theorem exists_frontier_on_path {X : Type*} [TopologicalSpace X] {D : Set X}
   exact ⟨t, ⟨ht.1.lt_of_ne (fun he => hmem.2 (he ▸ hStart)),
     ht.2.lt_of_ne (fun he => hEnd (he ▸ hmem.1))⟩, hfr⟩
 
+/-- When the obstacles may touch, a ray starting inside the outer obstacle
+still crosses a zero of the inner field at a positive parameter. -/
+theorem exists_ray_zero_from_mem_of_enclosing_same_farField
+    {k R : ℝ} {d : UnitSphere3} {Di Do : Set Space3} {u v si so : Space3 → ℂ}
+    {a : UnitSphere3 → ℂ} (hk : 0 < k) (hR : 0 ≤ R)
+    (hOpen : IsOpen Do) (hInclude : Di ⊆ Do)
+    (hConn : IsPreconnected (closure Do)ᶜ) (hTail : {x | R < ‖x‖} ⊆ (closure Do)ᶜ)
+    (hAccessible : frontier Do ⊆ closure (closure Do)ᶜ)
+    (hu : SoundSoftPlaneWaveField k d Di u si a) (hv : SoundSoftPlaneWaveField k d Do v so a)
+    {p : Space3} (hp : p ∈ Do) (e : UnitSphere3) :
+    ∃ t > 0, normalRay p e t ∈ frontier Do ∧ u (normalRay p e t) = 0 := by
+  have hz := outer_zeroBoundary_of_same_farField hk hR hOpen hInclude
+    hConn hTail hAccessible hu hv
+  let T := R + ‖p‖ + 1
+  have hT : 0 < T := by dsimp [T]; positivity
+  have hr : R < ‖normalRay p e T‖ := by
+    have hle := le_norm_ray_add_norm_origin p e hT.le
+    dsimp only [T] at hle ⊢
+    linarith
+  have hCont : Continuous (normalRay p (e : Space3)) :=
+    continuous_const.add (continuous_id.smul continuous_const)
+  obtain ⟨t, ht, hfr⟩ := exists_frontier_on_path hOpen hCont hT
+    (by simpa [normalRay] using hp) (hTail hr)
+  exact ⟨t, ht.1, hfr, hz hfr⟩
+
 /-- For a matching nested pair, each unit ray starting in the closure
 of the inner obstacle has a strictly positive parameter where the inner
 total field vanishes on the outer boundary. In particular, a single
@@ -55,20 +80,43 @@ theorem exists_ray_zero_of_same_farField
     (hAccessible : frontier Do ⊆ closure (closure Do)ᶜ)
     (hu : SoundSoftPlaneWaveField k d Di u si a) (hv : SoundSoftPlaneWaveField k d Do v so a)
     {p : Space3} (hp : p ∈ closure Di) (e : UnitSphere3) :
-    ∃ t > 0, normalRay p e t ∈ frontier Do ∧ u (normalRay p e t) = 0 := by
-  have hz := outer_zeroBoundary_of_same_farField hk hR hOpen (subset_closure.trans hNest)
-    hConn hTail hAccessible hu hv
-  let T := R + ‖p‖ + 1
-  have hT : 0 < T := by dsimp [T]; positivity
-  have hr : R < ‖normalRay p e T‖ := by
-    have hle := le_norm_ray_add_norm_origin p e hT.le
-    dsimp only [T] at hle ⊢
-    linarith
-  have hCont : Continuous (normalRay p (e : Space3)) :=
-    continuous_const.add (continuous_id.smul continuous_const)
-  obtain ⟨t, ht, hfr⟩ := exists_frontier_on_path hOpen hCont hT
-    (by simpa [normalRay] using hNest hp) (hTail hr)
-  exact ⟨t, ht.1, hfr, hz hfr⟩
+    ∃ t > 0, normalRay p e t ∈ frontier Do ∧ u (normalRay p e t) = 0 :=
+  exists_ray_zero_from_mem_of_enclosing_same_farField hk hR hOpen (subset_closure.trans hNest)
+    hConn hTail hAccessible hu hv (hNest hp) e
+
+/-- In a weak enclosure, a zero-free positive ray from an inner closure
+point forces that starting point onto the outer boundary. -/
+theorem mem_outer_frontier_of_enclosing_match_of_zeroFree_ray
+    {k R : ℝ} {d : UnitSphere3} {Di Do : Set Space3} {u v si so : Space3 → ℂ}
+    {a : UnitSphere3 → ℂ} (hk : 0 < k) (hR : 0 ≤ R)
+    (hOpen : IsOpen Do) (hInclude : Di ⊆ Do)
+    (hConn : IsPreconnected (closure Do)ᶜ) (hTail : {x | R < ‖x‖} ⊆ (closure Do)ᶜ)
+    (hAccessible : frontier Do ⊆ closure (closure Do)ᶜ)
+    (hu : SoundSoftPlaneWaveField k d Di u si a) (hv : SoundSoftPlaneWaveField k d Do v so a)
+    {p : Space3} (hp : p ∈ closure Di) (e : UnitSphere3)
+    (hRay : ∀ t > 0, u (normalRay p e t) ≠ 0) : p ∈ frontier Do := by
+  rw [hOpen.frontier_eq]
+  refine ⟨closure_mono hInclude hp, fun hin => ?_⟩
+  obtain ⟨t, ht, _, hz⟩ := exists_ray_zero_from_mem_of_enclosing_same_farField hk hR hOpen
+    hInclude hConn hTail hAccessible hu hv hin e
+  exact hRay t ht hz
+
+/-- A connected enclosing open domain cannot cross a complete inner boundary
+that also belongs to its own boundary. -/
+theorem eq_of_connected_enclosure_of_shared_inner_frontier
+    {X : Type*} [TopologicalSpace X] {Di Do : Set X}
+    (hIn : IsOpen Di) (hOut : IsOpen Do) (hConn : IsPreconnected Do)
+    (hNe : Di.Nonempty) (hInclude : Di ⊆ Do) (hFront : frontier Di ⊆ frontier Do) : Do = Di := by
+  obtain ⟨p, hp⟩ := hNe
+  refine subset_antisymm (hConn.subset_of_closure_inter_subset hIn ⟨p, hInclude hp, hp⟩ ?_) hInclude
+  rintro x ⟨hcl, hx⟩
+  by_contra h
+  have hi : x ∈ frontier Di := by
+    rw [hIn.frontier_eq]
+    exact ⟨hcl, h⟩
+  have ho := hFront hi
+  rw [hOut.frontier_eq] at ho
+  exact ho.2 hx
 
 /-- A physical escaping ray with a nonzero one-sided Dirichlet derivative
 and analytic interior trace has only finitely many positive zeros. The

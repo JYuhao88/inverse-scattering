@@ -16,12 +16,15 @@ We study whether the complex far field from one incident plane wave at a fixed w
 | [Capacity and frequency](notes/capacity-obstruction.md) | An upper bound on outer capacity from the inner normal trace. Together with a spectral volume bound it excludes every strictly enclosing obstacle at sufficiently low frequency for a fixed inner shape. |
 | [Meridional current](notes/current-obstruction.md) | Conservation of cross-sectional flux and necessary current reversal. An interior-zero test applies to meridional sections with a single boundary curve. |
 | [Trace perturbation](notes/trace-perturbation.md) | Quantitative persistence of a reference trace witness, and a frequency derivative identity at a hypothetical match for a fixed pair. |
+| [Ball and arbitrary enclosing obstacle](notes/sphere-inner.md) | A zero-free equatorial ray for ka ≤ 2π + 1/20. A smooth connected obstacle enclosing the ball with connected exterior must coincide with it if their far fields agree, even at boundary contact. |
+| [Nonspherical inner obstacles](notes/escape-stability.md) | Escape-curve stability for small smooth perturbations of the ball, uniformly over incident directions and all strictly enclosing obstacles. |
+| [Shape and incidence derivatives](notes/shape-matching.md) | Shape derivatives impose boundary moments on each eigenspace. [Incidence jets](notes/incidence-jets.md) give an angular-order cutoff and explain the data needed to evaluate it. |
 | [Exterior Rellich proof](notes/rellich.md) | Weighted decay, surface integrals, polynomial angular moments, and continuation across the common exterior. |
 | [Lean roadmap](notes/lean-roadmap.md) | Implementation status, upstream declarations, and the PDE lemmas needed to finish the formalization. |
 | [Numerical experiments](experiments/README.md) | Reproduction instructions and results from the Guo-initialized searches. |
 | [Lean source](InverseScattering/) | Exterior Helmholtz theory, the radiation and far-field definitions, and the trace and shell dimension arguments. |
 
-The axial uniqueness statement remains unresolved. Concentric spheres and confocal spheroids admit a proof at every positive frequency. For any fixed smooth inner obstacle the component count gives finitely many matching enclosing candidates. At general frequencies a proof still has to exclude every surviving candidate. [Confocal spheroids](notes/confocal-spheroids.md) · [Component count](notes/nodal-count.md) · [Equatorial tests](notes/equatorial-tests.md)
+The axial uniqueness statement remains unresolved. Concentric spheres and confocal spheroids admit a proof at every positive frequency. An inner ball and its sufficiently small smooth perturbations exclude every strictly enclosing obstacle for ka ≤ 2π + 1/20. For any fixed smooth inner obstacle the component count gives finitely many matching enclosing candidates. At general frequencies a proof still has to exclude every surviving candidate. [Confocal spheroids](notes/confocal-spheroids.md) · [Component count](notes/nodal-count.md) · [Equatorial tests](notes/equatorial-tests.md)
 
 ## Build the Lean code
 
