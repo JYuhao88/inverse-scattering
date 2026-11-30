@@ -1,0 +1,54 @@
+# Strict nesting and one incident plane wave
+
+Let \(D_{\rm in}\) and \(D_{\rm out}\) be bounded smooth sound-soft obstacles with connected exteriors and \(\overline D_{\rm in}\subset D_{\rm out}\). Let \(k>0\), \(d\in S^2\), \(\Omega=D_{\rm out}\setminus\overline D_{\rm in}\), and \(\Gamma=\partial D_{\rm out}\). The total field \(u_D\) vanishes on \(\partial D\), solves the exterior Helmholtz equation, and differs from \(e^{ikd\cdot x}\) by an outgoing scattered field. Smooth boundaries allow the classical traces below.
+
+## Exact Cauchy matching criterion
+
+Write \(E_\Omega(k^2)=\{v\in H^1_0(\Omega;\mathbb C): -\Delta v=k^2v\}\). Use the outward normal of \(D_{\rm out}\) on both sides of \(\Gamma\). Then equal complex far fields are equivalent to
+
+\[
+\partial_\nu u_{D_{\rm out}}\big|_\Gamma
+\in
+\{\partial_\nu v\big|_\Gamma : v\in E_\Omega(k^2)\}.
+\]
+
+Equal far fields give equal total fields outside \(D_{\rm out}\) by Rellich's lemma and unique continuation. The inner obstacle's total field is defined across \(\Gamma\) and restricts to the desired shell eigenfunction. Conversely, glue the shell eigenfunction to the exterior total field of \(D_{\rm out}\). Both traces on \(\Gamma\) are zero and the normal derivatives agree. Integration by parts on both sides cancels the interface terms, so the glued field is a weak Helmholtz solution outside \(D_{\rm in}\). It vanishes on \(\partial D_{\rm in}\) and has the same outgoing correction. Forward uniqueness gives the claim. [Colton–Kress survey](https://num.math.uni-goettingen.de/kress/looking-back.pdf)
+
+## Oblique incidence on a shared axis
+
+Borges and Lai already established single-measurement uniqueness for a shared axis and incidence not parallel to that axis. Here is a proof for the strictly nested case that avoids azimuthal Bessel expansions. [Borges–Lai, Theorem 3.1](https://arxiv.org/pdf/2005.01541#page=6)
+
+Rotate the data equality about the common axis. The orbit of the incident direction contains infinitely many distinct directions. The rotation covariance of the forward problem gives one equality for each direction in the orbit. The restrictions of the corresponding inner total fields belong to \(E_\Omega(k^2)\).
+
+If a finite linear combination of those restrictions vanishes, unique continuation extends the equality throughout the inner obstacle's connected exterior. Choose a ray with direction \(a\) such that the projections \(d_j\cdot a\) are pairwise distinct, which is possible by avoiding finitely many planes. The incidence on the ray is \(\sum_j c_j e^{ikt d_j\cdot a}\), and the scattered correction is \(O(t^{-1})\). The average squared modulus of the incident sum on \([0,T]\) tends to \(\sum_j|c_j|^2\) by integrating each cross term. It also tends to zero since the incident sum tends to zero at infinity. Therefore every coefficient vanishes. This makes \(E_\Omega(k^2)\) infinite-dimensional, contradicting compactness of the bounded-domain Dirichlet resolvent.
+
+## Axial incidence with a common mirror plane
+
+Take the shared axis to be the \(z\)-axis and the mirror plane to be \(z=0\). Both obstacles are invariant under reflection across this plane. Equality of far fields for incidence \(e^{ikz}\) then gives equality for \(e^{-ikz}\). The same is true for the real incident fields \(\cos(kz)\) and \(\sin(kz)\) by linearity. Their total fields are respectively even and odd under reflection, and they are axisymmetric.
+
+For each of the two real incident fields, the real and imaginary parts of the corresponding inner total field are linearly independent over \(\mathbb R\) on the shell. Otherwise, a nontrivial real linear combination would vanish on an open set and hence throughout the connected exterior. The total field would have a constant complex phase there. The incident field is real and attains a nonzero fixed value along a ray to infinity parallel to the mirror plane, while the scattered field decays. The phase must therefore be real up to sign. The scattered field is then real and outgoing. The imaginary part of the Sommerfeld condition forces it to be \(o(r^{-1})\), and Rellich's lemma forces it to vanish. Neither of the two incident fields can vanish on the entire boundary of a bounded nonempty obstacle. Choose an interior point with a nonsingular incident value and follow a horizontal ray to the boundary at the same \(z\).
+
+Consequently:
+
+\[
+\dim_\mathbb R E_\Omega^{\rm axisym,\,even}(k^2)\ge 2,\qquad
+\dim_\mathbb R E_\Omega^{\rm axisym,\,odd}(k^2)\ge 2.
+\]
+
+These are necessary conditions for equality. The earlier test requiring just one nearby eigenvalue in each sector was weaker. A proof of axial uniqueness must also contend with actual normal trace matching when these spectral obstructions do not apply.
+
+In particular, if the second Dirichlet eigenvalue in either axisymmetric parity sector is strictly above \(k^2\), the pair has different far fields. Eigenvalues here are counted with multiplicity. A simple eigenvalue at \(k^2\) in either sector also rules out equality.
+
+## Finite-dimensional trace test for a resonant shell
+
+For axial incidence with mirror symmetry, let \(g_+\) and \(g_-\) be the exterior Neumann traces for the real cosine and sine incident fields. Let \(T_+\) and \(T_-\) be the real subspaces of \(L^2(\Gamma)\) spanned by the outer normal traces of the real axisymmetric shell eigenfunctions of each parity at \(k^2\). Take an orthonormal basis \(\{\psi_{\pm,j}\}\) of each trace space, with surface measure on \(\Gamma\). Then the exact test is
+
+\[
+Q_\pm=\sum_{\alpha\in\{\operatorname{Re},\operatorname{Im}\}}
+\left(\|\alpha g_\pm\|_{L^2(\Gamma)}^2-
+\sum_j|\langle \alpha g_\pm,\psi_{\pm,j}\rangle_{L^2(\Gamma)}|^2\right)=0
+\]
+
+in both sectors. This is the squared norm of the part of the exterior trace orthogonal to the allowed shell traces. Both equalities are equivalent to Cauchy matching for the two standing waves. By linearity and mirror symmetry, that is equivalent to matching for the original axial plane wave. The test needs an actual shell eigenspace at \(k^2\). Projecting onto modes at nearby eigenvalues in a floating-point computation only gives a diagnostic.
+
+The same real-phase argument proves that \(\operatorname{Re}g_\pm\) and \(\operatorname{Im}g_\pm\) are linearly independent on \(\Gamma\). A nontrivial dependence would give a real linear combination of the exterior field components with zero Dirichlet and Neumann data. Gluing that combination to zero across the boundary and using unique continuation gives a global phase relation, leading to the same contradiction. Thus the rank obstruction already holds at the level of the normal traces.

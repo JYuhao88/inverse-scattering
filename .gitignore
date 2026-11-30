@@ -1,0 +1,7 @@
+/.lake/
+__pycache__/
+/.venv/
+/experiments/candidate.json
+/experiments/pair_results.json
+/experiments/refined_pair.json
+/experiments/full_seed_results.json
