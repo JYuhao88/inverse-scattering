@@ -41,6 +41,13 @@ Run `python3 -B experiments/certify_refined_schwarz_crossing.py` for the all-fre
 
 ## Rigorous ball certificates
 
+For strictly nested convex pairs with a common axis and equatorial mirror, the fifth even ball mode gives a lower bound on the dimensionless frequency of a possible axial match. Run the following from the repository root with standard-library Python. The first program verifies a four-dimensional trial space in each of two clipped balls by exact matrix inequalities. The second certifies the scalar cap and disk bounds. Together with the variational argument they give \(kR>a_{2,2}+9\times10^{-9}\), where \(a_{2,2}\) is the second positive zero of \(j_2\). A zero-trace equatorial disk of radius \(R/3\) gives \(kR>9.10\). [Trial spaces](../notes/convex-shell-trials.md) · [Mode normalization and estimates](../notes/fifth-mode-localization.md)
+
+~~~sh
+python3 -B experiments/certify_convex_shell_trials.py
+python3 -B experiments/certify_convex_shell_gap.py
+~~~
+
 These checks use outward-rounded Arb arithmetic, exact rational partitions and analytic mode bounds. The stated inequalities cover the full parameter intervals. The scripts fail if a required lower bound cannot be certified. The [ball proof](../notes/sphere-inside-equator.md) combines their outputs with continuation and geometric arguments to obtain uniqueness through \(ka=20\). The interval computations are independent of the Lean build.
 
 | Checker | Verified inequality and range |

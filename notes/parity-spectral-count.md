@@ -8,6 +8,8 @@ where \(a_{2,2}\) is the second positive zero of the spherical Bessel function \
 
 ## Work on an equatorial component
 
+For a containing ball centered on the axis and equatorial plane, the fifth mode also charges the part of the ball missing from the shell. The resulting inequalities apply at multiple resonances and give an explicitly certified strict improvement for convex pairs. [Fifth-mode localization](fifth-mode-localization.md)
+
 Write \(\Omega=D_o\setminus\overline D_i\). Choose a connected component \(G\) of \(\Omega\) meeting the mirror plane. Reflection fixes some point of \(G\), so it preserves \(G\). Rotations preserve \(G\) because they are connected to the identity by a path of rotations. If the outer obstacle is connected, a path to the reflection of any point off the plane shows that it meets the plane. Its bounded nonempty relatively open planar slice has a boundary point in \(\partial D_o\), a positive distance from \(\overline D_i\) by strict enclosure. Planar interior points approaching this point belong to \(\Omega\) once they are sufficiently close, so some \(G\) as above exists.
 
 The upper part \(G^+=G\cap\{z>0\}\) is connected. Fold a path in \(G\) between any two of its upper points by \((x_1,x_2,z)\mapsto(x_1,x_2,|z|)\). The folded compact path is still in \(G\). Shift it by a sufficiently small distance upward, keeping it inside \(G\), and connect its shifted endpoints back to the original upper endpoints by vertical segments.

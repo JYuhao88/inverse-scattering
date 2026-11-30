@@ -8,6 +8,8 @@ For example, \(\mathcal K\) can consist of the domains of a compact \(C^{2,\alph
 
 ## A common thin spherical collar
 
+A separate argument handles every finite frequency band and all convex comparisons, including sequences converging to a disk or line segment. The near-ball obstacle only needs the two set inclusions. [Thin neighborhoods of a ball](hausdorff-near-ball.md)
+
 Put \(K=20/a\). Choose \(\epsilon=a/50000\), and write \(B_\pm=\overline B_{a\pm\epsilon}(c)\). The volume of this collar satisfies
 \[
  |B_+\setminus B_-|

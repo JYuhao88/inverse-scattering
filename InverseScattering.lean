@@ -7,6 +7,7 @@ public import InverseScattering.AtomicResidual
 public import InverseScattering.AtomicWallEscape
 public import InverseScattering.BaireFrequencyTail
 public import InverseScattering.BallNodalProjection
+public import InverseScattering.CapacityCapGap
 public import InverseScattering.CapacityVolume
 public import InverseScattering.CarrierSpectralTest
 public import InverseScattering.CassiniLevels
@@ -23,6 +24,7 @@ public import InverseScattering.CylindricalHelmholtz
 public import InverseScattering.DataSymmetry
 public import InverseScattering.DescendingOrdinateExample
 public import InverseScattering.EllipticSection
+public import InverseScattering.EqualProbeEnergy
 public import InverseScattering.EquatorialCandidates
 public import InverseScattering.EquatorialFlux
 public import InverseScattering.EscapeRay
@@ -64,6 +66,7 @@ public import InverseScattering.HerglotzAtomicLimit
 public import InverseScattering.HolomorphicLayer
 public import InverseScattering.IncomingCoefficient
 public import InverseScattering.InterfaceJets
+public import InverseScattering.InterfaceSourceBound
 public import InverseScattering.InterfaceSpectralBudget
 public import InverseScattering.InteriorSamples
 public import InverseScattering.InwardRadialODE
@@ -99,11 +102,13 @@ public import InverseScattering.PolynomialMeridians
 public import InverseScattering.ProbePhase
 public import InverseScattering.ProlateSeparation
 public import InverseScattering.PuncturedExterior
+public import InverseScattering.RadialIntervalTrace
 public import InverseScattering.RadialPressureKernel
 public import InverseScattering.RadialPressurePhase
 public import InverseScattering.RadiatingComponent
 public import InverseScattering.RadiationGramRecovery
 public import InverseScattering.RefinedSchwarzGeometry
+public import InverseScattering.ReflectedChordSupport
 public import InverseScattering.ReflectedMeridian
 public import InverseScattering.RepeatedFoldPolynomial
 public import InverseScattering.RelativeFactorization
@@ -128,6 +133,7 @@ public import InverseScattering.RadialLayerEscape
 public import InverseScattering.Radiation
 public import InverseScattering.RayMultiplicity
 public import InverseScattering.SolidDefectSampling
+public import InverseScattering.SpectralModeLocalization
 public import InverseScattering.SpectralObstruction
 public import InverseScattering.SpectralWeights
 public import InverseScattering.SpheroidalMeridian
