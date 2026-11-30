@@ -5,6 +5,7 @@ public import InverseScattering.AlternatingTraceFilter
 public import InverseScattering.AnalyticOrdinateRoot
 public import InverseScattering.AngularIntervalPoincare
 public import InverseScattering.AngularMeridianPolynomial
+public import InverseScattering.AnnulusTuningJacobian
 public import InverseScattering.AtomicResidual
 public import InverseScattering.AtomicWallEscape
 public import InverseScattering.AzimuthalEnergyCutoff
@@ -27,6 +28,7 @@ public import InverseScattering.ContactHeightSeparation
 public import InverseScattering.CylindricalHelmholtz
 public import InverseScattering.DataSymmetry
 public import InverseScattering.DescendingOrdinateExample
+public import InverseScattering.DiskTracePair
 public import InverseScattering.EllipticSection
 public import InverseScattering.EqualProbeEnergy
 public import InverseScattering.EquatorialCandidates
@@ -39,6 +41,7 @@ public import InverseScattering.ExposedBoundary
 public import InverseScattering.ExteriorRellich
 public import InverseScattering.FarZone
 public import InverseScattering.FilledChamberPacking
+public import InverseScattering.FiniteAngularProjection
 public import InverseScattering.FiniteSupportOrdering
 public import InverseScattering.FirstOrdinateContact
 public import InverseScattering.FixedRotationTests
@@ -72,6 +75,7 @@ public import InverseScattering.HelmholtzInteriorSmooth
 public import InverseScattering.HelmholtzSphericalMean
 public import InverseScattering.HerglotzAtomicLimit
 public import InverseScattering.HolomorphicLayer
+public import InverseScattering.ImpedanceTraceDistance
 public import InverseScattering.IncomingCoefficient
 public import InverseScattering.InterfaceJets
 public import InverseScattering.InterfaceSourceBound
@@ -133,6 +137,7 @@ public import InverseScattering.RelativeFactorization
 public import InverseScattering.RelativeScattering
 public import InverseScattering.ResonantIncidences
 public import InverseScattering.ResonantScatteringChannel
+public import InverseScattering.ResonantShapeDirections
 public import InverseScattering.ScaleFiniteness
 public import InverseScattering.QuarticContact
 public import InverseScattering.SchwarzConeBarrier

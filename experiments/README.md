@@ -1,5 +1,7 @@
 # Numerical searches and interval certificates
 
+The [annular double-resonance certificate](certify_annulus_double_crossing.py) encloses the planar radius ratio and wavenumber that start the [exact three-dimensional construction](../notes/double-ring-physical-traces.md). Run `python experiments/certify_annulus_double_crossing.py` from the repository root in an environment with `python-flint`. The script checks the Bessel determinant signs and mode indices, and bounds the least singular values of the two physical disk probe matrices.
+
 ## Numerical searches with the Guo seed
 
 The shape coefficients come from [Guo's public three-dimensional convex candidate](https://github.com/aster2024/schiffer-pompeiu-counterexamples/blob/8a12cc8bdbb8a0e2d57953ac8821337b0ec9b6e9/verification/r3_convex/candidate.json). The downloader pins the revision and SHA-256. We work with the published numerical centre and set \(k=1\). Radial functions are axisymmetric and even under reflection in the equatorial plane. The incident field is \(e^{iz}\), of amplitude \(1\).
