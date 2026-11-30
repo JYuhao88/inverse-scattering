@@ -76,6 +76,24 @@ theorem eqOn_total_of_same_scattered_farField
   have he := eqOn_of_same_physicalFarField hk hR hOpen hConn hTail (hu.sub hv) hz hFar hzf
   exact fun _ hx => sub_eq_zero.mp (he hx)
 
+/-- At an exterior-accessible point of the outer boundary the inner total
+field takes the sound-soft value by continuity. -/
+theorem outer_zeroBoundary_of_exterior_eqOn
+    {k : ℝ} {inner outer : Set Space3} {u v : Space3 → ℂ}
+    (hOuter : IsOpen outer) (hNested : closure inner ⊆ outer)
+    (hu : SolvesHelmholtzOn k u (closure inner)ᶜ)
+    (hvCont : ContinuousOn v outerᶜ) (houtZero : EqOn v 0 (frontier outer))
+    (hAccessible : frontier outer ⊆ closure (closure outer)ᶜ)
+    (he : EqOn u v (closure outer)ᶜ) : EqOn u 0 (frontier outer) := by
+  intro x hx
+  have hxIn := outer_frontier_subset_inner_exterior hOuter hNested hx
+  have hxOut : x ∈ outerᶜ := (hOuter.frontier_eq ▸ hx).2
+  have hlimit := (hu x hxIn).1.continuousAt.continuousWithinAt (s := (closure outer)ᶜ)
+  have hvLimit := (hvCont x hxOut).mono (compl_subset_compl.mpr subset_closure)
+  have := mem_closure_iff_nhdsWithin_neBot.mp (hAccessible hx)
+  exact (tendsto_nhds_unique_of_eventuallyEq hlimit hvLimit
+    (he.eventuallyEq_of_mem self_mem_nhdsWithin)).trans (houtZero hx)
+
 /-- Equality in the exterior gives zero Dirichlet values on the whole shell
 boundary. Exterior accessibility is only needed at the outer boundary. -/
 theorem shell_zeroBoundary_of_exterior_eqOn
@@ -87,16 +105,10 @@ theorem shell_zeroBoundary_of_exterior_eqOn
     (hAccessible : frontier outer ⊆ closure (closure outer)ᶜ)
     (he : EqOn u v (closure outer)ᶜ) :
     EqOn u 0 (frontier (obstacleShell inner outer)) := by
+  have hOuterZero := outer_zeroBoundary_of_exterior_eqOn hOuter hNested hu hvCont houtZero
+    hAccessible he
   intro x hx
-  rcases frontier_obstacleShell_subset inner outer hx with h | h
-  · have hxIn := outer_frontier_subset_inner_exterior hOuter hNested h
-    have hxOut : x ∈ outerᶜ := (hOuter.frontier_eq ▸ h).2
-    have hlimit := (hu x hxIn).1.continuousAt.continuousWithinAt (s := (closure outer)ᶜ)
-    have hvLimit := (hvCont x hxOut).mono (compl_subset_compl.mpr subset_closure)
-    have := mem_closure_iff_nhdsWithin_neBot.mp (hAccessible h)
-    exact (tendsto_nhds_unique_of_eventuallyEq hlimit hvLimit
-      (he.eventuallyEq_of_mem self_mem_nhdsWithin)).trans (houtZero h)
-  · exact hinZero h
+  exact (frontier_obstacleShell_subset inner outer hx).elim (fun h => hOuterZero h) (fun h => hinZero h)
 
 /-- Classical sound-soft total field with its scattered part and prescribed
 far-field amplitude. Interior values of the ambient representatives are free. -/
@@ -107,6 +119,30 @@ structure SoundSoftPlaneWaveField (k : ℝ) (d : UnitSphere3) (D : Set Space3)
   zeroBoundary : EqOn u 0 (frontier D)
   decomposition : EqOn u (planeWave k d + s) (closure D)ᶜ
   farField : HasPhysicalFarField k s a
+
+/-- Equality for the one incident wave forces the inner total field to
+vanish on the exterior-accessible boundary of an enclosing obstacle, including boundary contact. -/
+theorem outer_zeroBoundary_of_same_farField
+    {k R : ℝ} {d : UnitSphere3} {Di Do : Set Space3} {u v si so : Space3 → ℂ}
+    {a : UnitSphere3 → ℂ} (hk : 0 < k) (hR : 0 ≤ R)
+    (hOpen : IsOpen Do) (hInclude : Di ⊆ Do)
+    (hConn : IsPreconnected (closure Do)ᶜ) (hTail : {x | R < ‖x‖} ⊆ (closure Do)ᶜ)
+    (hAccessible : frontier Do ⊆ closure (closure Do)ᶜ)
+    (hu : SoundSoftPlaneWaveField k d Di u si a) (hv : SoundSoftPlaneWaveField k d Do v so a) :
+    EqOn u 0 (frontier Do) := by
+  have hExt : (closure Do)ᶜ ⊆ (closure Di)ᶜ := compl_subset_compl.mpr (closure_mono hInclude)
+  have he := eqOn_total_of_same_scattered_farField hk hR isClosed_closure.isOpen_compl hConn
+    hTail (hu.equation.mono hExt) hv.equation (hu.decomposition.mono hExt) hv.decomposition
+    hu.farField hv.farField
+  intro x hx
+  have hxOut : x ∈ Doᶜ := (hOpen.frontier_eq ▸ hx).2
+  have hOut : (closure Do)ᶜ ⊆ Doᶜ := compl_subset_compl.mpr subset_closure
+  have hIn : Doᶜ ⊆ Diᶜ := compl_subset_compl.mpr hInclude
+  have hLu := (hu.continuousUpTo x (hIn hxOut)).mono (hOut.trans hIn)
+  have hLv := (hv.continuousUpTo x hxOut).mono hOut
+  have := mem_closure_iff_nhdsWithin_neBot.mp (hAccessible hx)
+  exact (tendsto_nhds_unique_of_eventuallyEq hLu hLv
+    (he.eventuallyEq_of_mem self_mem_nhdsWithin)).trans (hv.zeroBoundary hx)
 
 /-- The two signs use the same vector. Negative parameters approach the
 interface through the shell, so the trace does not depend on values chosen
