@@ -10,12 +10,18 @@ We study whether the complex far field from one incident plane wave at a fixed w
 | [Shell modes and matching traces](notes/shell-matching.md) | The Lean proof from equal plane-wave far fields to a nonzero classical shell mode with the prescribed normal trace, the mirror decomposition, and finite point certificates. |
 | [Boundary and size obstructions](notes/analytic-boundary.md) | Necessary analyticity of the outer boundary and size bounds for a doubly resonant axial shell. |
 | [Confocal spheroids](notes/confocal-spheroids.md) | Axial uniqueness for every positive wavenumber for confocal prolate and oblate pairs, with high angular modes as explicit detecting tests. |
+| [Equatorial candidates](notes/equatorial-tests.md) | For a fixed smooth axisymmetric, mirror-symmetric inner obstacle and fixed frequency, finiteness of candidate connected outer boundaries, and four Green identities on the equatorial section. |
+| [An escaping ray](notes/escaping-ray.md) | At fixed inner obstacle and plane wave, a finite bound on the number of strictly enclosing connected smooth boundaries, without symmetry. Each crossing is counted by its analytic vanishing order. |
+| [Counting nonzero components](notes/nodal-count.md) | A fixed field has finitely many bounded nonzero components. These determine finitely many enclosing candidates even when the two boundaries touch. Under axial and mirror symmetry every bounded joint component needs four independent Dirichlet modes. |
+| [Capacity and frequency](notes/capacity-obstruction.md) | An upper bound on outer capacity from the inner normal trace. Together with a spectral volume bound it excludes every strictly enclosing obstacle at sufficiently low frequency for a fixed inner shape. |
+| [Meridional current](notes/current-obstruction.md) | Conservation of cross-sectional flux and necessary current reversal. An interior-zero test applies to meridional sections with a single boundary curve. |
+| [Trace perturbation](notes/trace-perturbation.md) | Quantitative persistence of a reference trace witness, and a frequency derivative identity at a hypothetical match for a fixed pair. |
 | [Exterior Rellich proof](notes/rellich.md) | Weighted decay, surface integrals, polynomial angular moments, and continuation across the common exterior. |
 | [Lean roadmap](notes/lean-roadmap.md) | Implementation status, upstream declarations, and the PDE lemmas needed to finish the formalization. |
 | [Numerical experiments](experiments/README.md) | Reproduction instructions and results from the Guo-initialized searches. |
 | [Lean source](InverseScattering/) | Exterior Helmholtz theory, the radiation and far-field definitions, and the trace and shell dimension arguments. |
 
-The axial uniqueness statement remains unresolved. [Boundary witnesses](notes/trace-witness.md) proves separation for concentric spheres. The [confocal spheroid argument](notes/confocal-spheroids.md) gives a nonspherical class at every frequency. For smooth strictly nested obstacles, a matching outer boundary must be real analytic. Under axial and mirror symmetry the odd sector forces the circumscribing radius to satisfy \(kR>6.987932\ldots\). For the remaining pairs the proof requires a witness separating the actual exterior normal trace from the shell trace space. The finite point criterion in [the matching notes](notes/shell-matching.md) applies at arbitrary spectral multiplicity.
+The axial uniqueness statement remains unresolved. Concentric spheres and confocal spheroids admit a proof at every positive frequency. For any fixed smooth inner obstacle the component count gives finitely many matching enclosing candidates. At general frequencies a proof still has to exclude every surviving candidate. [Confocal spheroids](notes/confocal-spheroids.md) · [Component count](notes/nodal-count.md) · [Equatorial tests](notes/equatorial-tests.md)
 
 ## Build the Lean code
 
@@ -28,6 +34,7 @@ lake exe cache get Mathlib.LinearAlgebra.Dimension.Finite \
   Mathlib.Analysis.Calculus.ParametricIntegral Mathlib.Analysis.SpecialFunctions.Exponential \
   Mathlib.MeasureTheory.Constructions.HaarToSphere \
   Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace \
+  Mathlib.MeasureTheory.Integral.DivergenceTheorem Mathlib.Analysis.Analytic.Order \
   Mathlib.Topology.ContinuousMap.StoneWeierstrass Mathlib.Algebra.MvPolynomial.PDeriv \
   Mathlib.Tactic.Ring Mathlib.Tactic.LinearCombination
 lake build

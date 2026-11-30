@@ -1,12 +1,21 @@
 module
 
+public import InverseScattering.CapacityVolume
+public import InverseScattering.CylindricalHelmholtz
+public import InverseScattering.EquatorialCandidates
+public import InverseScattering.EquatorialFlux
+public import InverseScattering.EscapeRay
 public import InverseScattering.ExteriorRellich
 public import InverseScattering.FarZone
 public import InverseScattering.IncomingCoefficient
+public import InverseScattering.NodalCandidates
+public import InverseScattering.PhysicalMeridianFlux
 public import InverseScattering.ProlateSeparation
 public import InverseScattering.ShellParity
 public import InverseScattering.Radiation
+public import InverseScattering.RayMultiplicity
 public import InverseScattering.SpectralObstruction
 public import InverseScattering.SphericalShell
 public import InverseScattering.StandingWave
+public import InverseScattering.TracePerturbation
 public import InverseScattering.TraceWitness

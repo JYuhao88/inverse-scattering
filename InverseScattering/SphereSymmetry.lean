@@ -3,6 +3,7 @@ module
 public import InverseScattering.SphericalModes
 public import Mathlib.Analysis.Calculus.ContDiff.Operations
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
+public import Mathlib.Analysis.Normed.Algebra.Exponential
 public import Mathlib.MeasureTheory.Constructions.HaarToSphere
 public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 import Mathlib.Analysis.SpecialFunctions.Exponential
@@ -107,9 +108,11 @@ noncomputable def skewAdjointFlow (J : E →L[ℝ] E) (hJ : J ∈ skewAdjoint (E
     (by rw [skewAdjoint.mem_iff, star_smul, star_trivial, skewAdjoint.mem_iff.mp hJ, smul_neg])⟩
 
 omit [MeasurableSpace E] [BorelSpace E] in
-private theorem skewAdjointFlow_apply (J : E →L[ℝ] E)
+theorem skewAdjointFlow_apply (J : E →L[ℝ] E)
     (hJ : J ∈ skewAdjoint (E →L[ℝ] E)) (t : ℝ) (x : E) :
-    skewAdjointFlow J hJ t x = exp (t • J) x := rfl
+    skewAdjointFlow J hJ t x = exp (t • J) x := by
+  unfold skewAdjointFlow
+  rfl
 
 /-- A skew-adjoint vector field has zero integrated directional derivative
 on the unit sphere. Apply the derivative of rotational invariance to the
