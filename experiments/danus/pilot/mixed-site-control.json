@@ -1,0 +1,12 @@
+{
+  "statement": "Let L1,L2 from R^3 to C^2 be real-linear maps. Write their first components as E1,E2 and second components as O1,O2. Suppose their real row spaces are two-dimensional and share a common real line, and each odd component Oi has image in a fixed real line in C. Set q_i(v)=O_i(v). For every pair ya,yb of vectors in R^3, the imaginary part of q1(ya) conjugate(q2(yb)) minus q1(yb) conjugate(q2(ya)) is zero.",
+  "proof": "Each odd row has a fixed phase: there are real-linear functionals l1,l2 and unit complex phases alpha1,alpha2 with q_i=alpha_i l_i. Since each row has a phase and the two row spaces share a real line, the products in the mixed minor have real values. In particular all mixed minors are real, so the indicated imaginary part vanishes.",
+  "attempt_timeouts_seconds": [
+    180,
+    290
+  ],
+  "native_math_verdict": null,
+  "graph_count_before": 0,
+  "graph_count_after": 0,
+  "independent_counterexample": "For v=(a,b,c), use L1(v)=(c,a) and L2(v)=(c,i b). The real row planes are span(c,a) and span(c,b), sharing span(c), while the odd rows have phases 1 and i. At ya=(1,0,0), yb=(0,1,0), the mixed difference is -i and its imaginary part is -1."
+}

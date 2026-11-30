@@ -1,0 +1,23 @@
+# Parallel proof search and independent checks
+
+On 2026-11-30 four independent Codex CLI jobs ran concurrently using the installed `lb` profile. Their run headers reported provider `codex-lb` and model `gpt-6.2-sol`. Each received a self-contained mathematical problem. Two further jobs at high reasoning effort independently audited the meridional operator calculation and the category argument. The provider evidence identifies the route and model. It does not identify the upstream account serving any individual request.
+
+| Search question | Outcome used in the research |
+|---|---|
+| Can the weighted odd transfer kernel have a common phase? | The incoming/outgoing argument detects an unweighted phase line. The physical product has independent position-dependent factors on the two boundaries. The [single-ring analysis](single-ring-rank.md) records this extra condition. |
+| Can a two-site minor exclude a common real row? | One proposed minor was false. For real velocities $(a,b,c)$ take the two responses $(c,a)$ and $(c,ib)$. Their row spaces share the even functional $c$, but the proposed mixed imaginary minor is $-1$. [Exact Lean counterexamples](../InverseScattering/ShapeJetRank.lean) |
+| Can fixed-pair frequency discreteness exclude a moving family? | The shape-derivative identity forces a negative weighted normal velocity as frequency increases. A moving comparison can satisfy that sign constraint. [Shape moments](shape-matching.md) · [Admissible frequencies](exceptional-frequencies.md) |
+| Does a ball's upstream ray exclude enclosing surfaces at every frequency? | The lane derived a small-frequency asymptotic. Its flux argument did not give pointwise control at every frequency. The quantitative bound used here is the independently checked equatorial certificate through $ka=12$. [Sphere certificate](sphere-all-frequency.md) |
+| Does the meridian phase derivative really have a distinct singularity at each marked point? | Separate reviews recovered the nonzero logarithmic coefficient from the one-dimensional boundary symbol and checked the need for two transversality arguments. [Paper derivation](meridian-phase-jets.md) · [Quadratic phase coefficient in Lean](../InverseScattering/MeridianPhaseJet.lean) |
+
+## Danus pilot
+
+We used the Codex branch at commit `6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c`. A gateway client submitted each proposal with the worker role. The native verifier started a fresh Codex process over the local LB. The native fact store wrote accepted proposals. This pilot used bounded individual submissions. The upstream orchestrator can also manage autonomous worker rounds. Danus's `correct` verdict records a model's judgment of a paper proof. [Pinned upstream implementation](https://github.com/frenzymath/Danus/tree/6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c) · [Upstream trust model](https://github.com/frenzymath/Danus/blob/6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c/docs/security-and-trust.md)
+
+| Submitted claim | Observed outcome |
+|---|---|
+| On each open inner boundary patch, the unweighted odd ring-source Green normal derivative spans $\mathbb C$ over $\mathbb R$. | The verifier returned `correct` and the gateway stored [fact 214456d7323cd74d](../experiments/danus/pilot/fact_graph/facts/214456d7323cd74d.md). Its outgoing-radiation step has a [Lean proof](../InverseScattering/ProbePhase.lean). |
+| Given the stated DtN expansion and nonzero quadratic phase jet, the row fails to extend $C^2$. Separate singular marks give independent real rows. | The verifier returned `correct` and the gateway stored [fact a4d46d718648181f](../experiments/danus/pilot/fact_graph/facts/a4d46d718648181f.md). The expansion of the actual physical kernel is proved separately in the meridian note. |
+| The mixed-site imaginary minor must vanish if each site's odd response has a fixed phase and the real row spaces share a line. | The two native submission attempts timed out after 180 and 290 seconds. The control graph stayed empty. The mathematical disproof is the exact Lean computation above. [Control record](../experiments/danus/pilot/mixed-site-control.json) |
+
+The first ring submission also timed out at 180 seconds; the compact positive retry completed and persisted. Both mathematical facts were checked by `gpt-5.6-sol`. The preserved graph includes the native [verification records](../experiments/danus/pilot/global_memory/verification.jsonl). It can supply predecessor IDs in later submissions. The [bounded runner](../experiments/danus/README.md) accepts a proposal and a project directory, checks the worker gateway response against the persisted trace, and returns the outcome. The Lean build is independent of the Python workflow.

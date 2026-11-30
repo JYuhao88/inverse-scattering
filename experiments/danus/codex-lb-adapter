@@ -1,0 +1,23 @@
+#!/usr/bin/env python3
+"""Run the pinned Danus verifier launcher through the installed Codex lb profile."""
+
+import os
+import sys
+
+bypass = "--dangerously-bypass-approvals-and-sandbox"
+args = sys.argv[1:]
+if not args or args[0] != "exec" or args.count(bypass) != 1:
+    sys.exit("unexpected Danus verifier command")
+args.remove(bypass)
+codex = os.environ["SCATTERING_CODEX_BIN"]
+environment = {
+    key: value
+    for key, value in os.environ.items()
+    if key in {"CODEX_HOME", "HOME", "LANG", "LOGNAME", "PATH", "SHELL", "TMPDIR", "USER"}
+    or key.startswith("LC_")
+}
+os.execve(codex, [
+    codex, "-p", "lb", "exec", "--disable", "chronicle", "--disable", "hooks",
+    "--sandbox", "workspace-write",
+    "--ephemeral", "-c", 'approval_policy="never"', *args[1:],
+], environment)

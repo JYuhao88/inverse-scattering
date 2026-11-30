@@ -1,0 +1,27 @@
+# Submit a Danus proof proposal
+
+This experiment uses a separate Python environment and the installed `codex -p lb` profile. It calls Danus's worker-role `fact_submit` over MCP, with a fresh loopback verifier for each invocation. Danus writes the accepted fact and verification trace into the supplied project.
+
+Install the [pinned Danus checkout](https://github.com/frenzymath/Danus/tree/6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c) outside this repository. Set `DANUS_CHECKOUT` to its checkout path and `DANUS_PROJECT` to the project root you want to write.
+
+```sh
+git clone --branch codex https://github.com/frenzymath/Danus.git "$DANUS_CHECKOUT"
+git -C "$DANUS_CHECKOUT" checkout --detach 6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c
+uv venv --python 3.12 "$DANUS_CHECKOUT/.venv"
+(cd "$DANUS_CHECKOUT" && uv pip install --python .venv/bin/python -e '.[verify,gateway]')
+```
+
+From this repository, submit a JSON object with nonempty `statement` and `proof` strings. Optional fields such as `predecessors` and `external_refs` pass through to Danus. In this upstream version the cold verifier receives only the statement and proof. When using a predecessor, put its ID and the mathematical implication you need in the proof text as well as listing the ID in `predecessors`.
+
+```sh
+mkdir -p "$DANUS_PROJECT"
+"$DANUS_CHECKOUT/.venv/bin/python" experiments/danus/submit.py \
+  proposal.json --project-dir "$DANUS_PROJECT" --problem-id inverse-scattering \
+  --timeout 240
+```
+
+The supplied directory is an existing Danus project root, or an empty directory for a new graph. Use the same root and problem ID to resume. Status `0` means an accepted fact and its verification trace were found on disk. Status `1` means the verifier rejected the proof and the trace was recorded. Status `2` reports an input, verifier, or persistence error. Pass `--keep-under` with an existing scratch directory to retain per-run verifier logs.
+
+For bounded parallel trials, launch one invocation per independent proposal. Independent submissions may share a project root if they have distinct facts and leave out `glossary_introduces`. Serialize glossary edits, revocations, or competing writes to the same fact because the pinned upstream store has no transaction across these writes. Submit predecessors first when later proposals depend on them. Use separate project roots for fully independent write runs.
+
+Each verifier uses workspace-write and an ephemeral Codex session. The adapter disables personal hooks and Chronicle for that invocation. A real LB verification with these flags completed and the native gateway persisted its fact and trace. On other trials a Codex process timed out after writing its verdict file. The native gateway persisted no fact for that attempt; the timeout cause remains undetermined. An accepted Danus review is a recorded model judgment. Lean checks run separately.
