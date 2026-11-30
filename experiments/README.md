@@ -43,6 +43,8 @@ Run `python3 -B experiments/certify_refined_schwarz_crossing.py` for the all-fre
 
 ## Rigorous ball certificates
 
+Run `python3 -B experiments/certify_sphere_path_action.py` for an exact rational comparison at \(ka=1\), \(kb=11/2\). The odd measured effective action is below \(23/4\), the odd operator action exceeds \(77/10\), and the full operator action equals \(9\). The checker requires only the standard library. [Action bounds and exclusion test](../notes/scattering-path-spheres.md#exact-example-beyond-both-operator-thresholds)
+
 For strictly nested convex pairs with a common axis and equatorial mirror, the fifth even ball mode gives a lower bound on the dimensionless frequency of a possible axial match. Run the following from the repository root with standard-library Python. The first program verifies a four-dimensional trial space in each of two clipped balls by exact matrix inequalities. The second certifies the scalar cap and disk bounds. Together with the variational argument they give \(kR>a_{2,2}+9\times10^{-9}\), where \(a_{2,2}\) is the second positive zero of \(j_2\). A zero-trace equatorial disk of radius \(R/3\) gives \(kR>9.10\). [Trial spaces](../notes/convex-shell-trials.md) · [Mode normalization and estimates](../notes/fifth-mode-localization.md)
 
 ~~~sh
@@ -75,3 +77,7 @@ The [complex meridian checker](certify_meridian_barrier.py) certifies opposite s
 The [late-maximum base](late_maximum_profile.py) isolates all critical values of both characteristic projections. The [perturbation checker](certify_finite_jet_late_maximum.py) verifies the bounds behind the [all-six-critical-points example](../notes/all-critical-reflection-example.md), including the contact interval. The [neighborhood checker](certify_late_maximum_neighborhood.py) bounds the paired radius and slope tests for an entire class around the benchmark. Run each with Python and SymPy from this directory.
 
 Run `python3 experiments/certify_late_maximum_real_curvature.py` from the repository root for an exact rational check of both real principal curvatures, including their pole limits, on that same folded reference. The bounds put each curvature strictly between 19/20 and 21/20. [Derivation and relation to the all-frequency smooth neighborhood](../notes/late-maximum-real-curvature.md)
+
+The [two-channel standing-wave certificate](certify_standing_path_sphere.py) verifies the [larger sphere example and its strict margins](../notes/standing-path-sphere-certificate.md) using only Python’s standard library. Run `python3 -B experiments/certify_standing_path_sphere.py` from the repository root.
+
+The [double-ring polar amplitude certificate](certify_double_ring_poles.py) encloses the two disk samples throughout the annulus crossing box with Arb. Run `python -B experiments/certify_double_ring_poles.py` with python-flint installed. The [polar receiver proof](../notes/double-ring-polar-receivers.md) transfers the strict power differences to the finite tuned three-dimensional obstacles.

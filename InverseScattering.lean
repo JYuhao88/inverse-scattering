@@ -25,6 +25,7 @@ public import InverseScattering.ComplexCylindricalRadius
 public import InverseScattering.ComplexEscape
 public import InverseScattering.ComplexRaySpeed
 public import InverseScattering.ComplexSourceDecay
+public import InverseScattering.ComponentMonodromyAveraging
 public import InverseScattering.CompressedTrace
 public import InverseScattering.ContactHeightSeparation
 public import InverseScattering.CylindricalHelmholtz
@@ -126,6 +127,7 @@ public import InverseScattering.OrdinateReflectionSupport
 public import InverseScattering.OrdinateRootPassage
 public import InverseScattering.OuterSphereContinuation
 public import InverseScattering.PhysicalMeridianFlux
+public import InverseScattering.PolarReceiverGap
 public import InverseScattering.PolynomialMeridians
 public import InverseScattering.PositiveOrbitPolynomial
 public import InverseScattering.ProbePhase
@@ -136,6 +138,7 @@ public import InverseScattering.RadialPressureKernel
 public import InverseScattering.RadialPressurePhase
 public import InverseScattering.RadiatingComponent
 public import InverseScattering.RadiationGramRecovery
+public import InverseScattering.RankDeficientThreshold
 public import InverseScattering.ReachJacobian
 public import InverseScattering.RecordLobeClearance
 public import InverseScattering.RefinedSchwarzGeometry
@@ -154,6 +157,8 @@ public import InverseScattering.RingTraceObservation
 public import InverseScattering.ScaleFiniteness
 public import InverseScattering.QuarticContact
 public import InverseScattering.QuadraticTraceMoments
+public import InverseScattering.ScatteringPathLength
+public import InverseScattering.ScatteringPathWork
 public import InverseScattering.SchwarzConeBarrier
 public import InverseScattering.SchwarzGoursatIdentity
 public import InverseScattering.SchwarzLogBarrier
@@ -186,6 +191,7 @@ public import InverseScattering.SphericalHankelODE
 public import InverseScattering.SphericalOddRay
 public import InverseScattering.SphericalShell
 public import InverseScattering.StandingAtomicLimit
+public import InverseScattering.StandingPathPencil
 public import InverseScattering.StandingWave
 public import InverseScattering.SwitchingWallJet
 public import InverseScattering.TangentWallJet
