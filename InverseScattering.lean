@@ -2,6 +2,7 @@ module
 
 public import InverseScattering.AdaptedPoleBasis
 public import InverseScattering.AtomicResidual
+public import InverseScattering.BallNodalProjection
 public import InverseScattering.CapacityVolume
 public import InverseScattering.CauchyWallTrace
 public import InverseScattering.ComplexEscape
@@ -17,6 +18,7 @@ public import InverseScattering.ExceptionalFrequencies
 public import InverseScattering.ExposedBoundary
 public import InverseScattering.ExteriorRellich
 public import InverseScattering.FarZone
+public import InverseScattering.FixedRotationTests
 public import InverseScattering.FixedProjectorTest
 public import InverseScattering.FocalSupport
 public import InverseScattering.FrequencyWitness
@@ -55,6 +57,8 @@ public import InverseScattering.Radiation
 public import InverseScattering.RayMultiplicity
 public import InverseScattering.SpectralObstruction
 public import InverseScattering.SpectralWeights
+public import InverseScattering.SpheroidalMeridian
+public import InverseScattering.SpheroidalAngularTail
 public import InverseScattering.SphereEscape
 public import InverseScattering.SphericalHankelODE
 public import InverseScattering.SphericalOddRay

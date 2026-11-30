@@ -55,3 +55,5 @@ python3 -m venv /tmp/scattering-arb
 /tmp/scattering-arb/bin/python experiments/certify_sphere_wall.py
 /tmp/scattering-arb/bin/python experiments/certify_sphere_interior.py
 ~~~
+
+The [complex meridian checker](certify_meridian_barrier.py) certifies opposite signed radial margins at the two meridian endpoints over every phase and tilt of the frozen pair. Its [geometric statement](../notes/meridian-continuation-radius.md) concerns the real-source integral.

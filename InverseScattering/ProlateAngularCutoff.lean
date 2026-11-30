@@ -2,6 +2,7 @@ module
 
 public import InverseScattering.OscillatoryIncidence
 public import InverseScattering.ProlateMeridian
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 import Mathlib.Tactic.Linarith
 
 /-! # Axial incident waves exclude a fixed finite angular cutoff -/
@@ -47,5 +48,47 @@ theorem no_prolate_angular_cutoff_of_farField
       (Complex.exp ((t * (η : ℝ) : ℝ) * Complex.I) + _)‖ ≤ _
     simpa only [sub_add_cancel_left, norm_neg] using hε η
   linarith [ht v]
+
+/-- On a real meridian through the incident direction, a spheroidal slice has
+incident phase `t * η + c / t * g η`, where `|g η| ≤ 1`. A uniformly small
+scattered correction cannot put all large slices in a fixed finite angular span. -/
+theorem no_angular_cutoff_of_reciprocal_phase
+    (W : Submodule ℂ AngularProfile) [FiniteDimensional ℂ W]
+    (c : ℝ) (g : AngularCoordinate → ℝ) (hg : ∀ η, |g η| ≤ 1)
+    (s : ℝ → AngularCoordinate → ℂ)
+    (hs : ∀ᶠ t : ℝ in atTop, ∀ η, ‖s t η‖ ≤ 1 / 8) :
+    ¬ ∀ᶠ t : ℝ in atTop, ∃ v : W, ∀ η,
+      (v : AngularProfile) η = angularPlaneWave t η *
+        Complex.exp (Complex.I * ((c / t * g η : ℝ) : ℂ)) + s t η := by
+  intro hCut
+  obtain ⟨t, hFar, hCut, hs, hLarge⟩ :=
+    ((frequently_angularPlaneWave_far_of_finiteDimensional W).and_eventually
+      (hCut.and (hs.and (eventually_ge_atTop (1 + 8 * |c|))))).exists
+  obtain ⟨v, hv⟩ := hCut
+  have ht : 0 < t := by linarith [abs_nonneg c]
+  have hc : |c| / t ≤ 1 / 8 := (div_le_iff₀ ht).2 (by linarith)
+  have hNear : ‖angularPlaneWave t - (v : AngularProfile)‖ ≤ 1 / 4 := by
+    apply (ContinuousMap.norm_le _ (by norm_num : 0 ≤ (1 / 4 : ℝ))).mpr
+    intro η
+    let δ : ℝ := c / t * g η
+    have hδ : |δ| ≤ 1 / 8 := calc
+      |δ| = (|c| / t) * |g η| := by simp [δ, abs_mul, abs_div, abs_of_pos ht]
+      _ ≤ |c| / t := mul_le_of_le_one_right (by positivity) (hg η)
+      _ ≤ _ := hc
+    let phase : ℂ := Complex.exp (Complex.I * (δ : ℂ))
+    have hPhase : ‖1 - phase‖ ≤ |δ| := by
+      rw [norm_sub_rev]
+      exact Real.norm_exp_I_mul_ofReal_sub_one_le
+    rw [ContinuousMap.sub_apply, hv]
+    change ‖angularPlaneWave t η - (angularPlaneWave t η * phase + s t η)‖ ≤ 1 / 4
+    have hRewrite : angularPlaneWave t η - (angularPlaneWave t η * phase + s t η) =
+        angularPlaneWave t η * (1 - phase) - s t η := by ring
+    rw [hRewrite]
+    calc
+      _ ≤ ‖angularPlaneWave t η * (1 - phase)‖ + ‖s t η‖ := norm_sub_le _ _
+      _ ≤ 1 / 4 := by
+        rw [norm_mul, norm_angularPlaneWave_apply, one_mul]
+        linarith [hPhase, hs η]
+  linarith [hFar v]
 
 end InverseScattering
