@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The strict inequality strategy is broadly sound, including the sign-flip isometry from the odd to the even axisymmetric sector and the unique-continuation contradiction. However, the equality case omits a necessary min–max/Rayleigh-quotient argument, so the proof does not fully establish that the selected trial vector is an eigenfunction.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "At equality choose a nonzero transported trial vector orthogonal to the first j-1 even eigenvectors",
+        "issue": "The proof asserts that this vector attains the minimum on the orthogonal complement without showing the required inequalities. It must establish that the transported j-dimensional span has Rayleigh quotient at most lambda^-_j, while orthogonality to the first j-1 even eigenvectors gives Rayleigh quotient at least lambda^+_j. Under the assumed equality these bounds force equality, and equality in the variational characterization then implies that the vector is an even eigenfunction. Without this derivation, the subsequent PDE and unique-continuation argument is not justified."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "In the equality case, let V be the span of the transported first j odd eigenvectors. Use the odd eigenbasis to show R(v) <= lambda^-_j for every v in V. Choose 0 != v in V orthogonal to the first j-1 even eigenfunctions, which by the spectral min–max characterization gives R(v) >= lambda^+_j. Equality lambda^+_j=lambda^-_j then forces R(v)=lambda^+_j, and the equality case of the variational principle shows that v is an even eigenfunction. Then continue with the zero-trace and unique-continuation argument."
+}

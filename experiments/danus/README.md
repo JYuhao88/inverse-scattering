@@ -34,7 +34,28 @@ The supplied directory is an existing Danus project root, or an empty directory 
 
 For bounded parallel trials, launch one invocation per independent proposal. Independent submissions may share a project root if they have distinct facts and leave out `glossary_introduces`. Serialize glossary edits, revocations, or competing writes to the same fact because the pinned upstream store has no transaction across these writes. Submit predecessors first when later proposals depend on them. Use separate project roots for fully independent write runs.
 
-Each verifier uses workspace-write and an ephemeral Codex session. The adapter disables personal hooks and Chronicle for that invocation. A real LB verification with these flags completed and the native gateway persisted its fact and trace. On other trials a Codex process timed out after writing its verdict file. The native gateway persisted no fact for that attempt; the timeout cause remains undetermined. An accepted Danus review is a recorded model judgment. Lean checks run separately.
+Each verifier uses workspace-write and an ephemeral Codex session. The adapter disables personal hooks and Chronicle for that invocation. The runner copies the verifier contract and the three verification skills from the installed Danus checkout into the temporary verifier home. Its local `AGENTS.md` lists the exact `SKILL.md` paths in the required order. This makes the skills readable from the session workspace independently of how Codex discovers the upstream symlinks. Keep the `agents/` tree in the checkout. An accepted Danus review is a recorded model judgment. Lean checks run separately.
+
+## Retry one LB submission over HTTP
+
+In the scale-finiteness trial, the default transport hit the 240-second verifier deadline before Codex made its first tool call. The same proposal with the HTTP override below read all three local skills and persisted the accepted fact and verification trace. The override applies only to the trial and keeps the LB profile and model.
+
+```sh
+trial_dir=$(mktemp -d)
+mkdir "$trial_dir/project"
+cat > "$trial_dir/codex-http" <<'SH'
+#!/bin/sh
+exec codex -c 'model_providers.codex-lb.supports_websockets=false' "$@"
+SH
+chmod u+x "$trial_dir/codex-http"
+"$DANUS_CHECKOUT/.venv/bin/python" experiments/danus/submit.py \
+  experiments/danus/scale-finiteness/proposal.json \
+  --project-dir "$trial_dir/project" --problem-id homothetic-scale-finiteness \
+  --codex-bin "$trial_dir/codex-http" --model gpt-6.2-sol --timeout 240 \
+  --keep-under "$trial_dir"
+```
+
+To reuse this HTTP wrapper for the parallel submissions below, set `DANUS_TRIAL_CODEX="$trial_dir/codex-http"` before creating the next trial directory.
 
 ## Replay the two fixed-pair checks in parallel
 
@@ -47,7 +68,7 @@ check_claim() {
   "$DANUS_CHECKOUT/.venv/bin/python" experiments/danus/submit.py \
     "experiments/danus/double-resonance/$1/proposal.json" \
     --project-dir "$trial_dir/$1" --problem-id "single-wave-$1" \
-    --model gpt-6.2-sol --timeout 180 > "$trial_dir/$1.log" 2>&1
+    --codex-bin "${DANUS_TRIAL_CODEX:-codex}" --model gpt-6.2-sol --timeout 180 > "$trial_dir/$1.log" 2>&1
 }
 check_claim jet &
 jet_pid=$!
@@ -64,3 +85,5 @@ test "$jet_status" -eq 0 && test "$parity_status" -eq 0
 [Observed proof-search outcomes](../../notes/proof-search.md#fixed-pairs-with-multiply-resonant-parity-sectors)
 
 The [wall-compression proposal](wall-compression/proposal.json) isolates the finite-dimensional range argument in the [physical two-wall test](../../notes/compressed-wall-test.md). It can be passed to the same runner in its own project directory with problem ID `finite-shell-wall-compression`. [Observed outcomes](../../notes/proof-search.md#interior-trace-tests-and-the-ball-comparison)
+
+The shape–frequency isolation and compressed-operator trials each produced an accepted fact, a native verification trace and a saved verdict. The parity trial retains two review reports and its revised proposal. Its final retries timed out. [Run outcomes and mathematical corrections](../../notes/proof-search.md#scale-frequency-and-complex-wall-sections)

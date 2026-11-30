@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The imaginary-part identity and positivity of c put both adjoint-related kernels inside ker P, and the vanishing hypothesis gives the reverse inclusions. The finite-dimensional range identity then gives existence for every b orthogonal to ker P. Subtracting the projection onto ker P gives a solution in its orthogonal complement, and the kernel identifies all solution differences and proves uniqueness there.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

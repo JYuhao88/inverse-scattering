@@ -17,6 +17,37 @@ from urllib.request import ProxyHandler, build_opener
 from uuid import uuid4
 
 
+VERIFIER_SKILLS = (
+    "verify-sequential-statements",
+    "check-referenced-statements",
+    "synthesize-verification-report",
+)
+
+
+def provision_verifier_home(work):
+    from danus.execution.layout import repo_root
+
+    agents = repo_root() / "agents"
+    contract = (agents / "contracts" / "verifier.md").read_text(encoding="utf-8")
+    source = agents / "skills" / "verify"
+    target = work / ".agents" / "skills"
+    for name in VERIFIER_SKILLS:
+        if not (source / name / "SKILL.md").is_file():
+            raise FileNotFoundError(f"Danus verifier skill missing: {source / name / 'SKILL.md'}")
+    for name in VERIFIER_SKILLS:
+        shutil.copytree(source / name, target / name)
+    skill_paths = "\n".join(
+        f"{number}. `.agents/skills/{name}/SKILL.md`"
+        for number, name in enumerate(VERIFIER_SKILLS, 1)
+    )
+    local_paths = (
+        "## Local skill files\n\n"
+        "Read these files from the current working directory and follow them in order.\n\n"
+        f"{skill_paths}\n\n"
+    )
+    (work / "AGENTS.md").write_text(local_paths + contract, encoding="utf-8")
+
+
 def parse_args():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("proposal", type=Path, help="JSON arguments for fact_submit")
@@ -62,6 +93,7 @@ def wait_for_verifier(process, port):
 
 @contextmanager
 def local_verifier(work, args, codex):
+    provision_verifier_home(work)
     with socket.socket() as reserve:
         reserve.bind(("127.0.0.1", 0))
         port = reserve.getsockname()[1]
