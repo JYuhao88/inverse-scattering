@@ -19,7 +19,18 @@ Fix the outer total field \(u_o\) and its outward normal trace \(g\). Suppose a 
 
 Define the candidate inner total field to be \(w\) on the shell and \(u_o\) on the outer exterior. The glued field is \(C^2\) across \(\Gamma\), solves Helmholtz throughout the inner exterior and has zero Dirichlet trace on the inner wall. On the exterior tail its scattered part agrees with that of \(u_o\), which preserves the prescribed far-field amplitude. Thus, for the fixed outer field, Lean proves equivalence between the existence of an inner sound-soft plane-wave field with that amplitude and a classical shell normal match with \(C^2\) representatives at the interface. Classical outgoing uniqueness identifies the glued solution with the physical inner field in the scattering problem. [Lean equivalence](../InverseScattering/ShellGluing.lean)
 
-The weak spectral bridge from classical modes to the \(H^1_0\) Dirichlet resolvent remains a separate formal obligation. The paper converse can also use weak Green's identity and outgoing uniqueness. [Lean roadmap](lean-roadmap.md)
+## The same field in the Dirichlet energy space
+
+For the bounded open shell let \(H^1_0\) be represented by the closure of the compact smooth test graphs \((\phi,\partial_1\phi,\partial_2\phi,\partial_3\phi)\) in the four volume \(L^2\) spaces. The graph stores the weak derivatives together with the function. With \(g\) the outer physical Neumann trace, the [variational matching theorem](../InverseScattering/VariationalShellMatching.lean) produces both the classical trace match for \(u_i\) and its nonzero variational eigenfunction \(U\). For every test graph \(V\) in that closure it gives
+\[
+  \sum_{j=1}^3 \langle \partial_j V,\partial_j U\rangle
+     = k^2\langle V,U\rangle .
+\]
+The inner product is conjugate-linear in the test. In particular, testing with \(U\) equates its Dirichlet energy to \(k^2\) times its squared mass norm. No inverse of the shell operator at resonance is used.
+
+The argument integrates the classical equation by parts against compact interior tests. A rescaled smooth cutoff removes an interior boundary collar, and the zero boundary value together with an interior gradient bound gives \(|u_i(x)|\le G\,\mathrm{dist}(x,\Omega^c)\). This cancels the inverse collar width in the differentiated cutoff. Mollification of each compact \(C^1\) test and convergence of the four actual \(L^2\) components put \(U\) in the energy graph closure. The full test equation follows by continuity. [Interior integration by parts](../InverseScattering/WeakShellEquation.lean) · [Energy and cutoff estimates](weak-shell-energy.md) · [Smooth test density](../InverseScattering/SmoothTestDensity.lean)
+
+The geometric interface uses a smooth positive defining function for the shell. Lean derives the needed uniform distance bound from nonvanishing of its first derivative on the boundary and compactness of the shell closure. For a smooth compact wall, inward signed distance in a tubular collar extends to such a defining function by smooth cutoffs to separate positive and negative constants on the two sides. [Regular defining function estimate](../InverseScattering/RegularDefiningDistance.lean) Physical first derivatives up to the smooth walls give the required uniform interior gradient bound. The separate identification with a particular compact solution operator, needed to import an external finite-multiplicity theorem, remains an operator-theoretic step. [Lean roadmap](lean-roadmap.md)
 
 ## Four physical real modes from the same measurement
 

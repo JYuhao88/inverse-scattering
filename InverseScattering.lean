@@ -2,6 +2,7 @@ module
 
 public import InverseScattering.AdaptedPoleBasis
 public import InverseScattering.AtomicResidual
+public import InverseScattering.BaireFrequencyTail
 public import InverseScattering.BallNodalProjection
 public import InverseScattering.CapacityVolume
 public import InverseScattering.CauchyWallTrace
@@ -24,6 +25,7 @@ public import InverseScattering.FocalSupport
 public import InverseScattering.FrequencyWitness
 public import InverseScattering.HolomorphicLayer
 public import InverseScattering.IncomingCoefficient
+public import InverseScattering.InterfaceSpectralBudget
 public import InverseScattering.InteriorSamples
 public import InverseScattering.InwardRadialODE
 public import InverseScattering.InwardRay
@@ -35,6 +37,7 @@ public import InverseScattering.NodalCandidates
 public import InverseScattering.NodalCutoff
 public import InverseScattering.NodalPersistence
 public import InverseScattering.NormalRayGap
+public import InverseScattering.OddNodalShell
 public import InverseScattering.OuterSphereContinuation
 public import InverseScattering.PhysicalMeridianFlux
 public import InverseScattering.PolynomialMeridians
@@ -70,4 +73,5 @@ public import InverseScattering.TraceWitness
 public import InverseScattering.TrialFarField
 public import InverseScattering.TwoWallResidual
 public import InverseScattering.UpstreamRay
+public import InverseScattering.VariationalShellMatching
 public import InverseScattering.WallPointProbe
