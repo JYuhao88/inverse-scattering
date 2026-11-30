@@ -7,9 +7,10 @@ We study whether the complex far field from one incident plane wave at a fixed w
 | [History and literature](notes/history.md) | Attribution, one-wave milestones, related variants, and the point-source lifting issue in published claims. |
 | [Mathematical notes](notes/uniqueness.md) | Exact shell matching criterion, the known oblique-incidence theorem, and the four-mode necessary condition for axial incidence with mirror symmetry. |
 | [Boundary witnesses](notes/trace-witness.md) | Fredholm and far-field characterization of detecting tests, a residual bound, and an explicit witness for concentric spheres. |
+| [Exterior Rellich proof](notes/rellich.md) | Weighted decay, surface integrals, polynomial angular moments, and continuation across the common exterior. |
 | [Lean roadmap](notes/lean-roadmap.md) | Implementation status, upstream declarations, and the PDE lemmas needed to finish the formalization. |
 | [Numerical experiments](experiments/README.md) | Reproduction instructions and results from the Guo-initialized searches. |
-| [Lean source](InverseScattering/) | The radiation and far-field definitions, the phase and dimension arguments, and the trace and radial determinant lemmas. |
+| [Lean source](InverseScattering/) | Exterior Helmholtz theory, the radiation and far-field definitions, and the trace and shell dimension arguments. |
 
 The axial uniqueness statement remains unresolved. [Boundary witnesses](notes/trace-witness.md) proves separation for concentric spheres. For general geometry, the next mathematical target is to construct a shell-solvable boundary value whose outgoing field has nonzero far field in the reverse incidence direction, even when both parity eigenspaces have dimension at least two.
 
@@ -20,6 +21,11 @@ lake exe cache get Mathlib.LinearAlgebra.Dimension.Finite \
   Mathlib.LinearAlgebra.Eigenspace.Basic Mathlib.Topology.Instances.Real.Lemmas \
   Mathlib.Analysis.InnerProductSpace.Projection.Submodule \
   Mathlib.Analysis.Complex.Basic Mathlib.Analysis.Complex.Trigonometric \
-  Mathlib.Tactic.Ring
+  Mathlib.Analysis.InnerProductSpace.Laplacian Mathlib.Analysis.InnerProductSpace.Adjoint \
+  Mathlib.Analysis.Calculus.ParametricIntegral Mathlib.Analysis.SpecialFunctions.Exponential \
+  Mathlib.MeasureTheory.Constructions.HaarToSphere \
+  Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace \
+  Mathlib.Topology.ContinuousMap.StoneWeierstrass Mathlib.Algebra.MvPolynomial.PDeriv \
+  Mathlib.Tactic.Ring Mathlib.Tactic.LinearCombination
 lake build
 ~~~

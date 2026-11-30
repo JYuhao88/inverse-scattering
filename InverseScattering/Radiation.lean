@@ -29,6 +29,15 @@ def HasFarField {X : Type*} (l : Filter X) (radius : X → ℝ) (k : ℝ)
     (fun x => inverseOutgoingPhase k (radius x) * ((radius x : ℂ) * u x) - amplitude x)
     l (𝓝 0)
 
+/-- Changing a field away from infinity does not change its far field. -/
+theorem HasFarField.congr_field {X : Type*} {l : Filter X} {radius : X → ℝ} {k : ℝ}
+    {u v a : X → ℂ} (hu : HasFarField l radius k u a) (huv : u =ᶠ[l] v) :
+    HasFarField l radius k v a := by
+  unfold HasFarField at hu ⊢
+  apply hu.congr'
+  filter_upwards [huv] with x hx
+  rw [hx]
+
 /-- The three-dimensional Sommerfeld condition. For a concrete spatial field,
 `du` is its radial derivative. The same filter can encode uniformity over the
 observation directions. -/
