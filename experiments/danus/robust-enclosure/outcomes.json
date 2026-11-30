@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-30",
+  "runs": [
+    {
+      "proposal": "shell-budget.json",
+      "batch": "parallel",
+      "model": "gpt-6.2-sol",
+      "transport": "forced HTTP",
+      "effort": "medium",
+      "timeout_seconds": 125,
+      "run_id": "20261130T114914Z_3559e88f25a7",
+      "status": "timeout",
+      "error": "HTTP Error 504: Gateway Timeout",
+      "gateway_verdict": "error",
+      "fact_id": null,
+      "fact_stored": false,
+      "verification_id": null,
+      "local_reports": []
+    },
+    {
+      "proposal": "frequency-cover.json",
+      "batch": "parallel",
+      "model": "gpt-6.2-sol",
+      "transport": "forced HTTP",
+      "effort": "medium",
+      "timeout_seconds": 125,
+      "run_id": "20261130T114914Z_61f6daa89f3f",
+      "status": "timeout",
+      "error": "HTTP Error 504: Gateway Timeout",
+      "gateway_verdict": "error",
+      "fact_id": null,
+      "fact_stored": false,
+      "verification_id": null,
+      "local_reports": []
+    },
+    {
+      "proposal": "odd-nodal-shells.json",
+      "batch": "single",
+      "model": "gpt-5.6-sol",
+      "transport": "default lb profile",
+      "effort": "low",
+      "timeout_seconds": 200,
+      "run_id": "20261130T115240Z_234a4feccd34",
+      "status": "timeout",
+      "error": "HTTP Error 504: Gateway Timeout",
+      "gateway_verdict": "error",
+      "fact_id": null,
+      "fact_stored": false,
+      "verification_id": null,
+      "local_reports": []
+    }
+  ]
+}

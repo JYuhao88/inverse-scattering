@@ -152,3 +152,17 @@ mkdir "$trial_dir/project"
 ```
 
 [Run outcome](../../notes/proof-search.md#returned-ray-rigidity)
+
+## Robust enclosure and odd standing-wave reviews
+
+The frequency cover and split spectral bound were independent native submissions. Use the existing Codex LB HTTP wrapper and a fresh work directory for the two-job batch.
+
+```sh
+"$DANUS_CHECKOUT/.venv/bin/python" experiments/danus/batch.py \
+  experiments/danus/robust-enclosure/frequency-cover.json \
+  experiments/danus/robust-enclosure/shell-budget.json \
+  --work-dir "$(mktemp -d)" --codex-bin "$DANUS_TRIAL_CODEX" \
+  --model gpt-6.2-sol --effort medium --jobs 2 --timeout 125
+```
+
+The follow-up used the same batch runner with only `odd-nodal-shells.json`, the default Codex binary, model `gpt-5.6-sol`, low effort, one job and a 200-second deadline. All three native submissions timed out. [Recorded outcomes](robust-enclosure/outcomes.json)

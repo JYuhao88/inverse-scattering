@@ -1,0 +1,4 @@
+{
+  "statement": "Let X be a Baire space. For each natural n let H_n be closed, and suppose the H_n cover X. Let B_n be an open dense subset of X, with no nesting assumption. Then U, the union over n of (interior(H_n) intersect B_n), is open and dense. Each x in U has a neighborhood contained in one H_n and its associated B_n.",
+  "proof": "Each intersection is open. If O is nonempty open, some interior(H_n) meets O: otherwise every relatively closed O intersect H_n would be nowhere dense in the Baire space O, which they cover. The nonempty open O intersect interior(H_n) meets B_n by density. This gives density of U. For any x in U the term containing it is a neighborhood with the stated property."
+}
