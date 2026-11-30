@@ -62,3 +62,5 @@ python3 -m venv /tmp/scattering-arb
 ~~~
 
 The [complex meridian checker](certify_meridian_barrier.py) certifies opposite signed radial margins at the two meridian endpoints over every phase and tilt of the frozen pair. Its [geometric statement](../notes/meridian-continuation-radius.md) concerns the real-source integral.
+
+The [late-maximum base](late_maximum_profile.py) isolates all critical values of both characteristic projections. The [perturbation checker](certify_finite_jet_late_maximum.py) verifies the bounds behind the [all-six-critical-points example](../notes/all-critical-reflection-example.md), including the contact interval. The [neighborhood checker](certify_late_maximum_neighborhood.py) bounds the paired radius and slope tests for an entire class around the benchmark. Run each with Python and SymPy from this directory.
