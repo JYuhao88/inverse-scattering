@@ -50,3 +50,13 @@ Trace matching consequently requires
 \]
 
 The volume and radius inequalities impose necessary conditions. The trace-matching question for analytic outer boundaries meeting them remains open when both parity spaces have dimension at least two.
+
+## Number of nested candidates with the same measurement
+
+Fix an inner reference obstacle with the axial and mirror symmetries above. Let \(B_*\) be a far-zone radius for its total field, beyond which the field has modulus at least \(1/2\). Any larger strictly nested obstacle with the same measured far field has the reference total field zero on its boundary, so it is contained in the ball of radius \(B_*\). Indeed, the maximum of \(|x|\) on the closure of a nonempty bounded open obstacle is achieved on its boundary. [Uniform far-zone lemma](../InverseScattering/FarZone.lean)
+
+For any chain \(D_0\Subset D_1\Subset\cdots\Subset D_m\) starting at the reference obstacle and giving that same far field, apply the half-shell volume inequality to each adjacent pair. Their shells are disjoint and smooth boundaries have zero volume, so
+\[
+  4m\,|B_{\pi/k}|\ \le\ |D_m|-|D_0|\ \le\ |B_{B_*}|-|D_0|.
+\]
+This gives a finite upper bound on the length of such a chain even for general nonconfocal analytic meridians. The bound can allow a single distinct pair.

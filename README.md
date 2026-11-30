@@ -9,12 +9,13 @@ We study whether the complex far field from one incident plane wave at a fixed w
 | [Boundary witnesses](notes/trace-witness.md) | Fredholm and far-field characterization of detecting tests, a residual bound, and an explicit witness for concentric spheres. |
 | [Shell modes and matching traces](notes/shell-matching.md) | The Lean proof from equal plane-wave far fields to a nonzero classical shell mode with the prescribed normal trace, the mirror decomposition, and finite point certificates. |
 | [Boundary and size obstructions](notes/analytic-boundary.md) | Necessary analyticity of the outer boundary and size bounds for a doubly resonant axial shell. |
+| [Confocal spheroids](notes/confocal-spheroids.md) | Axial uniqueness for every positive wavenumber for confocal prolate and oblate pairs, with high angular modes as explicit detecting tests. |
 | [Exterior Rellich proof](notes/rellich.md) | Weighted decay, surface integrals, polynomial angular moments, and continuation across the common exterior. |
 | [Lean roadmap](notes/lean-roadmap.md) | Implementation status, upstream declarations, and the PDE lemmas needed to finish the formalization. |
 | [Numerical experiments](experiments/README.md) | Reproduction instructions and results from the Guo-initialized searches. |
 | [Lean source](InverseScattering/) | Exterior Helmholtz theory, the radiation and far-field definitions, and the trace and shell dimension arguments. |
 
-The axial uniqueness statement remains unresolved. [Boundary witnesses](notes/trace-witness.md) proves separation for concentric spheres. For smooth strictly nested obstacles, a matching outer boundary must be real analytic. Under axial and mirror symmetry the odd sector forces the circumscribing radius to satisfy \(kR>6.987932\ldots\). For the remaining pairs the proof requires a witness separating the actual exterior normal trace from the shell trace space. The finite point criterion in [the matching notes](notes/shell-matching.md) applies at arbitrary spectral multiplicity.
+The axial uniqueness statement remains unresolved. [Boundary witnesses](notes/trace-witness.md) proves separation for concentric spheres. The [confocal spheroid argument](notes/confocal-spheroids.md) gives a nonspherical class at every frequency. For smooth strictly nested obstacles, a matching outer boundary must be real analytic. Under axial and mirror symmetry the odd sector forces the circumscribing radius to satisfy \(kR>6.987932\ldots\). For the remaining pairs the proof requires a witness separating the actual exterior normal trace from the shell trace space. The finite point criterion in [the matching notes](notes/shell-matching.md) applies at arbitrary spectral multiplicity.
 
 ## Build the Lean code
 

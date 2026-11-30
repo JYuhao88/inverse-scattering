@@ -63,6 +63,18 @@ For unit incident amplitude, the same witness gives the explicit lower bound
 
 The numerator before normalization is \(4\pi|w_\phi^\infty(-d)|\), and \(\|\phi\|_{L^2(\Gamma)}=R\sqrt{4\pi/(2\ell+1)}\). This applies also to the complex trace by taking the modulus of the pairing with the real \(\phi\).
 
+## Quantitative tests with angular coupling
+
+For an approximate test function \(\phi\) in the boundary Hilbert space, let \(P_T\) be orthogonal projection and use the exact test \(\phi-P_T\phi\). Orthogonality of the decompositions gives
+
+\[
+ |\langle g,\phi\rangle|
+ \le \|g\|\,\|P_T\phi\|
+   + \|g-P_Tg\|\,\|\phi-P_T\phi\|.
+\]
+
+In particular, a verified strict inequality \( |\langle g,\phi\rangle|>\|g\|\,\|P_T\phi\| \) excludes membership. For confocal spheroids the high-degree tests have \(P_T\phi=0\) exactly. For a coupled geometry the projection term needs a bound on the actual eigentraces at the prescribed frequency. Analyticity by itself supplies no comparison between the two sides. For example, in an orthonormal sequence take \(T=\operatorname{span}\{e_0\}\), \(g=e_0\), and \(\phi_n=e_n+\epsilon_ne_0\), where \(0<\epsilon_n\to0\) and \(n\ge1\). Both the measured pairing and the projection error equal \(\epsilon_n\). [Lean estimate](../InverseScattering/TraceWitness.lean) · [Confocal witnesses](confocal-spheroids.md)
+
 ## What remains for the general axial pair
 
 On general axisymmetric shells, separation in the azimuthal angle and reflection still give the axisymmetric even and odd sectors, but individual spherical harmonic degrees within a sector can couple. Thus the two explicit Legendre tests above need not annihilate the general shell trace space. Fredholm compatibility describes a finite-codimension class of allowed tests. It does not show that the directional far-field functional is nonzero on this class. Doing so for every strictly nested, mirror-symmetric pair, including when each parity is at least two-dimensional at \(k^2\), is the remaining mathematical step. The spherical example does not assert that simultaneous twofold resonance in both axisymmetric parity sectors exists for concentric shells.
