@@ -8,7 +8,9 @@ public import InverseScattering.AngularMeridianPolynomial
 public import InverseScattering.AnnulusTuningJacobian
 public import InverseScattering.AtomicResidual
 public import InverseScattering.AtomicWallEscape
+public import InverseScattering.AxialCapacityCross
 public import InverseScattering.AzimuthalEnergyCutoff
+public import InverseScattering.AzimuthalTraceGrowth
 public import InverseScattering.BaireFrequencyTail
 public import InverseScattering.BallNodalProjection
 public import InverseScattering.CapacityCapGap
@@ -67,6 +69,7 @@ public import InverseScattering.FoldWaveEnergy
 public import InverseScattering.FoldedPolynomialMeridian
 public import InverseScattering.FoldedPolynomialParameters
 public import InverseScattering.ForbiddenStripComparison
+public import InverseScattering.ForcedRadialWronskian
 public import InverseScattering.FrequencyAngleSeparation
 public import InverseScattering.FrequencyWitness
 public import InverseScattering.FutureMeridianFloor
@@ -142,6 +145,8 @@ public import InverseScattering.ResonantIncidences
 public import InverseScattering.ResonantScatteringChannel
 public import InverseScattering.ResonantShapeDirections
 public import InverseScattering.ResonantTraceOrders
+public import InverseScattering.RingFrequencySplit
+public import InverseScattering.RingTraceObservation
 public import InverseScattering.ScaleFiniteness
 public import InverseScattering.QuarticContact
 public import InverseScattering.QuadraticTraceMoments
@@ -156,6 +161,7 @@ public import InverseScattering.SchwarzWeightedTriangle
 public import InverseScattering.ShapeJetRank
 public import InverseScattering.ShapeMoment
 public import InverseScattering.ShapePathAvoidance
+public import InverseScattering.ShellAngularPacking
 public import InverseScattering.ShellGluing
 public import InverseScattering.ShellParity
 public import InverseScattering.RadialLayerEscape
@@ -167,6 +173,8 @@ public import InverseScattering.SpectralModeLocalization
 public import InverseScattering.SpectralObstruction
 public import InverseScattering.SpectralWeights
 public import InverseScattering.SpecularSupportInvariant
+public import InverseScattering.SphericalPhaseFactor
+public import InverseScattering.SphericalRadialTranscendence
 public import InverseScattering.SpheroidalMeridian
 public import InverseScattering.SpheroidalAngularTail
 public import InverseScattering.SphereEscape
@@ -191,3 +199,4 @@ public import InverseScattering.VariationalShellMatching
 public import InverseScattering.WallIntersectionAngle
 public import InverseScattering.WallPointProbe
 public import InverseScattering.WallResidue
+public import InverseScattering.WireCutoffEnergy

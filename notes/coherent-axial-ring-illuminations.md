@@ -1,0 +1,36 @@
+# Coherent two-wave separation for perturbed coaxial rings
+
+The [all-frequency ring theorem](all-frequency-large-rings.md) also holds for every nonzero coherent axial incidence
+\[
+        I_{a,b,k}(z)=a e^{ikz}+b e^{-ikz},\qquad (a,b)\in\mathbb C^2\setminus\{0\}.
+\]
+Use the same compact bounds on the nominal minor radii, minimum section separation and minimum cylindrical radius. The two walls are independently perturbed as in that theorem, with a mirror-symmetric inner wall. A single small \(C^7\) tolerance works for all positive wavenumbers, all admissible major radii and all coefficient pairs. In particular, at a fixed frequency the complex two-dimensional incidence-to-outer-Neumann map is injective modulo the full complex shell eigentrace space.
+
+## The support tests at high frequency
+
+Normalize \(|a|^2+|b|^2=1\). On the transverse outer patch take the same fixed scalar test \(\chi\) of mass one as in the [single-wave argument](planar-ring-support-test.md). Select \(e^{-ikz}\) as demodulation if \(|a|\ge|b|\) and \(e^{ikz}\) otherwise. The tested incident value in the first case is
+\[
+                 a+b\int\chi(z)e^{-2ikz}\,dz .
+\]
+In the second case it is \(b+a\int\chi(z)e^{2ikz}\,dz\). The larger coefficient has modulus at least \(1/\sqrt2\). One integration by parts bounds either cross term by \(\|\chi'\|_{L^1}/(2k)\), uniformly in the coefficients. If using patches at different support heights, translate the same \(\chi\), which preserves this bound.
+
+Both demodulations keep the outgoing kernel nonstationary. In the notation of the support test, \(|\partial_z|P_R(z)-Y||\le1-\gamma/2\), since the vertical separation is bounded, the transverse source clearance is positive and the graph slope is small. Thus \(\partial_z(|P_R-Y|-z)\le-\gamma/2\) and \(\partial_z(|P_R-Y|+z)\ge\gamma/2\). The same holds in the plane. The linear field comparison, meridian densities and scaled tube-source estimates have the same bounds up to the fixed factor \(|a|+|b|\le\sqrt2\). The frequency split in the ring theorem then gives a positive tested residual uniformly for sufficiently large \(k\), including the compact-major-radius range. For example one can make the cross term and the tested scattered term together have modulus at most \(1/(2\sqrt2)\). This needs neither reflection of the perturbed outer wall nor separate access to the two scattered fields. [Frequency split and scaled estimates](all-frequency-large-rings.md#uniformity-for-unbounded-major-radius)
+
+## Planar separation on the compact band
+
+For distinct planar disk centers, each outgoing Fourier expansion continues on the plane punctured at its own center. The incident angular coefficient in each order is bounded by \(|a|+|b|\), so the factorial bounds from the [eccentric disk argument](all-frequency-large-rings.md#uniformity-for-unbounded-major-radius) apply to this incidence as well. Equality of the far fields makes the continued scattered fields equal away from both centers. Each isolated point is then removable by the other's continuation, so the common scattered field is entire and outgoing, hence zero. The incident trace cannot vanish on a whole disk boundary: choose a height where \(I_{a,b,k}\ne0\) in the open height range of the disk, and follow a horizontal line from an interior point at that height to the boundary.
+
+For concentric planar disks, a two-wall zero would force the exterior angular profiles of the total field into the same finite Fourier space at all radii by the radial Dirichlet energy test. On circles of radius \(r\to\infty\) the incident profiles \(a e^{ikr\sin\theta}+b e^{-ikr\sin\theta}\) converge weakly to zero. Their squared norms converge to \(2\pi(|a|^2+|b|^2)\), since the cross integral with phase \(2kr\sin\theta\) tends to zero. Both claims follow by removing neighborhoods of the two stationary angles and integrating by parts on the rest, then by density for weak convergence. The outgoing correction tends uniformly to zero, contradicting finite angular support of the total field. This proves compact-band planar separation for every coefficient pair. Adding the compact coefficient unit sphere to the radius and frequency parameters gives a positive minimum trace supremum, so the same small shape neighborhood and large-ring comparison work uniformly.
+
+## Bounded major radii and the low-frequency endpoint
+
+For the exact finite-major-radius circular seeds, apply the [monotone Schwarz-meridian proof](monotone-schwarz-meridians.md). Its analytic curves and outgoing layer branch are unchanged. By reflection of the exact seeds, exchange \(a,b\) if necessary to arrange \(a\ne0\), then divide the field by \(a\). On the real characteristic slice \(s=ix,\ t=-iy\), the gauged incident field is now
+\[
+ \sqrt{(x+y)/2}\left(e^{\lambda(y-x)}+(b/a)e^{-\lambda(y-x)}\right),
+ \qquad \lambda=k/2 .
+\]
+The main term is real positive. For \(x\) in the bounded horizontal interval used in the proof, the second term and its \(y\)-derivative are exponentially small after division by \(\sqrt{1+y}\,e^{\lambda y}\), uniformly as \(y\to\infty\). On the initial characteristic and inner wall the extra term fits the same upper bounds used in the Volterra estimates, with constants allowed to depend on the fixed coefficients. The outgoing seed is still \(O(e^{C\sqrt y})\) by the same physical layer formula. Therefore the outgoing term's normalized derivative still tends to zero in the triangle, while the real part of the normalized incident \(y\)-derivative retains a strictly positive lower bound. The one-zero conclusion for tails approaching one another follows by the same integration in \(y\). On every remaining tail where the proof compares the field value directly with the dominant exponential, the normalized second term again tends to zero. This establishes exact seed separation for each nonzero mixture. Pointwise separation suffices here. Uniformity on the compact positive band follows afterwards by continuity in the normalized coefficient, geometry and frequency parameters, without requiring a common Schwarz continuation radius or derivative threshold.
+
+For any \(k>0\) the entire function \(z\mapsto I_{a,b,k}(z)\) is nonzero at some real height \(z_*\). On a horizontal ray at that height the outgoing scattered field decays and the incident value is the fixed nonzero constant \(I_{a,b,k}(z_*)\). Thus the physical inner total field is nontrivial in its connected exterior, and by unique continuation it cannot be zero on an open shell. At a putative match it restricts to a nonzero shell Dirichlet mode, so the single-wave proof's common slab Poincaré bound excludes all \(k<\pi/W\) uniformly in the coefficients.
+
+If the outer wall is also mirror symmetric, the result excludes matching of each complex standing-wave channel \(\cos(kz)\) and \(\sin(kz)\) separately. Injectivity above concerns complex outgoing solutions with atomic incidents. It gives no injectivity statement for arbitrary real linear combinations of the real and imaginary Neumann quadratures considered as real modes, since taking a real quadrature also introduces an incoming scattered field. The compact-band [quadrature-plane estimate](uniform-ring-parity-trace-gap.md) is a separate result.
