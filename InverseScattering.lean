@@ -1,4 +1,6 @@
 module
 
 public import InverseScattering.SpectralObstruction
+public import InverseScattering.SphericalShell
 public import InverseScattering.StandingWave
+public import InverseScattering.TraceWitness
