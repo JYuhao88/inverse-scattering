@@ -7,6 +7,7 @@ public import InverseScattering.AngularIntervalPoincare
 public import InverseScattering.AngularMeridianPolynomial
 public import InverseScattering.AtomicResidual
 public import InverseScattering.AtomicWallEscape
+public import InverseScattering.AzimuthalEnergyCutoff
 public import InverseScattering.BaireFrequencyTail
 public import InverseScattering.BallNodalProjection
 public import InverseScattering.CapacityCapGap
@@ -37,6 +38,8 @@ public import InverseScattering.ExceptionalMeasurements
 public import InverseScattering.ExposedBoundary
 public import InverseScattering.ExteriorRellich
 public import InverseScattering.FarZone
+public import InverseScattering.FilledChamberPacking
+public import InverseScattering.FiniteSupportOrdering
 public import InverseScattering.FirstOrdinateContact
 public import InverseScattering.FixedRotationTests
 public import InverseScattering.FixedProjectorTest
@@ -60,6 +63,8 @@ public import InverseScattering.FoldSheetReturn
 public import InverseScattering.FoldWaveEnergy
 public import InverseScattering.FoldedPolynomialMeridian
 public import InverseScattering.FoldedPolynomialParameters
+public import InverseScattering.ForbiddenStripComparison
+public import InverseScattering.FrequencyAngleSeparation
 public import InverseScattering.FrequencyWitness
 public import InverseScattering.FutureMeridianFloor
 public import InverseScattering.GapIntegral
@@ -96,11 +101,13 @@ public import InverseScattering.MirrorVariationalModes
 public import InverseScattering.MixedParityJet
 public import InverseScattering.NestedFoldOrder
 public import InverseScattering.NodalCandidates
+public import InverseScattering.NodalContactClearance
 public import InverseScattering.NodalCutoff
 public import InverseScattering.NodalPersistence
 public import InverseScattering.NonmonotoneGoursat
 public import InverseScattering.NormalPatchMismatch
 public import InverseScattering.NormalRayGap
+public import InverseScattering.ObstacleMembershipPacking
 public import InverseScattering.OddNodalShell
 public import InverseScattering.OrdinateReflectionSupport
 public import InverseScattering.OrdinateRootPassage
@@ -145,6 +152,7 @@ public import InverseScattering.RadialLayerEscape
 public import InverseScattering.Radiation
 public import InverseScattering.RayMultiplicity
 public import InverseScattering.SolidDefectSampling
+public import InverseScattering.SolidGapTraceProbes
 public import InverseScattering.SpectralModeLocalization
 public import InverseScattering.SpectralObstruction
 public import InverseScattering.SpectralWeights
@@ -157,6 +165,7 @@ public import InverseScattering.SphericalOddRay
 public import InverseScattering.SphericalShell
 public import InverseScattering.StandingAtomicLimit
 public import InverseScattering.StandingWave
+public import InverseScattering.SwitchingWallJet
 public import InverseScattering.TangentWallJet
 public import InverseScattering.TraceODEWitness
 public import InverseScattering.TracePerturbation

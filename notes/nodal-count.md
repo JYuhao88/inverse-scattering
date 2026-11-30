@@ -1,5 +1,7 @@
 # Finitely many enclosing sound-soft obstacles for a fixed inner obstacle
 
+For a single data set with no prescribed inner obstacle, the [finite-candidate argument](single-wave-finite-fiber.md) uses exposed wall patches to order distinct connected-wall solids.
+
 Fix a bounded open obstacle $D_0\subset\mathbb R^3$ with $C^2$ boundary and connected exterior $X=\mathbb R^3\setminus\overline D_0$. Fix $k>0$ and $d\in\mathbb S^2$. Let $u=e^{ikd\cdot x}+u^{\rm sc}$ be the exterior total field for $D_0$. The proof uses the standard direct-problem regularity $u\in C(\overline X)\cap H^1(B\cap X)$ for every bounded ball $B$, with $u=0$ on $\partial D_0$. A candidate is a bounded open $C^2$ sound-soft obstacle $D$ with connected exterior, $D_0\subseteq D$, and the same far field as $D_0$ at this incident wave. Inclusion permits contact between the two boundaries. The argument applies to strict inclusion as a special case.
 
 There are finitely many candidates. More precisely, let $R$ be chosen as below, $G=B_R\setminus\overline D_0$, and let $N_G(k^2)$ count Dirichlet eigenvalues of $-\Delta$ on $G$ at most $k^2$, with multiplicity. The number of candidates **distinct from $D_0$** is at most $2^M-1$, where the number $M$ of bounded connected components of $\{x\in X:u(x)\ne0\}$ satisfies
