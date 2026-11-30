@@ -1,6 +1,7 @@
 module
 
 public import InverseScattering.ComplexEscape
+public import Mathlib.Topology.Maps.Proper.Basic
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.FieldSimp
@@ -118,5 +119,43 @@ theorem ellipse_path_hits_cut_iff {A B p h l : ℝ} (hB : 0 < B) (hA : B < A) :
     obtain ⟨u, hu, hHit⟩ := (ellipse_meets_slit_iff hB hA rfl).mpr ⟨hp, hLobe⟩
     refine ⟨u, hu, ?_⟩
     simpa [Complex.mem_slitPlane_iff] using hHit
+
+open Set Filter
+open scoped Topology
+
+/-- The parameters admitting a compact-source witness on a moving plane and
+in a moving closed half-space form a closed set. -/
+theorem isClosed_compactWitness_plane_halfSpace
+    {X Y : Type*} [TopologicalSpace X] [TopologicalSpace Y]
+    {W : Set Y} (hW : IsCompact W) {h p : X × Y → ℝ}
+    (hh : Continuous h) (hp : Continuous p) :
+    IsClosed {x : X | ∃ y ∈ W, h (x, y) = 0 ∧ 0 ≤ p (x, y)} := by
+  let : CompactSpace W := isCompact_iff_compactSpace.mp hW
+  let V : Set (X × W) := {q | h (q.1, q.2) = 0 ∧ 0 ≤ p (q.1, q.2)}
+  have hIncl : Continuous (fun q : X × W => (q.1, (q.2 : Y))) :=
+    continuous_fst.prodMk (continuous_subtype_val.comp continuous_snd)
+  have hV : IsClosed V :=
+    (isClosed_eq (hh.comp hIncl) continuous_const).inter
+      (isClosed_le continuous_const (hp.comp hIncl))
+  have hProjection : Prod.fst '' V = {x : X | ∃ y ∈ W, h (x, y) = 0 ∧ 0 ≤ p (x, y)} := by
+    ext x
+    constructor
+    · rintro ⟨⟨_, y⟩, hy, rfl⟩
+      exact ⟨y, y.property, hy⟩
+    · rintro ⟨y, hy, hConstraints⟩
+      exact ⟨(x, ⟨y, hy⟩), hConstraints, rfl⟩
+  rw [← hProjection]
+  exact isClosedMap_fst_of_compactSpace V hV
+
+/-- A limit of angles with compact-source witnesses still has a witness
+satisfying the limiting plane and weak half-space constraints. -/
+theorem exists_compactWitness_plane_halfSpace_of_tendsto
+    {X Y ι : Type*} [TopologicalSpace X] [TopologicalSpace Y]
+    {W : Set Y} (hW : IsCompact W) {h p : X × Y → ℝ}
+    (hh : Continuous h) (hp : Continuous p)
+    {l : Filter ι} [NeBot l] {angles : ι → X} {x : X} (hLim : Tendsto angles l (𝓝 x))
+    (hWitness : ∀ᶠ i in l, ∃ y ∈ W, h (angles i, y) = 0 ∧ 0 ≤ p (angles i, y)) :
+    ∃ y ∈ W, h (x, y) = 0 ∧ 0 ≤ p (x, y) :=
+  (isClosed_compactWitness_plane_halfSpace hW hh hp).mem_of_tendsto hLim hWitness
 
 end InverseScattering
