@@ -57,6 +57,10 @@ For a two-dimensional sector with basis \(t_1,t_2\), three points suffice. A non
 
 On a connected analytic outer wall, the [meridional ordinary differential equation](meridian-trace-ode.md) tests the entire boundary using one regular arc. For an exactly two-dimensional sector a nonzero second-derivative determinant at one point rules out a match, with symmetry-adjusted versions for poles and the equator. [Local Lean obstruction](../InverseScattering/TraceODEWitness.lean)
 
+The [direct four-mode Lean theorem](../InverseScattering/MirrorVariationalModes.lean) returns four classical outer trace matches together with four independent variational eigenfunctions from one mirrored measurement. A single uniform gradient bound on the inner physical total field supplies the four component bounds.
+
+For a [rational radial wall](rational-wall-atomic-escape.md), ordinary radiation rank is at least two in each matching standing sector. At exact shell multiplicity two the [Gram and solid-defect test](gram-cauchy-recovery.md) recovers a unique angular candidate and tests its full Cauchy discrepancy, including at solid resonance.
+
 The [interior incidence criterion](resonant-incidence-test.md) is an equivalent paper test using only the classical shell trace space and single-layer potentials. In either mirror sector it asks whether the actual standing wave is the interior layer of some complex shell trace. A finite point-evaluation or spherical coefficient determinant can certify its failure even if the solid outer problem is resonant. At exact multiplicity two the criterion is accompanied by tests on the growth and incoming coefficients of exterior continuations.
 
 ## Global restrictions on a possible match

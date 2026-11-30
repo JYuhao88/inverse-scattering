@@ -2,11 +2,13 @@ module
 
 public import InverseScattering.AdaptedPoleBasis
 public import InverseScattering.AtomicResidual
+public import InverseScattering.AtomicWallEscape
 public import InverseScattering.BaireFrequencyTail
 public import InverseScattering.BallNodalProjection
 public import InverseScattering.CapacityVolume
 public import InverseScattering.CauchyWallTrace
 public import InverseScattering.ComplexEscape
+public import InverseScattering.ComplexRaySpeed
 public import InverseScattering.CompressedTrace
 public import InverseScattering.CylindricalHelmholtz
 public import InverseScattering.DataSymmetry
@@ -23,6 +25,7 @@ public import InverseScattering.FixedRotationTests
 public import InverseScattering.FixedProjectorTest
 public import InverseScattering.FocalSupport
 public import InverseScattering.FrequencyWitness
+public import InverseScattering.HerglotzAtomicLimit
 public import InverseScattering.HolomorphicLayer
 public import InverseScattering.IncomingCoefficient
 public import InverseScattering.InterfaceSpectralBudget
@@ -33,6 +36,7 @@ public import InverseScattering.LocalizedRows
 public import InverseScattering.MeridianPhaseJet
 public import InverseScattering.MeridianSlices
 public import InverseScattering.MirrorShellModes
+public import InverseScattering.MirrorVariationalModes
 public import InverseScattering.NodalCandidates
 public import InverseScattering.NodalCutoff
 public import InverseScattering.NodalPersistence
@@ -45,6 +49,7 @@ public import InverseScattering.ProbePhase
 public import InverseScattering.ProlateSeparation
 public import InverseScattering.PuncturedExterior
 public import InverseScattering.RadiatingComponent
+public import InverseScattering.RadiationGramRecovery
 public import InverseScattering.ReflectedMeridian
 public import InverseScattering.RelativeFactorization
 public import InverseScattering.RelativeScattering
@@ -58,6 +63,7 @@ public import InverseScattering.ShellParity
 public import InverseScattering.RadialLayerEscape
 public import InverseScattering.Radiation
 public import InverseScattering.RayMultiplicity
+public import InverseScattering.SolidDefectSampling
 public import InverseScattering.SpectralObstruction
 public import InverseScattering.SpectralWeights
 public import InverseScattering.SpheroidalMeridian
@@ -66,6 +72,7 @@ public import InverseScattering.SphereEscape
 public import InverseScattering.SphericalHankelODE
 public import InverseScattering.SphericalOddRay
 public import InverseScattering.SphericalShell
+public import InverseScattering.StandingAtomicLimit
 public import InverseScattering.StandingWave
 public import InverseScattering.TraceODEWitness
 public import InverseScattering.TracePerturbation

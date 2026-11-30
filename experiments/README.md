@@ -24,15 +24,16 @@ The JSON files in [baseline](baseline/) record the earlier runs. The parity chec
 
 ## Certified two-wall comparisons
 
-Run these three commands from the repository root. The amplitude checks use NumPy, SciPy and python-flint. The complex-path clearance uses SymPy with rational coefficients.
+Run these commands from the repository root. The amplitude checks use NumPy, SciPy and python-flint. The complex-path clearance uses SymPy with rational coefficients.
 
 ~~~sh
 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 python experiments/certify_refined_farfield.py
 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 python experiments/certify_refined_band.py
 python experiments/certify_refined_escape.py
+OPENBLAS_NUM_THREADS=1 python experiments/certify_refined_radiation_rank.py
 ~~~
 
-The first program gives a lower bound on the distance of the outer Neumann trace from every shell-mode trace. It covers independent perturbations of all ten shape coefficients and the wavenumber near one. The second covers a continuous frequency interval down to zero using scaled trials and a radial Dirichlet bound. The third certifies both a neighborhood of the fitted outer wall and all-frequency separation for inner obstacles in a centered ball of radius 15.83. The near-one calculation was tested with python-flint 0.9.0, NumPy 2.5.5 and SciPy 1.18.1, and the rational calculation with SymPy 1.14.0. [Physical bounds, units and verification method](../notes/refined-farfield-certificate.md) · [Frequency partition](../notes/refined-frequency-band.md)
+The fourth compares [signed two-angle far-field data for traveling and standing waves](../notes/polynomial-wall-trace-rank.md#a-two-angle-certificate-near-the-fitted-wavenumber) on the same eleven-parameter box. The first program gives a lower bound on the distance of the outer Neumann trace from every shell-mode trace. It covers independent perturbations of all ten shape coefficients and the wavenumber near one. The second covers a continuous frequency interval down to zero using scaled trials and a radial Dirichlet bound. The third certifies both a neighborhood of the fitted outer wall and all-frequency separation for inner obstacles in a centered ball of radius 15.83. The near-one calculation was tested with python-flint 0.9.0, NumPy 2.5.5 and SciPy 1.18.1, and the rational calculation with SymPy 1.14.0. [Physical bounds, units and verification method](../notes/refined-farfield-certificate.md) · [Frequency partition](../notes/refined-frequency-band.md)
 
 ## Rigorous ball certificates
 

@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-30",
+  "jobs": 2,
+  "model": "gpt-6.2-sol",
+  "profile": "lb",
+  "transport": "HTTP",
+  "effort": "low",
+  "timeout_seconds": 270,
+  "runs": [
+    {
+      "proposal": "rational-meridian.json",
+      "run_id": "20261130T150013Z_02676af59217",
+      "status": "timeout",
+      "error": "HTTP Error 504: Gateway Timeout",
+      "gateway_verdict": "error",
+      "fact_id": null,
+      "fact_stored": false,
+      "verification_id": null,
+      "local_reports": []
+    },
+    {
+      "proposal": "solid-cauchy-defect.json",
+      "run_id": "20261130T150013Z_80008dbd7f2a",
+      "status": "timeout",
+      "error": "HTTP Error 504: Gateway Timeout",
+      "gateway_verdict": "error",
+      "fact_id": null,
+      "fact_stored": false,
+      "verification_id": null,
+      "local_reports": []
+    }
+  ]
+}

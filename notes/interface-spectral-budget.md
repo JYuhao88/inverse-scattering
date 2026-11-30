@@ -13,6 +13,8 @@ In a real sector the rank is over \(\mathbb R\). The range lies in the real form
 \]
 It holds without a scattering match. At a match for a unit plane wave, \(b\ge1\). In the common axial and mirror setting both standing sectors satisfy \(b_\pm\ge1\). In particular, a known \(r_o\le r_i+r_s+m_i\) excludes matching at the given \(k\), even if the shell has arbitrarily many eigenfunctions there. The test needs spectra of the solid and the shell, and uses no coordinate separation.
 
+When either wall has a [rational radial meridian arc](rational-wall-atomic-escape.md), a match forces \(b_\pm\ge2\) in each standing sector. Thus \(r_o\le r_i+r_s+m_i+1\) in either sector excludes it. This applies to [both fitted walls](polynomial-wall-trace-rank.md). At \(m_s=b=2\) the [angular Gram test](gram-cauchy-recovery.md) recovers the unique candidate to test against the prescribed incidence.
+
 ## The interface kernel
 
 Let \(V=H^1_0(D_o)\), and identify \(V_0=H^1_0(D_i)\oplus H^1_0(\Omega)\) with its image in \(V\) by zero extension. Functions in \(V_0\) have zero trace on the inner interface \(\Gamma_i\), while \(V\) permits a common nonzero trace there. Use the closed shifted form \(Q(u,v)=\int_{D_o}(\nabla\overline u\cdot\nabla v-\lambda\overline u v)\), or its real version in a real sector. Smooth boundaries give the trace and extension statements. In the rotation-invariant mirror sectors, a sector solution is also a weak solution against arbitrary tests, by averaging rotations and projecting the tests to the same parity.
