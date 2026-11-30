@@ -14,7 +14,11 @@ Write \(E_\Omega(k^2)=\{v\in H^1_0(\Omega;\mathbb C): -\Delta v=k^2v\}\). Use th
 
 Equal far fields give equal total fields outside \(D_{\rm out}\) by Rellich's lemma and unique continuation. The inner obstacle's total field is defined across \(\Gamma\) and restricts to the desired shell eigenfunction. Conversely, glue the shell eigenfunction to the exterior total field of \(D_{\rm out}\). Both traces on \(\Gamma\) are zero and the normal derivatives agree. Integration by parts on both sides cancels the interface terms, so the glued field is a weak Helmholtz solution outside \(D_{\rm in}\). It vanishes on \(\partial D_{\rm in}\) and has the same outgoing correction. Forward uniqueness gives the claim. [Colton–Kress survey](https://num.math.uni-goettingen.de/kress/looking-back.pdf)
 
-The [classical Lean proof](shell-matching.md) establishes the necessary direction, including shell nontriviality and the one-sided normal derivative. The [geometric obstructions](analytic-boundary.md) further constrain a matching pair.
+The [classical Lean proof](shell-matching.md) establishes shell nontriviality and equality of the one-sided normal derivatives, and proves the converse by gluing classical representatives under the stated interface regularity.
+
+If either obstacle is a ball or a spheroid of revolution, the [complex nodal-set argument](spheroidal-oblique-projection.md) excludes the trace membership above for every \(k>0\), every \(d\), and any smooth strictly nested comparison of connected exterior. The [ball proof](ball-nodal-rigidity.md) has a particularly short radial conclusion using just two spherical harmonics. These written proofs do not require a multiplicity bound. In particular they cover axial incidence when both axisymmetric mirror sectors at \(k^2\) have dimension at least two.
+
+For a general pair, a nonzero [rotational boundary moment](fixed-rotation-tests.md) detects failure of the trace match at a specified frequency. No proof forces at least one such moment to differ for every pair. The [fixed-source calculation](meridian-continuation-radius.md) also locates a singular quadratic distance along every escaping complex radial path for the uncontracted numerical pair. A proof through that layer representation would have to control the continuation of the integrated field through those points. The [boundary and size restrictions](analytic-boundary.md) give other necessary conditions.
 
 ## Oblique incidence on a shared axis
 
