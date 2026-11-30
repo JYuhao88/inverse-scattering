@@ -28,6 +28,8 @@ At every populated real height, a largest transverse radius is attained on the w
 
 At complex infinity \(R_y(Z)=Z-y_z+O(Z^{-1})\) uniformly, so \(H_D(Z)=O(Z^{-1})\) in all directions. Its branch from infinity cannot extend to an entire function. Liouville would give \(H_D=0\), then (1) and unique continuation would give a zero scattered field, which leaves a nonvanishing incident plane wave on the wall. If a strictly nested pair matches, the outer germ from infinity admits (2) throughout the complement of the smaller projection. A singularity witnessed by continuation in that complement would exclude the match. The source segments alone do not locate singularities of the integrated field. [Colton–Kress, physical Green formula, Theorem 2.6](https://num.math.uni-goettingen.de/bibi/preprintserie/preprints/kress/colton-kress-2009.pdf#page=12)
 
+For any smooth rotational body under axial plane, sine or cosine incidence, the normalized germ has no global single-valued meromorphic extension. A stronger statement for walls with suitable algebraic meridians forces every compact carrier of a single-valued germ to contain a nontrivial connected compact set. Polynomial lemniscate walls impose a separate condition on the location of the projected inner body. [Meromorphic exclusion](complex-source-obstruction.md) · [Connected subsets of the carrier](axial-singularity-carrier.md) · [Focal location](lemniscate-focal-test.md)
+
 ## A single real axial carrier cannot be a finite pole
 
 For a nonempty smooth axisymmetric sound-soft obstacle at axial incidence, \(H_D\) cannot be rational with only one finite pole at a real point \(a\). This strengthens the exclusion of an entire germ.

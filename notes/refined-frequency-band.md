@@ -12,6 +12,8 @@ The four-worker default can be changed with `--workers`. The script uses 192-bit
 
 The complete four-worker run passed in 34.6 seconds using python-flint 0.6.0, NumPy 2.0.2 and SciPy 1.13.1. On \([0.94,1.01]\) it certified a uniform forward amplitude separation greater than \(14.9304\) and a shell normal-trace \(L^2\) distance greater than \(0.0066264\). The lowest forward certificate occurred on \([47/50,24071/25600]\). Together with the radial cutoff, this excludes matches throughout the ten-coefficient box for every \(0<k\le1.01\).
 
+A separate exact comparison of the fifth axisymmetric even shell eigenvalue extends the exclusion for this same shape box to every \(0<k\le1.050271\). The amplitude and trace margins above still apply on their original frequency bands. [Rational latitude-strip certificate](refined-shell-bracketing.md)
+
 ## The low-frequency interval from the radial gap
 
 Write \(a_j\) for the central inner radius coefficients and \(b_j\) for the central gap coefficients. The inequalities \(a_0>\sum_{j>0}|a_j|+5\delta\) and \(b_0>\sum_{j>0}|b_j|+5\delta\) give a positive inner radius and strict nesting throughout the box since \(|P_\ell|\le1\). To get a sharper upper bound on the gap, write \(t=x^2\), so the central gap is a degree-four polynomial on \([0,1]\). On each of the 32 rational intervals \([j/32,(j+1)/32]\), use the affine coordinate \(u\in[0,1]\). For local power coefficients \(c_i\), the Bernstein coefficient of index \(j\) in degree four is

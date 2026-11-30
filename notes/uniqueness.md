@@ -26,6 +26,8 @@ For a [dense open set of positive-curvature inner shapes](robust-convex-enclosur
 
 For a general pair, a nonzero [rotational boundary moment](fixed-rotation-tests.md) detects failure of the trace match at a specified frequency. No proof forces at least one such moment to differ for every pair. The [fixed-source calculation](meridian-continuation-radius.md) also locates a singular quadratic distance along every escaping complex radial path for the uncontracted numerical pair. A proof through that layer representation would have to control the continuation of the integrated field through those points. The [boundary and size restrictions](analytic-boundary.md) give other necessary conditions.
 
+Two geometric exclusions hold at arbitrary shell multiplicity. For analytic patches that open from finite-order contact at positive speed, a complex intersection contradicts the local Helmholtz angle condition for every sufficiently small family parameter and every frequency. The walls may have arbitrary shapes away from the patches. For a polynomial lemniscate outer meridian, a focus outside the filled inner projection excludes even coincident far axial near fields when that projection lies strictly inside the meridian component. [Near-contact theorem](near-tangent-analytic-walls.md) · [Missed-focus theorem and explicit pair](lemniscate-focal-test.md)
+
 ## Oblique incidence on a shared axis
 
 Borges and Lai already established single-measurement uniqueness for a shared axis and incidence not parallel to that axis. Here is a proof for the strictly nested case that avoids azimuthal Bessel expansions. [Borges–Lai, Theorem 3.1](https://arxiv.org/pdf/2005.01541#page=6)

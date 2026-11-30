@@ -9,6 +9,7 @@ public import InverseScattering.CapacityVolume
 public import InverseScattering.CauchyWallTrace
 public import InverseScattering.ComplexEscape
 public import InverseScattering.ComplexRaySpeed
+public import InverseScattering.ComplexSourceDecay
 public import InverseScattering.CompressedTrace
 public import InverseScattering.CylindricalHelmholtz
 public import InverseScattering.DataSymmetry
@@ -23,15 +24,21 @@ public import InverseScattering.ExteriorRellich
 public import InverseScattering.FarZone
 public import InverseScattering.FixedRotationTests
 public import InverseScattering.FixedProjectorTest
+public import InverseScattering.FocalAngularConcentration
+public import InverseScattering.FocalKernelTail
 public import InverseScattering.FocalSupport
 public import InverseScattering.FrequencyWitness
+public import InverseScattering.HelmholtzInteriorSmooth
+public import InverseScattering.HelmholtzSphericalMean
 public import InverseScattering.HerglotzAtomicLimit
 public import InverseScattering.HolomorphicLayer
 public import InverseScattering.IncomingCoefficient
+public import InverseScattering.InterfaceJets
 public import InverseScattering.InterfaceSpectralBudget
 public import InverseScattering.InteriorSamples
 public import InverseScattering.InwardRadialODE
 public import InverseScattering.InwardRay
+public import InverseScattering.LemniscateFocus
 public import InverseScattering.LocalizedRows
 public import InverseScattering.MeridianPhaseJet
 public import InverseScattering.MeridianSlices
@@ -55,6 +62,7 @@ public import InverseScattering.RelativeFactorization
 public import InverseScattering.RelativeScattering
 public import InverseScattering.ResonantIncidences
 public import InverseScattering.ScaleFiniteness
+public import InverseScattering.QuarticContact
 public import InverseScattering.ShapeJetRank
 public import InverseScattering.ShapeMoment
 public import InverseScattering.ShapePathAvoidance
@@ -74,6 +82,7 @@ public import InverseScattering.SphericalOddRay
 public import InverseScattering.SphericalShell
 public import InverseScattering.StandingAtomicLimit
 public import InverseScattering.StandingWave
+public import InverseScattering.TangentWallJet
 public import InverseScattering.TraceODEWitness
 public import InverseScattering.TracePerturbation
 public import InverseScattering.TraceWitness
@@ -81,4 +90,6 @@ public import InverseScattering.TrialFarField
 public import InverseScattering.TwoWallResidual
 public import InverseScattering.UpstreamRay
 public import InverseScattering.VariationalShellMatching
+public import InverseScattering.WallIntersectionAngle
 public import InverseScattering.WallPointProbe
+public import InverseScattering.WallResidue

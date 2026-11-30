@@ -2,6 +2,8 @@
 
 Let \(D\subset\mathbb R^3\) be a nonempty bounded smooth sound-soft obstacle with connected exterior. Fix \(k>0\), a real unit direction \(d\), and incident field \(e^{ikd\cdot x}\), \(\sin(kd\cdot x)\), or \(\cos(kd\cdot x)\). The outgoing physical scattered field and its full far field cannot be reproduced exactly by a finite sum of outgoing point multipoles of finite order at finitely many real centers. The centers may lie on either side of the wall. This extends the [single-center angular-support obstruction](finite-standing-multipoles.md) to finitely many centers.
 
+The exclusion also holds for arbitrarily located complex centers, with the outgoing branch specified at real infinity. This gives a nonmeromorphicity condition on the axial germ for rotational physical fields. [Complex-source proof](complex-source-obstruction.md)
+
 ## A generic plane gives distinct square classes
 
 Merge terms at the same center. With \(r_j=|x-y_j|\), a multipole at the distinct real center \(y_j\) has the form \(e^{ikr_j}B_j(x,r_j)\), with \(B_j\) rational in its arguments and denominators only powers of \(r_j\). For Cartesian derivatives of \(e^{ikr_j}/(4\pi r_j)\), this follows inductively using \(\partial_{x_\ell}r_j=(x_\ell-y_{j,\ell})/r_j\). Finite spherical multipoles have the same property by the terminating Hankel formula and the solid harmonic expression for spherical harmonics. In both descriptions \(B_j=O(r_j^{-1})\) uniformly on real directions at infinity. [DLMF, terminating outgoing Hankel expansion](https://dlmf.nist.gov/10.49.E6)
