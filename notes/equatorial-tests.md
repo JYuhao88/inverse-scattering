@@ -105,3 +105,23 @@ The recurrence follows since the radial cylindrical Laplacian on \(\rho^{2j}\) i
 \]
 
 For a simple root this is \(\beta=W''(z_0)/(4W'(z_0))\). The two standing fields must give the same \(\beta\); these pole conditions provide independent checks on the continuation of a candidate meridian. [DLMF, Legendre recurrence and derivative identities](https://dlmf.nist.gov/14.10)
+
+## A six-derivative test and an order-ten Wronskian
+
+At any axis point \(p=(0,0,z_0)\) in the inner exterior where a smooth rotationally invariant matching outer boundary meets the axis, form four real **axis** profiles \(f_j(t)\) from \(\operatorname{Re}E,\operatorname{Im}E,\operatorname{Re}O,\operatorname{Im}O\) at \((0,0,z_0+t)\). These four germs are linearly independent: a linear combination vanishing on an axis interval gives a zero three-dimensional germ by the cylindrical recurrence above. Continuation and the independent even and odd standing modes exclude such a relation. The obstacle may have arbitrary shell multiplicities.
+
+The \(7\times4\) real matrix \((f_j^{(n)}(0))_{0\le n\le6,\,1\le j\le4}\) must have rank at most three. Thus a single nonzero \(4\times4\) minor rules out this pole regardless of the outer graph's unknown curvature or higher derivatives. There is also a scalar test. Define on the exterior axis interval
+\[
+ {\cal W}(t)=\det\bigl(f_j^{(i)}(t)\bigr)_{\ 0\le i\le3,\,1\le j\le4}.
+\]
+At the proposed pole, \({\cal W}^{(i)}(0)=0\) for every \(0\le i<10\). The Wronskian is not identically zero on the interval. This test applies when the outer boundary meets the axis; a toroidal comparison avoiding the axis requires a different test.
+
+To see the rank restriction, write the shared analytic pole graph as \(z=z_0+H(s)\), \(s=\rho^2,\ H(0)=0\). In the radial Taylor series \(U(s,t)=\sum_a s^a g_a(t)\) the equation is \(4(sU_{ss}+U_s)+U_{tt}+k^2U=0\). Thus \(4(a+1)^2g_{a+1}=-(\partial_t^2+k^2)g_a\) with \(g_0=f\). If every coefficient below \(2j\) of an axis germ \(f\) vanishes, the coefficient of \(s^j\) in \(U(s,H(s))\) is
+\[
+ \frac{(-1)^j(2j)!}{4^j(j!)^2}\,[t^{2j}]f .
+\]
+In fact for \(a<j\), \(g_a\) vanishes to order at least \(2j-2a\), and substitution of \(H\) preserves that lower bound. Multiplying by \(s^a\) gives order greater than \(j\). The single remaining term gives the displayed coefficient, which must vanish on the common graph. This applies to every real linear combination of the four germs. Killing the three odd coefficients of degrees \(1,3,5\) in four unknowns therefore kills **all** coefficients through degree six.
+
+More generally, the coefficient directions killing the first \(j\) odd coefficients have codimension at most \(j\). The same pivot shows that these directions kill every coefficient below \(2j+1\). Choosing independent directions along this decreasing sequence of subspaces gives a basis with successive lower bounds \(1,3,5,7\) on the orders. In its Wronskian, the column lower bounds add to sixteen, and the four derivative orders subtract at most six. A constant change of basis multiplies the Wronskian by a nonzero scalar. Its nonidentity follows also from Taylor elimination to distinct finite leading orders: the coefficient of the lowest possible degree is the product of the leading coefficients times their Vandermonde determinant. The same argument in each two-dimensional equatorial parity sector gives order at least three for the Wronskian of the real and imaginary equatorial traces \(f\), respectively \(h\), at a matching equatorial crossing. [Bostan–Dumas, analytic Wronskians](https://arxiv.org/abs/1301.6598)
+
+Lean checks the radial PDE coefficient extraction, substitution into a shared graph, adapted-basis construction and the two pole certificates in the original four coordinates. Its inputs are the Taylor series of the four meridians satisfying the formal Helmholtz equation and vanishing on the common formal graph. Deriving these identities from physical analytic fields in Cartesian coordinates uses the coordinate and boundary arguments above. [Pole Helmholtz equation](../InverseScattering/PoleHelmholtz.lean) · [Wronskian divisibility](../InverseScattering/PoleJets.lean) · [Four-field theorem](../InverseScattering/AdaptedPoleBasis.lean)

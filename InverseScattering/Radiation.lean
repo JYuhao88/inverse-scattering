@@ -45,7 +45,7 @@ theorem HasFarField.congr_field {X : Type*} {l : Filter X} {radius : X → ℝ} 
 /-- The three-dimensional Sommerfeld condition. For a concrete spatial field,
 `du` is its radial derivative. The same filter can encode uniformity over the
 observation directions. -/
-def SatisfiesSommerfeld {X : Type*} (l : Filter X) (radius : X → ℝ) (k : ℝ)
+@[expose] def SatisfiesSommerfeld {X : Type*} (l : Filter X) (radius : X → ℝ) (k : ℝ)
     (u du : X → ℂ) : Prop :=
   Tendsto (fun x => (radius x : ℂ) * (du x - (k : ℂ) * Complex.I * u x)) l (𝓝 0)
 

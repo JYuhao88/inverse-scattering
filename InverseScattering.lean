@@ -1,5 +1,6 @@
 module
 
+public import InverseScattering.AdaptedPoleBasis
 public import InverseScattering.CapacityVolume
 public import InverseScattering.CylindricalHelmholtz
 public import InverseScattering.EquatorialCandidates
@@ -9,10 +10,17 @@ public import InverseScattering.EscapeStability
 public import InverseScattering.ExteriorRellich
 public import InverseScattering.FarZone
 public import InverseScattering.IncomingCoefficient
+public import InverseScattering.MeridianSlices
 public import InverseScattering.NodalCandidates
+public import InverseScattering.NodalCutoff
+public import InverseScattering.NodalPersistence
 public import InverseScattering.PhysicalMeridianFlux
 public import InverseScattering.ProlateSeparation
+public import InverseScattering.RadiatingComponent
+public import InverseScattering.RelativeScattering
+public import InverseScattering.ShapeJetRank
 public import InverseScattering.ShapeMoment
+public import InverseScattering.ShapePathAvoidance
 public import InverseScattering.ShellParity
 public import InverseScattering.Radiation
 public import InverseScattering.RayMultiplicity
