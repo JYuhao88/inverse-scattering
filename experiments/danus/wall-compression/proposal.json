@@ -1,0 +1,4 @@
+{
+  "statement": "In a finite-dimensional complex inner-product space T, let A:T→T and P:T→H be complex linear, H an inner-product space. The product is conjugate-linear in the first slot. Assume Im(x,Ax)=c||Px||² for every x, c>0, and Px=0 implies Ax=A*x=0. For every b orthogonal to ker P the equation At=b has exactly one solution in (ker P)^perp; all solutions differ by ker P.",
+  "proof": "Write N=ker P. Each x in ker A has zero imaginary form and hence Px=0. If A*x=0 then (x,Ax)=(A*x,x)=0, so again Px=0. Conversely the last assumption places N in both kernels. Thus ker A=ker A*=N. In finite dimension ran A=(ker A*)^perp=N^perp. This gives a solution; subtracting its orthogonal projection onto N puts it in N^perp with the same image. The difference of two solutions lies in N, and N intersects N^perp trivially."
+}

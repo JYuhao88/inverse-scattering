@@ -14,22 +14,28 @@ MAX_DEPTH = 22
 CERTIFIED_MARGIN = fmpq(1, 10_000)
 I = acb(0, 1)
 HALF = arb(1) / 2
-HANKEL_COEFFICIENTS = [
-    [
-        factorial(ell + p) // (factorial(p) * factorial(ell - p) * 2**p)
-        for p in range(ell + 1)
+
+
+def hankel_coefficients(last_mode):
+    return [
+        [
+            factorial(ell + p) // (factorial(p) * factorial(ell - p) * 2**p)
+            for p in range(ell + 1)
+        ]
+        for ell in range(last_mode + 1)
     ]
-    for ell in range(LAST_MODE + 1)
-]
 
 
-def mode_tail():
+HANKEL_COEFFICIENTS = hankel_coefficients(LAST_MODE)
+
+
+def mode_tail(last_mode=LAST_MODE, high_frequency=HIGH_FREQUENCY):
     """Bound the tails of C and (v C)' in the notation of the proof."""
-    first_mode = LAST_MODE + 1
-    first_weight = fmpq(HIGH_FREQUENCY**first_mode)
+    first_mode = last_mode + 1
+    first_weight = fmpq(high_frequency**first_mode)
     for factor in range(1, 2 * first_mode, 2):
         first_weight /= factor
-    ratio = fmpq(HIGH_FREQUENCY, 2 * first_mode + 1)
+    ratio = fmpq(high_frequency, 2 * first_mode + 1)
     amplitude_tail = first_weight / (1 - ratio)
     derivative_tail = 2 * first_weight * (
         (first_mode + 1) / (1 - ratio) + ratio / (1 - ratio) ** 2
@@ -37,11 +43,11 @@ def mode_tail():
     return amplitude_tail, derivative_tail
 
 
-def inner_product_tail():
+def inner_product_tail(last_mode=LAST_MODE, high_frequency=HIGH_FREQUENCY):
     """Bound the difference of the exact and truncated scalar products."""
-    amplitude_tail, derivative_tail = mode_tail()
-    amplitude_bound = (LAST_MODE + 1) ** 2
-    derivative_bound = 2 * (LAST_MODE + 1) * amplitude_bound
+    amplitude_tail, derivative_tail = mode_tail(last_mode, high_frequency)
+    amplitude_bound = (last_mode + 1) ** 2
+    derivative_bound = 2 * (last_mode + 1) * amplitude_bound
     return (
         amplitude_tail * derivative_bound
         + derivative_tail * amplitude_bound

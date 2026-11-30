@@ -1,19 +1,25 @@
 module
 
 public import InverseScattering.AdaptedPoleBasis
+public import InverseScattering.AtomicResidual
 public import InverseScattering.CapacityVolume
 public import InverseScattering.CauchyWallTrace
+public import InverseScattering.CompressedTrace
 public import InverseScattering.CylindricalHelmholtz
 public import InverseScattering.EquatorialCandidates
 public import InverseScattering.EquatorialFlux
 public import InverseScattering.EscapeRay
 public import InverseScattering.EscapeStability
 public import InverseScattering.ExceptionalFrequencies
+public import InverseScattering.ExposedBoundary
 public import InverseScattering.ExteriorRellich
 public import InverseScattering.FarZone
 public import InverseScattering.FocalSupport
 public import InverseScattering.FrequencyWitness
 public import InverseScattering.IncomingCoefficient
+public import InverseScattering.InteriorSamples
+public import InverseScattering.InwardRadialODE
+public import InverseScattering.InwardRay
 public import InverseScattering.LocalizedRows
 public import InverseScattering.MeridianPhaseJet
 public import InverseScattering.MeridianSlices
@@ -28,9 +34,11 @@ public import InverseScattering.PuncturedExterior
 public import InverseScattering.RadiatingComponent
 public import InverseScattering.RelativeFactorization
 public import InverseScattering.RelativeScattering
+public import InverseScattering.ResonantIncidences
 public import InverseScattering.ShapeJetRank
 public import InverseScattering.ShapeMoment
 public import InverseScattering.ShapePathAvoidance
+public import InverseScattering.ShellGluing
 public import InverseScattering.ShellParity
 public import InverseScattering.Radiation
 public import InverseScattering.RayMultiplicity
@@ -43,5 +51,6 @@ public import InverseScattering.StandingWave
 public import InverseScattering.TraceODEWitness
 public import InverseScattering.TracePerturbation
 public import InverseScattering.TraceWitness
+public import InverseScattering.TwoWallResidual
 public import InverseScattering.UpstreamRay
 public import InverseScattering.WallPointProbe

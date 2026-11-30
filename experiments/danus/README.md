@@ -62,3 +62,5 @@ test "$jet_status" -eq 0 && test "$parity_status" -eq 0
 ```
 
 [Observed proof-search outcomes](../../notes/proof-search.md#fixed-pairs-with-multiply-resonant-parity-sectors)
+
+The [wall-compression proposal](wall-compression/proposal.json) isolates the finite-dimensional range argument in the [physical two-wall test](../../notes/compressed-wall-test.md). It can be passed to the same runner in its own project directory with problem ID `finite-shell-wall-compression`. [Observed outcomes](../../notes/proof-search.md#interior-trace-tests-and-the-ball-comparison)

@@ -1,4 +1,6 @@
-# Numerical searches with the Guo seed
+# Numerical searches and interval certificates
+
+## Numerical searches with the Guo seed
 
 The shape coefficients come from [Guo's public three-dimensional convex candidate](https://github.com/aster2024/schiffer-pompeiu-counterexamples/blob/8a12cc8bdbb8a0e2d57953ac8821337b0ec9b6e9/verification/r3_convex/candidate.json). The downloader pins the revision and SHA-256. We work with the published numerical centre and set \(k=1\). Radial functions are axisymmetric and even under reflection in the equatorial plane. The incident field is \(e^{iz}\), of amplitude \(1\).
 
@@ -20,6 +22,24 @@ OPENBLAS_NUM_THREADS=1 python check_parity.py
 
 The JSON files in [baseline](baseline/) record the earlier runs. The parity check can use the frozen candidate without downloading anything. All eigenspectra and boundary residuals here are numerical estimates. The searches cover the indicated truncations, starting points, and symmetry class.
 
-## Verified ball interval
+## Rigorous ball certificates
 
-[certify_upstream_sphere.py](certify_upstream_sphere.py) checks a strictly positive radial margin on the full rectangle $6\le ka\le12$, $0\le a/r\le1$ using Arb intervals, analytic truncation bounds and Bernstein polynomial coefficients. The [proof and reproducible command](../notes/sphere-upstream-certificate.md) specify the pinned Python dependency.
+These checks use outward-rounded Arb arithmetic, exact rational partitions and analytic mode bounds. The stated inequalities cover the full parameter intervals. The scripts fail if a required lower bound cannot be certified. The [ball proof](../notes/sphere-inside-equator.md) combines their outputs with continuation and geometric arguments to obtain uniqueness through \(ka=20\). The interval computations are independent of the Lean build.
+
+| Checker | Verified inequality and range |
+|---|---|
+| [First upstream band](certify_upstream_sphere.py) | \(1-\lvert u^s\rvert^2\ge [1-(a/r)^2]/10{,}000\) on the upstream ray for \(6\le ka\le12\) and \(r>a\). [Derivation](../notes/sphere-upstream-certificate.md) |
+| [Upstream extension](certify_sphere_upstream_extension.py) | \(1-\lvert u^s\rvert^2\ge [1-(a/r)^2]/64\) on the upstream ray for \(12\le ka\le20\) and \(r>a\), using 1,024 frequency cells. [Derivation](../notes/sphere-upstream-extension.md) |
+| [Spherical wall trace](certify_sphere_wall.py) | The complex normal trace of the total field is nonzero at every polar angle for \(1/4\le ka\le20\). An analytic estimate covers \(0<ka\le1/4\). [Derivation](../notes/crossing-ball.md) |
+| [Inward equatorial ray](certify_sphere_interior.py) | A positive lower bound on the scaled finite derivative for \(5\le ka\le20\) and \(0\le r/a\le1\). The omitted-mode sign then gives a strictly negative real total field on the inward equatorial ray for \(0<r<a\). [Derivation](../notes/sphere-inside-equator.md) |
+
+Run from the repository root in a separate Python environment.
+
+~~~sh
+python3 -m venv /tmp/scattering-arb
+/tmp/scattering-arb/bin/python -m pip install python-flint==0.6.0
+/tmp/scattering-arb/bin/python experiments/certify_upstream_sphere.py
+/tmp/scattering-arb/bin/python experiments/certify_sphere_upstream_extension.py
+/tmp/scattering-arb/bin/python experiments/certify_sphere_wall.py
+/tmp/scattering-arb/bin/python experiments/certify_sphere_interior.py
+~~~

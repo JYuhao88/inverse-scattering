@@ -1,4 +1,4 @@
-# From equal far fields to a shell mode with prescribed outer trace
+# Classical shell matching and the far field
 
 Fix one unit direction \(d\) and one wavenumber \(k>0\). Let \(D_i,D_o\) be open sound-soft obstacles with \(\overline{D_i}\subset D_o\), connected exteriors, and nonempty shell \(\Omega=D_o\setminus\overline{D_i}\). The exterior of \(D_o\) contains the complement of a ball. Write \(\Gamma=\partial D_o\) and choose the normal \(\nu\) pointing out of \(D_o\).
 
@@ -13,7 +13,13 @@ Fix one unit direction \(d\) and one wavenumber \(k>0\). Let \(D_i,D_o\) be open
    \]
    In particular, the signs in these derivatives use the same orientation. The Lean theorem accepts a transverse direction with the stated ray-side properties, which applies to the outward unit normal of a smooth obstacle. [One-sided calculus](../InverseScattering/NormalTrace.lean) · [End-to-end theorem](../InverseScattering/ShellMatching.lean)
 
-These steps prove a necessary condition on the actual exterior trace. The implementation uses classical solutions and pointwise one-sided derivatives. The weak gluing converse and the identification with the compact Dirichlet resolvent remain separate formal obligations. [Lean roadmap](lean-roadmap.md)
+## The converse by classical interface gluing
+
+Fix the outer total field \(u_o\) and its outward normal trace \(g\). Suppose a classical Dirichlet shell mode \(w\) has that same trace. Take \(C^2\) ambient representatives of \(u_o\) and \(w\) near \(\Gamma\) and assume regular wall charts with tangent curves and exterior access. Both fields vanish on \(\Gamma\). Their gradient difference vanishes there, from the tangential derivatives of the common Dirichlet value and the normal derivative match. Differentiating that gradient difference along the wall makes its Hessian vanish on every pair with a tangential entry. The Helmholtz equation extends to the interface by continuity on each side, so the Laplacian difference is zero and the remaining normal Hessian entry vanishes. [Classical interface gluing](../InverseScattering/InterfaceGluing.lean)
+
+Define the candidate inner total field to be \(w\) on the shell and \(u_o\) on the outer exterior. The glued field is \(C^2\) across \(\Gamma\), solves Helmholtz throughout the inner exterior and has zero Dirichlet trace on the inner wall. On the exterior tail its scattered part agrees with that of \(u_o\), which preserves the prescribed far-field amplitude. Thus, for the fixed outer field, Lean proves equivalence between the existence of an inner sound-soft plane-wave field with that amplitude and a classical shell normal match with \(C^2\) representatives at the interface. Classical outgoing uniqueness identifies the glued solution with the physical inner field in the scattering problem. [Lean equivalence](../InverseScattering/ShellGluing.lean)
+
+The weak spectral bridge from classical modes to the \(H^1_0\) Dirichlet resolvent remains a separate formal obligation. The paper converse can also use weak Green's identity and outgoing uniqueness. [Lean roadmap](lean-roadmap.md)
 
 ## Four physical real modes from the same measurement
 
@@ -39,6 +45,8 @@ To see completeness, evaluate \((t,b)\in T_0\times\mathbb C\) using the function
 For a two-dimensional sector with basis \(t_1,t_2\), three points suffice. A nonzero determinant with sampled columns \(t_1,t_2,q\) certifies failure of matching. For multiplicity above two, a complete basis of the relevant trace space is needed in this test. Showing that at least one sector has such a witness for **every** physical axial pair is the outstanding step. [Boundary witness formulation](trace-witness.md)
 
 On a connected analytic outer wall, the [meridional ordinary differential equation](meridian-trace-ode.md) tests the entire boundary using one regular arc. For an exactly two-dimensional sector a nonzero second-derivative determinant at one point rules out a match, with symmetry-adjusted versions for poles and the equator. [Local Lean obstruction](../InverseScattering/TraceODEWitness.lean)
+
+The [interior incidence criterion](resonant-incidence-test.md) is an equivalent paper test using only the classical shell trace space and single-layer potentials. In either mirror sector it asks whether the actual standing wave is the interior layer of some complex shell trace. A finite point-evaluation or spherical coefficient determinant can certify its failure even if the solid outer problem is resonant. At exact multiplicity two the criterion is accompanied by tests on the growth and incoming coefficients of exterior continuations.
 
 ## Global restrictions on a possible match
 

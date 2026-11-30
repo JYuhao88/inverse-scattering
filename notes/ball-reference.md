@@ -8,6 +8,8 @@ Let the reference obstacle be the ball $B=B_a(c)$, and let $D$ be a bounded conn
 | $D$ invariant under reflection across the equatorial plane of the reference illumination | $ka\le a_{1,2}=7.725251\ldots$ |
 | $B\subseteq D$ and the same reflection invariance | $ka\le 12$ |
 
+The later [wall and inward/outward ray proof](sphere-inside-equator.md) covers arbitrary comparison locations through \(ka=20\). The table records the bounds from the separate variational argument.
+
 The spectral bounds below apply wherever any part of the ball is omitted. The enclosure case uses the [equatorial field bound](sphere-inner.md) or the [odd derivative bound](sphere-all-frequency.md). These conclusions are deductions in this repository. The physical spherical expansion, elliptic regularity and the variational spectrum are used in the mathematical argument.
 
 ## Continuing through the reference sphere
