@@ -2,6 +2,10 @@
 
 Let \(D_{\rm in}\) and \(D_{\rm out}\) be bounded smooth sound-soft obstacles with connected exteriors and \(\overline D_{\rm in}\subset D_{\rm out}\). Let \(k>0\), \(d\in S^2\), \(\Omega=D_{\rm out}\setminus\overline D_{\rm in}\), and \(\Gamma=\partial D_{\rm out}\). The total field \(u_D\) vanishes on \(\partial D\), solves the exterior Helmholtz equation, and differs from \(e^{ikd\cdot x}\) by an outgoing scattered field. Smooth boundaries allow the classical traces below.
 
+For a specified real \(k\), [the positive-resolvent mass test](yukawa-trace-iteration.md) rejects a physical trace exactly when some finite order exceeds the bounded shell impedance mass. [One Robin solve for each real quadrature](large-impedance-mass.md) gives a separate exact bulk test, and a [repulsive delta layer](delta-wall-trace-distance.md) gives the squared trace distance in a coupling limit. The [operator model](impedance-parity-obstruction.md) realizes both double sectors while satisfying the abstract flux and impedance identities; actual geometry is needed for a universal exclusion.
+
+[Equatorial escape](equatorial-section-escape.md) gives an unperturbed all-frequency geometric class. On the [regular exact-resonance set](equatorial-essential-resonance.md), analytic perturbations that preserve any finite equatorial jet distinguish every nonzero entire incident wave at all positive wavenumbers. These results leave the prescribed arbitrary unperturbed pair open.
+
 ## Exact Cauchy matching criterion
 
 Write \(E_\Omega(k^2)=\{v\in H^1_0(\Omega;\mathbb C): -\Delta v=k^2v\}\). Use the outward normal of \(D_{\rm out}\) on both sides of \(\Gamma\). Then equal complex far fields are equivalent to

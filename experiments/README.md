@@ -2,6 +2,8 @@
 
 The [annular double-resonance certificate](certify_annulus_double_crossing.py) encloses the planar radius ratio and wavenumber that start the [exact three-dimensional construction](../notes/double-ring-physical-traces.md). Run `python experiments/certify_annulus_double_crossing.py` from the repository root in an environment with `python-flint`. The script checks the Bessel determinant signs and mode indices, and bounds the least singular values of the two physical disk probe matrices.
 
+[The forward disk checker](certify_disk_forward_monotonicity.py) uses python-flint to bound both the extinction and the derivative of squared forward intensity on every point of \([1/2,32]\), and bounds the low-argument interval separately. Run it with the same interpreter from the repository root. Its [transfer to a shell resonance](../notes/disk-forward-monotonicity.md) uses a nonzero planar angular order and requires the specified meridian convergence for a three-dimensional ring.
+
 ## Numerical searches with the Guo seed
 
 The shape coefficients come from [Guo's public three-dimensional convex candidate](https://github.com/aster2024/schiffer-pompeiu-counterexamples/blob/8a12cc8bdbb8a0e2d57953ac8821337b0ec9b6e9/verification/r3_convex/candidate.json). The downloader pins the revision and SHA-256. We work with the published numerical centre and set \(k=1\). Radial functions are axisymmetric and even under reflection in the equatorial plane. The incident field is \(e^{iz}\), of amplitude \(1\).

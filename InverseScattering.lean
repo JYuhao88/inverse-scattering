@@ -35,9 +35,11 @@ public import InverseScattering.DiskTracePair
 public import InverseScattering.EllipticSection
 public import InverseScattering.EqualProbeEnergy
 public import InverseScattering.EquatorialCandidates
+public import InverseScattering.EquatorialSectionEscape
 public import InverseScattering.EquatorialFlux
 public import InverseScattering.EscapeRay
 public import InverseScattering.EscapeStability
+public import InverseScattering.EssentialMeridianZeros
 public import InverseScattering.ExceptionalFrequencies
 public import InverseScattering.ExceptionalMeasurements
 public import InverseScattering.ExposedBoundary
@@ -82,6 +84,7 @@ public import InverseScattering.HolomorphicLayer
 public import InverseScattering.ImpedanceTraceDistance
 public import InverseScattering.IncomingCoefficient
 public import InverseScattering.InterfaceJets
+public import InverseScattering.ImaginaryShadow
 public import InverseScattering.InterfaceSourceBound
 public import InverseScattering.InterfaceSpectralBudget
 public import InverseScattering.InteriorSamples
@@ -127,6 +130,8 @@ public import InverseScattering.OrdinateReflectionSupport
 public import InverseScattering.OrdinateRootPassage
 public import InverseScattering.OuterSphereContinuation
 public import InverseScattering.PhysicalMeridianFlux
+public import InverseScattering.PoleAxialWeights
+public import InverseScattering.PolePhaseSeparation
 public import InverseScattering.PolarReceiverGap
 public import InverseScattering.PolynomialMeridians
 public import InverseScattering.PositiveOrbitPolynomial
@@ -212,3 +217,6 @@ public import InverseScattering.WallObservationPropagation
 public import InverseScattering.WallPointProbe
 public import InverseScattering.WallResidue
 public import InverseScattering.WireCutoffEnergy
+public import InverseScattering.YukawaChebyshev
+public import InverseScattering.YukawaMassCertificate
+public import InverseScattering.YukawaTraceIteration
