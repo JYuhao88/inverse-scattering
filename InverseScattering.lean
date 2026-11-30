@@ -90,6 +90,7 @@ public import InverseScattering.IrrationalRadialOrbit
 public import InverseScattering.LemniscateFocus
 public import InverseScattering.LobedMeridianClearance
 public import InverseScattering.LocalizedRows
+public import InverseScattering.LocalWallRoot
 public import InverseScattering.LocalizedOuterSpeed
 public import InverseScattering.MeridianContactOrder
 public import InverseScattering.MeridianContactStability
@@ -103,6 +104,7 @@ public import InverseScattering.MeridianSlices
 public import InverseScattering.MeridianSupportSlope
 public import InverseScattering.MeridianTurningOrder
 public import InverseScattering.MeridianVisibility
+public import InverseScattering.MeridionalProjection
 public import InverseScattering.MeridionalRayMismatch
 public import InverseScattering.MirrorShellModes
 public import InverseScattering.MirrorVariationalModes
@@ -119,6 +121,7 @@ public import InverseScattering.NormalPatchMismatch
 public import InverseScattering.NormalRayGap
 public import InverseScattering.ObstacleMembershipPacking
 public import InverseScattering.OddNodalShell
+public import InverseScattering.OpposedAtomicChannels
 public import InverseScattering.OrdinateReflectionSupport
 public import InverseScattering.OrdinateRootPassage
 public import InverseScattering.OuterSphereContinuation
@@ -138,6 +141,7 @@ public import InverseScattering.RecordLobeClearance
 public import InverseScattering.RefinedSchwarzGeometry
 public import InverseScattering.ReflectedChordSupport
 public import InverseScattering.ReflectedMeridian
+public import InverseScattering.RelativePhaseIndex
 public import InverseScattering.RepeatedFoldPolynomial
 public import InverseScattering.RelativeFactorization
 public import InverseScattering.RelativeScattering
@@ -197,6 +201,8 @@ public import InverseScattering.UpstreamCollarGap
 public import InverseScattering.UpstreamRay
 public import InverseScattering.VariationalShellMatching
 public import InverseScattering.WallIntersectionAngle
+public import InverseScattering.WallLoopRadiation
+public import InverseScattering.WallObservationPropagation
 public import InverseScattering.WallPointProbe
 public import InverseScattering.WallResidue
 public import InverseScattering.WireCutoffEnergy
