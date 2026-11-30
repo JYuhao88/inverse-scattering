@@ -1,6 +1,7 @@
 module
 
 public import InverseScattering.AdaptedPoleBasis
+public import InverseScattering.AngularMeridianPolynomial
 public import InverseScattering.AtomicResidual
 public import InverseScattering.AtomicWallEscape
 public import InverseScattering.BaireFrequencyTail
@@ -30,10 +31,15 @@ public import InverseScattering.FixedProjectorTest
 public import InverseScattering.FocalAngularConcentration
 public import InverseScattering.FocalKernelTail
 public import InverseScattering.FocalSupport
+public import InverseScattering.FoldCandidateBarrier
 public import InverseScattering.FoldDampedComparison
 public import InverseScattering.FoldDiagonalJet
+public import InverseScattering.FoldEndpointContraction
+public import InverseScattering.FoldLoopIdentity
+public import InverseScattering.FoldLoopKernel
 public import InverseScattering.FoldMonodromy
 public import InverseScattering.FoldMovingExponential
+public import InverseScattering.FoldOddCrossing
 public import InverseScattering.FoldWaveEnergy
 public import InverseScattering.FoldedPolynomialMeridian
 public import InverseScattering.FoldedPolynomialParameters
@@ -51,6 +57,7 @@ public import InverseScattering.InwardRadialODE
 public import InverseScattering.InwardRay
 public import InverseScattering.LemniscateFocus
 public import InverseScattering.LocalizedRows
+public import InverseScattering.MeridianCuspOrder
 public import InverseScattering.MeridianPhaseJet
 public import InverseScattering.MeridianSlices
 public import InverseScattering.MirrorShellModes
