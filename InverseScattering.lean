@@ -8,10 +8,12 @@ public import InverseScattering.AtomicWallEscape
 public import InverseScattering.BaireFrequencyTail
 public import InverseScattering.BallNodalProjection
 public import InverseScattering.CapacityVolume
+public import InverseScattering.CarrierSpectralTest
 public import InverseScattering.CassiniLevels
 public import InverseScattering.CauchyWallTrace
 public import InverseScattering.ChamberCovariance
 public import InverseScattering.CharacteristicFoldJet
+public import InverseScattering.CollarAveragedGap
 public import InverseScattering.ComplexEscape
 public import InverseScattering.ComplexRaySpeed
 public import InverseScattering.ComplexSourceDecay
@@ -26,6 +28,7 @@ public import InverseScattering.EquatorialFlux
 public import InverseScattering.EscapeRay
 public import InverseScattering.EscapeStability
 public import InverseScattering.ExceptionalFrequencies
+public import InverseScattering.ExceptionalMeasurements
 public import InverseScattering.ExposedBoundary
 public import InverseScattering.ExteriorRellich
 public import InverseScattering.FarZone
@@ -139,8 +142,12 @@ public import InverseScattering.TangentWallJet
 public import InverseScattering.TraceODEWitness
 public import InverseScattering.TracePerturbation
 public import InverseScattering.TraceWitness
+public import InverseScattering.TransparentOrdinateContacts
+public import InverseScattering.TransverseOscillatoryIntegral
+public import InverseScattering.TransverseSupportGap
 public import InverseScattering.TrialFarField
 public import InverseScattering.TwoWallResidual
+public import InverseScattering.UpstreamCollarGap
 public import InverseScattering.UpstreamRay
 public import InverseScattering.VariationalShellMatching
 public import InverseScattering.WallIntersectionAngle

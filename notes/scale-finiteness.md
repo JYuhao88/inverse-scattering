@@ -58,3 +58,7 @@ These two observations isolate the full match locally. They may be different com
  C\bigl(|k-\kappa(s)|+|s-s_0|^n\bigr).
 \]
 This measures the finite order to which the second observation can fail to separate nearby scales. The order and the observations depend on the hypothetical matching pair. The [Lean theorem](../InverseScattering/ScaleFiniteness.lean) checks the local two-observation equivalence and the positive finite order given the local implicit graph. For a single choice of observations over the whole family see [finite angular sampling](finite-angular-sampling.md).
+
+For an arbitrary smooth fixed inner obstacle, even with trapping, all sufficiently large dilations of any fixed smooth enclosing template are excluded over all positive frequencies. With a strictly star-shaped inner body, an unbounded sequence of exceptional scale–frequency pairs would have to approach first contact with identical transverse convex projections and unequal walls. [Distant exterior source](trapping-exterior-support.md) · [First-contact endpoint](matching-scale-contact.md)
+
+The [fixed-inner shell-volume bound](fixed-inner-shell-volume.md) extends the positive volume threshold to every smooth strictly star-shaped inner body using a local cap. It also applies to enclosing walls outside the scale family.
