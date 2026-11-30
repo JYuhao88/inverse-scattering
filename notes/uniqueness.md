@@ -30,6 +30,8 @@ Two geometric exclusions hold at arbitrary shell multiplicity. For analytic patc
 
 For the Guo-initialized fitted radial walls, a verified complex intersection excludes a match for every \(k>0\) and every incident direction throughout independent coefficient variations of half-width 0.03. For another class of analytic meridians, a tail derivative estimate gives determination from a single axial plane wave even when the bodies cross or their complex wall equations have no affine intersection. [Fitted-pair proof and rational checker](refined-goursat-certificate.md) · [Monotone meridian theorem](monotone-schwarz-meridians.md) · [Unbounded meridian endpoints, including arbitrary collapse](collapsing-schwarz-tail.md)
 
+For analytic meridians returning through a simple fold, its first real characteristic abscissa is determined by one axial wave. A positive fold gives a finite list of possible wall germs, even without nesting. [Returning branches](returning-schwarz-branches.md) · [Real singular circle and finite inverse fiber](real-fold-ring.md)
+
 ## Oblique incidence on a shared axis
 
 Borges and Lai already established single-measurement uniqueness for a shared axis and incidence not parallel to that axis. Here is a proof for the strictly nested case that avoids azimuthal Bessel expansions. [Borges–Lai, Theorem 3.1](https://arxiv.org/pdf/2005.01541#page=6)

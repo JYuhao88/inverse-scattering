@@ -8,6 +8,8 @@ public import InverseScattering.BallNodalProjection
 public import InverseScattering.CapacityVolume
 public import InverseScattering.CassiniLevels
 public import InverseScattering.CauchyWallTrace
+public import InverseScattering.ChamberCovariance
+public import InverseScattering.CharacteristicFoldJet
 public import InverseScattering.ComplexEscape
 public import InverseScattering.ComplexRaySpeed
 public import InverseScattering.ComplexSourceDecay
@@ -28,6 +30,9 @@ public import InverseScattering.FixedProjectorTest
 public import InverseScattering.FocalAngularConcentration
 public import InverseScattering.FocalKernelTail
 public import InverseScattering.FocalSupport
+public import InverseScattering.FoldDiagonalJet
+public import InverseScattering.FoldMonodromy
+public import InverseScattering.FoldedPolynomialMeridian
 public import InverseScattering.FrequencyWitness
 public import InverseScattering.GapIntegral
 public import InverseScattering.HelmholtzInteriorSmooth
