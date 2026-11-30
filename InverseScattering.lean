@@ -49,6 +49,7 @@ public import InverseScattering.ShellParity
 public import InverseScattering.Radiation
 public import InverseScattering.RayMultiplicity
 public import InverseScattering.SpectralObstruction
+public import InverseScattering.SpectralWeights
 public import InverseScattering.SphereEscape
 public import InverseScattering.SphericalHankelODE
 public import InverseScattering.SphericalOddRay
