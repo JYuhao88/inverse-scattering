@@ -1,7 +1,9 @@
 module
 
 public import InverseScattering.AdaptedPoleBasis
+public import InverseScattering.AlternatingTraceFilter
 public import InverseScattering.AnalyticOrdinateRoot
+public import InverseScattering.AngularIntervalPoincare
 public import InverseScattering.AngularMeridianPolynomial
 public import InverseScattering.AtomicResidual
 public import InverseScattering.AtomicWallEscape
@@ -15,6 +17,7 @@ public import InverseScattering.CauchyWallTrace
 public import InverseScattering.ChamberCovariance
 public import InverseScattering.CharacteristicFoldJet
 public import InverseScattering.CollarAveragedGap
+public import InverseScattering.ComplexCylindricalRadius
 public import InverseScattering.ComplexEscape
 public import InverseScattering.ComplexRaySpeed
 public import InverseScattering.ComplexSourceDecay
@@ -71,7 +74,9 @@ public import InverseScattering.InterfaceSpectralBudget
 public import InverseScattering.InteriorSamples
 public import InverseScattering.InwardRadialODE
 public import InverseScattering.InwardRay
+public import InverseScattering.IrrationalRadialOrbit
 public import InverseScattering.LemniscateFocus
+public import InverseScattering.LobedMeridianClearance
 public import InverseScattering.LocalizedRows
 public import InverseScattering.MeridianContactOrder
 public import InverseScattering.MeridianContactStability
@@ -84,6 +89,8 @@ public import InverseScattering.MeridianRamification
 public import InverseScattering.MeridianSlices
 public import InverseScattering.MeridianSupportSlope
 public import InverseScattering.MeridianTurningOrder
+public import InverseScattering.MeridianVisibility
+public import InverseScattering.MeridionalRayMismatch
 public import InverseScattering.MirrorShellModes
 public import InverseScattering.MirrorVariationalModes
 public import InverseScattering.MixedParityJet
@@ -92,6 +99,7 @@ public import InverseScattering.NodalCandidates
 public import InverseScattering.NodalCutoff
 public import InverseScattering.NodalPersistence
 public import InverseScattering.NonmonotoneGoursat
+public import InverseScattering.NormalPatchMismatch
 public import InverseScattering.NormalRayGap
 public import InverseScattering.OddNodalShell
 public import InverseScattering.OrdinateReflectionSupport
@@ -99,6 +107,7 @@ public import InverseScattering.OrdinateRootPassage
 public import InverseScattering.OuterSphereContinuation
 public import InverseScattering.PhysicalMeridianFlux
 public import InverseScattering.PolynomialMeridians
+public import InverseScattering.PositiveOrbitPolynomial
 public import InverseScattering.ProbePhase
 public import InverseScattering.ProlateSeparation
 public import InverseScattering.PuncturedExterior
@@ -107,6 +116,7 @@ public import InverseScattering.RadialPressureKernel
 public import InverseScattering.RadialPressurePhase
 public import InverseScattering.RadiatingComponent
 public import InverseScattering.RadiationGramRecovery
+public import InverseScattering.RecordLobeClearance
 public import InverseScattering.RefinedSchwarzGeometry
 public import InverseScattering.ReflectedChordSupport
 public import InverseScattering.ReflectedMeridian
@@ -114,6 +124,7 @@ public import InverseScattering.RepeatedFoldPolynomial
 public import InverseScattering.RelativeFactorization
 public import InverseScattering.RelativeScattering
 public import InverseScattering.ResonantIncidences
+public import InverseScattering.ResonantScatteringChannel
 public import InverseScattering.ScaleFiniteness
 public import InverseScattering.QuarticContact
 public import InverseScattering.SchwarzConeBarrier
@@ -136,6 +147,7 @@ public import InverseScattering.SolidDefectSampling
 public import InverseScattering.SpectralModeLocalization
 public import InverseScattering.SpectralObstruction
 public import InverseScattering.SpectralWeights
+public import InverseScattering.SpecularSupportInvariant
 public import InverseScattering.SpheroidalMeridian
 public import InverseScattering.SpheroidalAngularTail
 public import InverseScattering.SphereEscape
