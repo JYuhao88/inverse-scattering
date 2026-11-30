@@ -32,6 +32,12 @@ For the Guo-initialized fitted radial walls, a verified complex intersection exc
 
 For analytic meridians returning through a simple fold, its first real characteristic abscissa is determined by one axial wave. A positive fold gives a finite list of possible wall germs, even without nesting. [Returning branches](returning-schwarz-branches.md) · [Real singular circle and finite inverse fiber](real-fold-ring.md)
 
+For two globally analytic walls with algebraic meridians admitting a single regular returning fold and an escaping tail, one axial far field determines the obstacle even if the fold heights and polynomial degrees are unknown. The outgoing continuation has just one zero on each sufficiently late cross section. For strict enclosure this excludes shell normal matching even with simultaneous resonances of arbitrary multiplicity. The estimate distinguishes an explicit pair whose complexified wall gap closes faster than every inverse power. [Algebraic class and geometric hypotheses](characteristic-fold-tail.md) · [Strictly nested example](equal-fold-nested-example.md) · [Arbitrarily slow nonalgebraic tails](slow-fold-tail.md)
+
+Strict nesting yields a stronger one-sided result. The ordering of the real equatorial radii persists on the common lift, placing the continued outer zero strictly above the inner zero on every late section. Thus the inner wall alone needs a no-second-zero estimate. The outer meridian can have unrestricted growth along its regular single returning branch, and both physical walls can be smooth away from their equatorial germs. [Nested ordering theorem](nested-fold-order.md)
+
+For any smooth hypothetical matching pair in the axial mirror class, the four standing quadratures and their twelve Cartesian first derivatives are independent on every exterior open set. This forces a real chamber covariance of rank exactly fifteen, providing a necessary test even for walls outside the continuation classes. [Joint parity derivatives](mixed-parity-jet-rank.md)
+
 ## Oblique incidence on a shared axis
 
 Borges and Lai already established single-measurement uniqueness for a shared axis and incidence not parallel to that axis. Here is a proof for the strictly nested case that avoids azimuthal Bessel expansions. [Borges–Lai, Theorem 3.1](https://arxiv.org/pdf/2005.01541#page=6)

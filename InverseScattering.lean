@@ -30,9 +30,13 @@ public import InverseScattering.FixedProjectorTest
 public import InverseScattering.FocalAngularConcentration
 public import InverseScattering.FocalKernelTail
 public import InverseScattering.FocalSupport
+public import InverseScattering.FoldDampedComparison
 public import InverseScattering.FoldDiagonalJet
 public import InverseScattering.FoldMonodromy
+public import InverseScattering.FoldMovingExponential
+public import InverseScattering.FoldWaveEnergy
 public import InverseScattering.FoldedPolynomialMeridian
+public import InverseScattering.FoldedPolynomialParameters
 public import InverseScattering.FrequencyWitness
 public import InverseScattering.GapIntegral
 public import InverseScattering.HelmholtzInteriorSmooth
@@ -51,6 +55,8 @@ public import InverseScattering.MeridianPhaseJet
 public import InverseScattering.MeridianSlices
 public import InverseScattering.MirrorShellModes
 public import InverseScattering.MirrorVariationalModes
+public import InverseScattering.MixedParityJet
+public import InverseScattering.NestedFoldOrder
 public import InverseScattering.NodalCandidates
 public import InverseScattering.NodalCutoff
 public import InverseScattering.NodalPersistence
