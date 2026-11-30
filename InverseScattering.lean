@@ -17,6 +17,7 @@ public import InverseScattering.ExceptionalFrequencies
 public import InverseScattering.ExposedBoundary
 public import InverseScattering.ExteriorRellich
 public import InverseScattering.FarZone
+public import InverseScattering.FixedProjectorTest
 public import InverseScattering.FocalSupport
 public import InverseScattering.FrequencyWitness
 public import InverseScattering.HolomorphicLayer
@@ -31,12 +32,15 @@ public import InverseScattering.MirrorShellModes
 public import InverseScattering.NodalCandidates
 public import InverseScattering.NodalCutoff
 public import InverseScattering.NodalPersistence
+public import InverseScattering.NormalRayGap
+public import InverseScattering.OuterSphereContinuation
 public import InverseScattering.PhysicalMeridianFlux
 public import InverseScattering.PolynomialMeridians
 public import InverseScattering.ProbePhase
 public import InverseScattering.ProlateSeparation
 public import InverseScattering.PuncturedExterior
 public import InverseScattering.RadiatingComponent
+public import InverseScattering.ReflectedMeridian
 public import InverseScattering.RelativeFactorization
 public import InverseScattering.RelativeScattering
 public import InverseScattering.ResonantIncidences
@@ -46,6 +50,7 @@ public import InverseScattering.ShapeMoment
 public import InverseScattering.ShapePathAvoidance
 public import InverseScattering.ShellGluing
 public import InverseScattering.ShellParity
+public import InverseScattering.RadialLayerEscape
 public import InverseScattering.Radiation
 public import InverseScattering.RayMultiplicity
 public import InverseScattering.SpectralObstruction
@@ -58,6 +63,7 @@ public import InverseScattering.StandingWave
 public import InverseScattering.TraceODEWitness
 public import InverseScattering.TracePerturbation
 public import InverseScattering.TraceWitness
+public import InverseScattering.TrialFarField
 public import InverseScattering.TwoWallResidual
 public import InverseScattering.UpstreamRay
 public import InverseScattering.WallPointProbe
