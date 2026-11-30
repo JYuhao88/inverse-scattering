@@ -87,3 +87,52 @@ test "$jet_status" -eq 0 && test "$parity_status" -eq 0
 The [wall-compression proposal](wall-compression/proposal.json) isolates the finite-dimensional range argument in the [physical two-wall test](../../notes/compressed-wall-test.md). It can be passed to the same runner in its own project directory with problem ID `finite-shell-wall-compression`. [Observed outcomes](../../notes/proof-search.md#interior-trace-tests-and-the-ball-comparison)
 
 The shape–frequency isolation and compressed-operator trials each produced an accepted fact, a native verification trace and a saved verdict. The parity trial retains two review reports and its revised proposal. Its final retries timed out. [Run outcomes and mathematical corrections](../../notes/proof-search.md#scale-frequency-and-complex-wall-sections)
+
+## Replay the meromorphic-profile and periodic-error reviews
+
+Set `DANUS_TRIAL_CODEX` to the path of the HTTP wrapper above and use a separate project for each proposal. The meromorphic-profile proposal starts from a signed bound for the continued scattered field. The periodic-error proposal starts from strip bounds for two holomorphic traces and a pointwise second-derivative bound. Its conclusion is the normalized RMS error estimate used on a parameter box.
+
+```sh
+trial_dir=$(mktemp -d)
+for proposal in meromorphic-profile refined-trapezoid; do
+  mkdir "$trial_dir/$proposal"
+  "$DANUS_CHECKOUT/.venv/bin/python" experiments/danus/submit.py \
+    "experiments/danus/$proposal/proposal.json" --project-dir "$trial_dir/$proposal" \
+    --problem-id "$proposal" --codex-bin "$DANUS_TRIAL_CODEX" \
+    --model gpt-6.2-sol --timeout 210 --keep-under "$trial_dir/$proposal"
+done
+```
+
+[Run outcomes](../../notes/proof-search.md#complex-profile-and-periodic-error-reviews)
+
+## Replay the reciprocal shell trace bound
+
+The [proposal](reciprocal-trace-bound/proposal.json) checks the physical Green pairing and logarithmic probe bound in the [trace-distance argument](../../notes/refined-farfield-certificate.md#turning-the-observed-gap-into-a-shell-trace-distance). It uses no numerical inputs. With `DANUS_TRIAL_CODEX` set to the HTTP wrapper path, run it in a fresh project.
+
+```sh
+trial_dir=$(mktemp -d)
+mkdir "$trial_dir/project"
+"$DANUS_CHECKOUT/.venv/bin/python" experiments/danus/submit.py \
+  experiments/danus/reciprocal-trace-bound/proposal.json \
+  --project-dir "$trial_dir/project" --problem-id reciprocal-shell-trace-bound \
+  --codex-bin "$DANUS_TRIAL_CODEX" --model gpt-6.2-sol --timeout 120 \
+  --keep-under "$trial_dir"
+```
+
+[Run outcome](../../notes/proof-search.md#reciprocal-shell-trace-bound)
+
+## Replay the returned-ray rigidity review
+
+The [geometric proposal](returned-ray-rigidity/proposal.json) starts from two radial output diffeomorphisms with the same direction graph and pushforward area. It checks the planar and confocal paraboloid conclusions in the [returned-ray argument](../../notes/normal-ray-gap.md#rigidity-of-the-returned-rays-for-any-axial-pole-curvature). The geometric premises are supplied separately in the scattering proof. With `DANUS_TRIAL_CODEX` set to the HTTP wrapper path, submit it in a fresh project.
+
+```sh
+trial_dir=$(mktemp -d)
+mkdir "$trial_dir/project"
+"$DANUS_CHECKOUT/.venv/bin/python" experiments/danus/submit.py \
+  experiments/danus/returned-ray-rigidity/proposal.json \
+  --project-dir "$trial_dir/project" --problem-id coaxial-returned-ray-rigidity \
+  --codex-bin "$DANUS_TRIAL_CODEX" --model gpt-6.2-sol --timeout 160 \
+  --keep-under "$trial_dir"
+```
+
+[Run outcome](../../notes/proof-search.md#returned-ray-rigidity)
