@@ -67,3 +67,5 @@ This can occur for a smooth algebraic sound-soft body. Take the solid with disk 
  \rho^2=(1-z^2)\left(1+\frac{1}{1+16(z^2+1)^2}\right)^2 .
 \]
 Its closing poles are regular. Its positive continuation is \(F(h)=\sqrt{1+h^2}\,u(h^2)\), where \(u(t)=1+[1+16(t-1)^2]^{-1}\). At \(t=5/4\), \(u=3/2\), \(u'=-2\), so \(F'(h)=-5h\). The characteristic ordinate derivative is negative there, although it equals one at the equator. This gives a concrete obstruction to deriving ordinate monotonicity from smoothness, algebraicity and complete positive continuation alone. It leaves open whether a hypothetical trace match would impose a further constraint on the two walls together.
+
+The [future-minimum construction](ordinate-lower-envelope.md) now permits decreasing ordinates when the required physical data can be continued. For complete positive algebraic contours a [necessary common minimum and maximum](double-critical-obstruction.md) can be tested even when direct ordinary continuation meets a singularity.

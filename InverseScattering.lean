@@ -1,6 +1,7 @@
 module
 
 public import InverseScattering.AdaptedPoleBasis
+public import InverseScattering.AnalyticOrdinateRoot
 public import InverseScattering.AngularMeridianPolynomial
 public import InverseScattering.AtomicResidual
 public import InverseScattering.AtomicWallEscape
@@ -17,6 +18,7 @@ public import InverseScattering.ComplexSourceDecay
 public import InverseScattering.CompressedTrace
 public import InverseScattering.CylindricalHelmholtz
 public import InverseScattering.DataSymmetry
+public import InverseScattering.DescendingOrdinateExample
 public import InverseScattering.EllipticSection
 public import InverseScattering.EquatorialCandidates
 public import InverseScattering.EquatorialFlux
@@ -46,6 +48,7 @@ public import InverseScattering.FoldWaveEnergy
 public import InverseScattering.FoldedPolynomialMeridian
 public import InverseScattering.FoldedPolynomialParameters
 public import InverseScattering.FrequencyWitness
+public import InverseScattering.FutureMeridianFloor
 public import InverseScattering.GapIntegral
 public import InverseScattering.HelmholtzInteriorSmooth
 public import InverseScattering.HelmholtzSphericalMean
@@ -60,10 +63,12 @@ public import InverseScattering.InwardRay
 public import InverseScattering.LemniscateFocus
 public import InverseScattering.LocalizedRows
 public import InverseScattering.MeridianContactOrder
+public import InverseScattering.MeridianCriticalPolynomial
 public import InverseScattering.MeridianCuspOrder
 public import InverseScattering.MeridianPhaseJet
 public import InverseScattering.MeridianRamification
 public import InverseScattering.MeridianSlices
+public import InverseScattering.MeridianTurningOrder
 public import InverseScattering.MirrorShellModes
 public import InverseScattering.MirrorVariationalModes
 public import InverseScattering.MixedParityJet
@@ -71,8 +76,10 @@ public import InverseScattering.NestedFoldOrder
 public import InverseScattering.NodalCandidates
 public import InverseScattering.NodalCutoff
 public import InverseScattering.NodalPersistence
+public import InverseScattering.NonmonotoneGoursat
 public import InverseScattering.NormalRayGap
 public import InverseScattering.OddNodalShell
+public import InverseScattering.OrdinateRootPassage
 public import InverseScattering.OuterSphereContinuation
 public import InverseScattering.PhysicalMeridianFlux
 public import InverseScattering.PolynomialMeridians
