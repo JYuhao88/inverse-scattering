@@ -37,6 +37,8 @@ The fourth compares [signed two-angle far-field data for traveling and standing 
 
 Run `python3 -B experiments/certify_refined_shell_count.py` to reproduce the fifth even shell eigenvalue bound using only the standard library. Neumann cuts in latitude give at most four even modes up to \(k^2\) throughout the same ten-coefficient box for \(0<k\le1.050271\). [Comparison and exact cutoffs](../notes/refined-shell-bracketing.md)
 
+Run `python3 -B experiments/certify_refined_schwarz_crossing.py` for the all-frequency result. Using only the standard library, it certifies real nesting and a complex meridian crossing throughout two independent ten-coefficient boxes of half-width \(10^{-5}\) and \(0.03\). The crossing concerns the actual full radial graphs. The [physical continuation proof](../notes/refined-goursat-certificate.md) turns it into far-field separation at all positive frequencies.
+
 ## Rigorous ball certificates
 
 These checks use outward-rounded Arb arithmetic, exact rational partitions and analytic mode bounds. The stated inequalities cover the full parameter intervals. The scripts fail if a required lower bound cannot be certified. The [ball proof](../notes/sphere-inside-equator.md) combines their outputs with continuation and geometric arguments to obtain uniqueness through \(ka=20\). The interval computations are independent of the Lean build.

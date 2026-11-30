@@ -41,4 +41,4 @@ The [checker](../experiments/certify_refined_shell_count.py) needs only the Pyth
 python3 -B experiments/certify_refined_shell_count.py
 ~~~
 
-This decides the whole stated fitted box over the specified interval. The comparison alone does not test the physical Neumann trace at frequencies above its fifth-mode bound.
+This decides the whole stated fitted box over the specified interval. An independent [continued-field argument](refined-goursat-certificate.md) excludes equality at all higher frequencies as well, and covers a wider shape box.

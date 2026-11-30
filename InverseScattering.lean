@@ -6,6 +6,7 @@ public import InverseScattering.AtomicWallEscape
 public import InverseScattering.BaireFrequencyTail
 public import InverseScattering.BallNodalProjection
 public import InverseScattering.CapacityVolume
+public import InverseScattering.CassiniLevels
 public import InverseScattering.CauchyWallTrace
 public import InverseScattering.ComplexEscape
 public import InverseScattering.ComplexRaySpeed
@@ -28,6 +29,7 @@ public import InverseScattering.FocalAngularConcentration
 public import InverseScattering.FocalKernelTail
 public import InverseScattering.FocalSupport
 public import InverseScattering.FrequencyWitness
+public import InverseScattering.GapIntegral
 public import InverseScattering.HelmholtzInteriorSmooth
 public import InverseScattering.HelmholtzSphericalMean
 public import InverseScattering.HerglotzAtomicLimit
@@ -57,12 +59,21 @@ public import InverseScattering.ProlateSeparation
 public import InverseScattering.PuncturedExterior
 public import InverseScattering.RadiatingComponent
 public import InverseScattering.RadiationGramRecovery
+public import InverseScattering.RefinedSchwarzGeometry
 public import InverseScattering.ReflectedMeridian
 public import InverseScattering.RelativeFactorization
 public import InverseScattering.RelativeScattering
 public import InverseScattering.ResonantIncidences
 public import InverseScattering.ScaleFiniteness
 public import InverseScattering.QuarticContact
+public import InverseScattering.SchwarzConeBarrier
+public import InverseScattering.SchwarzGoursatIdentity
+public import InverseScattering.SchwarzLogBarrier
+public import InverseScattering.SchwarzRadialMajorant
+public import InverseScattering.SchwarzStripExhaustion
+public import InverseScattering.SchwarzTailDerivative
+public import InverseScattering.SchwarzVolterraBound
+public import InverseScattering.SchwarzWeightedTriangle
 public import InverseScattering.ShapeJetRank
 public import InverseScattering.ShapeMoment
 public import InverseScattering.ShapePathAvoidance
