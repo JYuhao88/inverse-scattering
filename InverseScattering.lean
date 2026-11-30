@@ -116,6 +116,7 @@ public import InverseScattering.RadialPressureKernel
 public import InverseScattering.RadialPressurePhase
 public import InverseScattering.RadiatingComponent
 public import InverseScattering.RadiationGramRecovery
+public import InverseScattering.ReachJacobian
 public import InverseScattering.RecordLobeClearance
 public import InverseScattering.RefinedSchwarzGeometry
 public import InverseScattering.ReflectedChordSupport
