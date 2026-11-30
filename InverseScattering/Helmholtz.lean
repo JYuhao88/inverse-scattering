@@ -31,6 +31,16 @@ theorem SolvesHelmholtzOn.continuousOn {k : ℝ} {u : E → ℂ} {U : Set E}
     (hu : SolvesHelmholtzOn k u U) : ContinuousOn u U :=
   fun x hx => (hu x hx).1.continuousAt.continuousWithinAt
 
+/-- The equation on an open region only depends on the field there. -/
+theorem SolvesHelmholtzOn.congr_of_eqOn {k : ℝ} {u v : E → ℂ} {U : Set E}
+    (hu : SolvesHelmholtzOn k u U) (hU : IsOpen U) (he : EqOn v u U) :
+    SolvesHelmholtzOn k v U := by
+  intro x hx
+  have hNear : v =ᶠ[nhds x] u := (hU.eventually_mem hx).mono fun _ hy => he hy
+  obtain ⟨hDiff, hPDE⟩ := hu x hx
+  exact ⟨hDiff.congr_of_eventuallyEq hNear, by
+    rwa [(InnerProductSpace.laplacian_congr_nhds hNear).eq_of_nhds, hNear.eq_of_nhds]⟩
+
 /-- Equal wavenumbers allow subtraction of two homogeneous solutions. -/
 theorem SolvesHelmholtzOn.sub {k : ℝ} {u v : E → ℂ} {U : Set E}
     (hu : SolvesHelmholtzOn k u U) (hv : SolvesHelmholtzOn k v U) :

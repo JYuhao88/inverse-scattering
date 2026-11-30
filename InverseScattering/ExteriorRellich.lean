@@ -289,27 +289,29 @@ theorem eqOn_zero_of_helmholtz_of_eventuallyEq_zero {k : ℝ} {U : Set Space3}
   change u (c + (x - c)) = 0 at h
   simpa only [add_comm c, sub_add_cancel, Pi.zero_apply] using h
 
-private theorem eqOn_of_same_physicalFarField_of_measurable
-    {k R : ℝ} {u v : Space3 → ℂ} {a : UnitSphere3 → ℂ} {U : Set Space3}
+/-- Exterior Rellich on a connected open region containing the complement
+of a ball. Only the equation on the region and decay of the surface mass
+are needed, independently of the ambient representative inside the ball. -/
+theorem eqOn_zero_of_surfaceDecay_on_connected_exterior
+    {k R : ℝ} {u : Space3 → ℂ} {U : Set Space3}
     (hk : 0 < k) (hR : 0 ≤ R) (hOpen : IsOpen U) (hU : IsPreconnected U)
-    (hExterior : {x | R < ‖x‖} ⊆ U)
-    (hu : SolvesHelmholtzOn k u U) (hv : SolvesHelmholtzOn k v U)
-    (hum : Measurable u) (hvm : Measurable v)
-    (huf : HasPhysicalFarField k u a) (hvf : HasPhysicalFarField k v a) :
-    EqOn u v U := by
-  have hDifference := (hu.sub hv).mono hExterior
-  have hDecay := sphereIntegral_tendsto_zero_of_same_farField hum hvm huf hvf
-  have hzero := eqOn_zero_of_surfaceDecay_of_helmholtz hk hR (hum.sub hvm) hDifference hDecay
+    (hExterior : {x | R < ‖x‖} ⊆ U) (hu : SolvesHelmholtzOn k u U)
+    (hDecay : Tendsto (fun r => ∫ x, ‖u x‖ ^ 2 ∂sphereAreaMeasure r) atTop (𝓝 0)) :
+    EqOn u 0 U := by
+  classical
+  let V : Set Space3 := {x | R < ‖x‖}
+  let w : Space3 → ℂ := V.piecewise u 0
+  have hV : IsOpen V := isOpen_lt continuous_const continuous_norm
+  have he : EqOn w u V := fun _ hx => piecewise_eq_of_mem V u 0 hx
+  have hEq := hu.mono hExterior
+  have hm : Measurable w :=
+    hEq.continuousOn.measurable_piecewise continuous_const.continuousOn hV.measurableSet
+  have hz := eqOn_zero_of_surfaceDecay_of_helmholtz hk hR hm
+    (hEq.congr_of_eqOn hV he) (hDecay.congr' (sphereIntegral_eventually_eq_of_exterior_eqOn hR he.symm))
   obtain ⟨x₀, hx₀⟩ := exists_norm_eq Space3 (c := R + 1) (add_nonneg hR zero_le_one)
-  have hx₀out : x₀ ∈ {x : Space3 | R < ‖x‖} := by
-    simp only [mem_ofPred_eq, hx₀, lt_add_one]
-  have hOutOpen : IsOpen {x : Space3 | R < ‖x‖} := isOpen_lt continuous_const continuous_norm
-  have hx₀near : ∀ᶠ x in 𝓝 x₀, (u - v) x = 0 := (hOutOpen.eventually_mem hx₀out).mono
-    (fun _ hx => hzero hx)
-  have hAll := eqOn_zero_of_helmholtz_of_eventuallyEq_zero hk hOpen hU (hu.sub hv)
-    (hExterior hx₀out) hx₀near
-  intro x hx
-  exact sub_eq_zero.mp (hAll hx)
+  have hx : x₀ ∈ V := by simp only [V, mem_ofPred_eq, hx₀, lt_add_one]
+  exact eqOn_zero_of_helmholtz_of_eventuallyEq_zero hk hOpen hU hu (hExterior hx)
+    ((hV.eventually_mem hx).mono fun _ hy => (he hy).symm.trans (hz hy))
 
 /-- Equal physical far fields imply equality on the connected common exterior
 for classical Helmholtz solutions. The fields may be arbitrary on the
@@ -321,35 +323,10 @@ theorem eqOn_of_same_physicalFarField
     (hu : SolvesHelmholtzOn k u U) (hv : SolvesHelmholtzOn k v U)
     (huf : HasPhysicalFarField k u a) (hvf : HasPhysicalFarField k v a) :
     EqOn u v U := by
-  classical
-  have hExtend (w : Space3 → ℂ) (hw : SolvesHelmholtzOn k w U)
-      (hFar : HasPhysicalFarField k w a) :
-      SolvesHelmholtzOn k (U.piecewise w 0) U ∧
-        Measurable (U.piecewise w 0) ∧ HasPhysicalFarField k (U.piecewise w 0) a := by
-    refine ⟨?_, hw.continuousOn.measurable_piecewise continuous_const.continuousOn
-      hOpen.measurableSet, ?_⟩
-    · unfold SolvesHelmholtzOn at hw ⊢
-      intro x hx
-      have he : U.piecewise w 0 =ᶠ[𝓝 x] w :=
-        (hOpen.eventually_mem hx).mono fun _ hy => piecewise_eq_of_mem U w 0 hy
-      obtain ⟨hDiff, hPDE⟩ := hw x hx
-      refine ⟨hDiff.congr_of_eventuallyEq he, ?_⟩
-      rw [(InnerProductSpace.laplacian_congr_nhds he).eq_of_nhds, he.eq_of_nhds]
-      exact hPDE
-    · unfold HasPhysicalFarField at hFar ⊢
-      apply hFar.congr_field
-      have hrad : ∀ᶠ p : ℝ × UnitSphere3 in atTop ×ˢ (⊤ : Filter UnitSphere3), R < p.1 :=
-        tendsto_fst.eventually (eventually_gt_atTop R)
-      filter_upwards [hrad] with p hp
-      have hmem : p.1 • (p.2 : Space3) ∈ U :=
-        hExterior (by simpa only [mem_ofPred_eq, norm_radialPoint p.1 (hR.trans hp.le) p.2]
-          using hp)
-      exact (piecewise_eq_of_mem U w 0 hmem).symm
-  obtain ⟨hu', hum, huf'⟩ := hExtend u hu huf
-  obtain ⟨hv', hvm, hvf'⟩ := hExtend v hv hvf
-  have hEq := eqOn_of_same_physicalFarField_of_measurable hk hR hOpen hU hExterior
-    hu' hv' hum hvm huf' hvf'
-  intro x hx
-  simpa only [piecewise_eq_of_mem U u 0 hx, piecewise_eq_of_mem U v 0 hx] using hEq hx
+  have hw := hu.sub hv
+  have hDecay := sphereIntegral_tendsto_zero_of_exterior_uniform_weighted_decay hR
+    (hw.continuousOn.mono hExterior) (weighted_decay_sub_of_same_farField huf hvf)
+  have hz := eqOn_zero_of_surfaceDecay_on_connected_exterior hk hR hOpen hU hExterior hw hDecay
+  exact fun _ hx => sub_eq_zero.mp (hz hx)
 
 end InverseScattering

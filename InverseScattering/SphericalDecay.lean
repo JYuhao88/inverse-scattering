@@ -126,6 +126,20 @@ theorem sphereIntegral_norm_sq (r : ℝ) {u : Space3 → ℂ} (hu : Measurable u
   funext ω
   rw [norm_mul, mul_pow, Complex.norm_real, Real.norm_eq_abs, sq_abs]
 
+/-- The expanding-sphere integrals eventually ignore every value inside
+the bounding ball, even for ambient representatives that are not measurable. -/
+theorem sphereIntegral_eventually_eq_of_exterior_eqOn {R : ℝ} (hR : 0 ≤ R)
+    {u v : Space3 → ℂ} (he : Set.EqOn u v {x | R < ‖x‖}) :
+    (fun r => ∫ x, ‖u x‖ ^ 2 ∂sphereAreaMeasure r) =ᶠ[atTop]
+      (fun r => ∫ x, ‖v x‖ ^ 2 ∂sphereAreaMeasure r) := by
+  filter_upwards [eventually_gt_atTop R] with r hr
+  have hSphere : ∀ᵐ x ∂sphereAreaMeasure r, x ∈ Metric.sphere 0 r :=
+    ae_iff.mpr (sphereAreaMeasure_compl r (hR.trans hr.le))
+  apply integral_congr_ae
+  filter_upwards [hSphere] with x hx
+  have hnorm : ‖x‖ = r := by simpa only [Metric.mem_sphere, dist_zero_right] using hx
+  rw [he (show x ∈ {y : Space3 | R < ‖y‖} by simpa only [Set.mem_ofPred_eq, hnorm] using hr)]
+
 /-- Uniform three-dimensional weighted decay forces the squared surface
 L² norm on expanding spheres to tend to zero. -/
 theorem sphereIntegral_tendsto_zero_of_uniform_weighted_decay
@@ -139,6 +153,38 @@ theorem sphereIntegral_tendsto_zero_of_uniform_weighted_decay
     ((hu.comp (continuous_radialPoint r).measurable).const_mul (r : ℂ)).aestronglyMeasurable
   exact (squaredIntegral_tendsto_zero_of_uniform _ h (Eventually.of_forall hm)).2.congr
     (fun r => (sphereIntegral_norm_sq r hu).symm)
+
+/-- Exterior continuity suffices for the surface decay of a physical field.
+The arbitrary values chosen inside the bounding ball play no role. -/
+theorem sphereIntegral_tendsto_zero_of_exterior_uniform_weighted_decay {R : ℝ}
+    (hR : 0 ≤ R) {u : Space3 → ℂ} (hu : ContinuousOn u {x | R < ‖x‖})
+    (h : Tendsto (fun p : ℝ × UnitSphere3 => (p.1 : ℂ) * u (p.1 • (p.2 : Space3)))
+      (atTop ×ˢ (⊤ : Filter UnitSphere3)) (𝓝 0)) :
+    Tendsto (fun r => ∫ x, ‖u x‖ ^ 2 ∂sphereAreaMeasure r) atTop (𝓝 0) := by
+  classical
+  let V : Set Space3 := {x | R < ‖x‖}
+  let w : Space3 → ℂ := V.piecewise u 0
+  have hV : IsOpen V := isOpen_lt continuous_const continuous_norm
+  have hEq : Set.EqOn w u V := fun _ hx => Set.piecewise_eq_of_mem V u 0 hx
+  have hm : Measurable w :=
+    hu.measurable_piecewise continuous_const.continuousOn hV.measurableSet
+  apply (sphereIntegral_tendsto_zero_of_uniform_weighted_decay hm ?_).congr'
+    (sphereIntegral_eventually_eq_of_exterior_eqOn hR hEq)
+  apply h.congr'
+  filter_upwards [tendsto_fst.eventually (eventually_gt_atTop R)] with p hp
+  have hx : p.1 • (p.2 : Space3) ∈ V := by
+    simpa only [V, Set.mem_ofPred_eq, norm_radialPoint p.1 (hR.trans hp.le) p.2] using hp
+  rw [hEq hx]
+
+/-- The L² norm itself tends to zero under uniform weighted decay on a
+classical exterior. -/
+theorem sphereL2_tendsto_zero_of_exterior_uniform_weighted_decay {R : ℝ}
+    (hR : 0 ≤ R) {u : Space3 → ℂ} (hu : ContinuousOn u {x | R < ‖x‖})
+    (h : Tendsto (fun p : ℝ × UnitSphere3 => (p.1 : ℂ) * u (p.1 • (p.2 : Space3)))
+      (atTop ×ˢ (⊤ : Filter UnitSphere3)) (𝓝 0)) :
+    Tendsto (fun r => Real.sqrt (∫ x, ‖u x‖ ^ 2 ∂sphereAreaMeasure r)) atTop (𝓝 0) := by
+  simpa only [Real.sqrt_zero] using
+    (sphereIntegral_tendsto_zero_of_exterior_uniform_weighted_decay hR hu h).sqrt
 
 /-- Equal complete far fields give squared L² decay for the difference
 over expanding spheres. -/

@@ -13,6 +13,8 @@ Let \(w=u-v\) be the difference of two classical fields with the same complete f
 
 The convergence follows from uniform angular decay, and Cauchy–Schwarz gives decay of each fixed continuous test moment of \(r w(r\omega)\). [RadialProjection](../InverseScattering/RadialProjection.lean) differentiates the corresponding unnormalized moment \(M_P(r)\) twice by differentiating \(w(r\omega)\) under the integral. Compactness of \(S^2\) supplies local uniform bounds.
 
+The weight matters because the sphere has area \(4\pi r^2\). For instance \(w(x)=e^{ik|x|}/|x|\) decays uniformly to zero on large spheres, yet its squared surface norm is \(4\pi\). Equality of the complex amplitudes gives the stronger uniform limit \(r w(r\omega)\to0\). The Lean theorem `sphereL2_tendsto_zero_of_exterior_uniform_weighted_decay` takes the square root of the surface integral to obtain the norm limit; only exterior continuity is needed.
+
 For a multi-index \(d\), let \(P_d(x)=\prod_i x_i^{d_i}\) and \(n=\sum_i d_i\). The projected equation is
 
 \[
@@ -34,7 +36,7 @@ The normalized moments \(v_d=rM_{P_d}\) satisfy a coupled radial system. Strong 
 
 [Helmholtz](../InverseScattering/Helmholtz.lean) uses the Mathlib Laplacian. [SphereSymmetry](../InverseScattering/SphereSymmetry.lean) proves angular integration by parts via the flow of a skew-adjoint operator and invariance of the sphere measure. [HelmholtzProjection](../InverseScattering/HelmholtzProjection.lean) projects the equation against smooth tests. [MonomialCalculus](../InverseScattering/MonomialCalculus.lean) computes the angular Laplacian of each monomial.
 
-[ExteriorRellich](../InverseScattering/ExteriorRellich.lean) checks the composition through equality on the connected common exterior. It derives the same projection on positive annuli around any center in a local ball. If a field is zero near that center, all moments have zero data at a small positive radius. The local radial initial-value theorem extends vanishing to the entire ball, and [BallContinuation](../InverseScattering/BallContinuation.lean) propagates it through the connected open region. The scattering theorem obtains measurable representatives by extending both fields by zero off the common exterior.
+[ExteriorRellich](../InverseScattering/ExteriorRellich.lean) checks the composition through equality on the connected common exterior. It derives the same projection on positive annuli around any center in a local ball. If a field is zero near that center, all moments have zero data at a small positive radius. The local radial initial-value theorem extends vanishing to the entire ball, and [BallContinuation](../InverseScattering/BallContinuation.lean) propagates it through the connected open region. The public theorem `eqOn_zero_of_surfaceDecay_on_connected_exterior` takes the exterior equation and the squared surface mass limit directly. Its proof uses a measurable zero extension on the complement of the exterior of a ball and concentration of surface measure on each sphere. Applying it to the field difference yields `eqOn_of_same_physicalFarField`.
 
 ## Proof workflow
 
