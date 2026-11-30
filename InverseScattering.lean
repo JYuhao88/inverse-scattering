@@ -32,6 +32,7 @@ public import InverseScattering.FocalAngularConcentration
 public import InverseScattering.FocalKernelTail
 public import InverseScattering.FocalSupport
 public import InverseScattering.FoldCandidateBarrier
+public import InverseScattering.FoldCompactChart
 public import InverseScattering.FoldDampedComparison
 public import InverseScattering.FoldDiagonalJet
 public import InverseScattering.FoldEndpointContraction
@@ -40,6 +41,7 @@ public import InverseScattering.FoldLoopKernel
 public import InverseScattering.FoldMonodromy
 public import InverseScattering.FoldMovingExponential
 public import InverseScattering.FoldOddCrossing
+public import InverseScattering.FoldSheetReturn
 public import InverseScattering.FoldWaveEnergy
 public import InverseScattering.FoldedPolynomialMeridian
 public import InverseScattering.FoldedPolynomialParameters
@@ -79,6 +81,7 @@ public import InverseScattering.RadiatingComponent
 public import InverseScattering.RadiationGramRecovery
 public import InverseScattering.RefinedSchwarzGeometry
 public import InverseScattering.ReflectedMeridian
+public import InverseScattering.RepeatedFoldPolynomial
 public import InverseScattering.RelativeFactorization
 public import InverseScattering.RelativeScattering
 public import InverseScattering.ResonantIncidences
