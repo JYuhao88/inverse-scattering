@@ -35,3 +35,30 @@ The supplied directory is an existing Danus project root, or an empty directory 
 For bounded parallel trials, launch one invocation per independent proposal. Independent submissions may share a project root if they have distinct facts and leave out `glossary_introduces`. Serialize glossary edits, revocations, or competing writes to the same fact because the pinned upstream store has no transaction across these writes. Submit predecessors first when later proposals depend on them. Use separate project roots for fully independent write runs.
 
 Each verifier uses workspace-write and an ephemeral Codex session. The adapter disables personal hooks and Chronicle for that invocation. A real LB verification with these flags completed and the native gateway persisted its fact and trace. On other trials a Codex process timed out after writing its verdict file. The native gateway persisted no fact for that attempt; the timeout cause remains undetermined. An accepted Danus review is a recorded model judgment. Lean checks run separately.
+
+## Replay the two fixed-pair checks in parallel
+
+The proof search on a doubly resonant shell produced two independent inputs. The jet test compares three ordinary meridional traces at one point. The parity test compares even and odd Dirichlet eigenvalues on the mirror-invariant shell. The following command starts one native verifier per proposal through the LB profile and prints each exit status. It keeps the projects separate so a timeout in one leaves the other available.
+
+```sh
+trial_dir=$(mktemp -d)
+mkdir "$trial_dir/jet" "$trial_dir/parity"
+check_claim() {
+  "$DANUS_CHECKOUT/.venv/bin/python" experiments/danus/submit.py \
+    "experiments/danus/double-resonance/$1/proposal.json" \
+    --project-dir "$trial_dir/$1" --problem-id "single-wave-$1" \
+    --model gpt-6.2-sol --timeout 180 > "$trial_dir/$1.log" 2>&1
+}
+check_claim jet &
+jet_pid=$!
+check_claim parity &
+parity_pid=$!
+jet_status=0
+parity_status=0
+wait "$jet_pid" || jet_status=$?
+wait "$parity_pid" || parity_status=$?
+echo "jet exited $jet_status, parity exited $parity_status"
+test "$jet_status" -eq 0 && test "$parity_status" -eq 0
+```
+
+[Observed proof-search outcomes](../../notes/proof-search.md#fixed-pairs-with-multiply-resonant-parity-sectors)

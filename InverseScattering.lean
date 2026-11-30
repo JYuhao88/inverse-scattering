@@ -2,6 +2,7 @@ module
 
 public import InverseScattering.AdaptedPoleBasis
 public import InverseScattering.CapacityVolume
+public import InverseScattering.CauchyWallTrace
 public import InverseScattering.CylindricalHelmholtz
 public import InverseScattering.EquatorialCandidates
 public import InverseScattering.EquatorialFlux
@@ -10,11 +11,13 @@ public import InverseScattering.EscapeStability
 public import InverseScattering.ExceptionalFrequencies
 public import InverseScattering.ExteriorRellich
 public import InverseScattering.FarZone
+public import InverseScattering.FocalSupport
 public import InverseScattering.FrequencyWitness
 public import InverseScattering.IncomingCoefficient
 public import InverseScattering.LocalizedRows
 public import InverseScattering.MeridianPhaseJet
 public import InverseScattering.MeridianSlices
+public import InverseScattering.MirrorShellModes
 public import InverseScattering.NodalCandidates
 public import InverseScattering.NodalCutoff
 public import InverseScattering.NodalPersistence
@@ -37,5 +40,8 @@ public import InverseScattering.SphericalHankelODE
 public import InverseScattering.SphericalOddRay
 public import InverseScattering.SphericalShell
 public import InverseScattering.StandingWave
+public import InverseScattering.TraceODEWitness
 public import InverseScattering.TracePerturbation
 public import InverseScattering.TraceWitness
+public import InverseScattering.UpstreamRay
+public import InverseScattering.WallPointProbe

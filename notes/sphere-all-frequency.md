@@ -14,6 +14,8 @@ For **every \(0<ka\le 12\)** and every exterior equatorial radius \(r>a\), the f
 \]
 Consequently a smooth bounded sound-soft obstacle that strictly contains the closed ball, has connected exterior, and is invariant under reflection in \(z=0\) has a different far field for this plane wave. In fact, choose any equatorial ray from the center and its first exit point on the outer boundary, at radius \(r>a\). At that point the normal is fixed by reflection and the vertical vector is tangent. Equal far fields would make the trace of \(u\) vanish there and on the whole outer boundary, by Rellich and unique continuation. It would make \(\partial_z u=iH\) vanish at the exit point, contradicting (1). This test makes no axial or convexity assumption on the outer obstacle.
 
+A separate [upstream bound](sphere-upstream-certificate.md) gives the same strict-enclosure exclusion through $ka=12$ for an outer body of arbitrary symmetry.
+
 ## Weak enclosure with contact
 
 Suppose the comparison obstacle is connected and contains the open ball, with boundary contact allowed. The same conclusion holds through \(ka=12\) unless the obstacles coincide. At an equatorial exit with \(r=a\), use the punctured continuation below and the even analytic function \(G(\rho,z)=\operatorname{Re}(O(\rho,z)/z)\), defined on \(z=0\) by \(\operatorname{Re}H(\rho)\). The sphere is a zero sheet of \(G\) near the contact, so \(G(a,0)=0\). From (1), \(\partial_\rho G(a,0)\ge k/(20a)>0\). Equal far fields give \(O=0\) on the comparison boundary. They give \(G=0\) there off the equator and also at the equator by continuity, since the vertical tangent ensures nearby off-equator boundary points. The implicit function theorem now identifies the comparison boundary near contact with the sphere.

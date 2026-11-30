@@ -49,7 +49,7 @@ Trace matching consequently requires
   kR>a_{3,1}\approx 6.987932.
 \]
 
-The volume and radius inequalities impose necessary conditions. The trace-matching question for analytic outer boundaries meeting them remains open when both parity spaces have dimension at least two.
+If the shell meets the equator, the [strict comparison of even and odd spectra](parity-spectral-count.md) further raises the necessary radius to \(kR>a_{2,2}=9.095011330\ldots\). The volume and radius inequalities impose necessary conditions. The trace-matching question for analytic outer boundaries meeting them remains open when both parity spaces have dimension at least two.
 
 ## Number of nested candidates with the same measurement
 

@@ -19,3 +19,7 @@ OPENBLAS_NUM_THREADS=1 python check_parity.py
 - **Refined spectral candidate.** The solver driving one eigenvalue per parity towards 1 stopped short of its requested tolerance. Higher-resolution recomputation put those eigenvalues within roughly \(10^{-6}\) of 1, but the next nearest eigenvalue in each sector was about 0.95958. The outer trace RMS was 0.828 with either outgoing spherical modes or independent ring potentials. The proof in [the mathematical notes](../notes/uniqueness.md) requires two modes in each parity, as well as actual Cauchy matching.
 
 The JSON files in [baseline](baseline/) record the earlier runs. The parity check can use the frozen candidate without downloading anything. All eigenspectra and boundary residuals here are numerical estimates. The searches cover the indicated truncations, starting points, and symmetry class.
+
+## Verified ball interval
+
+[certify_upstream_sphere.py](certify_upstream_sphere.py) checks a strictly positive radial margin on the full rectangle $6\le ka\le12$, $0\le a/r\le1$ using Arb intervals, analytic truncation bounds and Bernstein polynomial coefficients. The [proof and reproducible command](../notes/sphere-upstream-certificate.md) specify the pinned Python dependency.

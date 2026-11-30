@@ -73,6 +73,23 @@ M_{\rm joint}\le \left\lfloor\frac{N_G(k^2)}{5}\right\rfloor.
 $$
 Every matching candidate is recovered by the same interior-of-closure formula using its contained joint components. The boundary zeros keep each component entirely inside or outside the candidate, and density follows from the nonzero set of $u$ being dense. Thus there are at most $2^{M_{\rm joint}}-1$ distinct enclosing candidates in this symmetry class.
 
+## Counting the bounded components in each parity sector
+
+Take the cutoff ball centered at the intersection of the axis and mirror plane. Write $N_+(k^2),N_-(k^2)$ for the numbers of **axisymmetric** even and odd Dirichlet eigenvalues strictly below $k^2$ on $G=B_R\setminus\overline D_0$. Let $b_0$ count bounded joint components meeting the mirror, and $b_1$ count reflected pairs of bounded components disjoint from it. Rotations preserve each component by connectedness of the orbit. A component meeting the mirror is fixed by reflection. Conversely, a fixed component contains a path from each point to its image and hence meets the plane. Then
+\[
+    5b_0+5b_1\le N_+(k^2),\qquad
+    3b_0+5b_1\le N_-(k^2).
+\]
+
+For a component meeting the plane, the [strict parity ordering and ground-state argument](parity-spectral-count.md#strict-comparison-and-index-count) supply five even and three odd trial vectors with Rayleigh quotient at most $k^2$ on each span. The proof uses open connectedness, value truncation and the interior equatorial disk and applies to these nodal components. For a pair of components exchanged by reflection, start on one member with the four restricted physical modes and its simple positive ground state. They are all axisymmetric. Extend each of the five vectors to the other member by reflection, using either sign for the desired parity. Zero extensions are in $H^1_0(G)$, and the disjoint supports preserve the energy inequality for each entire trial space. The outer collar in $G$ lies beyond all these bounded components. The region $G$ is connected for $R$ sufficiently large: any exterior path between its points can be projected radially into a slightly smaller closed ball that contains its endpoints and $\overline D_0$ in its interior. If a given trial dimension met an ambient eigenvalue exactly at $k^2$, an extremizing trial vector orthogonal to the preceding eigenvectors would be a Helmholtz eigenfunction on $G$ vanishing in the collar. Unique continuation yields the strict counts above.
+
+A mirror-symmetric candidate includes or excludes each reflected pair as a unit. Consequently there are at most $2^{b_0+b_1}-1$ distinct matching strict or weak mirror-symmetric enclosures of the reference, where
+\[
+ b_0+b_1\le\min\!\left(\left\lfloor N_+(k^2)/5\right\rfloor,
+                              \left\lfloor N_-(k^2)/3\right\rfloor\right).
+\]
+In particular the two sector counts on the fixed reference layer can exclude every enclosing candidate at once.
+
 ## Relation to earlier results
 
 - Stefanov and Uhlmann prove local uniqueness at fixed energy and fixed angle. Their Theorem 1 uses an enclosing layer of volume below $\omega_n k^{-n}$, and Proposition 1 formulates the pairwise obstruction in terms of the complement of the common unbounded exterior. The proof uses Rellich, a Dirichlet eigenfunction on a bounded cut-out domain, and a compactly supported approximation for a possibly irregular boundary. The count above uses these same ingredients with the nonzero components of a single fixed inner field and a uniform far-zone cutoff. Their stated results give local uniqueness and a pairwise volume obstruction. [Stefanov and Uhlmann, Theorem 1 and Proposition 1, author PDF pp. 2–3](https://www.math.purdue.edu/~stefanop/publications/obst.pdf#page=2)

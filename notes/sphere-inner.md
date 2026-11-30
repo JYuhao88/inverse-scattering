@@ -12,6 +12,8 @@ Consequently a bounded smooth sound-soft obstacle with connected exterior, conti
 
 This rules out the outer normal-trace match at a shell Dirichlet eigenvalue as well. Suppose a classical shell mode vanishes on both boundary components and its outer normal derivative equals that of the outer total field, using the same normal on both sides. Glue this mode to the outer total field across the interface. Equal values and normal derivatives cancel the interface terms in Green's identity. The glued field solves Helmholtz in the inner exterior, has zero inner Dirichlet trace, and has the prescribed incident wave and outgoing scattered field. Uniqueness of the direct Dirichlet problem identifies it with the ball field. Its vanishing outer trace contradicts (1). The argument applies at any shell multiplicity in the stated band. [Shell matching and gluing](uniqueness.md)
 
+The [upstream interval proof](sphere-upstream-certificate.md) uses a different ray for the upper part of the range and extends the exclusion of arbitrary strictly enclosing obstacles through $ka=12$.
+
 ## Exact outgoing expansion
 
 Put \(b=ka,\ t=kr,\ \mu=d\cdot(x-c)/r\) and \(h_\ell=h_\ell^{(1)}=j_\ell+i y_\ell\). The plane-wave Legendre coefficients are \((2\ell+1)i^\ell j_\ell(t)\). Projection of the scattered field onto each spherical harmonic gives the radial spherical Bessel equation. Its outgoing solution is a multiple of \(h_\ell(t)\). The Dirichlet condition fixes this multiple, so the total field is

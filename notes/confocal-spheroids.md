@@ -2,6 +2,8 @@
 
 Two distinct nested confocal sound-soft spheroids have different complex far fields for one plane wave incident along their common symmetry axis, at every positive wavenumber. The argument treats both prolate and oblate spheroids. It also gives a family of boundary tests for the [normal-trace criterion](trace-witness.md), without a bound on the multiplicity of the shell eigenvalue.
 
+The [focal singularity argument](spheroidal-focal-obstruction.md#identifying-a-spheroid-among-all-axially-illuminated-spheroids) identifies the center, type and focal parameter before applying this calculation. It extends the comparison to any two balls or axially illuminated spheroids, including pairs that are not nested.
+
 ## Prolate coordinates and radial coefficients
 
 Let the foci be \(\pm c e_3\), with \(c>0\). A prolate coordinate surface \(\xi=s>1\) is the spheroid with major semiaxis \(cs\) and transverse semiaxis \(c\sqrt{s^2-1}\). The coordinates can be written
