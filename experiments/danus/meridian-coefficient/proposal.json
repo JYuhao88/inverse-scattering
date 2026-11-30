@@ -1,0 +1,4 @@
+{
+  "statement": "Let q,u,s be complex numbers with |q|>1, u nonzero and |s|=1. Then |q u+(s/q) conjugate(u)| is at least |u|(|q|−1/|q|)>0. In particular the oblique meridian coefficient cannot vanish outside the closed unit disk.",
+  "proof": "Put a=q u and b=(s/q) conjugate(u). The triangle inequality for a=(a+b)−b says |a|≤|a+b|+|b|. The complex modulus is multiplicative, invariant under conjugation, and |s|=1. As |q|>1, q is nonzero, |a|=|q||u| and |b|=|u|/|q|. Subtracting yields the displayed lower bound. Since |q|²>1, multiplying the difference |q|−1/|q| by |q| gives a strictly positive number, so the difference is strictly positive. The multiplier |u| is positive because u is nonzero."
+}

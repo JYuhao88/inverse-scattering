@@ -1,0 +1,207 @@
+{
+  "upstream_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "provider": "codex-lb",
+  "model": "gpt-6.2-sol",
+  "native_tool": "fact_submit",
+  "batch_jobs": 2,
+  "batch_statuses": [
+    "timeout",
+    "timeout"
+  ],
+  "runs": [
+    {
+      "proposal": "nodal-curve-projection/proposal.json",
+      "attempt": "first",
+      "run_id": "20261130T111823Z_392e891a8382",
+      "timeout_seconds": 280,
+      "effort": "medium",
+      "gateway_verdict": "error",
+      "gateway_error": "HTTP Error 504: Gateway Timeout",
+      "fact_stored": false,
+      "verification_id": null,
+      "local_report": null,
+      "transport": "LB HTTP override"
+    },
+    {
+      "proposal": "ball-common-zero-estimate/proposal.json",
+      "attempt": "first",
+      "run_id": "20261130T111823Z_748819b5c61a",
+      "timeout_seconds": 280,
+      "effort": "medium",
+      "gateway_verdict": "error",
+      "gateway_error": "HTTP Error 504: Gateway Timeout",
+      "fact_stored": false,
+      "verification_id": null,
+      "local_report": {
+        "verification_report": {
+          "summary": "The proof has a prohibited vague appeal to a standard Mie expansion and leaves key quantitative steps insufficiently justified. Consequently the strict verifier verdict is wrong.",
+          "critical_errors": [
+            {
+              "location": "proof paragraph 1",
+              "issue": "Hard Prohibition P5: the justification \"Use the standard ball Mie expansion\" is a vague appeal to a well-known result without a specific signed fact_id or external paper citation. The expansion must be established in the proof or cited precisely."
+            }
+          ],
+          "gaps": [
+            {
+              "location": "proof paragraph 1",
+              "issue": "The claimed locally geometric-in-l estimate and the resulting joint normal convergence are asserted without an explicit uniform majorant or ratio calculation on an arbitrary compact subset of C* × C. This is the step needed to prove holomorphicity."
+            },
+            {
+              "location": "proof paragraph 4",
+              "issue": "The passage from the bound b+b²/6+log(1+2bM)+bM with M≤3+2|w|/|r| to a constant A satisfying the exact form A(2+|w|/|r|) is only asserted. An explicit choice of A and the corresponding inequalities are required."
+            }
+          ]
+        },
+        "verdict": "wrong",
+        "repair_hints": "Replace the \"standard ball Mie expansion\" appeal with a precise signed fact_id or external-paper citation, or derive the expansion. Supply a uniform compact-set summable majorant proving normal convergence and holomorphicity. Explicitly bound the final expression by a concrete A(2+|w|/|r|)."
+      },
+      "transport": "LB HTTP override"
+    },
+    {
+      "proposal": "nodal-curve-maximum/proposal.json",
+      "attempt": "first",
+      "run_id": "20261130T111944Z_7330405a74d4",
+      "timeout_seconds": 280,
+      "effort": "medium",
+      "gateway_verdict": "error",
+      "gateway_error": "HTTP Error 504: Gateway Timeout",
+      "fact_stored": false,
+      "verification_id": null,
+      "local_report": {
+        "verification_report": {
+          "summary": "The proof is logically valid. The right- and left-half-plane maximum arguments establish the global bound |r|≤R, and the second maximum argument establishes a finite global maximum for |r|. The maximum modulus principle on the connected normalization then forces r to be constant. No prohibited citations, unproven conditional premises, or unsupported external references occur.",
+          "critical_errors": [],
+          "gaps": []
+        },
+        "verdict": "correct",
+        "repair_hints": ""
+      },
+      "transport": "LB HTTP override"
+    },
+    {
+      "proposal": "spheroidal-angular-coefficients/proposal.json",
+      "attempt": "first",
+      "run_id": "20261130T112214Z_a10d77dd0ab2",
+      "timeout_seconds": 260,
+      "effort": "medium",
+      "gateway_verdict": "error",
+      "gateway_error": "HTTP Error 504: Gateway Timeout",
+      "fact_stored": false,
+      "verification_id": null,
+      "local_report": null,
+      "transport": "LB HTTP override"
+    },
+    {
+      "proposal": "spheroidal-outgoing-extension/proposal.json",
+      "attempt": "first",
+      "run_id": "20261130T112214Z_45fcc0ccf8e1",
+      "timeout_seconds": 260,
+      "effort": "medium",
+      "gateway_verdict": "wrong",
+      "gateway_error": null,
+      "fact_stored": false,
+      "verification_id": "4763649120ba1e31",
+      "local_report": {
+        "verification_report": {
+          "summary": "The radial monodromy argument, maximum-principle estimate, and factorial summation are valid once the modal Cauchy estimates and angular holomorphy are established. The candidate statement omits the quantitative hypotheses, and the proof leaves steps in the modal Dirichlet-to-Neumann argument and the angular analyticity argument unjustified. The arXiv theorem-search call was blocked by the approval policy. The web-search fallback confirmed the applicable DLMF coordinate and separation formulas, Baskin–Spence–Wunsch Theorem 1.4, and Colton–Kress Theorem 2.6. [DLMF §30.13](https://dlmf.nist.gov/30.13) · [DLMF §30.14](https://dlmf.nist.gov/30.14) · [Baskin–Spence–Wunsch](https://arxiv.org/pdf/1504.01037) · [Colton–Kress](https://num.math.uni-goettingen.de/bibi/preprintserie/preprints/kress/colton-kress-2009.pdf#page=12)",
+          "critical_errors": [],
+          "gaps": [
+            {
+              "location": "Statement",
+              "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The phrase 'the stated factorial bound' supplies neither the two estimates nor their ranges and uniformity. The proof supplies a growth bound on S_n and a separate factorial decay bound on f_n, both of which are used."
+            },
+            {
+              "location": "Modal Dirichlet-to-Neumann multiplier",
+              "issue": "The uniqueness argument requires the field reconstructed from a single projection on spheroidal surfaces to satisfy the Sommerfeld condition on Euclidean spheres. The proof asserts this preservation without showing it. Outgoingness of the full field alone does not establish outgoingness after this change of angular projection."
+            },
+            {
+              "location": "Polynomial bound for the modal Dirichlet-to-Neumann multiplier",
+              "issue": "The proof invokes an angular H^1 estimate without deriving it in the Sobolev norm on the physical boundary. That norm uses the spheroidal surface metric and remains regular at the poles. The constant flux factor computes the pairing but does not itself control the surface H^1 norm."
+            },
+            {
+              "location": "Normal convergence of the scattered series",
+              "issue": "The majorant proves local normal convergence, but joint holomorphy also requires the angular factors to be entire. The proof uses a size bound for complex eta without stating entire extension as a hypothesis or proving it from regularity at the two finite singularities of the angular ODE."
+            }
+          ]
+        },
+        "verdict": "wrong",
+        "repair_hints": "State the bounds in the candidate statement, with constants independent of n and eta, the complex range of eta, and the definitions of sigma, gamma and the normalized projections f_n. Before applying exterior uniqueness to projected fields, use the outgoing Green representation for arbitrary smooth Dirichlet data to establish the uniform large-xi expansion and its differentiated version. Since X = c xi omega + O(xi^{-1}) and xi = r/c + O(r^{-1}), the reconstructed mode then satisfies the spherical Sommerfeld condition. For the DtN estimate, use the smooth parametrization of the boundary by S^2 to compare its H^1 norm to the sphere norm. Pair the angular eigenvalue equation with S_n to bound the weighted energy integral of (1-eta^2)|S_n'|^2 by lambda_n + gamma^2. Cite Theorem 1.4 and note that the centered spheroid is smooth and star-shaped. State entire angular extension explicitly or derive it using the analytic regular Frobenius branch at each of eta = ±1. These are the only finite singularities, and endpoint regularity makes the monodromy around both trivial."
+      },
+      "native_verification": "spheroidal-outgoing-extension/reviews/first/verification.json",
+      "transport": "LB HTTP override"
+    },
+    {
+      "proposal": "ball-common-zero-estimate/revised.json",
+      "attempt": "revised",
+      "run_id": "20261130T112419Z_748819b5c61a",
+      "timeout_seconds": 410,
+      "effort": "low",
+      "gateway_verdict": "error",
+      "gateway_error": "HTTP Error 504: Gateway Timeout",
+      "fact_stored": false,
+      "verification_id": null,
+      "local_report": null,
+      "transport": "LB HTTP override"
+    },
+    {
+      "proposal": "spheroidal-outgoing-extension/revised.json",
+      "attempt": "revised",
+      "run_id": "20261130T112719Z_ebb0b1354008",
+      "timeout_seconds": 370,
+      "effort": "low",
+      "gateway_verdict": "error",
+      "gateway_error": "HTTP Error 504: Gateway Timeout",
+      "fact_stored": false,
+      "verification_id": null,
+      "local_report": null,
+      "transport": "LB HTTP override"
+    },
+    {
+      "proposal": "nodal-curve-maximum/proposal.json",
+      "attempt": "parallel-replay",
+      "run_id": "20261130T113034Z_7330405a74d4",
+      "timeout_seconds": 350,
+      "effort": "low",
+      "gateway_verdict": "error",
+      "gateway_error": "HTTP Error 504: Gateway Timeout",
+      "fact_stored": false,
+      "verification_id": null,
+      "local_report": {
+        "verification_report": {
+          "summary": "The proof is logically valid. The half-plane maximum arguments establish the global bound |r|≤R, and the subsequent growth argument yields a finite global maximum attained on the connected normalization, so the maximum modulus principle forces r to be constant. No external references or prohibited justifications are used.",
+          "critical_errors": [],
+          "gaps": []
+        },
+        "verdict": "correct",
+        "repair_hints": ""
+      },
+      "transport": "LB HTTP override"
+    },
+    {
+      "proposal": "spheroidal-angular-coefficients/proposal.json",
+      "attempt": "parallel-replay",
+      "run_id": "20261130T113034Z_a10d77dd0ab2",
+      "timeout_seconds": 350,
+      "effort": "low",
+      "gateway_verdict": "error",
+      "gateway_error": "HTTP Error 504: Gateway Timeout",
+      "fact_stored": false,
+      "verification_id": null,
+      "local_report": null,
+      "transport": "LB HTTP override"
+    },
+    {
+      "proposal": "meridian-coefficient/proposal.json",
+      "attempt": "profile-default",
+      "run_id": "20261130T113659Z_9788d4a6905b",
+      "timeout_seconds": 140,
+      "effort": "low",
+      "gateway_verdict": "error",
+      "gateway_error": "HTTP Error 504: Gateway Timeout",
+      "fact_stored": false,
+      "verification_id": null,
+      "local_report": null,
+      "transport": "LB profile default"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "4763649120ba1e31",
+  "timestamp_utc": "2026-11-30T11:26:04.431440+00:00",
+  "author": "lb-submission-6d58a99d40d9",
+  "kind": "verification",
+  "claim": "For fixed positive frequency and axial plane wave sound-soft scattering by a prolate or oblate spheroid, assume the stated factorial bound on its regular angular eigenfunctions S_n and on the projections f_n of its boundary incident wave. Then in the variable ξ=(q+σ/q)/2 the physical scattered field extends holomorphically to {|q|>1} × C in (q,η). For each q0>1 its modulus for |q|≥q0 is at most C |q|^{-1} exp(−γ Im ξ(q)+C(1+|η|)) with C independent of q and η.",
+  "evidence": "State the bounds in the candidate statement, with constants independent of n and eta, the complex range of eta, and the definitions of sigma, gamma and the normalized projections f_n. Before applying exterior uniqueness to projected fields, use the outgoing Green representation for arbitrary smooth Dirichlet data to establish the uniform large-xi expansion and its differentiated version. Since X = c xi omega + O(xi^{-1}) and xi = r/c + O(r^{-1}), the reconstructed mode then satisfies the spherical Sommerfeld condition. For the DtN estimate, use the smooth parametrization of the boundary by S^2 to compare its H^1 norm to the sphere norm. Pair the angular eigenvalue equation with S_n to bound the weighted energy integral of (1-eta^2)|S_n'|^2 by lambda_n + gamma^2. Cite Theorem 1.4 and note that the centered spheroid is smooth and star-shaped. State entire angular extension explicitly or derive it using the analytic regular Frobenius branch at each of eta = ±1. These are the only finite singularities, and endpoint regularity makes the monodromy around both trivial.",
+  "verifiable": false,
+  "status": "open",
+  "fact_id": null,
+  "links": {
+    "source_id": null,
+    "predecessors": []
+  },
+  "glossary": {},
+  "verdict": "wrong",
+  "write_error": null,
+  "verification_report": {
+    "summary": "The radial monodromy argument, maximum-principle estimate, and factorial summation are valid once the modal Cauchy estimates and angular holomorphy are established. The candidate statement omits the quantitative hypotheses, and the proof leaves steps in the modal Dirichlet-to-Neumann argument and the angular analyticity argument unjustified. The arXiv theorem-search call was blocked by the approval policy. The web-search fallback confirmed the applicable DLMF coordinate and separation formulas, Baskin–Spence–Wunsch Theorem 1.4, and Colton–Kress Theorem 2.6. [DLMF §30.13](https://dlmf.nist.gov/30.13) · [DLMF §30.14](https://dlmf.nist.gov/30.14) · [Baskin–Spence–Wunsch](https://arxiv.org/pdf/1504.01037) · [Colton–Kress](https://num.math.uni-goettingen.de/bibi/preprintserie/preprints/kress/colton-kress-2009.pdf#page=12)",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The phrase 'the stated factorial bound' supplies neither the two estimates nor their ranges and uniformity. The proof supplies a growth bound on S_n and a separate factorial decay bound on f_n, both of which are used."
+      },
+      {
+        "location": "Modal Dirichlet-to-Neumann multiplier",
+        "issue": "The uniqueness argument requires the field reconstructed from a single projection on spheroidal surfaces to satisfy the Sommerfeld condition on Euclidean spheres. The proof asserts this preservation without showing it. Outgoingness of the full field alone does not establish outgoingness after this change of angular projection."
+      },
+      {
+        "location": "Polynomial bound for the modal Dirichlet-to-Neumann multiplier",
+        "issue": "The proof invokes an angular H^1 estimate without deriving it in the Sobolev norm on the physical boundary. That norm uses the spheroidal surface metric and remains regular at the poles. The constant flux factor computes the pairing but does not itself control the surface H^1 norm."
+      },
+      {
+        "location": "Normal convergence of the scattered series",
+        "issue": "The majorant proves local normal convergence, but joint holomorphy also requires the angular factors to be entire. The proof uses a size bound for complex eta without stating entire extension as a hypothesis or proving it from regularity at the two finite singularities of the angular ODE."
+      }
+    ]
+  }
+}

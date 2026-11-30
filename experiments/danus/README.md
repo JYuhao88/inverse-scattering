@@ -36,6 +36,22 @@ For bounded parallel trials, launch one invocation per independent proposal. Ind
 
 Each verifier uses workspace-write and an ephemeral Codex session. The adapter disables personal hooks and Chronicle for that invocation. The runner copies the verifier contract and the three verification skills from the installed Danus checkout into the temporary verifier home. Its local `AGENTS.md` lists the exact `SKILL.md` paths in the required order. This makes the skills readable from the session workspace independently of how Codex discovers the upstream symlinks. Keep the `agents/` tree in the checkout. An accepted Danus review is a recorded model judgment. Lean checks run separately.
 
+## Run a bounded parallel batch
+
+Use the Python interpreter from the installed Danus environment. The batch runner calls the same native worker gateway once per proposal. A new batch directory under `--work-dir` contains indexed jobs with separate projects and logs. You can submit the same filename twice and replay a batch in the same work directory. Independent proposals can run concurrently. A proof that requires a stored predecessor can use the single-project command above.
+
+```sh
+"$DANUS_CHECKOUT/.venv/bin/python" experiments/danus/batch.py \
+  experiments/danus/nodal-curve-maximum/proposal.json \
+  experiments/danus/spheroidal-angular-coefficients/proposal.json \
+  --work-dir /tmp/scattering-reviews --jobs 2 \
+  --model gpt-6.2-sol --effort low --timeout 350
+```
+
+The result is printed and saved to `summary.json`. Each job reports the native gateway outcome, fact ID, verification record ID, and any local verifier report. The runner counts a fact as accepted only after the native process reports successful storage and verification. A local report can survive a gateway timeout. The batch exits with 0 when all facts are accepted, 1 when at least one was rejected with a recorded verdict and the rest were accepted or rejected, and 2 for incomplete or malformed submissions. Use `--codex-bin` to supply the HTTP wrapper below if needed.
+
+[Batch runner](batch.py) · [Ball and spheroid review outcomes](../../notes/proof-search.md#ball-and-spheroid-projection-reviews)
+
 ## Retry one LB submission over HTTP
 
 In the scale-finiteness trial, the default transport hit the 240-second verifier deadline before Codex made its first tool call. The same proposal with the HTTP override below read all three local skills and persisted the accepted fact and verification trace. The override applies only to the trial and keeps the LB profile and model.
