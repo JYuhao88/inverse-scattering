@@ -14,6 +14,8 @@ Write \(E_\Omega(k^2)=\{v\in H^1_0(\Omega;\mathbb C): -\Delta v=k^2v\}\). Use th
 
 Equal far fields give equal total fields outside \(D_{\rm out}\) by Rellich's lemma and unique continuation. The inner obstacle's total field is defined across \(\Gamma\) and restricts to the desired shell eigenfunction. Conversely, glue the shell eigenfunction to the exterior total field of \(D_{\rm out}\). Both traces on \(\Gamma\) are zero and the normal derivatives agree. Integration by parts on both sides cancels the interface terms, so the glued field is a weak Helmholtz solution outside \(D_{\rm in}\). It vanishes on \(\partial D_{\rm in}\) and has the same outgoing correction. Forward uniqueness gives the claim. [Colton–Kress survey](https://num.math.uni-goettingen.de/kress/looking-back.pdf)
 
+The [classical Lean proof](shell-matching.md) establishes the necessary direction, including shell nontriviality and the one-sided normal derivative. The [geometric obstructions](analytic-boundary.md) further constrain a matching pair.
+
 ## Oblique incidence on a shared axis
 
 Borges and Lai already established single-measurement uniqueness for a shared axis and incidence not parallel to that axis. Here is a proof for the strictly nested case that avoids azimuthal Bessel expansions. [Borges–Lai, Theorem 3.1](https://arxiv.org/pdf/2005.01541#page=6)

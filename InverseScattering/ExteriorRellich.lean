@@ -27,7 +27,7 @@ namespace InverseScattering
 
 /-- The far-field amplitude of a spatial field with uniform observation over
 the unit sphere. -/
-def HasPhysicalFarField (k : ℝ) (u : Space3 → ℂ) (a : UnitSphere3 → ℂ) : Prop :=
+@[expose] def HasPhysicalFarField (k : ℝ) (u : Space3 → ℂ) (a : UnitSphere3 → ℂ) : Prop :=
   HasFarField (atTop ×ˢ (⊤ : Filter UnitSphere3)) Prod.fst k
     (fun p => u (p.1 • (p.2 : Space3))) (a ∘ Prod.snd)
 

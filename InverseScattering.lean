@@ -1,6 +1,8 @@
 module
 
 public import InverseScattering.ExteriorRellich
+public import InverseScattering.FarZone
+public import InverseScattering.ShellParity
 public import InverseScattering.Radiation
 public import InverseScattering.SpectralObstruction
 public import InverseScattering.SphericalShell

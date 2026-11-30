@@ -26,10 +26,15 @@ variable {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
 local notation "Sphere" => Metric.sphere (0 : E) 1
 
 /-- Restrict an orthogonal transformation to the unit sphere. -/
-def sphereIsometry (A : E ≃ₗᵢ[ℝ] E) (ω : Metric.sphere (0 : E) 1) :
+@[expose] def sphereIsometry (A : E ≃ₗᵢ[ℝ] E) (ω : Metric.sphere (0 : E) 1) :
     Metric.sphere (0 : E) 1 :=
   ⟨A ω, by simpa only [Metric.mem_sphere, dist_zero_right, LinearIsometryEquiv.norm_map]
     using ω.property⟩
+
+omit [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E] in
+@[simp]
+theorem coe_sphereIsometry (A : E ≃ₗᵢ[ℝ] E) (ω : Metric.sphere (0 : E) 1) :
+    (sphereIsometry A ω : E) = A (ω : E) := rfl
 
 /-- The polar surface measure is invariant under orthogonal transformations.
 Use the cone formula and invariance of ambient Euclidean volume. -/

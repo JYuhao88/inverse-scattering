@@ -18,12 +18,16 @@ namespace InverseScattering
 noncomputable def inverseOutgoingPhase (k r : ℝ) : ℂ :=
   Complex.exp ((-(k * r) : ℝ) * Complex.I)
 
+@[simp]
+theorem norm_inverseOutgoingPhase (k r : ℝ) : ‖inverseOutgoingPhase k r‖ = 1 :=
+  Complex.norm_exp_ofReal_mul_I (-(k * r))
+
 /-- The far-field expansion in three dimensions. The filter can run along a
 ray, or over all pairs of a radius tending to infinity and a direction. In
 the latter case, use the product of `atTop` with the top direction filter and
 take `amplitude` to depend only on direction. A uniform `O(r⁻²)` remainder
 in the expansion of the unnormalized field implies this convergence. -/
-def HasFarField {X : Type*} (l : Filter X) (radius : X → ℝ) (k : ℝ)
+@[expose] def HasFarField {X : Type*} (l : Filter X) (radius : X → ℝ) (k : ℝ)
     (u amplitude : X → ℂ) : Prop :=
   Tendsto
     (fun x => inverseOutgoingPhase k (radius x) * ((radius x : ℂ) * u x) - amplitude x)
@@ -84,9 +88,7 @@ theorem hasZeroFarField_iff_weighted_decay
   simp only [sub_zero]
   conv_lhs => rw [tendsto_zero_iff_norm_tendsto_zero]
   conv_rhs => rw [tendsto_zero_iff_norm_tendsto_zero]
-  have normPhase (r : ℝ) : ‖inverseOutgoingPhase k r‖ = 1 :=
-    Complex.norm_exp_ofReal_mul_I (-(k * r))
-  simp only [norm_mul, normPhase, one_mul]
+  simp only [norm_mul, norm_inverseOutgoingPhase, one_mul]
 
 /-- Equal far fields give weighted decay for the difference. For the
 radius-direction product filter this is uniform in the direction. -/
