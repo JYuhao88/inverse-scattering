@@ -4,8 +4,11 @@ public import InverseScattering.AdaptedPoleBasis
 public import InverseScattering.AtomicResidual
 public import InverseScattering.CapacityVolume
 public import InverseScattering.CauchyWallTrace
+public import InverseScattering.ComplexEscape
 public import InverseScattering.CompressedTrace
 public import InverseScattering.CylindricalHelmholtz
+public import InverseScattering.DataSymmetry
+public import InverseScattering.EllipticSection
 public import InverseScattering.EquatorialCandidates
 public import InverseScattering.EquatorialFlux
 public import InverseScattering.EscapeRay
@@ -16,6 +19,7 @@ public import InverseScattering.ExteriorRellich
 public import InverseScattering.FarZone
 public import InverseScattering.FocalSupport
 public import InverseScattering.FrequencyWitness
+public import InverseScattering.HolomorphicLayer
 public import InverseScattering.IncomingCoefficient
 public import InverseScattering.InteriorSamples
 public import InverseScattering.InwardRadialODE
@@ -28,6 +32,7 @@ public import InverseScattering.NodalCandidates
 public import InverseScattering.NodalCutoff
 public import InverseScattering.NodalPersistence
 public import InverseScattering.PhysicalMeridianFlux
+public import InverseScattering.PolynomialMeridians
 public import InverseScattering.ProbePhase
 public import InverseScattering.ProlateSeparation
 public import InverseScattering.PuncturedExterior
@@ -35,6 +40,7 @@ public import InverseScattering.RadiatingComponent
 public import InverseScattering.RelativeFactorization
 public import InverseScattering.RelativeScattering
 public import InverseScattering.ResonantIncidences
+public import InverseScattering.ScaleFiniteness
 public import InverseScattering.ShapeJetRank
 public import InverseScattering.ShapeMoment
 public import InverseScattering.ShapePathAvoidance
