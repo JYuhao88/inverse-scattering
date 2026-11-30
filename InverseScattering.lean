@@ -10,7 +10,9 @@ public import InverseScattering.EscapeStability
 public import InverseScattering.ExceptionalFrequencies
 public import InverseScattering.ExteriorRellich
 public import InverseScattering.FarZone
+public import InverseScattering.FrequencyWitness
 public import InverseScattering.IncomingCoefficient
+public import InverseScattering.LocalizedRows
 public import InverseScattering.MeridianPhaseJet
 public import InverseScattering.MeridianSlices
 public import InverseScattering.NodalCandidates

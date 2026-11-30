@@ -276,3 +276,20 @@ curve is simple. For sufficiently small \(|\lambda-\lambda_0|\),
 The derivative with respect to \(k\) is \(2k_0h\).
 This is a restriction on the frequency variation of a match.
 It leaves the existence of an isolated match at a prescribed frequency open.
+
+## Fixed observation directions for a prescribed pair
+
+Keep the two strictly nested smooth obstacles and the incident direction fixed. Write $F(k,\omega)$ for the difference of their complex far fields, using $k$ itself as parameter. There are two fixed observation directions $\omega_1,\omega_2$ such that, simultaneously for every $k>0$,
+\[
+ F(k,\cdot)=0 \quad\Longleftrightarrow\quad
+ F(k,\omega_1)=F(k,\omega_2)=0.
+\]
+At every full match the second observation can also have nonzero frequency derivative. This works at multiple shell eigenvalues and requires no symmetry.
+
+Choose a positive $k_*$ with $k_*^2$ outside the shell Dirichlet spectrum. The shell necessity gives $F(k_*,\cdot)\ne0$. Choose $\omega_1$ where this pattern is nonzero. Then $f_1(k)=F(k,\omega_1)$ is a nontrivial real-analytic function of $k$ on $(0,\infty)$, by the fixed-surface combined-field representation. Its zero set $Z$ is discrete and countable. At each $k\in Z$ without a full match, the angular function $F(k,\cdot)$ is nontrivial and real analytic. At each full match use $\partial_kF(k,\cdot)$ instead. It is nontrivial by the shell mass identity above, and angular analyticity follows by differentiating the fixed-surface far-field formula, whose observation dependence comes from plane-wave kernels. In either case a nontrivial real or imaginary component suffices to show that the angular zero set is closed, nowhere dense and has surface measure zero. Choose $\omega_2$ outside their countable union. Each direction can be chosen in any prescribed open cap, and the second can be chosen different from the first. [Lean proof of the selection from countably many missed frequencies](../InverseScattering/FrequencyWitness.lean) · [Analyticity of far-field patterns, Griesmaier–Hyvönen–Seiskari](https://doi.org/10.3934/ipi.2013.7.491) · [Analytic zero sets, Mityagin](https://arxiv.org/abs/1512.07276)
+
+If the pair's shell spectrum is used explicitly, even one fixed direction suffices *for checking the candidate eigenfrequencies*. Run the second selection on the entire positive shell spectrum, which is countable, taking angular values at nonmatches and slopes at matches. Every other frequency is already excluded by the shell equation.
+
+The two angular observations also admit a single complex linear combination with exactly the right zeros. Write $f_2(k)=F(k,\omega_2)$ and select $z\in\mathbb C$. On $\{f_2\ne0\}$ the forbidden coefficients $-f_1/f_2$ form a countable union of compact $C^1$ curve images. Indeed, each component of this open set of frequencies is an interval that can be exhausted by compact subintervals. These images have planar measure zero. If $f_2=0$ at a nonmatch then $f_1\ne0$. At each full match omit the additional coefficient $-f_1'/f_2'$ to preserve a nonzero slope. Outside this null set the scalar $g=f_1+zf_2$ has exactly the full-pattern zeros, all simple. Its coefficient can be chosen in any open disk. The same two directions and coefficient can serve a prescribed countable catalogue of pairs and incident directions by making the countable exclusions at each selection stage.
+
+For each compact band $I\subset(0,\infty)$ there is consequently a constant $c_I>0$ such that $|g(k)|\ge c_I\|F(k,\cdot)\|_\infty$ throughout $I$. Away from a match the ratio is positive and continuous. At a match $k_0$ differentiability in $C(S^2)$ and the scalar nonzero slope give the positive limiting ratio $|g'(k_0)|/\|\partial_k F(k_0,\cdot)\|_\infty$. Its continuous extension has positive minimum on the band. The coefficient and bound depend on the pair. The existence of an exceptional matching pair remains open.

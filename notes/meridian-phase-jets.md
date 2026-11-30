@@ -59,6 +59,8 @@ Near the mark \(s_0=s_j\), its real row kernel, up to the overall minus sign, is
 \]
 Thus \(\operatorname{Im}B_0(s)=r^2 J(s)\) with \(J\) smooth and \(J(s_0)=-a(s_0)^2(b/a)'(s_0)\theta'(s_0)\ne0\). The principal \(r^{-2}\) term multiplied by \(r^2J(s)\) becomes smooth. The order \(-2\) remainder becomes \(C^2\), and the imaginary part of the kernel contributes smoothly. The remaining logarithmic term is a nonzero smooth coefficient at \(s_0\) times \(r^2\log|r|\). Its second derivative is unbounded near \(s_0\). All other mark rows are smooth near this mark, so no nontrivial real combination of the mark rows vanishes on tests away from the marks. As the number of rows is finite, their independent functionals give a surjective shape derivative for \(D\mapsto (F(s_j))_j\).
 
+The real velocities witnessing surjectivity can even have disjoint supports. Around each mark choose a small arc disjoint from the other chosen arcs. On smooth tests compactly supported in the punctured arc, its own row is outside the span of all the other rows by the same smooth-extension contradiction. If this functional vanished on the common kernel of the other rows, it would factor through their joint image in a finite-dimensional real space. Extending that linear functional to the entire coordinate space would express it as a linear combination of the other rows. Hence there is a test on the arc killing all other rows with a nonzero value on its own row. Normalize that value to one and reflect the velocity to the lower boundary. These velocities give the identity Jacobian at the chosen tuple. [Normalized test lemma in Lean](../InverseScattering/LocalizedRows.lean)
+
 ## Two finite-dimensional transversality steps
 
 The nuisance space for a putative rank failure has dimension eight: \(k\), the two meridional coordinates of each of two distinct sites, and \(c\in S^3\). Use nine marks at each bad tuple, continuing them via the normal graph. By the previous argument choose nine velocities giving an invertible derivative matrix for the nine marked evaluations. In chart coordinates these are fixed smooth directions: the chart differential realizes each selected normal velocity by multiplication with the nonvanishing normal projection factor. This same minor persists on a product neighborhood of the shape and nuisance parameter, by continuity.
@@ -71,6 +73,12 @@ If a smooth strictly enclosing mirror-invariant outer obstacle had the same far 
 
 [MeridianPhaseJet.lean](../InverseScattering/MeridianPhaseJet.lean) verifies the imaginary-bracket identity, the quadratic limit from first derivatives, and the impossibility of a twice continuously differentiable local extension in the presence of a nonzero logarithmic term with bounded normalized error. The Dirichlet-to-Neumann kernel expansion and the perturbation and category arguments above are analytical inputs.
 
+
+### What the perturbation proves at a fixed shape
+
+At a matching shape the two-site observation map vanishes. Its value at that shape places no restriction on its shape derivative. For example the projection from four shape coordinates onto the same four real observation coordinates vanishes at the origin and has rank four there. In the scattering argument the localized velocities vary the inner boundary.
+
+There is a precise obstruction to a stronger *persistence* hypothesis. Let $Y(D,p)$ be the four real odd observations on the two fixed rational slices, with $p$ comprising frequency and one coordinate on each slice. If a differentiable local choice $p=p(D)$ made $Y(D,p(D))=0$ for all nearby inner shapes, the chain rule would give $D_DY=-D_pY\circ Dp$. Its image would have real dimension at most three, contradicting full shape rank four. Even allowing individual differentiable lifts of each shape direction implies this image containment. One matching pair gives no such family of lifts. Thus transversality can disprove persistence while leaving an individual exceptional shape undecided.
 
 ## Real-analytic radial profiles
 

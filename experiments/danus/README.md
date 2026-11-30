@@ -20,6 +20,16 @@ mkdir -p "$DANUS_PROJECT"
   --timeout 240
 ```
 
+The [included rank proposal](meridian-rank-proposal.json) uses a [retained predecessor](pilot/fact_graph/facts/a4d46d718648181f.md). To run this example against its original parent node, first copy the retained graph into a new working directory.
+
+```sh
+trial_dir=$(mktemp -d)
+cp -R experiments/danus/pilot "$trial_dir/graph"
+"$DANUS_CHECKOUT/.venv/bin/python" experiments/danus/submit.py \
+  experiments/danus/meridian-rank-proposal.json --project-dir "$trial_dir/graph" \
+  --problem-id single-ring-odd-response --timeout 240
+```
+
 The supplied directory is an existing Danus project root, or an empty directory for a new graph. Use the same root and problem ID to resume. Status `0` means an accepted fact and its verification trace were found on disk. Status `1` means the verifier rejected the proof and the trace was recorded. Status `2` reports an input, verifier, or persistence error. Pass `--keep-under` with an existing scratch directory to retain per-run verifier logs.
 
 For bounded parallel trials, launch one invocation per independent proposal. Independent submissions may share a project root if they have distinct facts and leave out `glossary_introduces`. Serialize glossary edits, revocations, or competing writes to the same fact because the pinned upstream store has no transaction across these writes. Submit predecessors first when later proposals depend on them. Use separate project roots for fully independent write runs.
