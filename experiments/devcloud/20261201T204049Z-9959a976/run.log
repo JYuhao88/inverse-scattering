@@ -1,0 +1,7 @@
+Source HEAD 2415d25bcf0dbeeed60777093f49c84019c60df7 plus the synchronized working tree
+VM-208-8-tencentos
+Tue Dec  1 20:40:56 UTC 2026
+lake build InverseScattering.FullAnnularThreshold
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [2833/2833] Built InverseScattering.FullAnnularThreshold (2.7s)
+Build completed successfully (2833 jobs).

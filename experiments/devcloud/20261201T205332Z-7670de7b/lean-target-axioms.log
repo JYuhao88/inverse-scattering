@@ -1,0 +1,4 @@
+'InverseScattering.pocketCrossPairing_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.pocketCrossTrial_finrank_add_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.pocketCrossTrial_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.pocketCrossTrial_finrank_sub_and_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]

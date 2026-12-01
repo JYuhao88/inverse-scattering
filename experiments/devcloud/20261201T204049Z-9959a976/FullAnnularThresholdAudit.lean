@@ -1,0 +1,9 @@
+import InverseScattering.FullAnnularThreshold
+
+#print axioms InverseScattering.hasDerivAt_annularDipolePhase
+#print axioms InverseScattering.strictMonoOn_annularDipolePhaseDiff
+#print axioms InverseScattering.strictMonoOn_annularDipolePhase
+#print axioms InverseScattering.annularDipolePhase_cubic_le
+#print axioms InverseScattering.annularDipolePhase_root_cubic_gap
+#print axioms InverseScattering.annularDipolePhase_le_cubic
+#print axioms InverseScattering.annularDipolePhase_one_third_at_twenty_six_fifths

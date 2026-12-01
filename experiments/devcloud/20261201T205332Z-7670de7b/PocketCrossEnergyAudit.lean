@@ -1,0 +1,6 @@
+import InverseScattering.PocketCrossEnergy
+
+#print axioms InverseScattering.pocketCrossPairing_apply
+#print axioms InverseScattering.pocketCrossTrial_finrank_add_rank
+#print axioms InverseScattering.pocketCrossTrial_nonpos
+#print axioms InverseScattering.pocketCrossTrial_finrank_sub_and_nonpos

@@ -1,0 +1,9 @@
+'InverseScattering.hasDerivAt_annularDipolePhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.strictMonoOn_annularDipolePhaseDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.strictMonoOn_annularDipolePhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.annularDipolePhase_cubic_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.annularDipolePhase_root_cubic_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.annularDipolePhase_le_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.annularDipolePhase_one_third_at_twenty_six_fifths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

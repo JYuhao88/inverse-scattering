@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The chamber boundary argument and value truncations establish Dirichlet eigenfunctions even for irregular chambers; connectedness of each physical exterior ensures independence of the two real quadratures. Adjoining the simple chamber ground state yields three trial dimensions per chamber. The direct-sum min–max argument and unique continuation justify the stated non-strict and strict bounds. The open-omission argument for incomparable obstacles, the separate concentric equality exclusion, the pocket–chamber incidence claims, and the radial-graph correspondence are valid. The radial phase formulas and centrifugal comparison correctly identify the third and sixth annulus eigenvalues with full multiplicities. The rational phase estimates establish both numerical thresholds, and the ellipsoid example satisfies the confinement, incomparability, contact, and exterior-connectivity requirements. Cited fact 80e6ed2f72523a96 was inspected: its relevant discrepancy argument supports the proof and its statement contains no prohibited unproven conditional premise. No external-paper citation requiring separate verification is used in the submitted proof. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

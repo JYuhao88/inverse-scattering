@@ -1,0 +1,22 @@
+{
+  "accepted": true,
+  "fact_id": "c97478d658ab8e44",
+  "undefined_symbols": [
+    "Delta",
+    "K_2t",
+    "L_x",
+    "L_y",
+    "L_y(1+\\cos\\alpha)",
+    "N_1",
+    "N_1+",
+    "N_2",
+    "N_i",
+    "N_{>0}",
+    "a_s",
+    "a_{ss}",
+    "w_s+",
+    "w_{ss}",
+    "xN_1(s)",
+    "yN_2(s)"
+  ]
+}

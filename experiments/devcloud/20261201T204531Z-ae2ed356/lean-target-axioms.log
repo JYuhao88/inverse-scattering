@@ -1,0 +1,9 @@
+'InverseScattering.hasDerivAt_crossingAnnularPhasePrimitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.integral_crossingAnnularPhaseRate_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.crossingAnnularPhaseRate_monoOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.strictMonoOn_crossingAnnularPhaseIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.crossingAnnularPhase_one_third_at_one_hundred_twenty_one_twentieths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InverseScattering.crossingAnnularPhase_one_third_below_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.crossingAnnularDipole_one_third_at_six' depends on axioms: [propext, Classical.choice, Quot.sound]

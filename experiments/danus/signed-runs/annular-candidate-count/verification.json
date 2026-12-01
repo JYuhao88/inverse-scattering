@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The cited facts were inspected, their hypotheses match the applications, and their statements contain no prohibited unproved narrowing premises. Support ordering produces n-1 nonempty, disjoint prefix-increment chambers. The fixed first physical field has continuous zero boundary values on these chambers without identifying fields inside isolated pockets; truncation gives the required Dirichlet Sobolev membership. Independent real quadratures and a strictly lower ground state supply three trial directions per chamber. When an open subset of the annulus is omitted, spectral projection and unique continuation give 3(n-1) <= N_A^<(k^2). The remaining core-to-full-ball case is correctly excluded at every positive frequency by incompatible degree-zero and degree-one Dirichlet phase conditions. This proves the cardinality bound for arbitrary finite subfamilies and hence the whole family. Fact 10245083170de24b supplies the written spectral multiplicities, strict numerical thresholds, and incomparable-pair obstruction, including the stated endpoints. Radial escape and strict volume monotonicity justify the volume consequence in the specified band. The centering phase, rotational covariance, odd-order permutation argument, and convex-candidate symmetry conclusion are valid. No external-paper citation requires additional verification, and no executable certificate is needed for the argument. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

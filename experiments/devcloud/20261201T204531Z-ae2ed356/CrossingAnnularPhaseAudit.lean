@@ -1,0 +1,9 @@
+import InverseScattering.CrossingAnnularPhase
+
+#print axioms InverseScattering.hasDerivAt_crossingAnnularPhasePrimitive
+#print axioms InverseScattering.integral_crossingAnnularPhaseRate_eq
+#print axioms InverseScattering.crossingAnnularPhaseRate_monoOn
+#print axioms InverseScattering.strictMonoOn_crossingAnnularPhaseIntegral
+#print axioms InverseScattering.crossingAnnularPhase_one_third_at_one_hundred_twenty_one_twentieths
+#print axioms InverseScattering.crossingAnnularPhase_one_third_below_pi
+#print axioms InverseScattering.crossingAnnularDipole_one_third_at_six

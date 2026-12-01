@@ -1,0 +1,28 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Replace the benchmark spectral attribution to 0af6d403c6511e3b with a citation to ea232311c9321ba6 and its explicit full-spectrum bound lambda_2(I_1)>8076257424/223532401>36. Retain 0af6d403c6511e3b for rotation invariance and weak-center depth, and cb9f734c8dce2b32 for the visible-cap comparison. Alternatively, keep the benchmark explicitly conditional on the spectral hypothesis and remove the unsupported claim that the cited fact certifies it.",
+  "verification_report": {
+    "summary": "The support-ball argument, both strict margin bounds, and the analytic nonconvex example are valid under the stated spectral hypothesis. The submitted proof nevertheless contains an incorrect attribution of the benchmark spectral certification, so it fails the strict reference check as written.",
+    "critical_errors": [
+      {
+        "location": "Opening benchmark assertion and final paragraph: spectral input attributed to 0af6d403c6511e3b",
+        "issue": "The proof claims that the certification lambda_2(I_1)>36 is already part of signed fact 0af6d403c6511e3b. That fact instead assumes lambda_2(I_c)>k^2 for general c,k; neither its statement nor its proof establishes the benchmark spectral inequality. It therefore cannot serve as the claimed certification. The linked internal note is not a substitute for the required specific signed fact citation or a reproduced proof. This is a source-attribution error, not evidence that the spectral inequality is false: the separate signed fact ea232311c9321ba6 explicitly supplies lambda_2(I_1)>8076257424/223532401>36+13/100."
+      }
+    ],
+    "gaps": []
+  },
+  "undefined_symbols": [
+    "A_min(m)",
+    "A_{\\min}(m)",
+    "B_{h_0}",
+    "D_c",
+    "H+",
+    "I_c",
+    "T_{32}(\\cos\\theta)",
+    "e_3",
+    "he_3",
+    "nu_C(q)",
+    "x_3"
+  ]
+}

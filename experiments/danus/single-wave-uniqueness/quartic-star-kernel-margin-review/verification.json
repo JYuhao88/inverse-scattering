@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Signed facts 0af6d403c6511e3b, cb9f734c8dce2b32, and ea232311c9321ba6 supply the required center-depth restriction, strict visible-cap comparison, and benchmark full-spectrum bound with matching hypotheses; their statements contain no prohibited unproven residual premise. Half-turn averaging preserves the support margin, the open support ball consists of weak star centers, and closedness of the kernel justifies applying the strict depth restrictions to both endpoints. Subtracting the endpoint bounds proves (1), and the same argument with the inverse cap-area bound proves (2) for the class h0 >= m. At c=1 the threshold is exactly 1/sqrt(2), and the signed spectral bound covers k=6 for either axial sign. The explicit radial graph is analytic, strictly contained in D1, disjoint from the nonnegative axis, has the claimed support margin, and is nonconvex by the stated midpoint argument. The appended wall-distance calculation supplies the inball justification directly. No external-paper theorem is independently invoked by this submission, and no hard-prohibition violation or remaining gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

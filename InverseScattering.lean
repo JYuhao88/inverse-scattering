@@ -65,6 +65,7 @@ public import InverseScattering.ContactOverlapBall
 public import InverseScattering.ConvexCarrierEscape
 public import InverseScattering.ConvexShellBand
 public import InverseScattering.ConvexShellTuning
+public import InverseScattering.CrossingAnnularPhase
 public import InverseScattering.CubicTraceEnergy
 public import InverseScattering.CuspidalWallJet
 public import InverseScattering.CyclicGeneratorSelection
@@ -145,6 +146,7 @@ public import InverseScattering.ForwardSchurGap
 public import InverseScattering.FrequencyAngleSeparation
 public import InverseScattering.FrequencyTranslationPressure
 public import InverseScattering.FrequencyWitness
+public import InverseScattering.FullAnnularThreshold
 public import InverseScattering.FutureMeridianFloor
 public import InverseScattering.GapIntegral
 public import InverseScattering.GreenTraceProbe
@@ -243,6 +245,7 @@ public import InverseScattering.PhysicalAxisGreen
 public import InverseScattering.PhysicalCurrentTrapping
 public import InverseScattering.PhysicalMeridianFlux
 public import InverseScattering.PocketCapacityExample
+public import InverseScattering.PocketCrossEnergy
 public import InverseScattering.PointSourceTrialError
 public import InverseScattering.PolarCapCurrent
 public import InverseScattering.PoleAxialWeights

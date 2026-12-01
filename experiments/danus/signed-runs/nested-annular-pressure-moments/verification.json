@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The cited facts 10245083170de24b and 02d6256b9c4c5160 support the annular spectral ordering and concentric exclusion, and their statements contain no prohibited conditional premises. The two-wall Green identity has the correct normal signs. The physical quadratures are independent on each component, so a component ground state supplies a third trial direction at a strictly lower eigenvalue. Open omission makes projection onto the strict lower annular spectrum injective, including at the degree-two endpoint and with comparison-sphere contact. Quotienting by the projected ground state proves the stated rank and phase conditions. The two concentric radial resonance conditions are incompatible. Rotation averaging preserves a nonzero nonnegative lower eigenfunction, while both dipole vectors become axial, giving the asserted contradiction for every nonidentity common axial rotation. The Rellich application agrees with Lemma 2.1 of [Colton and Kress, Looking Back on Inverse Scattering Theory](https://num.math.uni-goettingen.de/kress/looking-back.pdf). No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

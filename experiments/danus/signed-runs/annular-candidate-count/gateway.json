@@ -1,0 +1,16 @@
+{
+  "accepted": true,
+  "fact_id": "02d6256b9c4c5160",
+  "undefined_symbols": [
+    "A_meas(ω)",
+    "B_R(c)",
+    "D_{j+1}",
+    "G_j",
+    "K_j",
+    "K_{j+1}",
+    "N_A",
+    "j_0(kr)",
+    "j_1(kr)",
+    "u_1"
+  ]
+}
