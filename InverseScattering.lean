@@ -41,6 +41,7 @@ public import InverseScattering.CassiniLevels
 public import InverseScattering.CauchyWallTrace
 public import InverseScattering.CavityFarZoneError
 public import InverseScattering.ChamberCovariance
+public import InverseScattering.ChamberScatteredMass
 public import InverseScattering.CharacteristicFoldJet
 public import InverseScattering.ChebyshevProjectionTail
 public import InverseScattering.ClearLineKernel

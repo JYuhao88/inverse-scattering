@@ -1,0 +1,6 @@
+'InverseScattering.half_incident_mass_lt_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.capacity_energy_absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.explicit_small_capacity_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.explicit_small_capacity_bounds_conservative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

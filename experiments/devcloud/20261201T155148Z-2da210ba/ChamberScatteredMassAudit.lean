@@ -1,0 +1,6 @@
+import InverseScattering.ChamberScatteredMass
+
+#print axioms InverseScattering.half_incident_mass_lt_residual
+#print axioms InverseScattering.capacity_energy_absorption
+#print axioms InverseScattering.explicit_small_capacity_bounds
+#print axioms InverseScattering.explicit_small_capacity_bounds_conservative
