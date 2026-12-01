@@ -1,5 +1,7 @@
 # A radiation-rank obstruction for the frozen polynomial walls
 
+A subsequent [fixed-wall theorem](polynomial-radius-entire-fields.md) excludes every nonzero entire Dirichlet field. Its [finite-source extension](polynomial-wall-all-incident-multipoles.md) gives independence of both standing quadratures modulo finite multipoles on either frozen wall. The explicit meridian estimate below gives the earlier one-sided coefficient test.
+
 Take the [frozen fitted pair](../experiments/baseline/refined_pair.json) as exact decimal data and illuminate it by one axial plane wave. At any positive wavenumber where its complete complex far fields hypothetically match, the real shell radiation map must have rank at least two **in each mirror sector**. On the two-dimensional span of the physical real and imaginary standing responses it is injective. At exact shell multiplicity two in a sector, its nonradiating kernel is therefore zero even if both solid domains are resonant. The result imposes no unconditional separation at multiplicity two.
 
 Here the finite-source obstruction behind the rank statement is stronger than excluding a zero amplitude. It applies to each real linear combination of the two physical standing quadratures whose angular amplitude is a finite sum of real-center outgoing multipoles.

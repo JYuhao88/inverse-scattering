@@ -1,11 +1,13 @@
 module
 
 public import InverseScattering.AdaptedPoleBasis
+public import InverseScattering.AlgebraicMeridianPole
 public import InverseScattering.AlternatingTraceFilter
 public import InverseScattering.AnalyticOrdinateRoot
 public import InverseScattering.AngularIntervalPoincare
 public import InverseScattering.AngularMeridianPolynomial
 public import InverseScattering.AnnulusTuningJacobian
+public import InverseScattering.AtomicOpticalInjection
 public import InverseScattering.AtomicResidual
 public import InverseScattering.AtomicWallEscape
 public import InverseScattering.AxialCapacityCross
@@ -13,6 +15,7 @@ public import InverseScattering.AxialDataSymmetry
 public import InverseScattering.AxialDerivativeNonproportional
 public import InverseScattering.AxialLeakagePlane
 public import InverseScattering.AxialLogMode
+public import InverseScattering.AxialTipJets
 public import InverseScattering.AxialTransferPressure
 public import InverseScattering.AzimuthalEnergyCutoff
 public import InverseScattering.AzimuthalTraceGrowth
@@ -41,12 +44,14 @@ public import InverseScattering.ConeTiltEnvelope
 public import InverseScattering.ContactHeightSeparation
 public import InverseScattering.ConvexShellBand
 public import InverseScattering.ConvexShellTuning
+public import InverseScattering.CuspidalWallJet
 public import InverseScattering.CyclicGeneratorSelection
 public import InverseScattering.CylindricalHelmholtz
 public import InverseScattering.DataSymmetry
 public import InverseScattering.DescendingOrdinateExample
 public import InverseScattering.DiskContactOrder
 public import InverseScattering.DiskTracePair
+public import InverseScattering.EllipsoidHerglotz
 public import InverseScattering.EllipticSection
 public import InverseScattering.EqualProbeEnergy
 public import InverseScattering.EquatorialCandidates
@@ -62,12 +67,14 @@ public import InverseScattering.ExteriorRellich
 public import InverseScattering.FarZone
 public import InverseScattering.FilledChamberPacking
 public import InverseScattering.FiniteAngularProjection
+public import InverseScattering.FiniteSourceIncidenceBudget
 public import InverseScattering.FiniteSupportOrdering
 public import InverseScattering.FirstOrdinateContact
 public import InverseScattering.FixedRotationTests
 public import InverseScattering.FixedProjectorTest
 public import InverseScattering.FlatReferencePerturbation
 public import InverseScattering.FocalAngularConcentration
+public import InverseScattering.FocalDistancePolynomial
 public import InverseScattering.FocalKernelTail
 public import InverseScattering.FocalSupport
 public import InverseScattering.FoldCandidateBarrier
@@ -93,6 +100,7 @@ public import InverseScattering.FrequencyAngleSeparation
 public import InverseScattering.FrequencyWitness
 public import InverseScattering.FutureMeridianFloor
 public import InverseScattering.GapIntegral
+public import InverseScattering.HarmonicSphereOrthogonality
 public import InverseScattering.HelmholtzInteriorSmooth
 public import InverseScattering.HelmholtzSphericalMean
 public import InverseScattering.HerglotzAtomicLimit
@@ -112,6 +120,7 @@ public import InverseScattering.LobedMeridianClearance
 public import InverseScattering.LocalizedRows
 public import InverseScattering.LocalWallRoot
 public import InverseScattering.LocalizedOuterSpeed
+public import InverseScattering.MeridianCharacteristicCrossing
 public import InverseScattering.MeridianContactOrder
 public import InverseScattering.MeridianContactStability
 public import InverseScattering.MeridianCriticalLimit
@@ -157,6 +166,7 @@ public import InverseScattering.PoleAxialWeights
 public import InverseScattering.PolePhaseSeparation
 public import InverseScattering.PolarReceiverGap
 public import InverseScattering.PolynomialMeridians
+public import InverseScattering.PolynomialRadiusNodal
 public import InverseScattering.PositiveOrbitPolynomial
 public import InverseScattering.ProbePhase
 public import InverseScattering.ProlateSeparation
@@ -236,6 +246,7 @@ public import InverseScattering.TransverseModeMoments
 public import InverseScattering.TransverseOscillatoryIntegral
 public import InverseScattering.TransverseSupportGap
 public import InverseScattering.TrialFarField
+public import InverseScattering.TwoCuspCapacity
 public import InverseScattering.TwoWallResidual
 public import InverseScattering.UpstreamCollarGap
 public import InverseScattering.UpstreamRay

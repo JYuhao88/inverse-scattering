@@ -40,7 +40,7 @@ noncomputable def normalizedMonomialMoment (u : Space3 → ℂ) (d : Fin 3 →�
       ((r : ℂ) * u (r • (ω : Space3))) ∂(volume : Measure Space3).toSphere
 
 /-- The angular coordinate monomial used to test the field at radius `r`. -/
-noncomputable def monomialTest (d : Fin 3 →₀ ℕ) : UnitSphere3 → ℝ :=
+@[expose] noncomputable def monomialTest (d : Fin 3 →₀ ℕ) : UnitSphere3 → ℝ :=
   unitSpherePolynomial (MvPolynomial.monomial d 1)
 
 theorem normalizedMonomialMoment_eq_radius_smul (u : Space3 → ℂ) (d : Fin 3 →₀ ℕ) (r : ℝ) :
@@ -50,7 +50,7 @@ theorem normalizedMonomialMoment_eq_radius_smul (u : Space3 → ℂ) (d : Fin 3 
 /-- The field equation after testing by one coordinate monomial and moving
 the angular Laplacian onto that monomial. The radial derivatives are written
 as integrals of the Euclidean derivatives. -/
-def SatisfiesMonomialProjectionIdentity (k r : ℝ) (u : Space3 → ℂ) : Prop :=
+@[expose] def SatisfiesMonomialProjectionIdentity (k r : ℝ) (u : Space3 → ℂ) : Prop :=
   ∀ d : Fin 3 →₀ ℕ,
     (r : ℂ) ^ 2 * radialMomentSecond (monomialTest d) u r +
       2 * (r : ℂ) * radialMomentFirst (monomialTest d) u r +

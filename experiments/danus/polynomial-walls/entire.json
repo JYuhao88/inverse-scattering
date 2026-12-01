@@ -1,0 +1,29 @@
+{
+  "proposal": {
+    "statement": "Let R be the restriction to S^2 of a real polynomial on R^3, strictly positive and nonconstant on S^2. For any k>0, no nonzero entire complex Helmholtz solution U on C^3 can vanish at every real point R(w)w, w in S^2.",
+    "proof": "Write s(x)=x_1^2+x_2^2+x_3^2 and let R also denote the polynomial restricted to Q={s(w)=1} over C. U(R(w)w)=0 on Q by the holomorphic identity theorem from the maximal totally real sphere and connectedness of the smooth complex quadric. If U(0) is nonzero this already excludes any complex zero of R. More generally let H_m be the first nonzero homogeneous Taylor term of U at the origin, harmonic by the PDE. Dividing U(R(w)w) locally by R(w)^m and continuing across its zeros gives H_m(w)=0 whenever w∈Q and R(w)=0. Since H_m is homogeneous it also vanishes at the zeros of R(-w). Choose an integer L sufficiently large so J(x)=s(x)^L R(x/sqrt(s(x)))R(-x/sqrt(s(x))) is a homogeneous real polynomial; odd-total-degree terms cancel, and after substitution all negative powers clear. J is strictly positive on real x≠0. A real great circle on which R is nonconstant exists (any two points of different R values lie in a common real great circle). Its restriction, via w=(cos theta)e+(sin theta)f and t=e^{i theta}, is a nonconstant finite Laurent polynomial with both positive and negative powers because it is real-valued on |t|=1. Multiplying by the appropriate monomial gives a nonconstant ordinary polynomial with nonzero constant term, so a nonzero complex root exists. Therefore J has a zero on Q and has a factor not associated to s. For any distinct irreducible complex factor p of J not proportional to s, V(p) minus {s=0} is Zariski dense in V(p). For x at such a point choose sqrt(s(x)) and normalize to Q. One of R(w),R(-w) is zero, so H_m(x)=0. By the Nullstellensatz p divides H_m. The product P of all distinct non-s irreducible factors is a nonconstant homogeneous divisor of H_m. It can be chosen real, since the factors are conjugation invariant as a set (normalize them, e.g. by leading coefficients). No factor has any real nonzero zero because J is positive there. Thus P has fixed sign on the real sphere and can be taken strictly positive. Write H_m=P V for a complex homogeneous polynomial of degree m-deg(P)<m. Spherical harmonic orthogonality with restrictions of polynomials of lower degree gives 0=∫_{S^2} H_m overline(V)=∫_{S^2}P|V|^2>0, contradiction. Audit all algebraic steps (including sign, homogeneity and the zero locus of J); distinguish whole C^3 holomorphy from mere physical exterior analyticity."
+  },
+  "verification": {
+    "id": "9c7eb912bb00ece1",
+    "timestamp_utc": "2026-12-01T01:45:30.707001+00:00",
+    "author": "independent-verifier",
+    "kind": "verification",
+    "claim": "Let R be the restriction to S^2 of a real polynomial on R^3, strictly positive and nonconstant on S^2. For any k>0, no nonzero entire complex Helmholtz solution U on C^3 can vanish at every real point R(w)w, w in S^2.",
+    "evidence": "verdict: correct",
+    "verifiable": false,
+    "status": "open",
+    "fact_id": "59714e750622cc02",
+    "links": {
+      "source_id": null,
+      "predecessors": []
+    },
+    "glossary": {},
+    "verdict": "correct",
+    "write_error": null,
+    "verification_report": {
+      "summary": "The proof is correct. Entire holomorphy gives the identity on the connected complex quadric and supplies the Taylor expansion at the origin. The division argument correctly forces the first harmonic term to vanish on the complex zero set of R and R(-w). The construction of J is a well-defined homogeneous real polynomial: odd total degrees cancel, sufficiently large L clears all powers of s, and J is strictly positive on real nonzero vectors. A nonconstant great-circle restriction supplies a zero on Q, so the non-s irreducible factors are nontrivial; their zero sets yield a homogeneous divisor P of H_m. P can be made real and strictly positive on S^2, and harmonic orthogonality against the lower-degree factor V contradicts the positive integral. No external-paper or fact-graph citations, hard-prohibition violations, or unsupported conditional premises occur.",
+      "critical_errors": [],
+      "gaps": []
+    }
+  }
+}

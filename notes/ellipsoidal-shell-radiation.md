@@ -1,0 +1,63 @@
+# A shell radiation dichotomy for even rational squared radii
+
+Let a smooth inner obstacle \(D\) have positive radial function \(R\) about the origin. Assume \(R^2\) is the restriction of a real rational function on the complex unit quadric, regular at every real direction, and that \(R(-\omega)=R(\omega)\). There are two cases.
+
+- For a nonellipsoidal \(D\), a finite radius \(L_D\) suffices to make the shell radiation kernel trivial for every smooth strict outer enclosure containing \(B_{L_D}(0)\), at every \(k>0\).
+- For a centered ellipsoid \(D\), at **each** positive interior Dirichlet frequency \(k\), one smooth Herglotz wave vanishes on \(\partial D\) and on an unbounded sequence of strictly enclosing confocal walls at the same \(k\). These shells have a nonzero nonradiating mode. At a frequency outside the inner Dirichlet spectrum no strict enclosing shell has such a mode.
+
+The ellipsoidal alternative includes distinct triaxial semiaxes, spheroids, and spheres. The kernel is the one in the [interface spectral budget](interface-spectral-budget.md#the-interface-kernel): a nonradiating shell mode is equivalent to a nonzero Helmholtz solution throughout the outer solid with zero trace on both walls.
+
+## The finite radius in the nonellipsoidal case
+
+Write \(Q=\{\omega:\omega\cdot\omega=1\}\) and \(S=R^2\) on \(Q\). Suppose a nonzero solid extension exists. On a centered ball contained in the solid take a nonzero real quadrature, then a nonzero even or odd part under \(x\mapsto-x\), and call it \(U\). The ball can be chosen to contain the inner wall. Both locations used in this projection lie in the ball, and the wall stays nodal by its symmetry, even if the outer solid has no such symmetry. The first nonzero homogeneous Taylor term \(H_m\) of \(U\) is harmonic. Real analyticity and unique continuation give a nonzero part on the ball. The [real-ball extension](polynomial-radius-solid-extension.md#holomorphic-extension-from-a-real-ball) supplies its holomorphic germ everywhere in the associated Lie ball.
+
+Locally where \(S\) is regular and nonzero, choose a square root, and consider
+\[
+  \frac{U(\sqrt{S(\omega)}\,\omega)}{\sqrt{S(\omega)}^{\,m}} .
+\]
+The value is independent of the sign of the root, since \(U\) has parity \((-1)^m\). Near an affine zero with bounded \(\omega\), the Taylor expansion gives a holomorphic extension \(H_m(\omega)+S(\omega)G(\omega)\). A path of such wall images fits in the Lie ball if its maximum \(\sqrt{|S(\omega)|}\Lambda(\omega)\) is smaller than the real-ball radius. Starting from a real patch, the continued expression then vanishes in the entire reached component.
+
+If \(S\) has a positive order on an irreducible affine divisor of \(Q\), choose a smooth generic point of that divisor in the regular locus of \(S\). A finite path from a real point and a small endpoint tube have bounded wall images, so some finite ball supplies the preceding identity up to the divisor. Hence \(H_m\) vanishes on a nonempty open part of that divisor. Projectivization \(Q\to\mathbb P^2\setminus\{x\cdot x=0\}\) is finite. The projective closure of the divisor's image has no real point, since real directions lift to real unit vectors where \(S\) is a unit. Its homogeneous equation divides \(H_m\). Including the conjugate factor when necessary gives a strictly signed nonconstant real homogeneous divisor. The resulting lower-degree quotient contradicts harmonic orthogonality on the sphere. [The projective and harmonic argument](rational-radius-entire-fields.md#an-affine-zero-divisor-is-impossible)
+
+In the absence of an affine zero divisor, normality gives \(S=1/P\) with \(P\) polynomial in the coordinate ring of \(Q\). Take a minimum-degree representative. Its top homogeneous term \(P_d\) is not divisible by \(x\cdot x\). If \(d>2\), choose a small patch of nonzero null directions \(\zeta\) with \(P_d(\zeta)\ne0\). Pick null \(v\) with \(\zeta\cdot v\ne0\) throughout a smaller patch and set \(\eta=v/(2\zeta\cdot v)\). The paths
+\[
+ \omega(t,\zeta)=t^{-1}\zeta+t\eta,\qquad
+ \sqrt{S(\omega(t,\zeta))}\,\omega(t,\zeta)
+   =t^{d/2-1}\bigl(\zeta/\sqrt{P_d(\zeta)}+O(t)\bigr)
+\]
+lie in \(Q\) and have bounded wall images tending to zero, for \(0<t\le t_0\) and either consistently chosen local root. Join the base of this family to the real patch by a finite tube in the regular nonzero locus of \(S\). For a sufficiently large finite ball the component of the holomorphic identity includes the whole small family. Dividing the zero identity by \(t^{m(d/2-1)}\) yields \(H_m(\zeta)=0\) on the null patch. The irreducible \(x\cdot x\) divides \(H_m\), which contradicts harmonic orthogonality again. The choices of paths and of the ball depend only on \(S\), including when the parameter \(\omega(t,\zeta)\) escapes to infinity.
+
+Thus \(d\le2\). Evenness on the real sphere, and hence on \(Q\), permits replacing a representative by its even part. Absorbing its constant using \(\omega\cdot\omega=1\) gives \(P(\omega)=\omega^TA\omega\) for real symmetric \(A\), positive definite by the strict radial assumption. The wall is the centered ellipsoid \(x^TAx=1\).
+
+## Entire null waves at every ellipsoidal Dirichlet frequency
+
+Write a centered ellipsoid as \(D=M B_1\) with \(M\) real symmetric positive definite, and let \(J(\omega)>0\) be the surface Jacobian of \(\omega\mapsto M\omega\). For an interior Dirichlet eigenfunction \(v\) at \(k^2\), put \(g(\omega)=J(\omega)\partial_\nu v(M\omega)\). With the convention \(H_g(x)=\int_{S^2}e^{ikx\cdot\omega}g(\omega)\,d\sigma\), Green's identity against \(e^{ikd\cdot x}\) gives
+\[
+ H_g(Md)=\int_{\partial D}e^{ikd\cdot y}\partial_\nu v(y)\,dS_y=0
+ \qquad(d\in S^2),
+\]
+where symmetry of \(M\) gives the equality of phases. The smooth density \(g\) is nonzero for nonzero \(v\), by uniqueness from zero Dirichlet and Neumann data.
+
+Conversely a smooth \(g\) with \(H_g|_{\partial D}=0\) pulls back to a boundary density \(g/J\) on \(\partial D\) whose outgoing single layer has zero far field. The sign in the outgoing transform is harmless since the observation runs over both \(d\) and \(-d\). Rellich makes that layer zero outside, and continuity gives zero trace of the interior field. Its interior outward normal derivative is \(g/J\), by the normal derivative jump with the outgoing kernel \(e^{ikr}/(4\pi r)\). This is the inverse of the weighted normal-trace map. The smooth Herglotz nullspace thus has dimension equal to the Dirichlet multiplicity. Restricting those Herglotz waves to \(D\) is also injective, by analytic continuation and Fourier uniqueness. Dimension equality makes this restriction onto the Dirichlet eigenspace. It follows that every inner eigensolution has a unique entire extension of this form. In fact every finite angular measure null on the ellipsoid is a smooth density against \(d\sigma\): restriction injects all such null measures into the same finite-dimensional eigenspace, already exhausted by smooth densities.
+
+This identifies the shell kernel for an **arbitrary** smooth strict outer enclosure with the subspace of the inner ellipsoid's null densities whose entire Herglotz waves also vanish on that enclosure's wall. For the forward direction use the solid extension furnished by the shell kernel and its uniqueness from its values inside the inner ellipsoid. Conversely the entire wave gives the solid extension in the kernel characterization.
+
+In particular **a pair with exactly one ellipsoid and one wall admitting no nonzero entire Dirichlet field has zero shell radiation kernel at every frequency**, with no ball-size condition. If the ellipsoid is inner, use its unique entire extension just constructed. If it is outer, the extending solid field is an eigenfunction of that outer ellipsoid and therefore extends to all space. In either order the entire extension would vanish on the other wall. The other wall can have a positive nonconstant polynomial radius about any center, or can be any nonellipsoid in the centered rational squared-radius class. A smooth wall with a nonanalytic point also has the necessary whole-space nodal exclusion by [boundary analyticity](analytic-boundary.md). This statement concerns all shell modes. The [spheroid–polynomial theorem](spheroid-polynomial-incidence.md) additionally excludes the prescribed plane-wave trace under its stated geometric hypotheses.
+
+## Confocal shells at the same frequency
+
+Choose common Cartesian axes and write the confocal family as \(D_\lambda\) with semiaxes \(\sqrt{\lambda-a_j}\), \(\lambda>\max_j a_j\), and inner value \(\lambda_i\). Use \(X_j(\lambda,\omega)=\sqrt{\lambda-a_j}\,\omega_j\). At fixed \(k\), the [global ellipsoidal angular operators](confocal-scattering-commutation.md#global-angular-operators) have a complete real orthonormal basis \(Y_n\) of joint eigenfunctions with definite antipodal parity. The same construction covers repeated \(a_j\). In the global formulas the operator coefficients depend smoothly on the parameters, so both commutation and the separated Helmholtz identity extend by continuity from distinct parameters. For the latter identity, pull back any fixed smooth Helmholtz field in the coordinates above and take the limit locally in \(\lambda>\max_j a_j\). The ellipticity of the first angular operator and the finite-dimensional diagonalizations persist at repeated parameters. [Fedoryuk's separated equation](https://www.mathnet.ru/php/archive.phtml?jrnid=im&option_lang=eng&paperid=1207&wshow=paper) · [Sleeman's ellipsoid scattering separation](https://academic.oup.com/imamat/article-abstract/3/1/4/652145)
+
+For \(H_{Y_n}\), the coefficient in any angular mode \(j\) satisfies the radial equation with the two real joint eigenvalues \(T_j,B_j\):
+\[
+ f(\lambda)w''+\tfrac12 f'(\lambda)w'
+       +(k^2\lambda^2/4-\lambda T_j+B_j)w=0,
+ \qquad f(\lambda)=\prod_{h=1}^3(\lambda-a_h).
+\]
+At \(j\ne n\), both leading far terms are zero. The outgoing and incoming Herglotz coefficients are constants times \(Y_n(\omega)\) and \(Y_n(-\omega)\), respectively, hence project to zero by parity and orthogonality. With \(r=\sqrt\lambda\), the error and its \(r\)-derivative are \(O(r^{-2})\). The differentiated two-term formula follows by inserting \(ik\omega\cdot d\) under the Herglotz integral before the same spherical integration by parts. Substituting \(X(r^2,\omega)\) changes the retained expansion by \(O(r^{-2})\), using \(|X|=r+O(r^{-1})\), \(X/|X|=\omega+O(r^{-2})\), \(\partial_r X=\omega+O(r^{-2})\), and the bounded spatial gradient. [Far-field expansion in these coordinates](confocal-scattering-commutation.md#scattering-diagonalizes-in-the-same-basis)
+
+In this variable the coefficient of \(w_r\) is \(r f'(r^2)/f(r^2)-1/r=2/r+O(r^{-3})\), and that of \(w\) is \(k^2+O(r^{-2})\). The Liouville unknown \(y=f(r^2)^{1/4}r^{-1/2}w\) satisfies \(y''+(k^2+V)y=0\) with real \(V=O(r^{-2})\). For an off-mode, \(y,y'\to0\). But \(E=|y'|^2+k^2|y|^2\) satisfies \(|E'|\le |V|E/k\), so every nonzero radial solution has energy bounded below at infinity. The off-mode is therefore zero. Thus each entire \(H_{Y_n}\) has precisely one angular factor \(Y_n\), with nontrivial radial function \(w_n\).
+
+The Herglotz map is bounded from \(L^2(S^2)\) to continuous functions on any fixed real confocal wall. Expanding a smooth null density \(g\) in \(Y_n\) now shows \(g_n w_n(\lambda_i)=0\) for each coefficient. Conversely any \(Y_n\) with \(w_n(\lambda_i)=0\) is an inner null density. The eligible angular indices therefore form a finite set of cardinality the inner Dirichlet multiplicity. For a fixed confocal outer value \(\lambda_o\), the shell kernel dimension is exactly the number of these indices for which \(w_n(\lambda_o)=0\).
+
+For each eligible index the radial function is a nonzero complex multiple of a real solution, by the zero at \(\lambda_i\) and real ordinary differential equation uniqueness. Its normal-form equation is oscillatory, and every zero is simple. More explicitly, for a real solution choose a continuous Prüfer angle by \(y=A\sin\theta\) and \(y'=kA\cos\theta\), \(A>0\). Then \(\theta'=k+(V/k)\sin^2\theta\), which is eventually positive and yields \(\theta(r)=kr+\theta_*+O(r^{-1})\). The zero radii \(r_j=\sqrt{\lambda_j}\) therefore tend to infinity and, after fixing an indexing shift, satisfy \(r_j=j\pi/k+\beta+O(j^{-1})\). Along this sequence the same \(H_{Y_n}\) gives a nontrivial shell kernel. Its restrictions to the shells are nonzero by unique continuation. These examples use the corresponding smooth Herglotz incidence. For a single plane wave the confocal ellipsoids still have different data. [Plane-wave comparison](confocal-scattering-commutation.md)

@@ -1,0 +1,145 @@
+[
+  {
+    "lane": "entire",
+    "scope": "positive polynomial radius, homogeneous entire nodal obstruction",
+    "submitted_sha256": "4b1217aacc94cbb1a1a44254299951e06b03f4e655bf76abf5c57e3c1ee233f1",
+    "verdict": "correct",
+    "verification_id": "9c7eb912bb00ece1",
+    "fact_id": "59714e750622cc02"
+  },
+  {
+    "lane": "rational",
+    "scope": "short necessity argument for the reciprocal-affine rational classification",
+    "submitted_sha256": "3072a506e1b5200e75887bb38b308a71e9eddd1fa9ce134c6a79199c99868982",
+    "verdict": "wrong",
+    "verification_id": "096df0e871ab5e6e",
+    "fact_id": null,
+    "proposal": {
+      "statement": "Let Q={w∈C^3 : w·w=1}, with the bilinear Euclidean form, and let R∈C(Q) be a rational function defined over R, regular and strictly positive at all real points S² of Q. Suppose a nonzero entire complex Helmholtz solution U on C³ for k>0 vanishes at R(w)w for every w∈S². Then R(w)=1/(a+b·w) with real a,b and a>|b|. This is a necessity theorem; no claim about scattering in exterior-only analytic domains.",
+      "proof": "The real or imaginary real-space quadrature of U is nonzero and extends to an entire solution with real Taylor coefficients, so assume U is real on real space. Let H_m be its first nonzero homogeneous Taylor polynomial at 0, harmonic by the Helmholtz equation. The identity U(R(w)w)=0 holds on the connected open subset of Q where R is regular, by the holomorphic identity theorem along the maximal totally real sphere (or an open part of it in any fixed principal rational chart), and continuation. If R has an affine zero divisor E, take an irreducible divisor of positive order. On its dense open part where R is regular, local Taylor expansion and division by R(w)^m give H_m(w)=0. This then holds on all of E. The closure E has no real point: at any real point R is a unit of its local algebraic ring because it is regular and nonzero, and its zero divisor misses that neighborhood.\n    \nThe map π:Q→CP²\\{s=0}, w↦[w], s(x)=x·x, is finite of degree two: on a projective chart adjoining the scalar inverse square root of the nonvanishing norm of a chart representative gives a monic quadratic equation. Its image of E is a closed irreducible curve in this projective open set. The closure C in CP² has no real points, since all real projective directions are in the open set and their two lifts are real. The homogeneous irreducible polynomial defining C divides H_m, because H_m vanishes on its image and then its closure. If necessary take the product with the distinct conjugate factor (H_m is real); normalize factors by their leading coefficient. This gives a nonconstant homogeneous real divisor P of H_m, with no nonzero real zeros and fixed sign on S²; choose its sign positive. Write H_m=P V. Orthogonality of the degree-m spherical harmonic H_m to all smaller-degree polynomial restrictions gives 0=∫ H_m overline V=∫P|V|²>0. Thus R has no affine zero divisors. On the smooth normal affine quadric its inverse has no codimension-one poles, hence is globally regular by the intersection characterization of a normal domain in its function field.\n    \nRepresent 1/R by a real polynomial P of minimal degree L among representatives (realness is available by conjugation averaging), and write P_L for its highest homogeneous part. P_L is not divisible by s, because subtracting (s−1) times the quotient removes the leading term as a representative. Suppose L≥2. For a generic nonzero null vector ξ on {s=0}, P_L(ξ)≠0 by irreducibility of the ternary quadratic and the Nullstellensatz. Choose null η with 2ξ·η=1: start with v with that pairing and subtract a multiple of ξ to cancel v·v. Then w(t)=ξ/t+tη lies in Q for t≠0, and as t→0 its radial image is w(t)/P(w(t))=t^(L−1)(ξ/P_L(ξ)+O(t)). This is in the regular rational domain for sufficiently small nonzero t. Indeed t^L P(w(t))→P_L(ξ)≠0. Thus U=0 there, and division by t^((L−1)m) and the leading term show H_m(ξ)=0. It follows that H_m vanishes on the entire null cone and is divisible by s. Again s is strictly positive on every real nonzero x, so orthogonality against the lower homogeneous quotient contradicts nonzero H_m. Therefore L≤1, so P(w)=a+b·w with real coefficients, and P=1/R>0 on S² shows a>|b|. Check that the image and divisor claims are mathematically precise, including possible pole-zero intersections and closure at infinity."
+    },
+    "report": {
+      "summary": "The proposed necessity argument follows a plausible strategy, but it is not a complete verification-grade proof. Several key algebraic/analytic transitions are asserted without the hypotheses and local arguments needed to handle rational-function divisors, pole-zero intersections, continuation, and the projective finite-map construction.",
+      "critical_errors": [],
+      "gaps": [
+        {
+          "location": "Opening paragraph (real/imaginary quadrature reduction)",
+          "issue": "The claim that a nonzero real or imaginary 'real-space quadrature' is itself a nonzero entire Helmholtz solution with real Taylor coefficients is not defined or proved. One must explicitly take coefficientwise real/imaginary parts (and show at least one is nonzero), verify preservation of the equation and of all stated zeros, and then justify the real-coefficient conclusion."
+        },
+        {
+          "location": "Identity-theorem/continuation paragraph",
+          "issue": "The proof asserts that U(R(w)w)=0 continues from the real sphere to the required regular locus of Q without proving the needed analytic setup. The composition is only meromorphic, the pole divisor is removed, and the argument must establish connectedness of the relevant regular open set (or use an irreducible-variety identity argument) and explain continuation near a generic point of every zero divisor."
+        },
+        {
+          "location": "Affine zero-divisor paragraph",
+          "issue": "Pole-zero intersections and cancellation are not handled precisely. A rational function must first be represented in reduced form (or its principal divisor must be used); otherwise an apparent numerator component can be simultaneously a denominator component and is not a genuine zero divisor. The local factorization/division argument also needs an explicit neighborhood where the reduced rational function is holomorphic and a justification that the identity holds there."
+        },
+        {
+          "location": "Projective map π and closure C paragraph",
+          "issue": "The assertion that π:Q→D_+(s) is a finite degree-two morphism is only supported by the phrase 'adjoining the scalar inverse square root'; no coordinate-ring calculation or normalization argument is supplied. Consequently the claims that π(E) is closed and that its projective closure has the stated properties are not established at verification level, especially at the boundary s=0."
+        },
+        {
+          "location": "Divisor-polynomial paragraph",
+          "issue": "From H_m vanishing on the image/closure, divisibility by a homogeneous irreducible defining polynomial is asserted without specifying that the closure is an integral projective plane curve and invoking the homogeneous prime ideal/Nullstellensatz argument. The real-factor construction likewise needs to distinguish a conjugation-invariant component from a conjugate pair and prove that the resulting real factor has no real projective zeros."
+        },
+        {
+          "location": "Minimal-degree representative and null-cone paragraph",
+          "issue": "The minimal-degree representative argument is compressed: one must show explicitly that replacing P by P-(s-1)Q remains a representative of 1/R and strictly lowers degree when P_L is divisible by s. The subsequent asymptotic expansion along w(t)=ξ/t+tη and passage from U(z(t))=0 to H_m(ξ)=0 also requires a written control of the lower homogeneous terms and avoidance of all poles/zeros."
+        },
+        {
+          "location": "Final orthogonality/divisibility step",
+          "issue": "After obtaining H_m divisible by s, the proof does not explicitly construct a real homogeneous quotient V of degree m-2 and state why its restriction is in the lower-degree polynomial space to which harmonic orthogonality applies. This is repairable, but is a missing derivation in the submitted proof."
+        }
+      ]
+    }
+  },
+  {
+    "lane": "rational-paper",
+    "scope": "detailed rational necessity proof",
+    "submitted_sha256": "b75fb986fcfbe83533bb77defcdb736ae534d83400885db05dee2c61b84a51db",
+    "verdict": null,
+    "gateway": "HTTP 500 after bounded verifier deadline, no native verdict"
+  },
+  {
+    "lane": "cusp",
+    "scope": "initial fixed-tip graph proposal",
+    "submitted_sha256": "5af80216ca40def98f0e215c4d178e4e6a857a503fe87cae878ee232f1510adc",
+    "verdict": null,
+    "gateway": "HTTP 500 after bounded verifier deadline, no native verdict"
+  },
+  {
+    "lane": "cusp-moving-tips",
+    "scope": "alternative moving-tip graph outline",
+    "submitted_sha256": "8b8736b05c3b3deb610d1d82d976de316708532d4ee45113a5ee6578fd037edc",
+    "verdict": "wrong",
+    "verification_id": "e8fb6f9ff846edbb",
+    "fact_id": null,
+    "proposal": {
+      "statement": "Consider a smooth strictly nested mirror-symmetric coaxial sound-soft pair at axial incidence, with connected exteriors, where the outer solid is a filled squared-radius graph rho^2<a(z^2) between two simple axial tips ±h. Assume a is smooth on a fixed neighborhood of [0,h^2], is positive below its first positive simple root h^2, and is strictly negative on some interval immediately above that root. Assume positive clearance from the inner solid, and that isolated even/odd axisymmetric shell eigenvalue clusters of dimensions p,q at k^2 are submersive onto the two traceless real-symmetric splitting blocks and their common scalar separation under finite invariant graph controls. Then there are arbitrarily close outer walls that are compact smooth real connected components of a polynomial zero set, retaining exact parity dimensions p,q at a retuned positive frequency and having different physical single-wave far fields from the fixed inner. This is conditional only on the stated regular, submersive squared-radius graph class.",
+      "proof": "Use the normed chart of functions a(t) defined on a fixed interval extending a little past h^2, allowing the pole to move. The first positive root h(a)^2 remains simple and varies smoothly by the implicit function theorem. Upon writing z=h(a) ζ, the normalized squared-radius graph factors as (1−ζ²) times a positive smooth function, by divided difference in t (use one extra derivative in the chart norms). This gives a common smooth domain chart including the poles, with strict enclosure open. The finite cluster Riesz matrices in smooth real frames and their Jacobians vary C^1 in this chart, by selfadjoint elliptic domain perturbation on the fixed chart. Approximate the exact base a and each real control by polynomials in t in a sufficiently high finite C^m norm. The exact degeneracy equations have an invertible square control minor by assumption. The finite-dimensional parameter IFT with the approximate base and controls as parameters therefore produces a nearby polynomial base A satisfying the degeneracy equations and retaining the same invertible minor. Keep its polynomial degrees and polynomial control functions fixed in the second step.\n    \nLet H(z)=z^2+tau^2, eps=exp(-1/tau^2). In the real graph chart add eps H(z)^(3/2) to the retunable polynomial R(z^2). This tends to zero in every fixed C^m chart norm (using t=z^2, derivatives are bounded by some power of tau^-1, multiplied by eps). The same implicit function theorem exactly retunes the finite control equations with controls tending to their polynomial base values. The isolated spectral gap preserves the exact multiplicities in their parity subspaces and the common eigenvalue stays positive. Put Y=rho^2−R(z^2). The resulting plus graph lies in the real zero set of Y^2−eps²H³. Since H>0 for all real z, its plus and minus branches are disjoint relatively open and closed pieces of that zero set, separated by Y's nonzero sign. The plus squared radius is positive between the shifted simple roots and negative on adjacent intervals. Hence the compact plus graph through those tips is an entire real connected component of the algebraic zero set, even if there are further remote real components. Its Cartesian gradient does not vanish: off axis Y_rho=2rho and Y≠0; at a pole the z derivative is nonzero by the simple real root. \n    \nThe real equatorial continuation z=i v, 0≤v≤tau, stays in a fixed local holomorphic ball for the physical inner layer for small tau, since the polynomial controls have fixed degrees and coefficients converging to the polynomial base, rho stays near its positive real equatorial value, and the physical equator has positive clearance. The source radicands remain uniformly in the right half-plane there, on the principal physical sheet. At z=i tau set S=H and use (S,Y,azimuth) as holomorphic coordinates, valid because H'(i tau)≠0 and Y_rho≠0. dY is nonisotropic in the bilinear Cartesian metric, by continuity from the real regular equator. If the far fields agree, Rellich and equality in the nested exterior force the inner total field to vanish on the real equatorial patch. Its analytic continuation follows the actual plus sheet Y=eps H^(3/2) to the cusp. Parametrize it by S=t^2 and Y=eps t^3 and retain the free azimuth variable. Weierstrass division of the total field by the monic equation Y²−eps² S³ has remainder a(S,azimuth)+Y b(S,azimuth). Evaluating on the cusp forces both coefficients to vanish, since the even and odd power supports are disjoint and the identity theorem applies in the parameter and angular variables. Thus the first nonzero homogeneous jet in physical Cartesian coordinates is divisible by the square of dY, since dY² is exactly the initial homogeneous term of the divisor. The jet is harmonic by Helmholtz. In complex orthogonal coordinates with dY along one nonisotropic coordinate, the Laplacian of a polynomial whose smallest power of that coordinate is at least two has nonzero unique lowest normal-power term, a contradiction. The inner total field is nonzero by its incident amplitude and outgoing decay, and this property persists in its continued connected neighborhood by the identity theorem. The statement makes no assertion about a singular spectral locus, shapes without this graph structure, or physical matching on the unperturbed wall."
+    },
+    "report": {
+      "summary": "The proposed construction is plausible in outline, but the proof does not establish several essential analytic, control-theoretic, and geometric transitions. In particular, the polynomial approximation/implicit-function step, persistence of the required invariant controls, the global component claim, and the complex continuation and jet argument are asserted without the hypotheses and derivations needed for a strict proof.",
+      "critical_errors": [],
+      "gaps": [
+        {
+          "location": "proof paragraph 2 (polynomial approximation and finite-dimensional IFT)",
+          "issue": "The proof does not define the finite-dimensional degeneracy map or show that polynomial approximants remain in the stated finite invariant graph-control class. Nor does it justify that the assumed invertible control minor persists at the approximated base and that the IFT adjustment can be chosen polynomial while preserving the graph hypotheses. Approximation alone does not supply this conclusion."
+        },
+        {
+          "location": "proof paragraph 2 (spectral data under domain perturbation)",
+          "issue": "The assertion that Riesz matrices and their Jacobians vary C^1 by selfadjoint elliptic domain perturbation is only invoked by name. The needed fixed-domain identification, regularity of the chart at the axial tips, and uniform spectral isolation are not established, so the subsequent IFT hypotheses are not verified."
+        },
+        {
+          "location": "proof paragraph 3 (cusp perturbation and retuning)",
+          "issue": "After adding eps H^(3/2), the proof again invokes the implicit function theorem without specifying the parameter map, its domain, or why the same surjective minor applies to this non-polynomial perturbation. It also does not prove that all required positivity, simple-root, clearance, and spectral-gap conditions persist simultaneously."
+        },
+        {
+          "location": "proof paragraph 3 (entire real connected component)",
+          "issue": "The sign separation of the algebraic branches shows only that the Y>0 and Y<0 parts are clopen in the real zero set. The proof does not rigorously establish that the selected plus locus has exactly the claimed compact smooth component through the shifted tips, including control of all other real zeros and the behavior at the poles; the local sign information supplied is insufficient as written for this global component assertion."
+        },
+        {
+          "location": "proof paragraph 4 (continuation to the cusp)",
+          "issue": "The existence of a holomorphic continuation of the fixed-inner total field along the whole path z=iv to z=i tau, on the stated physical sheet and in a neighborhood of the cusp, is asserted from informal clearance/radicand comments. No analytic neighborhood, branch choice, or argument excluding singularities is supplied. This continuation is essential to apply Weierstrass division."
+        },
+        {
+          "location": "proof paragraph 4 (Weierstrass remainder and vanishing)",
+          "issue": "The proof does not justify that the continued field is holomorphic in the three claimed coordinates or that vanishing on the analytically continued plus sheet gives the identity for the remainder for an open parameter/angular neighborhood. The even/odd-support argument is sketched but the required identity-theorem domain and dependence on the angular variable are not supplied."
+        },
+        {
+          "location": "proof paragraph 4 (harmonic-jet contradiction)",
+          "issue": "The transition from divisibility by Y^2-eps^2 S^3 to divisibility of the first nonzero Cartesian homogeneous jet by (dY)^2, and then to a contradiction with harmonicity, is not proved. It requires a precise local Taylor/filtration argument, a proof that the relevant jet is nonzero, and a demonstration that the complex normal coordinate is nonisotropic with the required Laplacian decomposition."
+        },
+        {
+          "location": "proof paragraph 4 (nonvanishing of the inner total field)",
+          "issue": "The statement that the inner total field is nonzero ‘by its incident amplitude and outgoing decay’ is only asserted. One must use unique continuation together with the radiation condition to rule out cancellation of the incident field; this is needed to make the final contradiction complete."
+        }
+      ]
+    }
+  },
+  {
+    "lane": "cusp-ambient-paper",
+    "scope": "ambient tubular-collar construction conditional on a regular convex spectral seed",
+    "submitted_sha256": "b52296a948e50c7f841fd63217e7b82e2b5778c46afe0bbb0d26c71a2d7fc9d7",
+    "verdict": null,
+    "gateway": "HTTP 500 after bounded verifier deadline, no native verdict"
+  },
+  {
+    "lane": "prolate-focal-monodromy",
+    "scope": "Assume the physical prolate separation and coefficient estimates specified in the proof, and assume that a positive nonconstant spherical polynomial radius cannot be a nodal wall of a nonzero entire Helmholtz field. Fix k>0 and a prolate sound-soft spheroid centered at the origin with focal half-distance c>0 and axis e_z. Its full far field at axial plane incidence cannot equal that of any strictly nested coaxial sound-soft obstacle with positive nonconstant even real polynomial radius R(μ), μ=ω·e_z. Either nesting order is allowed. The verification concerns the two-wall logarithmic monodromy and its entire companion, not the assumed prolate coefficient estimates or the entire nodal theorem.",
+    "submitted_sha256": "74c7cce2aa152c8cf21f34e9a9d3d6924be11b07220944a3f2622171dd0a97f9",
+    "verdict": null,
+    "gateway": "HTTP 500 from /verify; no native verdict or stored fact"
+  },
+  {
+    "lane": "compact-algebraic-meridian",
+    "scope": "compact curve loop implication conditional on physical normal convergence and specified radial monodromy",
+    "submitted_sha256": "ab0cbe0bc9f38cdbda3e3f81e68a8b8d8f63826a4bb9546aaba6469a04165ac7",
+    "proposal": {
+      "statement": "Let C be a smooth compact connected complex algebraic curve, ξ and η meromorphic functions on it, ξ nonconstant. Fix α≠0, and entire angular functions S_n(η), regular radial functions F_n(ξ) and constants W_n. Suppose a physical radial branch u_n has additive monodromy about α equal to 2πi W_n F_n/(2α) independent of its incoming sheet, and may be continued along paths avoiding ±α. Suppose its summed separated field converges normally on each compact regular continuation path, and L=∑W_n F_n(ξ)S_n(η) is single-valued and holomorphic wherever the coordinates are finite. If a germ of ∑u_n(ξ)S_n(η) vanishes along the regular locus of C, then L vanishes on the connected regular locus of C, even if every preimage of α is a pole of η. This is only a complex continuation inference conditional on the stated physical modal assumptions.",
+      "proof": "The nonconstant meromorphic coordinate ξ on the compact curve is surjective by openness and compactness. Take P over α. Around P its local degree is m≥1. Remove the finite coordinate poles and the two finite fibers above ±α, leaving a connected path-connected Riemann surface. Join the initial germ to a sufficiently small punctured disk at P on it. A positively oriented small circle winds m times about α in the radial coordinate, not about −α. Angular values return to the same sheet since η is meromorphic and the S_n are entire. Even if η has a pole at P, its image of a fixed small closed circle and joining path stays in a compact subset of the finite plane. Normal convergence on these regular paths permits termwise subtraction of the continued zero germs. Their difference on an open end neighborhood is (2πi m/(2α)) L. The scalar is nonzero, so L restricted to the regular locus vanishes first on that germ and then throughout by the identity theorem. Nothing is evaluated at P."
+    },
+    "verdict": null,
+    "gateway": "HTTP 504 Gateway Timeout from /verify; no stored fact or verification ID"
+  }
+]
