@@ -1,0 +1,14 @@
+{
+  "statement": "Use as given the following reference facts. At a fixed smooth confocal reference ellipsoid, including the oblate case with repeated large semiaxes, the premultiplied separated real chart equation is D v''+D' v'/2 +(k²r⁴−4r²t+4h)v=0 with D=(r²+β1)(r²+β2), angular operators round Laplacian/4 plus degree-two real potential and tangent second order form bounded between −β1 and 0 (with bounded zeroth order term). The degree-l joint spectral blocks have uniform factorial tails into other round degrees; the physical fixed-reference source-to-H² solution operator on a cutoff annulus is bounded in each finite exponential angular weight, and sufficiently small r-graph perturbations in A_tau(f)=sum (1+n)^6 exp(tau n)||Pi_n f||₂ give proportional weighted physical Cauchy data differences at an outer unshifted slice. Assume standard smooth direct scattering continuity, physical far-field uniqueness on the common exterior, and the no-tangency result for distinct smooth nested matches. Assume for the exact reference that meridian common-zero curves of the total and its Schwarz reflection are full angular fibers at constant radial value for every nonexceptional meridian, with the same radial axial trace, that only the reference real confocal slice is entirely nodal, and the reduced common-zero complex germs have dimension at most one through the physical wall and off the focal disk. These local dimension bounds persist under locally uniform convergence of the reduced holomorphic pairs. Assume that any arbitrary smooth sound-soft obstacle in a thickness-eta neighborhood of a fixed bounded planar disk has far-field odd observation part under reflection in that plane bounded by C sqrt(eta), uniformly on compact positive frequency bands. For semiaxes a>b>c, fixed polynomial p and affine-radial wall M(1+eps p(omega))omega, establish that all distinct same-data competitors are inside the confocal solid r<r0 whenever r0>c(a-b)/sqrt(a²-c²) and |eps| is sufficiently small. For any fixed oblate base M0=diag(A,A,c), A>c>0, any compact positive frequency band and |d3|≥d0>0, prove unconditional-within-these-inputs reference uniqueness among arbitrary smooth bounded connected-exterior competitors for actual affine-radial walls M(1+h(omega))omega when M is sufficiently close to M0 and h is holomorphic and sufficiently small on an angular tube of width s>atanh(c/A). Uniformity is over the whole specified band and cone, using one wave per experiment.",
+  "proof_sources": [
+    {
+      "path": "notes/affine-radial-confocal-depth.md",
+      "sha256": "0207f32ebcbcdf9e514cb55afbf618ef85cd721ea2216e079a09ec7e91429650"
+    },
+    {
+      "path": "notes/affine-oblate-single-wave.md",
+      "sha256": "d0c3a993ad730bafad388452547f19c1668cac37495752d9c92744cb99e322ab"
+    }
+  ],
+  "payload_sha256": "dd4ddbd2a7e22f3d517a5f7b9f547488504d06a3032eefad64fd0aafb5e36a4e"
+}

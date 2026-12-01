@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Correct under the reference facts explicitly assumed in the statement. The sequential check validates the affine-radial graph conversion, the holomorphic-tube to harmonic-weight estimate, and the radial propagation exponent. The resulting strict continuation budget gives precisely r0 > c(a-b)/sqrt(a^2-c^2); in the fixed oblate chart it reaches every fixed positive radius. Division by the moving wall factor permits application of the assumed persistence of reduced common-zero dimension bounds. The exposed-ray argument, spelled out in the second part and applicable also to the first, together with the assumed no-tangency result, confines distinct competitors to the stated cores. In the oblate limit these cores approach the focal disk. The assumed uniform thin-disk estimate then contradicts the nonzero odd observation part of the limiting spheroid's far field when kd3 is nonzero. Compactness of the frequency band and incidence cone supplies the claimed uniform smallness threshold. The cited spherical identities agree with [DLMF 14.30.9](https://dlmf.nist.gov/14.30.E9) and [DLMF 18.10.5](https://dlmf.nist.gov/18.10.E5). After arXiv theorem search, direct inspection confirmed the density and far-field continuity claims in Proposition 3.4 and Theorem 4.5 of [arXiv:2110.05393](https://arxiv.org/html/2110.05393v2). Acceptance does not independently establish the reference facts granted as hypotheses. No applicable hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

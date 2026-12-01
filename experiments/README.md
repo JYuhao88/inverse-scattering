@@ -1,5 +1,7 @@
 # Numerical searches and interval certificates
 
+Run `python experiments/certify_triaxial_core_sign.py` from the repository root with python-flint, NumPy and SciPy to reproduce the [one-wave triaxial certificate](../notes/affine-radial-benchmark-certificate.md). It recomputes the angular modes, the outgoing and interior radial enclosures, and the negative eigenvalue upper bound at \(k=5\). The [run record](triaxial-core-sign.txt) gives the tested versions.
+
 [Curvature versus amplitude](certify_curvature_vs_amplitude.py) uses python-flint to certify a point on a physical sphere scattering ray where the scattered modulus equals one but the farthest-wall curvature condition fails. [Tail and interval estimates](../notes/curvature-vs-amplitude.md)
 
 The [fitted-inner certificate](../notes/refined-inner-maximality.md#reproduction-and-proof-scope) gives the replay commands for the accessible sphere and ray, the interior core, complex clearance and centered scalings. All use the first five coefficients of the fitted geometry.

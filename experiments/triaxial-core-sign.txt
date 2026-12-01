@@ -1,0 +1,16 @@
+python 3.12.3, python-flint 0.9.0, SciPy 1.18.1, NumPy 2.5.5
+Command: python experiments/certify_triaxial_core_sign.py
+Round cutoff 38; Arb precision 128 bits; no angular cache.
+
+sector=000 count=56 inertia margin>0.5318 angle<=5.599e-08
+sector=001 count=51 inertia margin>0.0376 angle<=2.813e-08
+sector=010 count=49 inertia margin>0.7562 angle<=4.438e-08
+sector=011 count=46 inertia margin>2.142 angle<=4.577e-09
+sector=100 count=45 inertia margin>0.04447 angle<=2.179e-09
+sector=101 count=41 inertia margin>0.9588 angle<=1.285e-08
+sector=110 count=50 inertia margin>0.0381 angle<=5.541e-08
+sector=111 count=47 inertia margin>0.6583 angle<=1.94e-08
+Angular modes below the counting threshold: 385
+Low modes included in the matrix: 282
+Entries Q00, Q01, Q11 of the finite upper matrix: [-379.3929 +/- 2.35e-5] [-9.47692 +/- 6.55e-6] [-362.8616 +/- 6.00e-5]
+Gershgorin upper bound on the largest physical eigenvalue: [-353.38470682741863274577516394123777492 +/- 6.29e-36]
