@@ -43,6 +43,7 @@ public import InverseScattering.ComplexSourceDecay
 public import InverseScattering.ComponentMonodromyAveraging
 public import InverseScattering.CompressedTrace
 public import InverseScattering.ConeTiltEnvelope
+public import InverseScattering.ConjugateMeridianLayer
 public import InverseScattering.ContactHeightSeparation
 public import InverseScattering.ConvexShellBand
 public import InverseScattering.ConvexShellTuning
@@ -57,6 +58,7 @@ public import InverseScattering.EllipsoidHerglotz
 public import InverseScattering.EllipticSection
 public import InverseScattering.EqualProbeEnergy
 public import InverseScattering.EquatorialCandidates
+public import InverseScattering.EquatorialChebyshev
 public import InverseScattering.EquatorialSectionEscape
 public import InverseScattering.EquatorialFlux
 public import InverseScattering.EscapeRay
@@ -99,6 +101,7 @@ public import InverseScattering.FoldedPolynomialParameters
 public import InverseScattering.ForbiddenStripComparison
 public import InverseScattering.ForcedRadialWronskian
 public import InverseScattering.FrequencyAngleSeparation
+public import InverseScattering.FrequencyTranslationPressure
 public import InverseScattering.FrequencyWitness
 public import InverseScattering.FutureMeridianFloor
 public import InverseScattering.GapIntegral
@@ -117,6 +120,7 @@ public import InverseScattering.InteriorSamples
 public import InverseScattering.InwardRadialODE
 public import InverseScattering.InwardRay
 public import InverseScattering.IrrationalRadialOrbit
+public import InverseScattering.LaurentMeridianWidth
 public import InverseScattering.LemniscateFocus
 public import InverseScattering.LobedMeridianClearance
 public import InverseScattering.LocalizedRows
@@ -129,6 +133,7 @@ public import InverseScattering.MeridianContactStability
 public import InverseScattering.MeridianCriticalLimit
 public import InverseScattering.MeridianCriticalPolynomial
 public import InverseScattering.MeridianCuspOrder
+public import InverseScattering.MeridianLayerContinuation
 public import InverseScattering.MeridianLocalExclusion
 public import InverseScattering.MeridianPhaseJet
 public import InverseScattering.MeridianRamification
@@ -168,12 +173,18 @@ public import InverseScattering.PointSourceTrialError
 public import InverseScattering.PoleAxialWeights
 public import InverseScattering.PolePhaseSeparation
 public import InverseScattering.PolarReceiverGap
+public import InverseScattering.PolynomialMeridianSupport
 public import InverseScattering.PolynomialMeridians
 public import InverseScattering.PolynomialRadiusNodal
 public import InverseScattering.PositiveOrbitPolynomial
 public import InverseScattering.ProbePhase
 public import InverseScattering.ProlateSeparation
 public import InverseScattering.PuncturedExterior
+public import InverseScattering.QuarticExterior
+public import InverseScattering.QuarticFarField
+public import InverseScattering.QuarticMeridianChart
+public import InverseScattering.QuarticMeridianLayer
+public import InverseScattering.QuarticShellTrace
 public import InverseScattering.RadialCollarPoincare
 public import InverseScattering.RadialIntervalTrace
 public import InverseScattering.RadialPressureKernel

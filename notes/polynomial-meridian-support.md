@@ -1,0 +1,56 @@
+# A transverse disk forced by one plane wave on a polynomial wall
+
+Let the smooth outer sound-soft solid of revolution have meridian \(\rho^2=P(z)\) on its physical axial interval, with \(P\) a real polynomial. Put \(S(z)=P(z)+z^2\). Suppose \(S\) has degree \(n>2\), and its global maximum \(M\) on the **whole real line** is attained at some \(b\) strictly inside the physical interval with \(P(b)>0\). There is an \(h>0\) depending only on this outer wall and choice of branch such that the convex hull of the horizontal projection of every matching strict inner solid contains the centered disk of radius \(h\). Here a match means equality of the full complex far field for one common plane wave at any positive wavenumber. The inner obstacle may have any shape, with smooth boundary, connected exterior and strict enclosure. No uniform clearance or upper frequency bound enters the theorem.
+
+For the strictly convex quartic outer body \(x_1^2+x_2^2+z^2+z^4<1\), the disk has radius **at least \(3/5\)**. For example, every strictly enclosed coaxial inner with horizontal projection radius at most \(3/5\) is distinguished at every positive wavenumber, regardless of its axial height and the shell spectrum. More generally a single deficient horizontal support direction suffices, including for non-axisymmetric inners. The conclusion concerns the convex hull, so a necessary support in each direction need not be attained on the same horizontal section.
+
+## Following a positive real level to complex infinity
+
+Lift the real half-line \(\sigma\in[M,\infty)\) through the polynomial \(S(z)=\sigma\), starting at \(z=b\). A lift exists even through a critical value: locally a nonconstant holomorphic map is a power in a holomorphic coordinate. There are only finitely many critical values, and polynomial properness prevents escape at any finite value. For \(\sigma>M\) every lift is nonreal by the global maximum hypothesis. Choose the square root
+\[
+ \rho^2=\sigma-z^2,\qquad \rho(M)=\sqrt{P(b)}>0.
+\]
+The radicand never belongs to the nonpositive real axis: for nonreal \(z\), reality of \(z^2\) forces \(z\) purely imaginary, when \(\sigma-z^2>0\). Here \(M=P(b)+b^2>0\). Thus \(u=\operatorname{Re}\rho>0\) on the entire lift. Writing \(\rho=u+iv,\ z=x+iy\), the real level equation gives \(uv+xy=0\) and
+\[
+             u^2\sigma=(u^2-y^2)(u^2+x^2).
+\]
+Hence \(u>|y|\). At infinity \(|z|=O(\sigma^{1/n})\), \(\rho/\sqrt\sigma\to1\), and \(u-|y|\to\infty\). The continuous function attains a strictly positive minimum
+\[
+                    h=\min_{\sigma\ge M}(u-|y|).
+\]
+An analytic identity propagates across each branch point of the inverse of \(S\) using \(z\) as the local meridian coordinate, because \(\rho\ne0\) on the path. The lifted path itself only needs to be continuous there.
+
+Fix a real horizontal unit vector \(e\) and set \(X=\rho e+z e_z\). For a real source \(Y\), the zero set of the bilinear squared distance \(Q_Y=(X-Y)\cdot(X-Y)\) is the real circle centered at \(\operatorname{Re}X\), of radius \(|\operatorname{Im}X|\), in the plane perpendicular to \(\operatorname{Im}X\). When the imaginary part vanishes it is the single real point. All its horizontal coordinates along \(e\) lie in \([u-|y|,u+|y|]\). Indeed the extremal displacement along \(e\) equals the circle radius times the length of the orthogonal projection of \(e\) into its plane, which is exactly \(|y|\). The same coordinate interval contains the entire filled circle. This disk is exactly the set where the squared distance is real and nonpositive. Thus if \(\sup_{Y\in\bar D}Y\cdot e<h\), every source squared distance avoids the principal square-root cut on the whole path. The conjugate lift gives the very same circles.
+
+At a match the physical total field of the inner obstacle vanishes on the real outer wall, by exterior Rellich and continuation. It equals the incident wave plus an outgoing single layer with the actual inner Neumann density (up to normal orientation). Each compact part of the lifted path has positive minimum \(|Q_Y|\) over that path and the compact source wall. Starting from the positive physical root, continue the kernel in overlapping complex meridian neighborhoods, uniformly in the real sources. Integrating gives an analytic continuation of the physical layer. The zero trace on a real arc at \(z=b\) continues along either lift. No global branch of a square root over the whole wall curve is required. [Classical shell matching](shell-matching.md) · [Physical layer and continuation](algebraic-wall-source-concentration.md)
+
+On either tail \(Q_Y=\sigma-2X\cdot Y+|Y|^2=\sigma+O(\sqrt\sigma)\) uniformly in the bounded sources. Each continued square root is \(\pm(\sqrt\sigma+O(1))\). Consequently the continued scattered field is \(O_{D,k}(\sigma^{-1/2})\), on either lift and for either kernel sheet. For each \(\sigma\) the moduli of the plane wave at \(X\) and \(\bar X\) multiply to one. A pair of vanishing total fields would therefore require at least one scattered modulus to be at least one arbitrarily far along the lifts. This contradicts the bound. Rotating the meridian gives the condition on every support direction, which is equivalent to disk containment in the closed convex hull by hyperplane separation. In particular the physical outer Neumann trace cannot equal any resonant shell normal trace when any of these support tests fails. [Classical trace equivalence](shell-matching.md)
+
+## Explicit quartic and long inner obstacles
+
+For \(P(z)=1-z^2-z^4\), start at the equator and use \(z=e^{i\pi/4}s\), \(\sigma=1+s^4\), \(s\ge0\). Then \(\rho^2=1+s^4-i s^2\) gives \(u^2\ge1+s^4\). For \(h_0=3/5\), completing squares gives
+\[
+  1+s^4-(s/\sqrt2+h_0)^2
+   =(s^2-1/2)^2+(s/\sqrt2-h_0)^2+3/4-2h_0^2>0 .
+\]
+Therefore \(u-|\operatorname{Im}z|>3/5\) everywhere, with attained minimum. A closed support bound \(\sup Y\cdot e\le3/5\) suffices to exclude a match. The Hessian of \(x_1^2+x_2^2+z^2+z^4\) is positive definite, and its unit level is regular, giving a smooth strictly convex outer wall. For any \(0<L<\sqrt{(\sqrt5-1)/2}\), the coaxial ellipsoid with axial semiaxis \(L\) and transverse semiaxes \(3/5\) is strictly enclosed. The difference \(P(z)-(3/5)^2(1-z^2/L^2)\) is concave in \(z^2\) and positive at both endpoints \(0,L^2\). Thus the test allows axial tips approaching both outer poles. Any smooth enclosed coaxial inner satisfying the support bound works as well.
+
+## Two coordinates of the same boundary source
+
+For this quartic there is more information than the projected disk. For every horizontal unit vector \(e\) a match requires an actual point \(Y\in\partial D\) satisfying all three strict inequalities
+\[
+       Y_z>0,\qquad Y\cdot e>3/5,\qquad Y\cdot e+2Y_z>1 .
+\]
+A second point must satisfy the reflected inequalities with \(-Y_z\) in place of \(Y_z\). In particular, even a transverse radius of \(0.90\) is excluded for every strictly enclosed obstacle confined to \(|z|\le0.05\). The conclusion applies to every frequency and permits arbitrarily many resonant shell modes.
+
+Indeed, if all sources missed every characteristic circle of the chosen positive ray, compactness on each finite stem and the tail bound already proved would give the same contradiction. Thus some real source meets one of the circles. Strict enclosure rules out the initial real wall point, so write \(z=x+ix\) with \(x=s/\sqrt2>0\). Then \(v=-x^2/u\), \(u>1\), and \(u\ge\sqrt{1+s^4}\ge 2x\). For \(a=Y\cdot e,\ b'=Y_z\), the circle bounds give \(a\ge u-x>3/5\). Orthogonality to the imaginary part gives \(b'-x=(a-u)x/u\), hence \(b'\ge x-x^2/u>0\). The same inequalities give \(a+2b'\ge u+x-2x^2/u\ge u>1\). Reflection of the outer meridian supplies the negative-height point without any symmetry requirement on the inner. A compact inner contained in the open equatorial disk can therefore have no sequence of matching smooth inner walls approaching it in Hausdorff distance, even for diverging wavenumbers: the largest projected radius stays strictly below one and the heights tend uniformly to zero.
+
+## What Lean proves for axial incidence on the quartic
+
+The finite-source disk estimate applies even if different source points fail different inequalities in the upper-half witness. Use the ray \(z=(1-i)t\) for the incident wave \(e^{ikz}\), so its modulus is at least one. Put \(R=\sqrt{1+4t^4}\). In this chart \(\rho^2=1+4t^4+2it^2\) and \(\rho^2+z^2=R^2\). Every source in the unit coordinate box satisfies \(|Q_Y-R^2|\le11R\). When \(R\ge22\), the unnormalized kernel has modulus at most \(2e^{11k}/R\), on either square-root sheet. Integration against a continuous complex density on an arbitrary compact finite-measure source space then bounds the layer by this quantity times its actual \(L^1\) norm. The bound tends to zero for each fixed density and wavenumber. [Chart identities](../InverseScattering/QuarticMeridianChart.lean) · [Characteristic disk and slit avoidance](../InverseScattering/PolynomialMeridianSupport.lean) · [Kernel and integral bound](../InverseScattering/ConjugateMeridianLayer.lean)
+
+The Lean theorem applies the holomorphic identity theorem to that source integral on the connected ray. Under the pointwise support deficit, the layer differs from the axial plane wave at every sufficiently small positive real height on the wall. The choice of how close to the equator can depend on the density. It derives continuation and growth directly from the kernel at arbitrary shell multiplicity. The proof starts with the physical outgoing kernel on the real meridian. The more general arbitrary-polynomial, arbitrary-direction result above is a paper theorem. [Holomorphic propagation](../InverseScattering/MeridianLayerContinuation.lean) · [Quartic integral exclusion](../InverseScattering/QuarticMeridianLayer.lean)
+
+On the real wall Lean identifies the chart kernel (including the factor \(1/(4\pi)\)) with the physical acoustic Green kernel and identifies the incident field with \(e^{ikz}\). Equal far fields would force the inner total field to vanish on that wall by the exterior Rellich theorem. Combining this step with the integral exclusion gives different axial far fields. Gluing a hypothetical regular shell mode to the outer field then rules out the outer Neumann trace on the whole shell eigenspace. For the explicit quartic, Lean proves exterior path connectedness and compactness of the inner boundary under strict enclosure. The resulting shell theorem forces a point of the actual inner boundary satisfying all three strict inequalities for the positive first-coordinate direction. It takes the usual real single-layer representation with a continuous density as an explicit analytic input. The outer-wall patch theorem also applies to an enclosing wall containing the same real meridian arc, under its stated exposure, source box and support assumptions. [Physical quartic far fields](../InverseScattering/QuarticFarField.lean) · [Exterior connectedness and boundary witness](../InverseScattering/QuarticExterior.lean) · [Shell normal-trace exclusion](../InverseScattering/QuarticShellTrace.lean)
+
+A large strictly enclosed obstacle can satisfy the necessary support inequalities. Such geometries still require a different test.
