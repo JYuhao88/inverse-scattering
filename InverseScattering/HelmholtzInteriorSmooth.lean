@@ -17,7 +17,9 @@ set_option autoImplicit false
 
 namespace InverseScattering
 
-private theorem integral_eq_zero_of_spherical_integrals
+/-- An integrable field whose integrals on all centered spheres vanish has
+vanishing volume integral, by polar disintegration. -/
+theorem integral_eq_zero_of_spherical_integrals
     {f : Space3 → ℂ} (hf : Integrable f volume)
     (hz : ∀ (r : ℝ), 0 < r → (∫ dir : UnitSphere3, f (r • (dir : Space3))
       ∂(volume : Measure Space3).toSphere) = 0) :

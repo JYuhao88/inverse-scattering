@@ -16,6 +16,7 @@ public import InverseScattering.AtomicWallEscape
 public import InverseScattering.AxialCapacityCross
 public import InverseScattering.AxialDataSymmetry
 public import InverseScattering.AxialDerivativeNonproportional
+public import InverseScattering.AxialInteriorAnalyticBound
 public import InverseScattering.AxialLeakagePlane
 public import InverseScattering.AxialLogMode
 public import InverseScattering.AxialTipJets
@@ -108,7 +109,10 @@ public import InverseScattering.FrequencyWitness
 public import InverseScattering.FutureMeridianFloor
 public import InverseScattering.GapIntegral
 public import InverseScattering.HarmonicSphereOrthogonality
+public import InverseScattering.HelmholtzBallMean
+public import InverseScattering.HelmholtzDirectionalDerivative
 public import InverseScattering.HelmholtzInteriorSmooth
+public import InverseScattering.HelmholtzLineAnalytic
 public import InverseScattering.HelmholtzSphericalMean
 public import InverseScattering.HerglotzAtomicLimit
 public import InverseScattering.HolomorphicLayer
@@ -149,6 +153,7 @@ public import InverseScattering.MeridionalRayMismatch
 public import InverseScattering.MirrorShellModes
 public import InverseScattering.MirrorVariationalModes
 public import InverseScattering.MixedParityJet
+public import InverseScattering.MovingBallEstimate
 public import InverseScattering.NestedFoldOrder
 public import InverseScattering.NodalCandidates
 public import InverseScattering.NodalJetRank
@@ -176,6 +181,7 @@ public import InverseScattering.PointSourceTrialError
 public import InverseScattering.PoleAxialWeights
 public import InverseScattering.PolePhaseSeparation
 public import InverseScattering.PolarAxisAngularMoment
+public import InverseScattering.PolarAxisDerivativeContact
 public import InverseScattering.PolarAxisShellTrace
 public import InverseScattering.PolarAxisZeroCount
 public import InverseScattering.PolarReceiverGap

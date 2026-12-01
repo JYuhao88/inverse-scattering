@@ -66,7 +66,7 @@ The resulting kernel has exact integral
 \]
 All lower derivatives of \(f\) are bounded. Thus the first singularity obtained by moving the far physical axis germ down the real axis is exactly \(\alpha\). For \(m>0\) the singularity first appears in a derivative. The coefficient and order are independent of which sufficiently high slice is inverted, by uniqueness of \(f\).
 
-For a classical shell mode the [physical endpoint theorem in Lean](../InverseScattering/PolarAxisShellTrace.lean) constructs the glued inner total field and carries its far-axis identity to an upper last contact. Given a compact-source physical Green representation, the [outgoing axis layer](../InverseScattering/PhysicalAxisGreen.lean) is real analytic on the unobstructed ray. The endpoint theorem handles either a contact already above the fold or divergence of the field value at the fold; the paper argument above also handles divergence first appearing in a higher derivative.
+For a classical shell mode the [physical endpoint theorem in Lean](../InverseScattering/PolarAxisShellTrace.lean) constructs the glued inner total field and carries its far-axis identity to an upper last contact. Given a compact-source physical Green representation, the [outgoing axis layer](../InverseScattering/PhysicalAxisGreen.lean) is real analytic on the unobstructed ray. The endpoint theorem handles either a contact already above the fold or divergence of the field value at the fold; the [higher-order endpoint theorem](../InverseScattering/PolarAxisDerivativeContact.lean) uses [line analyticity from the PDE](helmholtz-line-analytic.md) and a smooth one-sided axial representative at a boundary contact when the first divergence appears in a derivative.
 
 ## Allowed tips of a matching obstacle
 
