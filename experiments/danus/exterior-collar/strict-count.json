@@ -1,0 +1,29 @@
+{
+  "proposal": {
+    "statement": "If A is a bounded connected open subset of R^3, C is an open subset of A, and A contains a nonempty open set disjoint from C, then lambda_(3N)(A)<s whenever N distinct connected components of C each have two independent H1_0 Dirichlet eigenfunctions at s. Eigenvalues count multiplicity.",
+    "proof": "Each selected bounded connected component has compact Dirichlet resolvent and simple first eigenvalue (positivity improving Dirichlet heat semigroup). Its two eigenfunctions at s imply its ground eigenvalue is smaller than s. Orthonormalize the two and adjoin its ground state. Zero extension of all these functions into A preserves mass and energy on each component by compact smooth approximation in H1_0. Distinct components are orthogonal in both forms. This yields a 3N dimensional span with all Rayleigh quotients at most s. If lambda_(3N)(A)>=s, impose orthogonality to every eigenfunction of A below s; fewer than 3N independent constraints leave a nonzero vector. Its spectral expansion in A has Rayleigh quotient at least s, hence exactly s and all coefficients above s vanish. Thus it is an eigenfunction on A. It vanishes on the given nonempty open set, contrary to interior unique continuation for the constant coefficient Helmholtz equation."
+  },
+  "verification": {
+    "id": "0687e938e677facb",
+    "timestamp_utc": "2026-12-01T01:20:05.644975+00:00",
+    "author": "lb-submission-f0fface9953d",
+    "kind": "verification",
+    "claim": "If A is a bounded connected open subset of R^3, C is an open subset of A, and A contains a nonempty open set disjoint from C, then lambda_(3N)(A)<s whenever N distinct connected components of C each have two independent H1_0 Dirichlet eigenfunctions at s. Eigenvalues count multiplicity.",
+    "evidence": "verdict: correct",
+    "verifiable": false,
+    "status": "open",
+    "fact_id": "01ba1166d950a763",
+    "links": {
+      "source_id": null,
+      "predecessors": []
+    },
+    "glossary": {},
+    "verdict": "correct",
+    "write_error": null,
+    "verification_report": {
+      "summary": "The proof correctly constructs three mutually form-orthogonal trial directions per component, applies the min-max/spectral argument, and obtains an eigenfunction supported in C whose vanishing on a nonempty open subset contradicts unique continuation. The stated hypotheses are used, and no prohibited source citation or unsupported conditional narrowing appears.",
+      "critical_errors": [],
+      "gaps": []
+    }
+  }
+}

@@ -29,7 +29,7 @@ coordinate directions. -/
 noncomputable def axialRotation (t : ℝ) : Space3 ≃ₗᵢ[ℝ] Space3 :=
   skewAdjointFlow J (planeGenerator_mem_skewAdjoint 0 1) t
 
-private theorem axialRotation_apply_exp (t : ℝ) (x : Space3) :
+theorem axialRotation_apply_exp (t : ℝ) (x : Space3) :
     axialRotation t x = exp (t • J) x :=
   skewAdjointFlow_apply J (planeGenerator_mem_skewAdjoint 0 1) t x
 
@@ -37,7 +37,7 @@ private theorem axialRotation_apply_exp (t : ℝ) (x : Space3) :
   rw [axialRotation_apply_exp, show (0 : ℝ) • J = 0 from zero_smul ℝ J, exp_zero,
     one_apply_eq_self]
 
-private theorem axialRotation_hasDerivAt_zero (x : Space3) :
+theorem axialRotation_hasDerivAt_zero (x : Space3) :
     HasDerivAt (fun t => axialRotation t x) (J x) 0 := by
   let : NormedAlgebra ℚ (Space3 →L[ℝ] Space3) :=
     NormedAlgebra.restrictScalars ℚ ℝ (Space3 →L[ℝ] Space3)

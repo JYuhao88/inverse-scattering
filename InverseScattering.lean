@@ -9,6 +9,7 @@ public import InverseScattering.AnnulusTuningJacobian
 public import InverseScattering.AtomicResidual
 public import InverseScattering.AtomicWallEscape
 public import InverseScattering.AxialCapacityCross
+public import InverseScattering.AxialDataSymmetry
 public import InverseScattering.AxialDerivativeNonproportional
 public import InverseScattering.AxialLeakagePlane
 public import InverseScattering.AxialLogMode
@@ -17,6 +18,7 @@ public import InverseScattering.AzimuthalEnergyCutoff
 public import InverseScattering.AzimuthalTraceGrowth
 public import InverseScattering.BaireFrequencyTail
 public import InverseScattering.BallNodalProjection
+public import InverseScattering.BarrierEnclosure
 public import InverseScattering.BoundaryDensityTransfer
 public import InverseScattering.BoundaryGeneratorSpace
 public import InverseScattering.CapacityCapGap
@@ -64,6 +66,7 @@ public import InverseScattering.FiniteSupportOrdering
 public import InverseScattering.FirstOrdinateContact
 public import InverseScattering.FixedRotationTests
 public import InverseScattering.FixedProjectorTest
+public import InverseScattering.FlatReferencePerturbation
 public import InverseScattering.FocalAngularConcentration
 public import InverseScattering.FocalKernelTail
 public import InverseScattering.FocalSupport
@@ -134,12 +137,14 @@ public import InverseScattering.NodalResidualCores
 public import InverseScattering.NodalContactClearance
 public import InverseScattering.NodalCutoff
 public import InverseScattering.NodalPersistence
+public import InverseScattering.NodalSpatialVariance
 public import InverseScattering.NonmonotoneGoursat
 public import InverseScattering.NormalPatchMismatch
 public import InverseScattering.NormalRayGap
 public import InverseScattering.ObstacleMembershipPacking
 public import InverseScattering.OddNodalShell
 public import InverseScattering.OpposedAtomicChannels
+public import InverseScattering.OppositePolynomialPhases
 public import InverseScattering.OrdinateReflectionSupport
 public import InverseScattering.OrdinateRootPassage
 public import InverseScattering.OscillatoryBeltPairing
@@ -147,6 +152,7 @@ public import InverseScattering.OuterSphereContinuation
 public import InverseScattering.ParityGeneratorMatch
 public import InverseScattering.ParityGeneratorPencil
 public import InverseScattering.PhysicalMeridianFlux
+public import InverseScattering.PointSourceTrialError
 public import InverseScattering.PoleAxialWeights
 public import InverseScattering.PolePhaseSeparation
 public import InverseScattering.PolarReceiverGap
@@ -155,6 +161,7 @@ public import InverseScattering.PositiveOrbitPolynomial
 public import InverseScattering.ProbePhase
 public import InverseScattering.ProlateSeparation
 public import InverseScattering.PuncturedExterior
+public import InverseScattering.RadialCollarPoincare
 public import InverseScattering.RadialIntervalTrace
 public import InverseScattering.RadialPressureKernel
 public import InverseScattering.RadialPressurePhase
@@ -219,6 +226,7 @@ public import InverseScattering.StandingWave
 public import InverseScattering.StripSampleBudget
 public import InverseScattering.SwitchingWallJet
 public import InverseScattering.TangentWallJet
+public import InverseScattering.TiltedSectionEscape
 public import InverseScattering.TraceODEWitness
 public import InverseScattering.TracePerturbation
 public import InverseScattering.TraceWitness

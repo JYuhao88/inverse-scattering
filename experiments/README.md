@@ -1,5 +1,7 @@
 # Numerical searches and interval certificates
 
+The [fitted-inner certificate](../notes/refined-inner-maximality.md#reproduction-and-proof-scope) gives the replay commands for the accessible sphere and ray, the interior core, complex clearance and centered scalings. All use the first five coefficients of the fitted geometry.
+
 The [annular double-resonance certificate](certify_annulus_double_crossing.py) encloses the planar radius ratio and wavenumber that start the [exact three-dimensional construction](../notes/double-ring-physical-traces.md). Run `python experiments/certify_annulus_double_crossing.py` from the repository root in an environment with `python-flint`. The script checks the Bessel determinant signs and mode indices, and bounds the least singular values of the two physical disk probe matrices.
 
 [The forward disk checker](certify_disk_forward_monotonicity.py) uses python-flint to bound both the extinction and the derivative of squared forward intensity on every point of \([1/2,32]\), and bounds the low-argument interval separately. Run it with the same interpreter from the repository root. Its [transfer to a shell resonance](../notes/disk-forward-monotonicity.md) uses a nonzero planar angular order and requires the specified meridian convergence for a three-dimensional ring.

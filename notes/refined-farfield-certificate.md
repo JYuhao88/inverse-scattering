@@ -2,6 +2,8 @@
 
 Consider the ten decimal entries in the [frozen spectral fit](../experiments/baseline/refined_pair.json) as exact rationals. The first five are the coefficients of the inner radius \(R_i\) in \(P_0,P_2,P_4,P_6,P_8\). The last five give the radial gap \(R_o-R_i\) in the same basis. Each of the ten entries can change independently by at most \(10^{-5}\), and \(1-10^{-5}\le k\le1+10^{-5}\). The incident wave is \(e^{ikz}\) of unit amplitude. Use \(u^s(r\omega)=e^{ikr}A(\omega)/r+O(r^{-2})\) and ordinary surface area on the unit observation sphere.
 
+Using only the first five coefficients, a [separate accessible-sphere certificate](refined-inner-maximality.md) now treats every strictly enclosing comparison and distinguishes the reference from every connected comparison containing a specified core ball near \(k=1\).
+
 For every pair and frequency in this box, the [interval checker](../experiments/certify_refined_farfield.py) gives the following strict lower bounds.
 
 | Quantity | Lower bound |

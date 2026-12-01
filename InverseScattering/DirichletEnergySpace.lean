@@ -74,6 +74,13 @@ def dirichletTestGraphs (Ω : Set Space3) : Set (ShellEnergyData Ω) :=
   {V | ∃ φ : Space3 → ℂ, ContDiff ℝ ∞ φ ∧ HasCompactSupport φ ∧ tsupport φ ⊆ Ω ∧
     RepresentsShellEnergy V φ}
 
+/-- Membership in the compact test graph records its smooth, compactly
+supported classical representative and the three derivative representatives. -/
+theorem mem_dirichletTestGraphs_iff {Ω : Set Space3} {V : ShellEnergyData Ω} :
+    V ∈ dirichletTestGraphs Ω ↔ ∃ φ : Space3 → ℂ,
+      ContDiff ℝ ∞ φ ∧ HasCompactSupport φ ∧ tsupport φ ⊆ Ω ∧
+        RepresentsShellEnergy V φ := Iff.rfl
+
 theorem exists_shellEnergyData_of_compact_C1 {Ω : Set Space3} {φ : Space3 → ℂ}
     (hφ : ContDiff ℝ 1 φ) (hc : HasCompactSupport φ) :
     ∃ V : ShellEnergyData Ω, RepresentsShellEnergy V φ := by
