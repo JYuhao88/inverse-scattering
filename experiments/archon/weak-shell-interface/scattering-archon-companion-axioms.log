@@ -1,0 +1,3 @@
+'InverseScattering.shellL2ZeroExtend_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.shellEnergyZeroExtend_mem_energyGraphs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.shellEnergyGraphUniv_weakDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]

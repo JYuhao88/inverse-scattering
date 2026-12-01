@@ -1,0 +1,8 @@
+'InverseScattering.hasPhysicalFarField_unique_amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.soundSoftFarField_eq_of_eqOn_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.actualInnerFarField_eq_of_contactShell_continuous_rep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InverseScattering.actualInnerFarField_eq_of_contactShell_interface' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

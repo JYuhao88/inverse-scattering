@@ -1,0 +1,73 @@
+[ARCHON] Archon CLI: 0.3.3   Project: (missing)
+[ARCHON] ⚠ Project has no VERSION file (initialized with an older Archon).
+Phase 1  Setting up .archon/ state directory
+[ARCHON] › Created directory tree
+[ARCHON] › Copied 6 new template file(s)
+[ARCHON] ✓ State directory ready
+Phase 2  Copying prompts
+[ARCHON] ✓ Copied 10 prompt(s)
+[ARCHON] ✓ Copied 6 prover-modes file(s)
+Phase 3  Bootstrapping Lean project (lake, git, mathlib, blueprint)
+[ARCHON] ⚠ `leanblueprint` is not on PATH — will skip blueprint scaffold (run:
+[ARCHON] › Added '.lake/' to .gitignore
+[ARCHON] › Added '.archon/' to .gitignore
+[ARCHON] › Lake project already present (toml)
+[ARCHON] › Mathlib dependency already declared
+[ARCHON] › Created references/ directory
+[ARCHON] › Created archon-protected.yaml template
+[ARCHON] ⚠ git init was expected to have run in Git.__init__
+[ARCHON] Skipped: leanblueprint scaffolding (disabled by options)
+[ARCHON] ⚠ Backed up existing README.md to
+[ARCHON] › Wrote README.md skeleton
+[ARCHON] › Wrote references/summary.md skeleton
+[ARCHON] Stage detection: polish (404 Lean files, 2663 declarations, 0 sorries)
+[ARCHON] ✓ Bootstrap complete
+Phase 4  Installing lean-lsp MCP server (project scope)
+[ARCHON] ✓ archon-lean-lsp added
+Phase 5  Installing Archon skills
+[ARCHON] › Registering archon-local marketplace
+[ARCHON] ✓ Registered archon-local marketplace
+[ARCHON] › Installing lean4 plugin (project scope)
+[ARCHON] ✓ lean4@archon-local installed
+[ARCHON] ✓ Copied archon-informal-agent.py
+[ARCHON] ✓ Copied archon-subagent.py
+[ARCHON] ✓ Copied subagent descriptor blueprint-clean.md
+[ARCHON] ✓ Copied subagent descriptor blueprint-reviewer.md
+[ARCHON] ✓ Copied subagent descriptor blueprint-writer.md
+[ARCHON] ✓ Copied subagent descriptor dag-walker.md
+[ARCHON] ✓ Copied subagent descriptor debug-agent.md
+[ARCHON] ✓ Copied subagent descriptor effort-breaker.md
+[ARCHON] ✓ Copied subagent descriptor lean-auditor.md
+[ARCHON] ✓ Copied subagent descriptor lean-scaffolder.md
+[ARCHON] ✓ Copied subagent descriptor lean-vs-blueprint-checker.md
+[ARCHON] ✓ Copied subagent descriptor mathlib-analogist.md
+[ARCHON] ✓ Copied subagent descriptor progress-critic.md
+[ARCHON] ✓ Copied subagent descriptor refactor.md
+[ARCHON] ✓ Copied subagent descriptor reference-retriever.md
+[ARCHON] ✓ Copied subagent descriptor strategy-auditor.md
+[ARCHON] ✓ Copied subagent descriptor strategy-critic.md
+Phase 6  Checking for conflicting global lean4-skills
+[ARCHON] ✓ No conflicting global lean4-skills detected
+Phase 9  Project config (.archon/config.json) and .env
+[ARCHON] › Wrote .archon/.env (alternative-provider keys, gitignored)
+[ARCHON] › .archon/config.json updated — new keys added (your existing values
+[ARCHON] ✓ Project config ready
+[ARCHON] › Handing off to the configured harness for the semantic pass.
+[ARCHON] Agent model: None  via native login (init)
+{"type":"thread.started","thread_id":"01a231d6-8c48-7020-bf14-c1e4745ab165"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_57","type":"agent_message","text":"Init complete. Recorded the single `WeakShellGluing.lean` objective in `.archon/PROGRESS.md`, with stage `autoformalize`.\n\nDoctor completed with two optional warnings. Baseline build passed; zero sorries; audited dependencies use only standard axioms. Committed modules and toolchain remain unchanged.\n\n[Verification report](/private/tmp/scattering-archon-shell-lean/.archon/logs/init-doctor.md). The weak-converse proof remains pending."}}
+[ARCHON] ✓ Init complete — stage is now: autoformalize
+[ARCHON] › Next: archon loop /private/tmp/scattering-archon-shell-lean
+Phase 8  Protected declarations
+[ARCHON] archon-protected.yaml is empty — no declarations are currently
+[ARCHON] › List declarations you want Archon to treat as read-only in
+Phase 10  Inner git (.archon/.git)
+[ARCHON] › Initialized inner git at .archon/git-dir
+[ARCHON] ✓ Inner git first commit: c5c34e2
+Phase 11  Secret-detection git hooks
+[ARCHON] › Installed inner git (.archon/git-dir) pre-commit hook at
+[ARCHON] › Installed inner git (.archon/git-dir) pre-push hook at
+[ARCHON] ✓ Secret-detection active: 2 hook(s) installed. pre-commit auto-scrubs
+Phase 12  Version stamp
+[ARCHON] ✓ Stamped project version: 0.3.3

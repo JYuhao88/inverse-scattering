@@ -1,0 +1,24 @@
+[ARCHON] ✓ Core loop roles use non-Claude harnesses; skipping Claude Code auth
+[ARCHON] Archon CLI: 0.3.3   Project: (missing)
+[ARCHON] ⚠ Project has no VERSION file (initialized with an older Archon).
+[ARCHON] ⚠ No API keys for informal agent (DEEPSEEK_API_KEY / MOONSHOT_API_KEY /
+[ARCHON] › Provers will work without it, but may struggle on hard sorries where
+[ARCHON] Starting sorry count: 0
+[ARCHON] To visualize progress and logs, run: `archon dashboard
+[ARCHON] › Log dir:
+Phase 1  Plan agent
+[ARCHON] Agent model: gpt-6-astra  via native login (plan)
+[ARCHON] Plan phase finished (669s)
+[ARCHON] ✓  archon[001/plan] 1f2ccff
+[ARCHON] › Validating plan output…
+[ARCHON] objective 'InverseScattering/WeakShellGluing.lean': no existing file —
+Phase 2  Prover agent(s) — serial
+[ARCHON] objective 'InverseScattering/WeakShellGluing.lean': no existing file —
+[ARCHON] Agent model: gpt-6-astra  via native login (prover)
+[ARCHON] Prover phase finished (110s)
+[ARCHON] ✓  archon[001/prover] 5654ae0
+[ARCHON] ⚠ Sorry count unchanged: 0
+[ARCHON] Iteration 1 complete (781s)
+[ARCHON] ⚠ Reached max iterations (1). Stopping.
+[ARCHON] Sorries: 0 -> 0 (0 resolved)
+[ARCHON] Total wall time: 781s
