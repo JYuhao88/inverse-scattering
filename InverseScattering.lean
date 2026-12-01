@@ -334,6 +334,7 @@ public import InverseScattering.TransverseModeMoments
 public import InverseScattering.TransverseOscillatoryIntegral
 public import InverseScattering.TransverseSupportGap
 public import InverseScattering.TriaxialAngularDeficit
+public import InverseScattering.TriaxialConfocalProjection
 public import InverseScattering.TriaxialFocalDisk
 public import InverseScattering.TriaxialMovingMeridian
 public import InverseScattering.TrialFarField

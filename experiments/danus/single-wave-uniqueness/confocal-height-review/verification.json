@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct as a conditional theorem under the four explicitly stipulated exact-ellipsoid inputs and the stated scattering theory. Sequential checking validates the factorial spectral-tail argument, weighted norm equivalence, projection-compatible outgoing inversion, polynomial multiplier estimates after flattening, and the Neumann-series identification with the physical field. A sufficiently large fixed finite angular weight supplies normally convergent continuation through the signed radial interval containing zero, with uniform convergence for the compact frequency and incidence parameters. Holomorphic division at the moving wall and the supplied slicing argument preserve the common-zero dimension bound on compact shells. Accessible maximal-radius wall patches then force comparisons toward the focal disk. The missing-patch argument identifies every Hausdorff limit with that disk; exposed vertical endpoints contradict the existence of an interior point with two nonzero limiting face values. These steps require no uniform geometric regularity of the comparison sequence. The nonquadric example and convexity assertion also follow. The outgoing-resolvent citation was checked by arXiv theorem search followed by the web fallback: [Dyatlov–Zworski, Theorem 4.4 and the obstacle example in Section 4.2](https://math.mit.edu/~dyatlov/res/res_final.pdf#page=233) supplies the relevant meromorphic resolvent framework; the stipulated positive-energy uniqueness and local regularity give the compact-band bound. Acceptance treats inputs (i)–(iv) as hypotheses, not as independently verified conclusions of the linked reference notes. No hard-prohibition violation was identified.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

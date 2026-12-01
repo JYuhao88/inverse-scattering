@@ -1,0 +1,37 @@
+# An analytic confocal-height neighborhood of a triaxial ellipsoid
+
+Fix a triaxial reference \(D_b\) in its principal confocal coordinates and a frequency interval \(0<k_-\le k_+<\infty\). Write \(\Pi_n\) for the round spherical harmonic projections and set
+\[
+ {\cal A}_\tau(f)=\sum_{n\ge0}(1+n)^6 e^{\tau n}\|\Pi_n f\|_{L^2(S^2)} .
+\]
+There exist \(\tau,\delta>0\) such that every real \(f\) with \({\cal A}_\tau(f)<\delta\) defines a smooth strictly convex solid with confocal wall \(r=r_b+f(\omega)\). At every \(k\in[k_-,k_+]\) and every real unit incidence direction its full complex far field determines it among bounded smooth obstacles with connected exterior. This is an open ball in the indicated analytic height norm. The proof extends the [polynomial confocal-height theorem](confocal-polynomial-height-transfer.md) by an operator multiplier estimate.
+
+## Multipliers in the exponential norm
+
+Use the round \(L^2_\tau\) and \(H^2_\tau\) norms of the polynomial proof. If \(h_n\) is a spherical harmonic of degree \(n\), its multiplication operator \(M_{h_n}\) has block entries \(\Pi_i M_{h_n}\Pi_j=0\) for \(|i-j|>n\). For \(i>j+n\) this follows by restricting polynomials to the sphere, and for \(j>i+n\) apply the same fact to its adjoint \(M_{\overline{h_n}}\). Every block has unweighted operator norm at most \(\|h_n\|_\infty\). After conjugation by the exponential weights, row and column sums of the block norm majorant are at most \((2n+1)e^{\tau n}\|h_n\|_\infty\). Schur's inequality thus gives
+\[
+  \|M_{h_n}\|_{L^2_\tau\to L^2_\tau}
+               \le (2n+1)e^{\tau n}\|h_n\|_\infty .
+\]
+The same formula applies on the radial cylinder, since multiplication is independent of \(r\). Each rotation derivative \(L_i\) preserves round degree and has \(L^2\) operator norm at most \(\sqrt{n(n+1)}\) on degree \(n\). The spherical addition theorem bounds point evaluation on this block by \(\sqrt{(2n+1)/(4\pi)}\). Hence for any ordered product \(L^\alpha\) of at most two rotations,
+\[
+ \|M_{L^\alpha f}\|_{L^2_\tau\to L^2_\tau}
+ \le C\sum_{n\ge0}(1+n)^{|\alpha|+3/2}e^{\tau n}\|\Pi_n f\|_2
+ \le C{\cal A}_\tau(f).
+ \tag{1}
+\]
+The multiplier series converges in operator norm, and the coefficients and their displayed derivatives also converge uniformly in the real chart. [Addition theorem and continuation of spherical harmonics](triaxial-complex-modes.md#complex-angular-evaluation)
+
+Flatten with \(F_f(r,\omega)=(r+\chi(r)f(\omega),\omega)\), using the same fixed radial cutoff as for the polynomial proof. The chain rule replaces \(\partial_r\) by \(J^{-1}\partial_r\) and \(L_i\) by \(L_i-\chi(L_i f)J^{-1}\partial_r\), where \(J=1+\chi'f\). The coefficient differences in the transformed premultiplied equation are sums of products of smooth radial functions, reference polynomial multipliers, \(f\) and its rotation derivatives of order at most two, and powers of \(J^{-1}\). The reciprocal is given by a convergent multiplier series when \(C\|\chi'\|_\infty{\cal A}_\tau(f)<1\). Every difference term has at least one small factor by (1). Thus the transformed operator differs from the reference by \(O({\cal A}_\tau(f))\) from \(H^2_\tau\) to \(L^2_\tau\), uniformly for the indicated frequencies. The weighted resolvent and incident lift from the polynomial proof now give the physical outgoing solution by the same Neumann inversion, with \(O({\cal A}_\tau(f))\) difference from the reference in the weighted Cauchy data on the unshifted outer slice. [Weighted outgoing inversion](confocal-polynomial-height-transfer.md#outgoing-inversion-after-flattening)
+
+## One weight through the disk and uniform uniqueness
+
+Choose first one bounded complex radial rectangle containing a fixed real signed interval through \(r=0\), the physical wall and the unshifted Cauchy slice. Keep the rectangle disjoint from the zeros of \(D(r)=(r^2+\beta_1)(r^2+\beta_2)\). Also choose one bounded complex angular neighborhood of the real sphere in its unit quadric. On this fixed product the separated radial continuation and complex angular evaluation cost \(e^{C(1+n)}\) per joint mode, with \(C\) uniform on the compact frequency band. Choose \(\tau>C\) with positive spare margin and enlarge it, if necessary, so that \(\tau>\log(2\sup\|\omega\|)\) on the angular neighborhood. The same angular evaluation bound for the round harmonics shows that the wall height \(f\) itself is holomorphic and \(O({\cal A}_\tau(f))\) uniformly there. Its fixed finite derivatives are also small on smaller charts. This yields a strictly convex smooth wall by real \(C^2\) closeness and permits holomorphic flattening near the wall by the local shift \(r\mapsto r+f(\omega)\).
+
+The single chosen weight gives convergence of the physical total fields on the fixed signed product and hence all compact real shells with \(r>0\) within it. It also gives convergence of the two separate focal-disk face germs. Near the wall, flattening by the local analytic shift and dividing by the fixed simple radial factor preserve locally uniform convergence. The disk endpoint and geometric confinement proof of the polynomial theorem therefore apply to any alleged sequence \({\cal A}_\tau(f_j)\to0\) with distinct same-data smooth competitors. Although the compact zero-set argument is applied separately on shells \(r\ge r_{\min}>0\), it does not enter the choice of \(\tau\). Along a subsequence the frequencies converge in \([k_-,k_+]\) and directions in \(S^2\). The limiting reference field is identified by physical exterior convergence and holomorphic identity. Thus the resulting contradiction gives one \(\delta>0\) for the entire band and all directions, without any continuity requirement on choices of eigenspace bases. [Shell confinement and disk endpoint](confocal-polynomial-height-transfer.md#confinement-and-the-limiting-disk)
+
+Under a physical dilation by \(s>0\), \((r_b,\beta_i,f)\) becomes \((sr_b,s^2\beta_i,sf)\) and the corresponding frequencies become \(k/s\). One can therefore take the same \(\tau\) and radius \(s\delta\) on the dilated band, since \({\cal A}_\tau(sf)=s{\cal A}_\tau(f)\). The assertion is for each bounded positive band.
+
+## A nonpolynomial example
+
+Take \(f(\omega)=\varepsilon(\cosh(\omega_1\omega_2)-1)\). The \(j\)-th Taylor term has degree at most \(4j\) and coefficient \(1/(2j)!\). Its \({\cal A}_\tau\) norm is bounded by a constant times \((1+4j)^7 e^{4j\tau}/(2j)!\), so \(f\) has finite norm for every finite \(\tau\). On the equator the parameter \(t=e^{i\theta}\) makes \(\omega_1\omega_2=(t^2-t^{-2})/(4i)\). The hyperbolic cosine of this Laurent polynomial grows faster than any power along a suitable complex ray, so the height is not a spherical polynomial for \(\varepsilon\ne0\). All three principal-axis intercepts are unchanged. The wall has all three coordinate mirrors, so an ellipsoid representing it would be centered and principal-axis diagonal. Its intercepts would make it the reference ellipsoid, which the nonzero change of height rules out. For example, take reference semiaxes \(3,2,1\) and small positive \(\varepsilon\). Then the perturbed solid contains \(B_1\), and \(\lambda_3(D_f)\le\lambda_3(B_1)<25\). Indeed, \(\sin x-x\cos x\) changes sign between \(\pi\) and \(3\pi/2<5\); its zero gives three degree-one Dirichlet modes on \(B_1\) below \(25\). A band containing \(k=5\) therefore gives uniqueness above the third eigenvalue threshold.
