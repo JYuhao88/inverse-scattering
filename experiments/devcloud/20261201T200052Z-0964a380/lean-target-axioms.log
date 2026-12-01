@@ -1,0 +1,2 @@
+'InverseScattering.twisting_rim_incompatible_orders' depends on axioms: [propext, Quot.sound]
+'InverseScattering.twisting_rim_period_offset_unique' depends on axioms: [propext, Classical.choice, Quot.sound]

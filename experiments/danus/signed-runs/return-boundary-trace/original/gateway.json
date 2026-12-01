@@ -1,0 +1,48 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "State the quartic application with explicit equations for D and I, the parameter, k and axial direction, the candidate regularity and connectedness assumptions, equality of the full complex far fields, strict containment, axis avoidance, and the required spectral inequality. Cite 44da4a40bd3ba0e6 where rotation, north nodal transfer, and first-contact transversality are used. Prove or cite the finite-envelope assertion; one option is d8352ab801b2abc0 followed by the finite-union and escape-ray argument already outlined. Then choose a small ball about the inner north pole in the common unbounded exterior and choose V compactly inside its connected I-side. Alternatively, submit only the general estimates and star-shaped corollary, removing the unsupported quartic application.",
+  "verification_report": {
+    "summary": "The general estimate (1), the irregular-domain truncation and min-max argument, the layer-potential area estimate (2), and the algebraic area lower bound pass the mathematical check. The stated star-shaped pressure constant follows from the coercivity and forcing formulas in [Spence et al., Theorem 1.1 and (1.16)–(1.18)](https://people.bath.ac.uk/eas25/papers/scom.pdf), located by web fallback after arXiv theorem search returned no matching result. The full submission is nevertheless incomplete: its quartic application is not self-contained and retains unsupported internal dependencies. The supplied application details explain the consequences of north transfer and a finite envelope, but do not establish both inputs with the required citations or complete arguments.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement: final sentence concerning the earlier nested outer-quartic axis-avoiding setting",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The earlier setting does not define the outer solid D, the prescribed inner quartic I, the axial incident direction, or the precise matching subfamily. In particular, the relationship between that application and the standing requirement lambda_2(I)>k^2 is left implicit. Referencing estimates in the accompanying proof does not supply these missing application hypotheses."
+      },
+      {
+        "location": "Quartic application and Application details: rotation invariance, north nodal transfer, and first-contact transversality",
+        "issue": "These substantive inputs are invoked through quartic-inner-wall-transfer.md and the phrase 'the preceding result', without a signed fact_id or a proof of those inputs in this submission. The supplied second-arc argument starts by treating C as rotational and later uses the transferred north zero and transverse first contact. The accessible fact 44da4a40bd3ba0e6 states precisely the relevant rotation, north-transfer, and first-contact conclusions under explicit quartic matching hypotheses, but the submission must identify that dependency and match its hypotheses. The second-arc argument does not itself prove these earlier results."
+      },
+      {
+        "location": "Application details: common cap paragraph and final paragraph beginning 'The uniform V uses the finite filled-envelope construction'",
+        "issue": "The existence of a finite witness union whose fill contains every candidate is asserted, not proved. The final paragraph correctly explains why such an envelope would give a common exterior neighborhood of the north pole and hence a common V, but that explanation is conditional on the unestablished finite-witness assertion. The relative link matching-inner-envelope.md is not a signed fact citation. Individual strict containment and individual avoidance of the axis do not by themselves provide a uniform clearance for an arbitrary family. An available repair is to cite the finite-realization theorem d8352ab801b2abc0, with its connected smooth-domain hypotheses checked, and take the union of all members of the subfamily; alternatively supply the finite-envelope proof or its exact signed fact_id."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "A+",
+    "A_C",
+    "A_D",
+    "A_I",
+    "B_r(y)",
+    "B_{d/2}",
+    "C_I",
+    "C_V",
+    "C_V+",
+    "Delta",
+    "L_I",
+    "S_k",
+    "V_0",
+    "c_V",
+    "dS_x",
+    "nu_C",
+    "s_1",
+    "s_2",
+    "u_C",
+    "u_C(p)",
+    "v_+",
+    "z_C",
+    "{a}"
+  ]
+}

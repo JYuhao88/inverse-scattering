@@ -1,0 +1,4 @@
+'InverseScattering.irrational_helix_label_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.helix_degree_eq_of_irrational_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.not_isSquare_of_emod_nine_eq_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.rational_helix_square_ne' depends on axioms: [propext, Classical.choice, Quot.sound]

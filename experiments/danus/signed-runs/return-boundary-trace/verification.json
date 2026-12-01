@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Unique continuation and the traveling incident wave ensure every real phase is nontrivial on V; the zero-integral choice therefore gives a>0. Continuity of the boundary majorant and positive-level truncation justify the H_0^1(W) tests without boundary regularity of W. The disjoint tests, the full-multiplicity min-max characterization of lambda_2(I), Poisson duality, and harmonic mean-value estimate give exactly the stated c_V. Layer-cake integration and the outgoing single-layer representation give the area inequality and its stated quadratic inversion. The external reference was searched through arXiv theorem search first and then verified in the cited paper: [Spence et al., Theorem 1.1 and equations (1.16)-(1.18)](https://people.bath.ac.uk/eas25/papers/scom.pdf). After translation to z_C, its coercivity constant is at least h_0/2 and its three-dimensional plane-wave forcing has modulus at most 1+2kR_0; Cauchy-Schwarz and the divergence theorem give the claimed G. Internal facts 44da4a40bd3ba0e6 and d8352ab801b2abc0 were read, match the uses made here, and contain no inherited unproven conditional premise in their statements. The application uses only the former's rotation and north-cap conclusions. Finiteness from the latter, axis avoidance, convexity of I, and Rellich continuation establish a common V and identical fields there. No first-eigenvalue exclusion for W is needed. No hard-prohibition violation, critical error, or gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

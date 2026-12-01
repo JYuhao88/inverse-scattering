@@ -1,0 +1,6 @@
+'InverseScattering.integrable_of_quadratic_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.integral_le_area_mul_add_tail_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.integral_le_two_sqrt_area_mul_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.integral_inv_dist_le_two_sqrt_area_mul_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

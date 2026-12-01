@@ -1,0 +1,6 @@
+import InverseScattering.HelicalRimResonance
+
+#print axioms InverseScattering.irrational_helix_label_eq
+#print axioms InverseScattering.helix_degree_eq_of_irrational_offset
+#print axioms InverseScattering.not_isSquare_of_emod_nine_eq_six
+#print axioms InverseScattering.rational_helix_square_ne

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The tubular metric, gauge conjugation, and quadratic anisotropic coefficients give the stated B and H, including the curvature-derivative terms. The parity-projected transverse recurrence gives the amplitude equation without dividing by A; longitudinal operator products retain the angular factor that vanishes on the model rays. Finite transverse order and independence of the physical quadratures justify the spectral multiplicity obstruction. Kenig–Zhao, Theorem 1.1, was checked after arXiv theorem search via the paper https://arxiv.org/html/2107.06324; its local harmonic Dirichlet hypotheses apply to the harmonic lift on the smooth exterior boundary. Signed facts a25d15ab3759ba59 and 94f4d1fdcedefdda were read, support the cited circular inputs, and contain no prohibited conditional premises. The eigenvalue-splitting and constant-shift arguments establish the dense G_delta assertion, including relative density among positive profiles. The energy cutoff and normalized quadratic-form estimates justify compact-band stability. Collar transport preserves the required local jets and exposure. For the identity chart, integration by parts requires only B nonnegative; the ellipse estimate H <= 1641/8 < 360 and the explicit graph modifications establish the claimed all-frequency examples. No hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

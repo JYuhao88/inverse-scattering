@@ -1,0 +1,6 @@
+import InverseScattering.ReturnBoundaryKernel
+
+#print axioms InverseScattering.integrable_of_quadratic_tail
+#print axioms InverseScattering.integral_le_area_mul_add_tail_div
+#print axioms InverseScattering.integral_le_two_sqrt_area_mul_tail
+#print axioms InverseScattering.integral_inv_dist_le_two_sqrt_area_mul_growth

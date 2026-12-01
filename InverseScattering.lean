@@ -153,6 +153,7 @@ public import InverseScattering.HarmonicReceiverTail
 public import InverseScattering.HarmonicSphereOrthogonality
 public import InverseScattering.HelmholtzBallMean
 public import InverseScattering.HelmholtzDirectionalDerivative
+public import InverseScattering.HelicalRimResonance
 public import InverseScattering.HelmholtzInteriorSmooth
 public import InverseScattering.HelmholtzLineAnalytic
 public import InverseScattering.HelmholtzSphericalMean
@@ -266,6 +267,7 @@ public import InverseScattering.QuarticHalfspace
 public import InverseScattering.QuarticMeridianChart
 public import InverseScattering.QuarticMeridianLayer
 public import InverseScattering.QuarticShellTrace
+public import InverseScattering.QuarticVisibleCap
 public import InverseScattering.RadialBallTraceEnergy
 public import InverseScattering.RadialCollarPoincare
 public import InverseScattering.RadialIntervalTrace
@@ -293,6 +295,7 @@ public import InverseScattering.ResonantScatteringChannel
 public import InverseScattering.ResonantShapeDirections
 public import InverseScattering.ResonantTraceOrders
 public import InverseScattering.ResonantWallProbe
+public import InverseScattering.ReturnBoundaryKernel
 public import InverseScattering.RingFrequencySplit
 public import InverseScattering.RingTraceObservation
 public import InverseScattering.ScaleFiniteness
@@ -361,6 +364,7 @@ public import InverseScattering.TriaxialMovingMeridian
 public import InverseScattering.TrialFarField
 public import InverseScattering.TwoCuspCapacity
 public import InverseScattering.TwoWallResidual
+public import InverseScattering.TwistingRimPeriod
 public import InverseScattering.UpstreamCollarGap
 public import InverseScattering.UpstreamRay
 public import InverseScattering.VariationalShellMatching

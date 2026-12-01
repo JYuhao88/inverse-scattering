@@ -1,0 +1,13 @@
+import InverseScattering.QuarticVisibleCap
+
+#print axioms InverseScattering.quarticVisibleCapOuterRadius_lt
+#print axioms InverseScattering.quarticVisibleCapMargin_five_sixths
+#print axioms InverseScattering.quarticVisibleCapMargin_five_sixths_gt
+#print axioms InverseScattering.quarticVisibleCapMargin_five_sixths_pos
+#print axioms InverseScattering.quarticVisibleCapHeight_five_sixths
+#print axioms InverseScattering.quarticVisibleCapAreaDensity_le_four
+#print axioms InverseScattering.quarticVisibleCapAreaDensity_sub_factor
+#print axioms InverseScattering.quarticVisibleCapAreaDensity_le_sq
+#print axioms InverseScattering.quarticVisibleCapSqrtAreaDensity_lt
+#print axioms InverseScattering.quarticVisibleCapAreaDensity_geometry
+#print axioms InverseScattering.quarticVisibleCapArea_lt

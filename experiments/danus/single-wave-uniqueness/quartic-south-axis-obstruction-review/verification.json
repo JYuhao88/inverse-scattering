@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Equal far fields give exterior equality, and unique continuation of the rotation derivative, together with boundary Cauchy uniqueness, forces rotational symmetry of C without assuming it. The distributional argument gives the stated single-layer sign and total-field density. Under the negation of the conclusion, smoothness at a possible axial contact at height -1/2 gives the required quadratic height bound and transverse separation of order L^(-1/2). The cuts, even-winding square roots, source-continuity argument, and nested notched contours are valid; their clearances give the uniform O(L) bound for H_-. Formula (1) agrees with the physical axial germ by exterior Cauchy and with the nearby field by the axisymmetric Helmholtz Taylor recurrence. Its continuation reaches the south pole and the complex quartic meridian without a contour singularity. The simple zero of B squared transfers the actual nodal-wall identity to this continuation. On the complex turn, the characteristic parameters stay separated from the contour, yielding O(L^(1/2) exp(CkL)) scattered-field growth. At theta = sigma*pi/4, the incident modulus is exp(kL^2 + O(kL)), which cannot be canceled. The L-dependent contours retain the same physical starting germ and uniform estimates. Rellich's lemma was checked by arXiv theorem search followed by a matching statement in [Kress, Lemma 2.1](https://num.math.uni-goettingen.de/kress/looking-back.pdf#page=3). There are no internal fact citations requiring chain checks and no hard-prohibition violations. The strict axial conclusion follows for both signs of the incident direction.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

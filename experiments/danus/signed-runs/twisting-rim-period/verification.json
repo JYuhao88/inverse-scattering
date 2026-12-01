@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Equality of the physical jets follows from the exposed-wedge hypothesis and [Colton–Kress, Lemma 2.2](https://num.math.uni-goettingen.de/bibi/preprintserie/preprints/kress/colton-kress-2009.pdf). The harmonic lift satisfies the local smooth Dini-domain hypotheses of [Kenig–Zhao, Theorem 1.1](https://arxiv.org/abs/2107.06324), providing the finite vanishing order needed to select a globally minimal transverse degree. Internal fact cb3ea26eea9e08c7 was read and has no prohibited conditional-premise defect; the supplied direct finite-jet calculation correctly extends its recurrence to zeros of the real leading coefficient. The gauge, cubic straightening, and degree-n+2 trace calculation give the stated amplitude equation. The simple-zero analysis correctly yields nonnegative integer orders, unique continuation across each zero, and the even-sum condition. Symmetric arclength principal values give the necessary period condition, and the sine-product construction proves sufficiency for the amplitude equation alone. The offset conclusions follow from the affine change in that period integral. For the two prescribed ratios the orders are n/2 and 3n/2+1, whose sum is odd. The rotating-frame solid-torus construction realizes the specified cubic coefficients with connected exteriors and an exposed rim; its principal value is zero. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The cited facts cb3ea26eea9e08c7 and 88a20a7a926b9bdb were read and contain no prohibited conditional narrowing. Their finite-jet calculation supports the signed amplitude identity, including its use with vanishing leading coefficients and over formal Taylor series. The external search was performed in the required order; [Kenig–Zhao, Theorem 1.1](https://arxiv.org/html/2107.06324) was verified in the paper and applies to the nontrivial harmonic lift on the smooth local product domain. On the open arc, the minimal transverse amplitude solves a nonsingular first-order equation and is nowhere zero. Its boundedness at the endpoint, together with tau tending to zero, proves the asserted negative-infinite integral limit without any finite-order assumption. The flat rotating-frame example has B=0 and nonzero twist on the positive interval; the described capped disk sweeps realize bounded smooth connected obstacles with connected exteriors and an escaping common wedge. At a finite-order twist zero, the formal leading coefficient has finite order p, and the nonzero factor 2p+ell forces B to have exactly order ell−1. Consequently the global amplitude equation has only simple logarithmic singularities. Smooth continuation forces the stated nonnegative integer residues and even total parity; symmetric arclength integration gives the principal-value condition. The sine-product integrating factor proves sufficiency for the scalar equation at the specified degree, without asserting sufficiency for physical scattering fields. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,12 @@
+{
+  "run_id": "20261201T195242Z_58df7abdc489",
+  "project_id": "single-wave-uniqueness",
+  "fact_id": "62f77667dc6a48b8",
+  "verification_id": "ae8ce3d4b78adaad",
+  "verdict": "correct",
+  "verification_ledger_sha256": "ede225dc51d0f244f249585c7bbe3afe57d7987626ece7d85db90525fd0f05fd",
+  "verification_sha256": "d31f24eaec33617fc39f455f47a583991fdf34a723ebd91d7e9ef5fe596b6683",
+  "proposal_sha256": "6c68ed9c1da6897f1547115c64d43a08e29b777dcdded362fd4c93e950f3fbdd",
+  "native_gateway_sha256": "eb2fa937c5dc29dc72df0cb80dce6305e35a80d8172f89cf86997ce27a847dff",
+  "fact_sha256": "a6819f8e8b2189c4f15fc2100c313d548b509757faa6fff2646c83bec8600ed9"
+}

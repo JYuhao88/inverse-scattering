@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Equality on the exposed common exterior transfers both wall traces to the same smooth jet. The harmonic lift gives finite boundary order: the smooth product boundary satisfies the Dini hypotheses of [Kenig–Zhao, Theorem 1.1](https://arxiv.org/html/2107.06324), and a finite initial frequency bound is available for the nontrivial smooth lift. The conjugated operator, quadratic angular coefficients, and two-ray compatibility calculation give exactly (bA')'+HA=6(n+1)(n+3)(gamma2-gamma1)A, including n=2. The helix reduction and endpoint integrations correctly yield the Legendre spectrum and one-dimensional amplitude spaces; the cited [Legendre equation](https://dlmf.nist.gov/14.2.E1) matches this use. The rational-pitch obstruction and the irrational-defect argument using two independent physical quadratures follow. Crosswise integration proves countability of offsets even for sign-changing or degenerate b, and the energy identity proves the stated positivity exclusion. Smooth tube constructions realize the prescribed jets while preserving connected exteriors and exposure. The periodic version has the required cancellation of boundary terms. [Colton–Kress, Lemma 2.2](https://num.math.uni-goettingen.de/bibi/preprintserie/preprints/kress/colton-kress-2009.pdf) verifies the Rellich step. External theorem searches were performed before checking the cited sources. Internal fact b470ad99adf17865 was read; its statement contains no prohibited conditional premise, and the present nonplanar calculation is supplied independently. No hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

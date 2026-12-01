@@ -1,0 +1,7 @@
+Source HEAD a49ebbfbfac5e1430d72e0fc6fac17a0ebabf3a3 plus the synchronized working tree
+VM-208-8-tencentos
+Tue Dec  1 20:12:16 UTC 2026
+lake build InverseScattering.QuarticVisibleCap
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [2832/2832] Built InverseScattering.QuarticVisibleCap (2.5s)
+Build completed successfully (2832 jobs).
