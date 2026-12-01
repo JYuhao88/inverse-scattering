@@ -1,0 +1,10 @@
+{
+  "actual_process_exit_code": 0,
+  "target": {
+    "file": "InverseScattering/WeakShellGluing.lean",
+    "status": "done",
+    "mode": "mathlib-build",
+    "sessionId": "01a231e8-d60c-7730-872a-76db12e53edf"
+  },
+  "zero_source_sorry_count": 0
+}
