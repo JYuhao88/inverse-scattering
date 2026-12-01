@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The statement is self-contained, and the sequential argument establishes the claimed uniform separation. The cited facts 816c26e730b01514 and abc74555ae2c77e3 were read and support the specific squeeze convergence, outgoing coefficient, real-phase energy, and punctured ball continuation inputs used here; neither cited statement has an unproven residual-narrowing premise. Covariance correctly restores unit incident amplitude. Nonremovability of every nonzero real ball phase follows even at reference-ball eigenfrequencies, because a removable phase would extend as a finite sum of regular eigenmodes decaying at infinity, contrary to its incident term. Distinct singular centers therefore give independence of all 2q limiting quadratures, including repeated or opposite limiting incidences. Per-mode convergence establishes coefficient coercivity without assuming near-field convergence from far-field convergence. The Herglotz correction has the correct incoming cancellation sign, and the spherical boundary estimate gives uniform H1 bounds for the normalized combinations. Their strong L2 limits remain orthonormal; continuation and regularity at the centers force their exterior parts to vanish, giving 2q independent real Dirichlet eigenfunctions in P and contradicting the multiplicity hypothesis. The repeated-direction exception, half-turn spectral range, full-rotation consequence, and smooth crossing-geometry example also follow. No additional external-paper reference requires checking, and no hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

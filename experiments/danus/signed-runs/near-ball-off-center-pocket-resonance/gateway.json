@@ -1,0 +1,30 @@
+{
+  "accepted": true,
+  "fact_id": "591ef14fdc9db36f",
+  "undefined_symbols": [
+    "A_C(\\cdot;k,d)",
+    "A_C(·;k,d)",
+    "A_E",
+    "A_{j,\\ell m}",
+    "B_s(p)",
+    "B_{b+\\epsilon}(c)",
+    "B_{b-\\epsilon}(c)",
+    "Delta",
+    "P_1",
+    "P_i",
+    "Q_{\\ell+1}",
+    "Q_{\\ell-1}",
+    "T_k",
+    "U_B",
+    "j_1(x)",
+    "k_j",
+    "k_jr",
+    "m_i(k)",
+    "u_{C_j}",
+    "v_1",
+    "v_2",
+    "v_{\\ell,j}",
+    "xi_j",
+    "xi_{\\ell,j}"
+  ]
+}

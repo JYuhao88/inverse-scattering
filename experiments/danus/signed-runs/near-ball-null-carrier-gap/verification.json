@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The normalized energy argument establishes shape-uniform H1 bounds using connectedness and the null-volume hypothesis; for the ball-plus-null carrier, the strict first-eigenvalue inequality excludes the remaining interior limit. The squeezed reference converges to the ball field. Its punctured-space continuation, identification almost everywhere with the comparison limit, and H1 removability of the center give the required contradiction. Enclosing-sphere compactness and analyticity justify finite receivers in every open aperture. The uniformly coercive static form and O(k) perturbation establish the shape-uniform capacity asymptotic and the extension to 0<k<=K. The spherical-function identities agree with [DLMF 10.49.17–18](https://dlmf.nist.gov/10.49), [10.50.1](https://dlmf.nist.gov/10.50), and [10.51](https://dlmf.nist.gov/10.51). The reference-convergence, continuation, and static arguments are justified in the submitted text independently of its supplementary relative links. The half-radius illustration remains conditional on the corresponding separately established gap and its hypotheses. No prohibited premise or substantive gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

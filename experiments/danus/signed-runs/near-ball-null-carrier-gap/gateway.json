@@ -1,0 +1,20 @@
+{
+  "accepted": true,
+  "fact_id": "51b5f42064e5ea0b",
+  "undefined_symbols": [
+    "A_C(\\omega_i;k,d)",
+    "A_E",
+    "B_R",
+    "B_s",
+    "B_s(c')",
+    "B_{2\\rho}(c)",
+    "B_{b+\\epsilon}(c)",
+    "B_{b-\\epsilon}(c)",
+    "Delta",
+    "T_k",
+    "U_B",
+    "h_{\\ell-1}",
+    "k_j",
+    "w_j+(1-\\chi)"
+  ]
+}

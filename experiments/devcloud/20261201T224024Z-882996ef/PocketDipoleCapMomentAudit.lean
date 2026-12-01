@@ -1,0 +1,3 @@
+import InverseScattering.PocketDipoleCapMoment
+
+#print axioms InverseScattering.pocketDipoleCapMoment_integral_ge

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The normalized energy argument establishes the shape-uniform bounds; connectedness and null volume eliminate the comparison limit, while the spectral inequality handles the ball-plus-null carrier. Squeezed-reference convergence, continuation of the ball field, and H1 removability of the center justify the full-pattern contradiction. Compactness and analytic continuation yield finite receivers in every open aperture. The static coercivity and uniform DtN perturbation justify the capacity-based extension to zero frequency. The special-function identities agree with [DLMF 10.49.17–18](https://dlmf.nist.gov/10.49.E18), [10.50.1](https://dlmf.nist.gov/10.50.E1), and [10.51.2](https://dlmf.nist.gov/10.51.E2); the ball-series decay is consistent with [DLMF 10.19](https://dlmf.nist.gov/10.19). The supplied arguments establish the needed claims without relying on the supplementary relative markdown links. No hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
