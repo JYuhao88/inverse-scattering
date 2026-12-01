@@ -1,0 +1,18 @@
+{
+  "verification_report": {
+    "summary": "The cylindrical energy bound, weighted radial argument, rectangular partition, numerical cutoffs, and symmetry-breaking nonconvex constructions are valid under the sound-soft interpretation used in the proof. The Rellich reduction is consistent with Lemma 3.5 of [Blasten–Liu, arXiv:1808.01425](https://arxiv.org/html/1808.01425). The written argument does not depend on the linked computational certificates. Acceptance of the submitted statement is nevertheless blocked by missing specifications in the statement itself.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement; opening paragraph and scattering reduction of the proof",
+        "issue": "Hard Prohibition P6: statement is not self-contained; it does not specify sound-soft obstacles or a Dirichlet scattering problem. Smoothness, regularity, nesting, and connected exteriors do not supply a boundary condition. The proof introduces the additional sound-soft assumption and uses it essentially to obtain zero traces on both shell boundaries and membership in H^1_0(W). Thus the proof establishes the sound-soft version, while the submitted statement leaves the scattering model unspecified."
+      },
+      {
+        "location": "Statement, final two sentences about the common-ball ratio and geometric family",
+        "issue": "Hard Prohibition P6: statement is not self-contained; 'common-ball ratio 1/3', 'fixed given geometric parameters', and 'the described family' are not defined there. In particular, the statement does not specify the concentric-ball containments or identify the fixed parameters producing 8pi/3. These are supplied only later in the proof. The constructions themselves support the claims once these meanings are made explicit."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "State explicitly that both obstacles are sound-soft, with total fields satisfying the exterior Helmholtz equation, zero Dirichlet boundary data, and an outgoing scattered field for the same incident wave exp(ik d dot x), |d|=1. Define the common-ball condition as B_(R/3)(0) contained in D_i and D_o contained in B_R(0), in the chosen coordinates. State h=3R/8 and b=4R/5 for the fixed 8pi/3 benchmark, and describe the variable family using b=41R/50 and R/3<h<min(3R/8,pi/k). The existing written proof then supports these explicitly stated sound-soft conclusions."
+}

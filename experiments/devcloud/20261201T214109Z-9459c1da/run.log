@@ -1,0 +1,10 @@
+Source HEAD 704851ba9b379ba988f9faccdba824e5614fed2c plus the synchronized working tree
+VM-208-8-tencentos
+Tue Dec  1 21:41:14 UTC 2026
+python experiments/certify_ball_dipole_collar.py
+Traceback (most recent call last):
+  File "/data/home/felixjjiang/research-compute/inverse-scattering/runs/20261201T214109Z-9459c1da/src/experiments/certify_ball_dipole_collar.py", line 68, in <module>
+    certify()
+  File "/data/home/felixjjiang/research-compute/inverse-scattering/runs/20261201T214109Z-9459c1da/src/experiments/certify_ball_dipole_collar.py", line 60, in certify
+    raise ArithmeticError(f"cell {cell}: {beta_sq=}, {threshold=}")
+ArithmeticError: cell 0: beta_sq=[0.05 +/- 6.16e-3], threshold=[2.1e+1 +/- 0.340]

@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The geometric extension of the compactness argument in fact 816c26e730b01514, the probability-measure normalization, the five-measurement inequality, and the spectral comparison are coherent. The cited spherical Bessel formulas agree with [NIST DLMF §10.49](https://dlmf.nist.gov/10.49). However, the numerical inequalities needed for the explicit endpoint 91/20 remain dependent on a machine computation that has not been reconstructed as a complete written argument, as required by the verifier contract. Thus the submitted proof cannot be accepted; this is a certification gap, not a demonstrated counterexample to the theorem.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Comparing a dipole with the two physical quadratures; final paragraph of Five bounded measurements of the interior restrictions; Python source and Raw DevCloud output",
+        "issue": "The root-endpoint signs, the sign j_2(23/4)>0, and especially the uniform bounds beta^2>0.04834 and energy threshold>20.7843 are supplied through Arb assertions and an aggregate execution log. The written reasoning correctly explains why enclosing interval evaluations would certify the integrals and why substituting a lower bound for beta^2 is valid. It does not, however, reconstruct the actual enclosing estimates and comparisons establishing these numerical claims: the frequency-cell enclosures and the evaluated bounds for the moments, determinant, and denominator are absent. Source code, its hash, and a reported successful run do not supply that missing written derivation under this verifier's explicit text-only certification rule. Consequently the decisive strict inequality in (1), uniformly through k=91/20, is still unsupported by an admissible complete written argument. No execution was performed during verification, and no error in the claimed numerical values is asserted."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "Replace the machine-dependent numerical step with a complete written enclosure proof. Establish the root signs using explicit rational bounds for sine and cosine with stated remainder estimates. For the collar measurements, derive explicit integral formulas or justified interval bounds, then supply sufficient rational bounds for m^2, M, Delta^2, |F_1|^2, and N^2 over the entire frequency interval to prove a uniform lower bound for beta^2 and the strict energy comparison with 8281/400. A finite interval certificate is suitable only if its enclosures and comparisons are justified in the written argument without requiring execution of the supplied program; another aggregate run log alone does not repair the gap. The existing analytic reduction can then be retained."
+}

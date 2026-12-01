@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Alexander duality and the closed-cover Mayer–Vietoris sequence identify Q with reduced singular H_0 of the complement, including irregular overlaps. Exchanging the ordered cover introduces the stated minus sign in the connecting map, whereas the proper half-turn preserves the Alexander-duality orientation. The pocket-orbit formulas follow, including infinite-dimensional cases using finite-support homology classes. Projection onto the odd eigenspace justifies the connectivity criterion; axial invariance supplies a homotopy from the identity to the half-turn on L. The external topology results were checked through arXiv theorem search followed by web verification: [Hatcher, pp. 255–257](https://pi.math.cornell.edu/~hatcher/AT/AT.pdf), [Pardon, Lemmas 3.1–3.2](https://web.math.princeton.edu/~jpardon/manuscripts/08_hilbertsmith.pdf), and [Jordan–Brouwer separation](https://math.berkeley.edu/~kozai/m141f14/jordan-brouwer_solutions.pdf). Internal facts eae7f62b04cb6d27 and 10245083170de24b were read and apply with the stated hypotheses; their statements contain no prohibited residual-narrowing premise. They supply the half-turn exchange alternative, required pocket, and strict annular threshold. The example's disjoint attachment neighborhoods and outward smoothing preserve exactly the shared ball-and-torus overlap, while producing connected smooth solids with connected exteriors inside B_3. Its overlap has one-dimensional first cohomology and trivial half-turn action. The frequency-band contradiction follows. No critical errors, substantive gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

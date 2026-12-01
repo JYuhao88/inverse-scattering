@@ -1,0 +1,7 @@
+Source HEAD 704851ba9b379ba988f9faccdba824e5614fed2c plus the synchronized working tree
+VM-208-8-tencentos
+Tue Dec  1 21:40:06 UTC 2026
+lake build InverseScattering.CapDipoleAngle
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [2432/2432] Built InverseScattering.CapDipoleAngle (2.5s)
+Build completed successfully (2432 jobs).

@@ -1,0 +1,7 @@
+import InverseScattering.ThirdAnnularPhase
+
+#print axioms InverseScattering.thirdAnnularPhasePolynomial_im_pos
+#print axioms InverseScattering.hasDerivAt_thirdAnnularPhasePrimitive
+#print axioms InverseScattering.integral_thirdAnnularPhaseRate_eq
+#print axioms InverseScattering.thirdAnnularPhaseRate_monoOn
+#print axioms InverseScattering.thirdAnnularPhase_one_third_at_seven

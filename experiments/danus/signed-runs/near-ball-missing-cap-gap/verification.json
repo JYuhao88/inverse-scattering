@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification, including its preliminary shape-independent estimates. The statements and relevant proofs of abc74555ae2c77e3 and fa875e73e3a046f5 were inspected; the continuation and outgoing-correction arguments are used within their scope, without importing the latter fact's additional hypotheses. Neither citation introduces an unproved residual-narrowing premise. Following arXiv theorem search, the spherical Hankel identities were checked against [DLMF 10.49.17–18](https://dlmf.nist.gov/10.49) and [DLMF 10.51.2](https://dlmf.nist.gov/10.51). They justify the multiplier sign and perturbation bound. The cutoff argument establishes reference-field convergence under the two inclusions and uniform static estimates without wall regularity constants. The capacity trial gives the stated deficit δ³/(48s²). At positive limiting frequency, normalization bounds the phase coefficients and the outgoing correction bounds both normalized quadratures in H¹. Compactness preserves their orthonormality; continuation identifies their limits throughout the free cap and exterior. Flux convergence on the smaller sphere and lower semicontinuity give a nonpositive form on two independent interior restrictions. This proves the general trial-space assertion without a spectral upper bound. Min–max excludes frequencies below the second ball eigenvalue; at equality, the degree-one eigenfunction continuation contradicts the incident wave's nondecay. The static capacity gap excludes the zero-frequency limit. The shrinking-tolerance contradiction therefore establishes positive ε, γ, and η uniformly over the stated obstacles and directions. No hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

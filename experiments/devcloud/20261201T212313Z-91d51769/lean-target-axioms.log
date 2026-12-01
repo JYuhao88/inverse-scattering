@@ -1,0 +1,5 @@
+'InverseScattering.thirdAnnularPhasePolynomial_im_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.hasDerivAt_thirdAnnularPhasePrimitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.integral_thirdAnnularPhaseRate_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.thirdAnnularPhaseRate_monoOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.thirdAnnularPhase_one_third_at_seven' depends on axioms: [propext, Classical.choice, Quot.sound]

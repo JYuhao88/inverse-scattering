@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Zero extension and vertical slicing give the stated central and skirt bounds. Reflection gives the one-ended interval inequality without requiring a boundary condition at the splitting radius; integrating the tail inequalities correctly produces the radial weight. The alternative comparison identity is also valid. Density, boundary regularity, and Green's identity justify the shell energy quotient. Equality of the complete complex far fields implies equality in the connected outer exterior, while unique continuation and the nondecaying incident plane wave ensure a nonzero shell field. The scattering implication was checked against [Lemma 3.5 and its proof, arXiv:1808.01425](https://arxiv.org/html/1808.01425#S3.SS1), including its outgoing-wave and connectedness assumptions. The rectangular partition uses disjoint strips and the appropriate transverse derivative on each. Both numerical cutoffs and the parameter interval approaching 3 pi are correct. The ellipsoids have strict nesting, ball, disk, and height margins. Area dominance forces any symmetry of a perturbed wall to preserve its original triaxial ellipsoid; the isolated displacement then eliminates every nonidentity symmetry. The shrinking inward dimple yields nonconvexity while preserving the required geometry and exterior connectedness. The statement is self-contained, and no hard prohibition is violated. Acceptance rests on the written mathematical argument, independently of the supplementary Lean and build-log claims; no executable mathematical computation was used.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

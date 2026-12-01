@@ -36,6 +36,7 @@ public import InverseScattering.BarrierEnclosure
 public import InverseScattering.BilinearRadiationResidual
 public import InverseScattering.BoundaryDensityTransfer
 public import InverseScattering.BoundaryGeneratorSpace
+public import InverseScattering.CapDipoleAngle
 public import InverseScattering.CapacityCapGap
 public import InverseScattering.CapacityVolume
 public import InverseScattering.CarrierSpectralTest
@@ -317,6 +318,7 @@ public import InverseScattering.SchwarzStripExhaustion
 public import InverseScattering.SchwarzTailDerivative
 public import InverseScattering.SchwarzVolterraBound
 public import InverseScattering.SchwarzWeightedTriangle
+public import InverseScattering.ScreenSkirtEnergy
 public import InverseScattering.ShapeJetRank
 public import InverseScattering.ShapeMoment
 public import InverseScattering.ShapePathAvoidance
@@ -354,6 +356,7 @@ public import InverseScattering.TangentWallJet
 public import InverseScattering.TargetProjectionMoments
 public import InverseScattering.ThinMirrorTraceProbe
 public import InverseScattering.ThinShellCurvaturePotential
+public import InverseScattering.ThirdAnnularPhase
 public import InverseScattering.TiltedSectionEscape
 public import InverseScattering.TraceODEWitness
 public import InverseScattering.TracePerturbation
@@ -362,6 +365,7 @@ public import InverseScattering.TranslatedShellCorrelation
 public import InverseScattering.TransparentOrdinateContacts
 public import InverseScattering.TransverseModeMoments
 public import InverseScattering.TransverseOscillatoryIntegral
+public import InverseScattering.TransversePatchRemainder
 public import InverseScattering.TransverseSupportGap
 public import InverseScattering.TriaxialAngularDeficit
 public import InverseScattering.TriaxialConfocalProjection

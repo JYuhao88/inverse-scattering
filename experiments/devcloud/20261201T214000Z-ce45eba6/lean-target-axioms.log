@@ -1,0 +1,3 @@
+'InverseScattering.capDipoleAngle_energy_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.capDipoleAngle_infDist_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.capDipoleAngle_energy_ge_of_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]

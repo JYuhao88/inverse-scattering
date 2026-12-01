@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification, including the appended supporting arguments and clarifications. Two distinct matching incidences supply four independent real chamber eigenfunctions; the antipodal case is justified by outgoing uniqueness and the impossibility of a bounded smooth wall lying in parallel nodal planes. Adding the lower ground state and using the open-omission spectral projection proves the strict five- and ten-mode bounds, including spectral endpoints. The chamber geometry supplies the required omissions, and the concentric-ball exception is excluded by incompatible degree-zero and degree-one phase conditions. Rigid-motion covariance gives the asserted single-incidence symmetry consequence. Signed fact 6d5f71c3d0ce12e6 was read: its hypotheses and conclusion match the detuning application, its statement contains no prohibited conditional narrowing, and the chamber multiplicity bounds give exponent one. The radial ordering and both explicit thresholds follow from the supplied phase calculations. After an unmatched arXiv theorem search, the outgoing radial formulas were confirmed against [NIST DLMF equations 10.49.1 and 10.49.6](https://dlmf.nist.gov/10.49). The analytic Cauchy construction produces the stated crossing sheets and independent real local Helmholtz fields. The polynomial interpolation and small azimuthal perturbation preserve the prescribed finite jets, extreme radii, crossing angle, inversion symmetry, incomparability, and connected common exterior while breaking axial rotational invariance. The global ten-mode argument therefore distinguishes the constructed pair throughout the claimed band. The written derivations suffice without relying on the linked Lean calculation or audit log. No hard-prohibition violation, critical error, or unresolved gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

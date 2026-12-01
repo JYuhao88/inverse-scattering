@@ -1,0 +1,29 @@
+{
+  "accepted": true,
+  "fact_id": "e88fabb44470c1a1",
+  "undefined_symbols": [
+    "(s,t)",
+    "B_X",
+    "B_{3/4}",
+    "B_{b+\\epsilon}",
+    "B_{b-\\delta}(c)",
+    "B_{b-\\epsilon}",
+    "C_b",
+    "Delta",
+    "I_X(y)",
+    "K_0",
+    "X_0",
+    "X_0(s,t)",
+    "X_{C_*}",
+    "dS_j",
+    "e_3",
+    "ik_jd_j",
+    "k_j",
+    "nu_C(y)",
+    "u_C",
+    "u_C(X)",
+    "z_C",
+    "z_C+R(\\theta)",
+    "z_j"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "accepted": true,
+  "fact_id": "95d06c6726382c1c",
+  "undefined_symbols": [
+    "(k,d)",
+    "B_R",
+    "B_R(c)",
+    "D_j",
+    "L+",
+    "X_i",
+    "X_j",
+    "d_1",
+    "d_2",
+    "g_3",
+    "g_3(x)",
+    "m_W",
+    "r_+",
+    "r_+(-\\omega)",
+    "r_+(\\omega)",
+    "u_{d_1}",
+    "u_{d_2}",
+    "v_z(\\rho,0)",
+    "v_{\\rho\\rho}",
+    "v_{zz}",
+    "x_R",
+    "y_t",
+    "y_{1/3}",
+    "{d}"
+  ]
+}

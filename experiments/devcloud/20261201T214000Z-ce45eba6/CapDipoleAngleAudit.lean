@@ -1,0 +1,5 @@
+import InverseScattering.CapDipoleAngle
+
+#print axioms InverseScattering.capDipoleAngle_energy_ge
+#print axioms InverseScattering.capDipoleAngle_infDist_le
+#print axioms InverseScattering.capDipoleAngle_energy_ge_of_restriction

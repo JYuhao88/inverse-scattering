@@ -1,0 +1,8 @@
+Source HEAD 704851ba9b379ba988f9faccdba824e5614fed2c plus the synchronized working tree
+VM-208-8-tencentos
+Tue Dec  1 21:39:32 UTC 2026
+python experiments/certify_ball_dipole_collar.py
+first positive dipole root in [4493409/1000000, 449341/100000]
+14 frequency boxes over [4493/1000, 9/2], 512 radial boxes over [1/2, 19/20]
+lower bound for squared restriction angle: 0.049201459565665572881698608398437500000000000000
+lower energy threshold: [20.377088090133164925515651702880859375000000000 +/- 4.88e-47] > 81/4
