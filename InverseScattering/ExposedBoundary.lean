@@ -15,7 +15,7 @@ namespace InverseScattering
 
 /-- Smaller open charts with connected exterior flank, as supplied by a local
 smooth boundary graph. The open neighborhood can be chosen inside any given one. -/
-def HasConnectedExteriorCharts (D : Set Space3) : Prop :=
+@[expose] def HasConnectedExteriorCharts (D : Set Space3) : Prop :=
   ∀ x ∈ frontier D, ∀ V : Set Space3, IsOpen V → x ∈ V →
     ∃ W : Set Space3, IsOpen W ∧ x ∈ W ∧ W ⊆ V ∧ IsPreconnected (W ∩ (closure D)ᶜ)
 

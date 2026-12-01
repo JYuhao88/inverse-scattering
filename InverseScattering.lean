@@ -116,6 +116,7 @@ public import InverseScattering.FocalDistancePolynomial
 public import InverseScattering.FocalKernelTail
 public import InverseScattering.FocalPatchEquality
 public import InverseScattering.FocalSupport
+public import InverseScattering.FocalTracePeak
 public import InverseScattering.FoldCandidateBarrier
 public import InverseScattering.FoldChronology
 public import InverseScattering.FoldCompactChart
@@ -208,6 +209,7 @@ public import InverseScattering.NodalContactClearance
 public import InverseScattering.NodalCutoff
 public import InverseScattering.NodalPersistence
 public import InverseScattering.NodalSpatialVariance
+public import InverseScattering.NonanalyticWallExposure
 public import InverseScattering.NonmonotoneGoursat
 public import InverseScattering.NormalPatchMismatch
 public import InverseScattering.NormalRayGap
@@ -257,6 +259,7 @@ public import InverseScattering.RadialCollarPoincare
 public import InverseScattering.RadialIntervalTrace
 public import InverseScattering.RadialPressureKernel
 public import InverseScattering.RadialPressurePhase
+public import InverseScattering.RationalLineWitness
 public import InverseScattering.RadiatingComponent
 public import InverseScattering.RadiationGramRecovery
 public import InverseScattering.RankDeficientThreshold
@@ -264,6 +267,7 @@ public import InverseScattering.ReachJacobian
 public import InverseScattering.RecordLobeClearance
 public import InverseScattering.ReducedPhaseSupport
 public import InverseScattering.RefinedSchwarzGeometry
+public import InverseScattering.RegularWallProjection
 public import InverseScattering.ReflectedChordSupport
 public import InverseScattering.ReflectedMeridian
 public import InverseScattering.RelativePhaseIndex
