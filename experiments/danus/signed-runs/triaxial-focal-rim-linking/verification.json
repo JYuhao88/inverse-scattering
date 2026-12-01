@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct under the explicitly stated signed-extension, bilateral-nonextension, and uniform-confinement assumptions. Sequential checking confirms that the two Helmholtz germs off F are distinct, that each transverse crossing of the disk exchanges them, and that single-valued continuation therefore excludes odd-linking loops and every rim point. The statements and proofs of facts 1a4b6e24ebf38166 and 51b5f42064e5ea0b were inspected: their squeeze convergence, reference-independent null-carrier bounds, and analytic finite-receiver compactness arguments support the transfer used here; neither cited statement contains an unproven residual-narrowing premise. The signed-extension and bilateral-cut links concern assumptions already explicit in the candidate statement. For a protruding smooth pocket, the omitted open boundary patch connects the pocket interior and exterior, so the clipped carrier has connected complement. Uniform confinement places matching comparisons near that carrier. Positive limiting frequencies are excluded by the proved obstruction; frequencies tending to zero are excluded by the common-container Dirichlet eigenvalue bound for a nontrivial nested discrepancy. Equal obstacles cannot persist because a squeezed reference contains a fixed open ball away from the limiting wall. The explicit internal carrier is compact, connected, null, strictly inside the stated ellipsoid, and projects onto F; its displayed loop avoids the carrier and has odd linking parity, unchanged by smoothing its corners. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

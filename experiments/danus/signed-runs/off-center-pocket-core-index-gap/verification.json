@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The physical flux identity and orthogonality to the free-core Dirichlet space yield the claimed index bound: the strictly negative image and the nonpositive core subspace form a direct, nonpositive sum whose dimension is bounded by the enclosing ball's negative spectral dimension. Nonresonance of the enclosing ball makes this valid even for neutral core eigenfunctions. The modal formula has the correct sign and normalization. The spherical-function estimates agree with the cited [DLMF Wronskian](https://dlmf.nist.gov/10.50.E1), [explicit formulas](https://dlmf.nist.gov/10.49), [power series](https://dlmf.nist.gov/10.53.E1), and [large-order asymptotics](https://dlmf.nist.gov/10.19.i), checked after arXiv theorem search. Fact abc74555ae2c77e3 supplies the punctured ball continuation with the stated translation and incident phase. This justifies divergence in every nonzero real phase, and the summable upper envelope produces a finite negative-definite test stable under L2 data convergence. The reference-side squeeze argument in fact 816c26e730b01514 applies at every positive limiting frequency and is also reconstructed in the submitted proof. Consequently the proposed failure sequence contradicts the index bound. The spherical-pocket specialization correctly has enclosing index four and four nonpositive core modes, including the three neutral dipoles at the endpoint. Both directly cited fact statements pass the conditional-premise chain check. No hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

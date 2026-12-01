@@ -1,0 +1,5 @@
+import InverseScattering.ExactReferenceClipping
+
+#print axioms InverseScattering.exists_pos_common_sublevel_subset_of_isCompact
+#print axioms InverseScattering.exists_pos_common_sublevel_subset_of_isOpen
+#print axioms InverseScattering.eventually_mem_of_common_sublevel_tendsto_zero

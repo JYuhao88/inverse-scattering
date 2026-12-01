@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The two-sheet continuation and odd-linking obstruction are valid under the analytic assumptions expanded in the proof. The compactness and finite-receiver transfers are supported by the proofs of cited facts 1a4b6e24ebf38166 and 51b5f42064e5ea0b; neither cited statement has the prohibited residual-narrowing defect. The explicit carrier and its odd-linking loop are valid, and the clipping argument works under the intended uniform containment input. However, the submitted statement does not itself specify these load-bearing hypotheses, so it fails the mandatory self-contained-statement check.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement: analytic assumptions and final pocket-wall application",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The phrase 'signed confocal continuation and bilateral nonextension ... as stated in the proof' delegates the precise hypotheses to the proof, and 'the one-sided containment input for exactly matched squeezed references' does not state that input or its uniformity. In particular, the statement initially fixes k and d, whereas the uniform band conclusion needs the analytic assumptions for every possible limiting pair (k,d). The exact-exclusion conclusion on (0,K] needs a containment tolerance uniform over that entire interval and all unit incident directions. These intended assumptions can be recovered from the proof and its cited fact, but must be listed in the candidate statement itself."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "Expand the statement's hypotheses explicitly. Define the signed confocal map and require, for every k>0 and real unit d, a smooth signed extension U agreeing with the physical total for s>0 and solving Helmholtz in every locally invertible signed chart. State that no nonempty relatively open interior focal patch admits one analytic Helmholtz field agreeing with both physical face germs. For the pocket application, state that for each K>0 there is a squeeze tolerance, uniform in 0<k<=K and d, under which exact far-field equality implies C is contained in D, for the obstacle class being considered. With these hypotheses written into the statement, the identified self-containedness gap is removed; no change to the linking argument or explicit carrier construction is required."
+}

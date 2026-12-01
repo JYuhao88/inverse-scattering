@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Fact 516fa3b54dee846f supplies the written bound on the first degree-two root and the higher radial modes; the stated frequency inequalities therefore give enclosing-ball negative index four and exclude spectral equality throughout the band. The volume-preserving pullback, reflection orthogonality, stress-tensor identity, spherical moments, and exact Rayleigh-quotient comparisons establish a strictly negative three-dimensional Dirichlet subspace on the ellipsoid. The hypotheses of the general theorem in fact 53d1b8c25cdfc1c6 are satisfied, including containment of the free core in the enclosing ball, R<|c-p|, and the compact nonresonant frequency band. Its conclusion provides the asserted uniform gap over obstacles and common incident directions. Both cited fact statements were inspected and contain no prohibited residual-narrowing premise. The small-ball example and the one-aperture collar satisfy the required geometric conditions; the collar has a smooth boundary and connected exterior, and its specified interior point intersects every radius-s ball contained in B_R(p). The explicit spherical Bessel formulas were confirmed in [NIST DLMF 10.49.3](https://dlmf.nist.gov/10.49.E3) after the arXiv theorem search returned no matching result. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

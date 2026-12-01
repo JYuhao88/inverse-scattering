@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Fact e229612df3786e44 supplies the exact centered continuation radius, including continuation at the threshold, with matching hypotheses and no P3 chain defect. The connected overlaps of ball exteriors justify simultaneous gluing; nonzero physical scattering excludes an empty intersection. Restriction to circumballs proves the radius identity, and separating enclosing balls prove minimality relative to every compact continuation set. The cutoff construction produces a smooth compact source in any prescribed open neighborhood. The convex parallel-body detour establishes the required connectivity when the obstacle and K_A are disjoint, including lower-dimensional K_A. Under the explicitly assumed common-exterior connectivity, gluing and minimality give the convex-hull equality; extremality and connectedness of the physical exterior establish the subsequent inclusions. Pairwise agreement likewise justifies the finite-family conclusion without requiring connectivity of the intersection of all exterior domains. The literature references were checked after arXiv theorem search: Kusiak–Sylvester, Section 3, Lemma 4 and Theorem 5, support the source construction ([paper](https://sites.math.washington.edu/~sylvest/papers/cscattsupp.pdf)); Potthast–Sylvester–Kusiak, Lemmas 3.1 and 3.3 and Definition 3.2, support the continuation interpretation ([paper](https://sites.math.washington.edu/~sylvest/papers/rangetest.pdf)). The proof supplies its own arguments in the stated outgoing convention. The capacity link is an ancillary remark, not a premise. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The mathematical transfer argument checks out conditional on the two explicitly assumed triaxial inputs. Both geometric cases provide a free focal patch whose two faces belong to the unbounded component, including rim tangency. The comparison compactness argument in signed fact 51b5f42064e5ea0b applies to H, and the stated normalization argument transfers squeezed-reference convergence to the smooth ellipsoid. Signed fact f18ff8ee0cfd3bc5 supplies continuation off the closed focal disk; neither cited fact statement has the prohibited conditional-narrowing defect. The low-frequency uniqueness input was checked by arXiv theorem search followed by the cited [Stefanov–Uhlmann paper](https://www.math.purdue.edu/~stefanop/publications/obst.pdf), whose containing-ball criterion and discrepancy-domain argument apply. Positive-band L2 and finite-aperture gaps follow for comparisons near H. However, the candidate statement fails the required self-containedness check, so the strict verdict is wrong pending a statement repair.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement: 'smooth admissible obstacles D', 'all admissible C', and 'F wholly inside P'",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The term 'admissible' is undefined there, so the statement does not specify the sound-soft Dirichlet boundary condition, boundedness, smoothness of C, or connected-exterior assumptions used by the proof. These are supplied only in the proof's opening restatement and are material to its scattering and discrepancy-domain arguments. The symbol F is also used without being defined in the statement. Thus the proof establishes the explicitly defined class in its opening paragraph, but the standalone candidate statement does not identify that class."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "Rewrite the candidate statement to define D and C as bounded connected smooth sound-soft solids in R^3 with connected exteriors, define P as an open ball, and define F as the filled focal ellipse perpendicular to E's shortest axis. Include the centered homothetic squeeze and wall-neighborhood inclusions explicitly. For the quantitative clause, state that for each compact I contained in (0,infinity) and each nonempty open aperture V, sufficiently small tolerances give positive uniform L2 and finite-receiver max-norm lower bounds for comparisons with closure in that tolerance-neighborhood of H, uniformly over common k in I and d in S^2. Retain the two triaxial inputs as explicit conditional hypotheses. The geometric and compactness argument need not be replaced."
+}

@@ -1,0 +1,5 @@
+import InverseScattering.OblateDipoleBounds
+
+#print axioms InverseScattering.oblateDipole_transverseFactor
+#print axioms InverseScattering.oblateDipole_trialEnergies_lt
+#print axioms InverseScattering.oblateDipole_enclosingBand

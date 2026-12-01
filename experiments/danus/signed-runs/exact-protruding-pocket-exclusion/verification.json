@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct relative to the checked signed inputs 63a027711898835a and 51b5f42064e5ea0b. Neither cited statement has an unproven residual-narrowing premise. Sequentially, the isolated meridional zeros give zero-free escaping rays for almost every exterior point. Squeeze convergence and the uniform outgoing tail then imply that the filled exterior deficit tends to zero. The supplied chamber construction and value truncations justify membership in H^1_0 even for irregular chamber boundaries; a nonzero real component gives the claimed volume lower bound 4*pi^4/(3*K^3). The applicable Faber-Krahn statement for arbitrary finite-volume open sets was confirmed after arXiv theorem search using [van den Berg and Gittins, Introduction](https://arxiv.org/pdf/1607.02087). Thus an exact comparison is eventually contained in the squeezed reference. Clipping the protruding wall leaves a compact null set with connected complement, to which the signed positive-band gap applies. The static squeeze argument covers convergence at zero frequency, and domain monotonicity in a fixed enclosing ball excludes distinct low-frequency matches. Equality of the obstacles is incompatible with concentration near a null carrier. The same clipping reasoning applies to the stated closed-carrier generalization. Finally, a finite net of omitted-patch centers reduces the measured-gap claim to finitely many applications of the signed finite-receiver theorem; its full-pattern version yields Hausdorff convergence for near-match sequences on compact positive bands as the common squeeze and tube tolerance tends to zero. No spectral, capacity, or symmetry hypothesis is needed for the exact exclusion. No applicable hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -97,6 +97,7 @@ public import InverseScattering.EquatorialFlux
 public import InverseScattering.EscapeRay
 public import InverseScattering.EscapeStability
 public import InverseScattering.EssentialMeridianZeros
+public import InverseScattering.ExactReferenceClipping
 public import InverseScattering.ExceptionalFrequencies
 public import InverseScattering.ExceptionalMeasurements
 public import InverseScattering.ExplicitThinMirrorBounds
@@ -224,6 +225,7 @@ public import InverseScattering.NonanalyticWallExposure
 public import InverseScattering.NonmonotoneGoursat
 public import InverseScattering.NormalPatchMismatch
 public import InverseScattering.NormalRayGap
+public import InverseScattering.OblateDipoleBounds
 public import InverseScattering.ObstacleMembershipPacking
 public import InverseScattering.OddNodalShell
 public import InverseScattering.OneSmallObstacleBound

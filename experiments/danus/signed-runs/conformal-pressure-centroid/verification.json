@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Equality of far fields gives equality of the exterior totals by Rellich uniqueness, with the required radiating-difference hypotheses; see [Cakoni–Colton–Monk, Theorem 2.4](https://sites.math.rutgers.edu/~fc292/Cakoni-Colton-Monk-CBMS80.pdf). Strict wall separation supplies the outer Cauchy traces. Unique continuation and the nondecaying incident phase ensure that the shell field and every nonzero real phase combination are nontrivial. The shell-normal signs, all three commutators, and Green's identity give exactly the stated factors in D, B_e, and C_e, also for complex eigenfields. The Airy input agrees with [DLMF 9.2](https://dlmf.nist.gov/9.2), [DLMF 9.9](https://dlmf.nist.gov/9.9), and [DLMF 9.7](https://dlmf.nist.gov/9.7), checked after arXiv theorem search. The ground-state identity, bounded-support approximation, and equality characterization justify strictness. Zero extension and slicing transfer that strict inequality to the shell; optimization gives the stated centroid constant and both supporting-plane bounds. Substitution proves strict positivity of K on all nonzero paired eigentraces, independently of multiplicity, and therefore the nonpositivity exclusion and phase test. The bounded selfadjoint wall-multiplier estimate yields the asserted distance bound in the complex direct-sum surface space. The statement is self-contained, and no prohibited justifications or unproved residual assumptions occur.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

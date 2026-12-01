@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct conditional on the two triaxial results explicitly assumed in the statement. Sequential checking validates confinement to shrinking neighborhoods of H, connectedness of its complement, the comparison-field compactness argument, and convergence of squeezed reference fields to the physical ellipsoid field. The reference-independent estimates and finite-aperture argument are supplied in the proof of signed fact 51b5f42064e5ea0b; the stated adaptation to the smooth ellipsoid preserves their required hypotheses. Signed fact f18ff8ee0cfd3bc5 supplies continuation off the closed focal disk. Neither cited fact statement has a prohibited conditional narrowing. Both spherical-pocket cases correctly expose a focal interior patch whose two faces belong to the unbounded component, giving the assumed bilateral-continuation contradiction. The low-frequency exclusion agrees with the containing-ball uniqueness result and discrepancy-domain argument in [Stefanov–Uhlmann](https://www.math.purdue.edu/~stefanop/publications/obst.pdf), checked after arXiv theorem search. Compactness and analytic continuation in observation direction yield the asserted positive-band L2 gap and a finite nonempty receiver list. Empty H gives vacuous conclusions. The archived reviews of the two assumed inputs are not needed as additional premises. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+'InverseScattering.exists_pos_common_sublevel_subset_of_isCompact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InverseScattering.exists_pos_common_sublevel_subset_of_isOpen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InverseScattering.eventually_mem_of_common_sublevel_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

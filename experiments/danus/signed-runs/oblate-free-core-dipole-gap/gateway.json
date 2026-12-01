@@ -1,0 +1,27 @@
+{
+  "accepted": true,
+  "fact_id": "2ab7b2632238f930",
+  "undefined_symbols": [
+    "A_C",
+    "A_C(\\cdot;k,d)",
+    "B_R(p)",
+    "B_s",
+    "B_s(0)",
+    "B_s(p)",
+    "B_{b+\\epsilon}(c)",
+    "B_{b-\\epsilon}(c)",
+    "e_3",
+    "e_i",
+    "j_1",
+    "j_1(x)",
+    "j_2",
+    "nu_i",
+    "u_0",
+    "u_x",
+    "u_x(y)",
+    "u_y",
+    "u_y(y)",
+    "y_1",
+    "y_2"
+  ]
+}

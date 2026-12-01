@@ -1,0 +1,27 @@
+{
+  "accepted": true,
+  "fact_id": "53d1b8c25cdfc1c6",
+  "undefined_symbols": [
+    "(f,g)",
+    "B_R(p)",
+    "B_s(p)",
+    "B_{b+\\epsilon}(c)",
+    "B_{b-\\epsilon}(c)",
+    "B_{s'}(p)",
+    "I_{\\ell j}",
+    "Q_{\\ell j}",
+    "Q_{\\ell j}(\\xi)",
+    "T_L",
+    "T_L(A)",
+    "T_L(A_C)",
+    "U_B",
+    "U_C",
+    "Y_{\\ell j}",
+    "Y_{\\ell j}(d)",
+    "a_{\\ell j}",
+    "b_{\\ell j}",
+    "ik_jd_j",
+    "j_1",
+    "k_j"
+  ]
+}

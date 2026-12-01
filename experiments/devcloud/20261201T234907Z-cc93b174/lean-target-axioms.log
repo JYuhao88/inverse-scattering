@@ -1,0 +1,3 @@
+'InverseScattering.oblateDipole_transverseFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.oblateDipole_trialEnergies_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.oblateDipole_enclosingBand' depends on axioms: [propext, Classical.choice, Quot.sound]
