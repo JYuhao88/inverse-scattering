@@ -260,6 +260,7 @@ public import InverseScattering.RadialCollarPoincare
 public import InverseScattering.RadialIntervalTrace
 public import InverseScattering.RadialPressureKernel
 public import InverseScattering.RadialPressurePhase
+public import InverseScattering.RadiusFreeCapacityChecks
 public import InverseScattering.RationalLineWitness
 public import InverseScattering.RadiatingComponent
 public import InverseScattering.RadiationGramRecovery
@@ -367,3 +368,4 @@ public import InverseScattering.WireCutoffEnergy
 public import InverseScattering.YukawaChebyshev
 public import InverseScattering.YukawaMassCertificate
 public import InverseScattering.YukawaTraceIteration
+public import InverseScattering.ZeroFreeExteriorTrap

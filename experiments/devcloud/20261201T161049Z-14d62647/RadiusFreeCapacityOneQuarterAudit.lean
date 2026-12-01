@@ -1,0 +1,5 @@
+import InverseScattering.RadiusFreeCapacityChecks
+
+#print axioms InverseScattering.radius_free_capacity_one_quarter_constants
+#print axioms InverseScattering.two_sign_chamber_radius_sq_gt
+#print axioms InverseScattering.radius_free_capacity_mass_lt_half_one_quarter

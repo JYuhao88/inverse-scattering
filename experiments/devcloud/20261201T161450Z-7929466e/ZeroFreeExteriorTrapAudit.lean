@@ -1,0 +1,4 @@
+import InverseScattering.ZeroFreeExteriorTrap
+
+#print axioms InverseScattering.closure_subset_enclosure_of_same_farField_of_zero_free_exterior
+#print axioms InverseScattering.eq_of_same_farField_of_zero_free_exterior_and_energy_gap

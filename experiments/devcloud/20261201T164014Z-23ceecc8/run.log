@@ -1,0 +1,6 @@
+Source HEAD d817244572384006bc35c52c0997cb5c8a182a5a plus the synchronized working tree
+VM-208-8-tencentos
+Tue Dec  1 16:40:18 UTC 2026
+python experiments/certify_unit_ball_core_flux.py
+degrees 0–6: -21 < M11 < -20, 6 < M12 < 7, -38 < M22 < -37
+largest eigenvalue < -13

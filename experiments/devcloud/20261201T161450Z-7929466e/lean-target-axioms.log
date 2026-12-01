@@ -1,0 +1,6 @@
+'InverseScattering.closure_subset_enclosure_of_same_farField_of_zero_free_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InverseScattering.eq_of_same_farField_of_zero_free_exterior_and_energy_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

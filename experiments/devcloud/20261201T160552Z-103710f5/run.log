@@ -1,0 +1,7 @@
+Source HEAD d817244572384006bc35c52c0997cb5c8a182a5a plus the synchronized working tree
+VM-208-8-tencentos
+Tue Dec  1 16:05:56 UTC 2026
+lake build InverseScattering.RadiusFreeCapacityChecks
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [2290/2290] Built InverseScattering.RadiusFreeCapacityChecks (4.2s)
+Build completed successfully (2290 jobs).

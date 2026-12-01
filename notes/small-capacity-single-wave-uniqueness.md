@@ -1,5 +1,7 @@
 # One-wave uniqueness from the capacity of the reference alone
 
+The [diameter-free proof](weighted-capacity-one-fifth.md) now gives the larger class \(k\operatorname{cap}(\overline D)\le1/4\). The locating-ball estimates below also bound the physical current and pointwise scattered wave in their original regime.
+
 Let \(D\subset B_R(x_0)\subset\mathbb R^3\) be a nonempty bounded smooth connected sound-soft obstacle with connected exterior. Normalize Newtonian capacity by \(\operatorname{cap}(\overline B_a)=a\). The explicit universal constant \(b=10^{-4}\) has the following property. The condition
 \[
        \frac{\operatorname{cap}(\overline D)}{R}(1+kR)^2\le b

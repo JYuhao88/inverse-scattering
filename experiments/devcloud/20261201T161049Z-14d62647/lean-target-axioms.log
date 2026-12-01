@@ -1,0 +1,7 @@
+'InverseScattering.radius_free_capacity_one_quarter_constants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InverseScattering.two_sign_chamber_radius_sq_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.radius_free_capacity_mass_lt_half_one_quarter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
