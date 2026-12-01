@@ -242,6 +242,7 @@ public import InverseScattering.PolarAxisDerivativeContact
 public import InverseScattering.PolarAxisShellTrace
 public import InverseScattering.PolarAxisZeroCount
 public import InverseScattering.PolarReceiverGap
+public import InverseScattering.PolarSpikeReflection
 public import InverseScattering.PolarSpikeTip
 public import InverseScattering.PolynomialMeridianSupport
 public import InverseScattering.PolynomialMeridians

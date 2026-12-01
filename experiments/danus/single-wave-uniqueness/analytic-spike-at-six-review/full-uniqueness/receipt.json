@@ -1,0 +1,67 @@
+{
+  "danus_revision": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "project_id": "single-wave-uniqueness",
+  "model": "gpt-6-astra",
+  "effort": "high",
+  "exit_status": 0,
+  "proposal_sha256": "f5bb411b74ce4f91bb3126fde9e500d5fa60d6e95aca4e4bb07867d1fdbcc7b3",
+  "verification_sha256": "ba151d0819c6a32debcbae5a7eb038a216e94806badfa6600d2855deaa740080",
+  "fact_sha256": "56638f9634feb24ee7eb5effbc907d6611725f79abfdb91c79b144094575258c",
+  "native_gateway": {
+    "gateway_result": {
+      "accepted": true,
+      "fact_id": "7994661b3425455f",
+      "undefined_symbols": [
+        "B_1",
+        "B_2",
+        "B_3",
+        "B_4",
+        "B_{1/2}(e/2)",
+        "D_{n_j}",
+        "F_{n_j}",
+        "R_n",
+        "R_n(omega)",
+        "R_n(theta)",
+        "R_{n_j}(theta)",
+        "e_3",
+        "n_j",
+        "omega",
+        "u_{C_j}",
+        "u_{D_n}"
+      ]
+    },
+    "codex_route": "direct",
+    "fact_stored": true,
+    "verification_id": "3e651784894a780d",
+    "verifier_dir": "/private/tmp/danus-analytic-spike-at-six-full.pF6WHb/danus-verifier-w6ej8pvx"
+  },
+  "verification_ledger": {
+    "id": "3e651784894a780d",
+    "timestamp_utc": "2026-12-01T17:38:56.899523+00:00",
+    "author": "direct-analytic-spike-at-six-full",
+    "kind": "verification",
+    "claim": "Set e=e_3, k=6 and use the single axial plane wave exp(6iz) in three dimensions, z=x·e. Let D_n be the smooth sound-soft strictly star-shaped radial solid with radius R_n(omega)=1+exp[-n(1−omega·e)], for positive integers n. There is an N such that for every n≥N, the full complex far field of D_n for this one wave determines D_n among all bounded nonempty connected smooth sound-soft domains C with connected exterior. No star-shape, symmetry, or a priori containment is assumed for C. The far field is the coefficient of exp(6i|x|)/|x| of the outgoing scattered field.",
+    "evidence": "verdict: correct",
+    "verifiable": false,
+    "status": "open",
+    "fact_id": "7994661b3425455f",
+    "links": {
+      "source_id": null,
+      "predecessors": [
+        "741297a820991d79",
+        "bc4270826eed634a",
+        "ab0ea043b782b390",
+        "63a027711898835a",
+        "356c7e8f11d113f5"
+      ]
+    },
+    "glossary": {},
+    "verdict": "correct",
+    "write_error": null,
+    "verification_report": {
+      "summary": "The proof is correct relative to the five cited signed facts, whose statements and relevant supporting arguments were checked in the project fact graph. The statement is self-contained, and no hard-prohibition violations or inherited conditional-premise defects were found. Finite-tree confinement and accessible tangency apply to the stated unrestricted comparator class and give strict nesting. The uniform analytic collar estimates in ab0ea043b782b390 justify the additional two-sided convergence and division by the moving wall factor. Compact continuation paths avoiding the discrete meridian zeros then exclude fixed neighborhoods from the comparison solids, including neighborhoods of nondegenerate points on the limiting sphere. The meridian path argument correctly places almost every point outside the north tangent ball in the unbounded complement of the Hausdorff limit, without assuming comparator symmetry. The localized energy identity, strong L2 compactness, and the tangent ball's Dirichlet lower bound 4*pi^2 > 36 establish uniform H1 boundedness. Unique continuation identifies the resulting limit with the punctured ball field on the exterior component, contradicting the non-L2 equatorial wedge supplied by 356c7e8f11d113f5. This rules out every sequence of distinct matches with indices tending to infinity and establishes the asserted eventual uniqueness. No new external-paper theorem is cited directly by the submitted proof; its non-elementary inputs are the checked signed facts.",
+      "critical_errors": [],
+      "gaps": []
+    }
+  }
+}

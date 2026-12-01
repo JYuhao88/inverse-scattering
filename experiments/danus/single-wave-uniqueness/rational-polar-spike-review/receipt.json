@@ -1,0 +1,71 @@
+{
+  "danus_revision": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "project_id": "single-wave-uniqueness",
+  "model": "gpt-6-astra",
+  "effort": "high",
+  "exit_status": 0,
+  "proposal_sha256": "547eb1a6e7513849dacfdca69c492b8b0e093b3e4920441a3dcb55f77f3fe60b",
+  "verification_sha256": "877531f426a46655c237419255a3c51dd3f09101023a03d7e8d5cf7956e16a96",
+  "native_gateway": {
+    "gateway_result": {
+      "accepted": true,
+      "fact_id": "66c1315e1ac1fb54",
+      "undefined_symbols": [
+        "B_1",
+        "C_n",
+        "C_s",
+        "D_{\\epsilon_n}",
+        "Delta",
+        "L_C",
+        "M+",
+        "Pi_m",
+        "R_epsilon(omega)",
+        "U_B",
+        "X+",
+        "X_Q",
+        "Y_Q",
+        "e_3",
+        "h_{\\ell-1}(s)",
+        "k_+",
+        "k_n",
+        "omega",
+        "u_{\\epsilon,m}",
+        "v_{XX}",
+        "v_{YY}",
+        "v_{s\\xi}"
+      ]
+    },
+    "run_id": "20261201T174338Z_369faa86edbc"
+  },
+  "verification_ledger": {
+    "id": "9cf2930a0d750804",
+    "timestamp_utc": "2026-12-01T17:46:50.238347+00:00",
+    "author": "workspace_coordinator",
+    "kind": "verification",
+    "claim": "Let I=[k_-,k_+] be any compact interval of positive wavenumbers. For epsilon>0 let D_epsilon be the bounded smooth sound-soft solid in R³ with radial function R_epsilon(omega)=1+epsilon/(1+epsilon-omega_3), omega in S². There exists epsilon_0(I)>0 such that, for every 0<epsilon<epsilon_0(I), every k in I, and every real unit incidence direction d, the complete complex far field of D_epsilon for the single traveling wave exp(ik d·x) determines D_epsilon among all nonempty bounded connected smooth sound-soft solids C with connected exterior. Equality is for the same k and d, and the outgoing convention is exp(ikr)A(omega)/r. The competitor has no prescribed symmetry, size or geometry.",
+    "evidence": "verdict: correct",
+    "verifiable": false,
+    "status": "open",
+    "fact_id": "66c1315e1ac1fb54",
+    "links": {
+      "source_id": "cfa126fb70b62000",
+      "predecessors": [
+        "741297a820991d79",
+        "bc4270826eed634a",
+        "ab0ea043b782b390",
+        "abc74555ae2c77e3",
+        "63a027711898835a",
+        "99289cbc8fafac4b"
+      ]
+    },
+    "glossary": {},
+    "verdict": "correct",
+    "write_error": null,
+    "verification_report": {
+      "summary": "The proof passes sequential verification relative to the six cited accepted facts, whose statements and relevant proofs were checked. The Hausdorff limit satisfies the one-sided containment theorem, and nested contact is excluded by the tangency theorem. The forced resolvent compactness argument supplies uniform physical mode estimates. The reflected-kernel weight inequality is valid and yields exponential growth in |m|, which is dominated by the factorial decay of the incident modes; consequently the continued Fourier series and its derivatives converge on each fixed off-axis tube, including along convergent frequency and incidence sequences. The local reflection formula matches [Savina, Theorem 3.1](https://arxiv.org/pdf/1009.1262); the extension from its stated algebraic-curve setting to the analytic graphs used here is justified in the cited proof of ab0ea043b782b390. The nonzero boundary gates and first-contact paths exclude every limiting competitor point outside the stated curves and axes. The compact-cover cutoff argument establishes zero capacity of the Hausdorff limit and hence vanishing competitor capacities, allowing application of 99289cbc8fafac4b. The compactness contradiction proves the asserted uniform quantifiers. No critical errors, gaps, or hard-prohibition violations were found.",
+      "critical_errors": [],
+      "gaps": []
+    }
+  },
+  "fact_sha256": "a09e573b2568d030c9cf9a4c91a92c8b1ff23331eafe094e1947393bb75d7928"
+}

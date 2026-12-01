@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 correctly uses connected pairwise common exteriors to glue the physical fields; the zero boundary values eliminate first-derivative boundary terms, and the remaining Helmholtz source is a compact finite measure supported on K with finite absolute Newtonian energy. Its outgoing potential representation and pointwise trace identity follow. Step 2 justifies the approximation of K, the equilibrium cutoff bounds, the finite-energy pairings, and the weighted Schur estimates without imposing a diameter bound. Archived fact records 99289cbc8fafac4b and aa1c5703dc5c23a3 were located and read; neither statement contains a prohibited conditional premise, and the corrected Schur statement has the required hypotheses. Step 3 establishes the zero Sobolev trace on the possibly irregular chamber, independence of the real quadratures, the two-sign volume bound, and the strict scattered-mass bound. Step 4 combines the constants correctly; the strict numerical separation persists after taking the capacity limit, including the endpoint. The convex common-exterior argument is valid. The external references match their uses: [Colton–Kress, Lemma 2.2](https://num.math.uni-goettingen.de/bibi/preprintserie/preprints/kress/colton-kress-2009.pdf), [De Philippis–Marini–Mukoseeva, Section 1](https://arxiv.org/pdf/1901.11309), and [Brasco–De Philippis–Velichkov, inequality (1.1)](https://arxiv.org/pdf/1306.0392). The required arXiv theorem-search calls were attempted but blocked by the tool approval policy; the cited papers were checked directly through web retrieval. No mathematical computation was executed. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

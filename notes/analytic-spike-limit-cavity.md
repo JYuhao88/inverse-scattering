@@ -7,6 +7,8 @@ Let $D_n$ be the analytic radial solid of radius $1+\exp[-n(1-\omega_3)]$. Fix a
 \]
 Consequently, on each such band and for all sufficiently large $n$, no distinct smooth star-shaped comparison has the same data. No regularity of the limiting cavity boundary is assumed.
 
+At wavenumber six the [reflected-field proof](exponential-spike-uniqueness.md) localizes all possible limiting cavities to a spectrally subcritical region, excluding a distinct match. The cavity necessity below also applies outside the frequency band treated by that result.
+
 ## Passing to the ball and stem limit
 
 The reference closures converge to $K=\overline B_1\cup[e_3,2e_3]$. The core and stem belong to every reference closure, and the radii converge to one uniformly away from the north direction. The [finite-tree confinement and direct convergence](arbitrary-ball-core-and-thin-branches.md) put $C_j$ inside $D_{n_j}$ for large $j$ and give convergence of the reference fields to the physical unit-ball field on a fixed separated exterior annulus. [Nested contact rigidity](touching-nodal-boundaries.md) makes the inclusion strict. The measured axial invariance and the axial incidence give rotational invariance of every $C_j$, by the [same-data symmetry argument](analytic-axial-spike-at-six.md). If the sign of the incident axis changes with $j$, pass to a constant-sign subsequence. In particular $L$ is a connected compact rotation-invariant subset of $K$.

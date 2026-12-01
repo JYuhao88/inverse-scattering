@@ -37,6 +37,6 @@ In particular take any two positive smooth radial functions \(R,W\) on \(S^2\), 
 
 Consequently the entire outward pencil with arbitrary positive smooth increment \(W\) has only finitely many exceptional \((t,k)\) for each fixed direction, or finitely many exceptional \((t,k,d)\) for coaxial \(R,W\). This covers changes in angular profile as well as uniform dilation. The result does not decide whether an isolated matching pair exists at a specified \(t\).
 
-The [interval certificate for both axial signs](quartic-physical-gap-at-six.md) removes the closed box with half-widths 1/2000 about \((c,k)=(1,6)\) from the possible exceptional set. The two axial spherical distances there exceed 0.2083 and 0.1753.
+The [one-wave reference certificate](quartic-inner-unrestricted-at-six.md) identifies the inner wall at parameter 1 and wavenumber 6 against any smooth comparison, for either axial wave. The [interval certificate for both axial signs](quartic-physical-gap-at-six.md) removes the closed box with half-widths 1/2000 about \((c,k)=(1,6)\) from the possible exceptional set. The two axial spherical distances there exceed 0.2083 and 0.1753.
 
 The [native family review](../experiments/danus/single-wave-uniqueness/quartic-family-finite-exceptions-review/receipt.json) verifies the quartic reduction with the near-ball smooth shape-diagonal theorem as an explicit input. Local finiteness on each bounded parameter segment uses the half-space result and the separated-pair frequency bound independently of that input.

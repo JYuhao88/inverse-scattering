@@ -1,0 +1,4 @@
+import InverseScattering.PolarSpikeReflection
+#print axioms InverseScattering.reflectedVolterra_weight_drop
+#print axioms InverseScattering.reflectedVolterra_weight_ratio
+#print axioms InverseScattering.exponentialSpike_hidden_halfBall

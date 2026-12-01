@@ -1,0 +1,79 @@
+{
+  "danus_revision": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "project_id": "single-wave-uniqueness",
+  "model": "gpt-6-astra",
+  "effort": "high",
+  "exit_status": 0,
+  "proposal_sha256": "4803bce8c4211dfbb6de86eccb30f4a0ee0d26c11e471d21dd9181411a11bd35",
+  "verification_sha256": "b0c19c4e782461198535340acbfff47186b8328add2b3007a03d83ea39ae4b13",
+  "fact_sha256": "0b522adfb5316172cb193181a17fe225ee4498508550e3ece19fddee57c0d782",
+  "native_gateway": {
+    "gateway_result": {
+      "accepted": true,
+      "fact_id": "ce6a725383317739",
+      "undefined_symbols": [
+        "(x,e)",
+        "B_1",
+        "B_2",
+        "B_3",
+        "B_4",
+        "D_{n_j}",
+        "M_m",
+        "R_n",
+        "R_n(omega)",
+        "U+",
+        "c_m",
+        "c_m(s,ξ)",
+        "d_j",
+        "e_3",
+        "k_j",
+        "n_j",
+        "omega",
+        "u_{C_j}",
+        "u_{D_n}",
+        "w_1",
+        "w_2",
+        "w_{j,1}",
+        "w_{j,2}",
+        "w_{sξ}",
+        "{q}",
+        "{s}"
+      ]
+    },
+    "codex_route": "direct",
+    "fact_stored": true,
+    "verification_id": "25d71e1c62f883f5",
+    "verifier_dir": "/private/tmp/danus-exponential-spike-all-incidence.NmOvXx/danus-verifier-qt8ja81f"
+  },
+  "verification_ledger": {
+    "id": "25d71e1c62f883f5",
+    "timestamp_utc": "2026-12-01T17:49:13.697655+00:00",
+    "author": "direct-exponential-spike-all-incidence",
+    "kind": "verification",
+    "claim": "Fix a unit axis e=e_3. For each positive integer n let D_n be the bounded positive radial smooth sound-soft solid with radius R_n(omega)=1+exp[−n(1−omega·e)]. Put K_2=π(4/[3(log 2−2/3)])^{1/3}. For every compact positive frequency band I with max I<K_2, there is an N such that for every n≥N, every k∈I, and every unit real incident direction d, the full complex far field of D_n for just the wave exp(ik d·x) determines D_n among all bounded nonempty connected smooth sound-soft domains with connected exterior. The compared solid need not be rotationally invariant or assumed contained. Far fields use the coefficient of exp(ik|x|)/|x| in the outgoing field.",
+    "evidence": "verdict: correct",
+    "verifiable": false,
+    "status": "open",
+    "fact_id": "ce6a725383317739",
+    "links": {
+      "source_id": null,
+      "predecessors": [
+        "741297a820991d79",
+        "bc4270826eed634a",
+        "ab0ea043b782b390",
+        "63a027711898835a",
+        "356c7e8f11d113f5",
+        "7994661b3425455f",
+        "66c1315e1ac1fb54"
+      ]
+    },
+    "glossary": {},
+    "verdict": "correct",
+    "write_error": null,
+    "verification_report": {
+      "summary": "The proof passes sequential verification, using the cited signed facts. All seven cited fact texts were located and read in local copies; their hypotheses and relevant conclusions match the uses made here, and their statements contain no prohibited conditional premises. The statement is self-contained. The exponential graph satisfies the required complex-domain smallness. The weighted reflected-kernel estimate gives exponential growth in the azimuthal order, which the physical factorial mode bounds absorb, justifying continuation, gluing, and convergence for arbitrary incidence. The quotient and first-hit argument excludes the required limit points without imposing symmetry on the comparison domain. The topology and volume calculation for H_* are valid. The rotated ball asymptotic rules out bounded localized norm for every limiting unit real quadrature, and the resulting two orthonormal limits yield the asserted second-eigenvalue upper bound. The neighborhood approximation and threshold calculation are valid. The arXiv theorem-search call was blocked by tool permissions; web fallback verified the applicable inequality in [Brasco–Pratelli, Corollary 3.2](https://cvgmt.sns.it/media/doc/paper/1034/brascopratelli_SI_revised.pdf#page=8). No critical errors, gaps, or hard-prohibition violations were found.",
+      "critical_errors": [],
+      "gaps": []
+    }
+  }
+}

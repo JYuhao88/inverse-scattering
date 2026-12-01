@@ -1,0 +1,72 @@
+{
+  "danus_revision": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "project_id": "single-wave-uniqueness",
+  "model": "gpt-6-astra",
+  "effort": "high",
+  "exit_status": 0,
+  "proposal_sha256": "309b54f6c6dc190b3c53bac836783057458a2c3d73fdcffe401b8722c463e8c8",
+  "verification_sha256": "219fa41af8440a211c9f4fbf3c6a618a5369e92c89fdb159ede0bdbbdb51058c",
+  "native_gateway": {
+    "gateway_result": {
+      "accepted": true,
+      "fact_id": "50e0080bf69cf914",
+      "undefined_symbols": [
+        "(r,s)",
+        "B_R",
+        "B_r(x)",
+        "B_{π/k}",
+        "C_c",
+        "D_N",
+        "D_j",
+        "F+",
+        "J_2",
+        "K_l",
+        "Q_k",
+        "Q_k(r)",
+        "Q_k(x−y)",
+        "X_S",
+        "X_i",
+        "X_j",
+        "a_h",
+        "a_h(β)",
+        "cR_E",
+        "f_l",
+        "kR_W",
+        "u_{j(S)}",
+        "v_S",
+        "v_S(x)"
+      ]
+    },
+    "codex_route": "direct",
+    "fact_stored": true,
+    "verification_id": "f1ed161e0f0ec557",
+    "verifier_dir": "/private/tmp/danus-intersection-capacity.8xRT6R/danus-verifier-blyvyu2f"
+  },
+  "verification_ledger": {
+    "id": "f1ed161e0f0ec557",
+    "timestamp_utc": "2026-12-01T17:46:40.739639+00:00",
+    "author": "direct-intersection-capacity",
+    "kind": "verification",
+    "claim": "Fix real k>0 and a real unit vector d in R³. Let D_1,…,D_N be nonempty bounded smooth sound-soft solids, each the interior of its closure, with connected physical exteriors X_j=R³\\overline D_j. Assume every full pairwise common exterior X_i∩X_j is connected. Suppose their complete complex outgoing far fields coincide for the same unit traveling wave p(x)=exp(ik d·x). Put K=⋂_j overline D_j. Normalize Newtonian capacity by cap(cl B_R)=R. If at least two solids are distinct, then k cap(K)>1/4. In particular any two distinct such convex solids satisfying k cap(overline D_1 ∩ overline D_2)≤1/4 have different full far fields for each prescribed traveling incidence.",
+    "evidence": "verdict: correct",
+    "verifiable": false,
+    "status": "open",
+    "fact_id": "50e0080bf69cf914",
+    "links": {
+      "source_id": null,
+      "predecessors": [
+        "99289cbc8fafac4b",
+        "aa1c5703dc5c23a3"
+      ]
+    },
+    "glossary": {},
+    "verdict": "correct",
+    "write_error": null,
+    "verification_report": {
+      "summary": "The proof passes sequential verification. Step 1 correctly uses connected pairwise common exteriors to glue the physical fields; the zero boundary values eliminate first-derivative boundary terms, and the remaining Helmholtz source is a compact finite measure supported on K with finite absolute Newtonian energy. Its outgoing potential representation and pointwise trace identity follow. Step 2 justifies the approximation of K, the equilibrium cutoff bounds, the finite-energy pairings, and the weighted Schur estimates without imposing a diameter bound. Archived fact records 99289cbc8fafac4b and aa1c5703dc5c23a3 were located and read; neither statement contains a prohibited conditional premise, and the corrected Schur statement has the required hypotheses. Step 3 establishes the zero Sobolev trace on the possibly irregular chamber, independence of the real quadratures, the two-sign volume bound, and the strict scattered-mass bound. Step 4 combines the constants correctly; the strict numerical separation persists after taking the capacity limit, including the endpoint. The convex common-exterior argument is valid. The external references match their uses: [Colton–Kress, Lemma 2.2](https://num.math.uni-goettingen.de/bibi/preprintserie/preprints/kress/colton-kress-2009.pdf), [De Philippis–Marini–Mukoseeva, Section 1](https://arxiv.org/pdf/1901.11309), and [Brasco–De Philippis–Velichkov, inequality (1.1)](https://arxiv.org/pdf/1306.0392). The required arXiv theorem-search calls were attempted but blocked by the tool approval policy; the cited papers were checked directly through web retrieval. No mathematical computation was executed. No critical errors, gaps, or hard-prohibition violations were found.",
+      "critical_errors": [],
+      "gaps": []
+    }
+  },
+  "fact_sha256": "b8f4b5ccf07e86081e41fbe74f68f663095f1df2a60ce7c938b5bcef9d06d529"
+}
