@@ -1,0 +1,15 @@
+[ARCHON] ✓ Core loop roles use non-Claude harnesses; skipping Claude Code auth
+[ARCHON] Archon CLI: 0.3.3   Project: 0.3.3
+[ARCHON] ⚠ Inner git has uncommitted agent work — leftover from a previous run
+[ARCHON] ⚠ No API keys for informal agent (DEEPSEEK_API_KEY / MOONSHOT_API_KEY /
+[ARCHON] › Provers will work without it, but may struggle on hard sorries where
+[ARCHON] Starting sorry count: 0
+[ARCHON] To visualize progress and logs, run: `archon dashboard
+[ARCHON] --from set: skipping plan on this iteration.
+[ARCHON] --from: reusing iter-001 (existing log dir, no new iteration created)
+[ARCHON] › Log dir:
+Phase 1  Plan agent — skipped (--from)
+Phase 2  Prover agent(s) — parallel
+[ARCHON] objective 'InverseScattering/WeakShellGluing.lean': no existing file —
+[ARCHON] Only 1 file (InverseScattering/WeakShellGluing.lean) — running serial
+[ARCHON] Agent model: gpt-6-astra  via native login (prover)

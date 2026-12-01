@@ -1,0 +1,7 @@
+'InverseScattering.contactShellWeakDensity_indicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contactShellWeakDensity_glued_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contactShellGlued_hasPhysicalFarField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contactShellWeakDensity_integrable_energyData' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InverseScattering.contactShellGlued_testEq_and_farField' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'InverseScattering.soundSoftPlaneWaveField_of_contactShell_continuous_rep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
