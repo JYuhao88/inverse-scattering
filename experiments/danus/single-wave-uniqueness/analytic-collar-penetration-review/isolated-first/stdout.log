@@ -1,0 +1,35 @@
+{
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "Remove the final quartic application from this submission, since it is unnecessary for the stated general theorem. Alternatively, define the quartic domain and supply verifiable signed fact_id citations or complete arguments establishing its required geometric hypotheses and the precise containment and height-test results being invoked. Then state explicitly how the penetration theorem applies to that domain and candidate class.",
+    "verification_report": {
+      "summary": "The general theorem's argument passes the sequential mathematical checks: the disjoint-solid detour supports gluing, the buffered and symmetric arguments give strict penetration, the harmonic-lift/Baire argument gives a collar independent of frequency and incidence, and compactness together with uniform oscillatory decay handles all rigid placements. The cited boundary analyticity theorem was located, with its ellipticity and boundary-condition context, in [Morrey, Theorem 6.7.6 prime, pp. 271–276](https://www.math.sci.hokudai.ac.jp/~jimbo/morrey.pdf#page=144); homogeneous Dirichlet harmonic functions fit this application. The theorem-search tool was blocked by its approval policy, so reference checking used the required web fallback. However, the final quartic application is not verifiable from the submitted text or available references. Because the verification contract requires the full markdown proof to pass, this outstanding gap forces rejection of the submission as written; it is not a counterexample to the general theorem.",
+      "critical_errors": [],
+      "gaps": [
+        {
+          "location": "Positive data separation for rigid copies of a fixed comparison — final paragraph beginning 'For the outer quartic at c=1,k=6'",
+          "issue": "The proof applies the penetration theorem to an undefined 'outer quartic' and invokes certified containment and a north–south height condition without supplying their statements or proofs. The relative links outer-quartic-confinement-at-six.md and quartic-north-stem.md are unavailable in the supplied workspace, and no signed fact_id identifies these results. Consequently, the quartic's satisfaction of the analytic-reference hypotheses and the asserted relationship to the remaining smaller candidates cannot be checked. This is an unsupported ancillary application, although the preceding general theorem does not depend on it."
+        }
+      ]
+    },
+    "undefined_symbols": [
+      "A_{C_0}(Q^T\\omega;k,Q^Td)",
+      "A_{QC_0+a}(\\omega;k,d)",
+      "C_0",
+      "K_0",
+      "QC_0+a",
+      "SO(3)",
+      "X_C",
+      "X_K",
+      "kx_4",
+      "omega",
+      "u_D(x)",
+      "x_4"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": false,
+  "verification_id": "c3dee0285abdd9f0",
+  "verifier_dir": "/private/tmp/danus-collar-north.VLAPLd/collar/danus-verifier-1nthkzgh"
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The degree n+4 recurrence yields beta = B/[12(n+1)(n+3)], including the even n=2 endpoint. The quartic coefficient recurrences and conformal substitution give G=4R^2-16R-8 and beta=-G/8>0; these identities are justified by the displayed algebra without relying on executable checks. Exposure transfers all one-sided jets, and axial symmetry reduces the reference equation to the stated planar equation. The finite mirrored boundary jets suffice: reflection changes the branch by O(r^6), producing only O(r^{n+5}) error in evaluating the projected jet. Every nonzero real combination of the traveling quadratures has finite order, while the resonance identity permits at most one order and a one-dimensional leading harmonic space; cancellation therefore gives the required contradiction. The cited facts d517a000fde633b0, 1c86712dc63546bc and 50cd3dbf01d6f453 were inspected, with no inherited conditional-premise defect. [Kenig–Zhao Theorem 1.1](https://arxiv.org/pdf/2107.06324) applies to the local four-dimensional harmonic lift on the smooth product domain. [Borges–Lai Theorem 3.1](https://arxiv.org/pdf/2005.01541) applies to the same-axis quartic pair for every nonaxial incidence, with equal far fields giving equal scattered fields on an enclosing sphere. Thus both the general local exclusion and the stated quartic specialization follow. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

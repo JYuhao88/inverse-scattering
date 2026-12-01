@@ -1,0 +1,22 @@
+{
+  "accepted": true,
+  "fact_id": "5d48ad8f05963f11",
+  "undefined_symbols": [
+    "(k,d)",
+    "A_C1(ωj;k,d)",
+    "A_C2(ωj;k,d)",
+    "A_Ci",
+    "A_{C_1}(\\omega_j;k,d)",
+    "A_{C_2}(\\omega_j;k,d)",
+    "B_R",
+    "C_i",
+    "D_{i,+\\delta}",
+    "D_{i,-\\delta}",
+    "T_{k,\\ell}",
+    "d_j",
+    "ik_j",
+    "k_+",
+    "k_j",
+    "omega"
+  ]
+}

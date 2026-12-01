@@ -1,0 +1,2 @@
+'InverseScattering.pocketQuartic_star_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.pocketQuartic_central_ball' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,19 @@
+{
+  "verification_report": {
+    "summary": "The disjoint-solid gluing, buffered and symmetric penetration arguments, Baire uniform-radius argument, collar gluing, and oscillatory estimate for unbounded translations are mathematically consistent. The analytic boundary extension input is supported by Morrey's cited theorem and its formulation in [Theorem 4.6 of arXiv:2211.06836](https://arxiv.org/html/2211.06836v2#S4.Thmtheorem6). Nevertheless, the submitted markdown does not pass the required strict reference rules: joint far-field continuity is invoked without a specific citation or a completed derivation, and the concluding quartic application contains unsupported project-specific assertions.",
+    "critical_errors": [
+      {
+        "location": "Standard mathematical inputs, third bullet; Positive data separation for rigid copies of a fixed comparison",
+        "issue": "Hard Prohibition P5: vague gesture at classical result without specific citation. The proof invokes 'classical joint continuity' of the full far field in frequency and both angular variables, with only a suggestion that it is obtainable from a combined-field boundary operator. No specific source or signed fact_id is supplied, and the operator, function space, invertibility statement, and parameter-continuity argument are not actually given. This input is essential both to bounded-translation compactness and to compactness of the angular amplitudes used at infinity. This is a reference/justification defect, not a claim that the continuity assertion is false."
+      }
+    ],
+    "gaps": [
+      {
+        "location": "Final paragraph beginning 'For the outer quartic at c=1,k=6'",
+        "issue": "The outer quartic is not defined in the submitted proof, and its claimed certified containment and north-south height condition are supported only by relative markdown links, without signed fact_ids or included statements and proofs. Those filenames could not be matched to references in the project fact graph. Thus the claimed specific application and its asserted prior certifications cannot be checked from the submission. This paragraph is unnecessary for the general theorem, but the verification contract requires checking the full markdown."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "Give a precise source and theorem locator, or a signed fact_id, for joint far-field continuity on (0,infinity) times the two direction spheres. Alternatively supply the combined-field derivation: specify the boundary space and operator, justify its invertibility for every positive frequency and its operator-norm continuity, and use the far-field representation to establish joint continuity. Remove the final quartic-specific paragraph from this general fact, or define the quartic, establish the relevant geometric hypotheses, and cite signed facts for the containment and height assertions. The core penetration and uniform-separation architecture need not be changed."
+}

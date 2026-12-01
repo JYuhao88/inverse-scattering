@@ -60,6 +60,7 @@ public import InverseScattering.ConeTiltEnvelope
 public import InverseScattering.ConfocalCoreIndex
 public import InverseScattering.ConjugateMeridianLayer
 public import InverseScattering.ContactHeightSeparation
+public import InverseScattering.ContactOverlapBall
 public import InverseScattering.ConvexCarrierEscape
 public import InverseScattering.ConvexShellBand
 public import InverseScattering.ConvexShellTuning
@@ -196,6 +197,7 @@ public import InverseScattering.MeridianVisibility
 public import InverseScattering.MeridionalBoundaryPhase
 public import InverseScattering.MeridionalProjection
 public import InverseScattering.MeridionalRayMismatch
+public import InverseScattering.MirrorMeridianResonance
 public import InverseScattering.MirrorShellModes
 public import InverseScattering.MirrorVariationalModes
 public import InverseScattering.MixedParityJet
@@ -236,6 +238,7 @@ public import InverseScattering.PeriodicSlabChambers
 public import InverseScattering.PhysicalAxisGreen
 public import InverseScattering.PhysicalCurrentTrapping
 public import InverseScattering.PhysicalMeridianFlux
+public import InverseScattering.PocketCapacityExample
 public import InverseScattering.PointSourceTrialError
 public import InverseScattering.PolarCapCurrent
 public import InverseScattering.PoleAxialWeights

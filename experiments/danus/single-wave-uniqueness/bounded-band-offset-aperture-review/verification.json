@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement is self-contained. Facts c595d892f496fc9c and bc4270826eed634a have the stated scope and contain no prohibited conditional narrowing in their statements. Their application to the mutually noncontained limiting domains is valid: a transverse common-wall point would imply overlapping interiors. Receiver analyticity and compactness then give finitely many receivers with a uniform positive discrepancy for the limiting pair. The spherical Hankel identities were checked after arXiv search against [DLMF 10.49.17–18](https://dlmf.nist.gov/10.49.iv) and [DLMF 10.50.1](https://dlmf.nist.gov/10.50.E1); they justify the stated DtN bounds and continuity. The zero-extension, normalization, compactness, trace-density and uniqueness argument establishes convergence under the two-sided squeeze without uniform comparison-wall regularity. Interior elliptic estimates on a fixed exterior annulus supply convergence of Cauchy data and hence uniform far-field convergence, which transfers the finite-receiver bound. Finally, persistent interior witness balls ensure mutual noncontainment of nearby comparisons. Fact c595d892f496fc9c supplies the nonzero Dirichlet chamber eigenfunction, and zero extension into the enclosing ball yields k >= pi/R. Combining this exclusion with the positive-band result proves the asserted full-data exclusion for every finite frequency ceiling. The star-shaped fact is explicitly unused. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

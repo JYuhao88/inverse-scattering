@@ -1,0 +1,23 @@
+{
+  "accepted": true,
+  "fact_id": "d7906129381fca56",
+  "undefined_symbols": [
+    "Delta",
+    "O_c",
+    "Q_y",
+    "Q_y(a+it)",
+    "Q_y+w",
+    "R_{>0}",
+    "S_k",
+    "S_k(\\partial_{\\nu_C}u_C)",
+    "T+",
+    "d_3",
+    "d_3t(t+1)",
+    "e_3",
+    "e_3+iBh",
+    "nu_C",
+    "u_C",
+    "x_3",
+    "y_3"
+  ]
+}

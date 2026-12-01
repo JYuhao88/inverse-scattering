@@ -1,0 +1,16 @@
+{
+  "accepted": true,
+  "fact_id": "1c86712dc63546bc",
+  "undefined_symbols": [
+    "A_2(ω;k,d)",
+    "T+",
+    "nu_1+",
+    "nu_i",
+    "omega",
+    "u_{1,Sd}",
+    "u_{1,d}",
+    "u_{1,d}(Sx)",
+    "u_{2,Sd}(x)",
+    "u_{i,e}"
+  ]
+}

@@ -1,0 +1,6 @@
+import InverseScattering.MirrorMeridianResonance
+
+#print axioms InverseScattering.mirrorMeridian_resonance_factor
+#print axioms InverseScattering.mirrorMeridian_resonance_degree_unique
+#print axioms InverseScattering.mirrorMeridian_quartic_defect_pos
+#print axioms InverseScattering.mirrorMeridian_quartic_fifth_coefficient

@@ -1,0 +1,4 @@
+import InverseScattering.PocketCapacityExample
+
+#print axioms InverseScattering.pocketQuartic_star_margin
+#print axioms InverseScattering.pocketQuartic_central_ball

@@ -1,0 +1,32 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Specify in the statement that all obstacles, including perturbations and members of F, are sound-soft. Define their far fields using the unique outgoing scattered solution u_D^s of (Delta+k^2)u_D^s=0 in R^3 minus closure(D), with u_D^s=-exp(ik d·x) on boundary D and the Sommerfeld radiation condition. This supplies the missing hypothesis used throughout the proof; no other mathematical repair was identified.",
+  "verification_report": {
+    "summary": "The argument passes the sequential mathematical checks when interpreted as sound-soft acoustic scattering, as specified in the proof's opening paragraph. The statements of facts bc4270826eed634a and c595d892f496fc9c support their uses and contain no prohibited conditional narrowing. The uniform Neumann-trace estimate is supported by [Spence et al., Theorem 1.1 and equations (1.16)-(1.18)](https://people.bath.ac.uk/eas25/papers/scom.pdf); the required shape and parameter continuity follows from [Dalla Riva–Luzzini–Musolino, Theorem 4.5](https://arxiv.org/html/2110.05393v2), with pulled-back boundary datum -exp(ik d·phi). Both references were checked through arXiv theorem search followed by the original papers. However, the submitted statement omits the sound-soft boundary condition, so the self-contained statement requirement is not met.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement; proof opening paragraph and subsequent zero-trace arguments",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the scattering boundary condition is unspecified. A domain and an incident plane wave do not determine a physical scattered far field without a boundary condition or scattering model. The proof adds the sound-soft assumption and uses zero total-field trace essentially in the limiting-pair contradiction, the discrepancy-domain eigenfunction construction, and the single-layer patch identity. These steps establish the result for the sound-soft problem, but that hypothesis is absent from the candidate statement."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "(t,s)",
+    "B_R",
+    "B_i",
+    "C_{d_0}",
+    "D_a",
+    "D_b",
+    "X_i",
+    "dS_y",
+    "d_0",
+    "g_b",
+    "g_i",
+    "k_+",
+    "nu_i",
+    "nu_i(x)",
+    "z_i"
+  ]
+}

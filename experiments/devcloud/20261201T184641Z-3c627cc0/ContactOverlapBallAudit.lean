@@ -1,0 +1,6 @@
+import InverseScattering.ContactOverlapBall
+
+#print axioms InverseScattering.contact_overlap_ball
+#print axioms InverseScattering.contact_overlap_ball_of_center_dist_le
+#print axioms InverseScattering.contact_center_dist_eq_two_mul_sin_half_angle
+#print axioms InverseScattering.contact_overlap_ball_of_angle_le

@@ -1,0 +1,4 @@
+'InverseScattering.mirrorMeridian_resonance_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.mirrorMeridian_resonance_degree_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.mirrorMeridian_quartic_defect_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.mirrorMeridian_quartic_fifth_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]

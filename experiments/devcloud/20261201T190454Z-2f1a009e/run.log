@@ -1,0 +1,8 @@
+Source HEAD 64eb4f7fbe3d38624d4141e3131ed758e6c8b1ba plus the synchronized working tree
+VM-208-8-tencentos
+Tue Dec  1 19:04:59 UTC 2026
+python experiments/certify_quartic_orthogonal_fifth_jet.py
+a2 = 2*x^2 + (-1); a3 = (-1)*x^2 + 2*x + 1; a4 = x^2 + (-1)*x + 1/2
+defect coefficient = (-8)*x^2 + 32*x + 16
+root in [1998984959/1677721600, 1561707/1310720]
+defect coefficient in [11756655969580907/274877906944000, 11756655974823787/274877906944000]

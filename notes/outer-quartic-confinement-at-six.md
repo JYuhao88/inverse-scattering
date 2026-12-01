@@ -2,6 +2,8 @@
 
 Let \(D\) be the actual outer quartic at \(c=1\), given by the positive radial wall \(r^2+z-1=r\), where \(z=x\cdot e_3\). At \(k=6\), for either one of the two axial traveling waves, every bounded connected smooth sound-soft comparison with connected exterior and the same full complex far field is contained in \(D\). A distinct matching comparison must also miss a point of \(B_{5/4}(-7e_3/10)\). The argument permits crossing, touching and disjoint geometries before the conclusion. It leaves open the case of strictly smaller comparisons that miss part of that ball.
 
+A strictly smaller match must also enter the [analytic core](analytic-collar-penetration.md) and meet both open halves of \(z=-1/2\) by the [two meridian tests](quartic-north-all-parameters.md). For a convex smaller comparison the latter tests put \(-e_3/2\) in its closure.
+
 ## The shifted collar
 
 Use \(b=-7e_3/10\) and the barrier sphere of radius \(S=11/5\) about \(b\). On the wall \(1\le r\le1+\sqrt2\), and

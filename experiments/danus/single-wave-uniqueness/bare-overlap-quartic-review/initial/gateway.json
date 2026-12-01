@@ -1,0 +1,54 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Cite signed fact bc4270826eed634a explicitly at each use of accessible-tangency rigidity and cite c595d892f496fc9c for the nonempty accessible-crossing conclusion (and, if desired, the filled discrepancy eigenfunction construction). State how their smoothness, connectedness, noncontainment, equal-data, and accessibility hypotheses are met. Retain 50cd3dbf01d6f453 for the angle/order bound. In the supplemental layer argument, define a separate quantity, for example N(k,d)=max_j ||partial_nu u_j||_{L^1(boundary D_j)}, and state both lower bounds for N; reserve M for vanishing orders. Alternatively remove the unused polynomial/exponential claims about M(k,d).",
+  "verification_report": {
+    "summary": "The full submission does not pass the strict verification contract: two repairable justification/notation gaps remain. The midpoint-ball geometry, quartic admissibility and capacity calculations, arithmetic exclusions, and the supplied mechanism for joint finiteness are consistent. External checks confirmed the relevant boundary expansion in [Kenig–Zhao, Theorem 1.1](https://arxiv.org/pdf/2107.06324), the physical layer representation and coercivity estimate in [Spence et al.](https://people.bath.ac.uk/eas25/papers/scom.pdf), and the parameter-dependence results in [Dalla Riva–Luzzini–Musolino](https://arxiv.org/pdf/2110.05393). The rejection concerns the submitted proof, not a counterexample to its target statement.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Geometry forced at an accessible contact; supplemental support-point argument; final ordering paragraph",
+        "issue": "The existence of an accessible transverse contact for every mutually noncontained match, and the exclusion of accessible tangencies for distinct matches, rely on the ordering and accessible-tangency theorems. The submission cites note filenames and refers to 'stated signed predecessors', but supplies no specific signed fact_id for these implications and does not prove tangency rigidity. Its explicitly cited fact 50cd3dbf01d6f453 establishes the rational-angle condition only on the transverse locus and explicitly permits that locus to be empty; it does not supply the missing implications. The fact graph does contain applicable statements bc4270826eed634a (accessible tangency rigidity) and c595d892f496fc9c (nonempty accessible crossing and filled discrepancy chambers), which were inspected and have no P3 conditional-premise defect. They must be explicitly identified as dependencies, or the missing arguments must be included, as required by the verification contract. The final topological sketch still invokes the uncited tangency theorem and therefore does not close this dependency in the submitted text."
+      },
+      {
+        "location": "Testing the physical normal derivative: polynomial and exponential lower bounds on M(k,d)",
+        "issue": "M(k,d) is not defined in this supplemental argument. The M previously defined in the submission is an upper bound on boundary vanishing orders. The integration-by-parts inequality instead bounds a physical Neumann-trace norm from below; it does not give a lower bound on that vanishing-order M. Because the source obstacle can switch between patches, the finite-cover conclusion naturally concerns the maximum of the two trace norms. The subsequent exponential lower-bound claim has the same undefined quantity. This notation gap does not invalidate the directly stated N=2 trace estimate used for the quartic frequency cutoff, but it leaves these additional claims unproved as written."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "(t,s)",
+    "B_{1/4}",
+    "B_{\\sqrt3}",
+    "C_N",
+    "C_{N,d_0}",
+    "F_+",
+    "F_+(e_3)",
+    "F_+(x)",
+    "K_1",
+    "K_b",
+    "SO(2)",
+    "S_k",
+    "T+",
+    "c_1",
+    "c_2",
+    "c_N",
+    "c_i",
+    "c_r",
+    "dS_y",
+    "d_0",
+    "e_1",
+    "e_3",
+    "g_b",
+    "g_b(y)",
+    "nu_b",
+    "nu_i",
+    "r_o",
+    "u_a",
+    "u_b",
+    "u_{\\rm other}",
+    "x_1",
+    "x_2",
+    "x_3"
+  ]
+}

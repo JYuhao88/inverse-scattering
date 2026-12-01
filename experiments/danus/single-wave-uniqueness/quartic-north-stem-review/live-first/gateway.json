@@ -1,0 +1,32 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Remove the two introductory sentences asserting the k=6 confinement/contact reduction and its application; they are unnecessary for the candidate statement because the later north and south cap arguments already handle arbitrary relative placement. Alternatively, supply specific signed fact_ids or complete written proofs for both confinement and contact rigidity, state their exact comparison class, and check every hypothesis before drawing strict containment. The remaining written arguments for the candidate statement need no repair identified by this review.",
+  "verification_report": {
+    "summary": "The sequential check found no mathematical error in the north and south clearance estimates, the continuation and growth contradictions, the accessible-cap argument removing the placement assumption, or the directional obstruction argument. The physical single-layer input is supported by equations (3.7)-(3.11) of [Meyer, Capistran and Chen](https://phe.rockefeller.edu/wp-content/uploads/2006/09/On-the-Naturally-Induced-Sources-for-Obstacle-Scattering.pdf). Nevertheless, the complete submitted markdown contains an additional, unsupported k=6 confinement/contact assertion. Under the required rule that every mathematical assertion in the submitted proof must pass, this unresolved gap prevents acceptance. This verdict does not identify a counterexample to the candidate statement.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "The second half-space test for the outer quartic — introductory paragraph, sentences beginning 'At k=6' and 'Thus the two-sided condition'",
+        "issue": "The proof asserts that certified confinement and nested contact rigidity reduce every distinct comparison in an unspecified 'stated connected smooth class' to strict containment at k=6 and either axial incidence. Neither result nor its exact hypotheses is supplied. The relative links outer-quartic-confinement-at-six.md and touching-nodal-boundaries.md are not signed fact_id citations or identifiable external-paper references. The arXiv theorem search and subsequent web searches did not identify a matching quartic confinement result. Consequently this additional reduction and the claimed application of it cannot be verified from the submitted proof. The later accessible-cap arguments establish the requested height restriction without this reduction, but do not prove the stronger confinement assertion itself."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "A_y",
+    "A_y+",
+    "Q_y",
+    "Q_y(1+it)",
+    "Q_y+w",
+    "c_d",
+    "c_dkt",
+    "d_3",
+    "d_3+i",
+    "d_3t(t+1)",
+    "e_3+iB(r)",
+    "omega",
+    "r_S",
+    "r_S+",
+    "y_3"
+  ]
+}
