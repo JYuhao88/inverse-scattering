@@ -1,0 +1,70 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "Keep the arbitrary-center positive-definiteness theorem, but restrict the computational block diagonal reduction to a center lying in the common reflection plane; for the axisymmetric implementation, choose its intersection with the symmetry axis. Alternatively, explicitly state that block diagonality for an arbitrary center is asserted only under far-field equality, derive it by polarizing (3) and using parity, and retain the full 4x4 matrix when testing a general pair. Do not discard the mixed block solely on the basis of reflection when the chosen center is outside the reflection plane.",
+    "verification_report": {
+      "summary": "The Reilly boundary calculation, orientation reversal, cubic trace decomposition, Rellich mass cancellation, and rigidity argument establish the claimed positive definiteness for matching fields in three dimensions. The final standing-wave independence argument is valid for the even and odd physical standing fields obtained from the two reflected incident directions. However, the subsequent assertion that reflection makes the computational test matrix block diagonal needs a restriction or qualification because the statement permits an arbitrary center c. The strict full-proof verdict is therefore wrong; this finding does not refute the principal conditional positive-definiteness assertion. Reilly's formula and its outward-normal convention were corroborated by equation (2-1) in [Kwong and Miao](https://msp.org/pjm/2014/267-2/pjm-v267-n2-p06-s.pdf), after the required arXiv search attempt was blocked by the tool approval policy.",
+      "critical_errors": [
+        {
+          "location": "Penultimate proof paragraph: 'Reflection makes the four-column matrix block diagonal into two real 2x2 sectors.'",
+          "issue": "Reflection alone does not imply this block diagonal structure for the test on an arbitrary fixed pair with the arbitrary center allowed in the statement. Choose coordinates in which the reflection is z -> -z, and write c = c_parallel + a e_z. Then w_c = w_c_parallel - a nu_z. For an even trace f and an odd trace h, the curvature terms and the w_c_parallel term have zero mixed integral, but polarization of the remaining term contributes (k^4 a/5) integral_Gamma nu_z f h. Its integrand is even, so parity does not force it to vanish. Consequently the mixed block of Q_i - Q_o contains (k^4 a/5)(integral_Gamma_i nu_i,z f_i h_i - integral_Gamma_o nu_o,z f_o h_o), which reflection by itself does not cancel. Under hypothetical far-field equality, cancellation does follow from the polarized shell identity (3), whose volume mixed term vanishes by parity. That conditional conclusion does not justify treating the computed matrix of an arbitrary candidate pair as block diagonal. The paragraph presents the two-sector reduction as an unqualified computational consequence of reflection."
+        }
+      ],
+      "gaps": []
+    },
+    "undefined_symbols": [
+      "D_X",
+      "D_XF",
+      "D_i",
+      "D_j",
+      "D_o",
+      "D_{\\Gamma_j}",
+      "Delta",
+      "E(v)",
+      "H_j",
+      "I+",
+      "Omega",
+      "Q_i",
+      "Q_j",
+      "Q_o",
+      "S_j",
+      "T_{jaa}",
+      "g_i",
+      "g_j",
+      "g_o",
+      "nu_j",
+      "u_j",
+      "u_{iii}",
+      "u_{iij}",
+      "u_{ii}",
+      "u_{ijj}",
+      "u_{ij}",
+      "u_{jj}",
+      "v_a",
+      "v_b",
+      "v_c",
+      "v_j",
+      "w_i",
+      "w_j",
+      "w_o"
+    ]
+  },
+  "verification_id": "baa040e7cb166ce8",
+  "fact_stored": false,
+  "native_verdict": "wrong",
+  "verification_report": {
+    "summary": "The Reilly boundary calculation, orientation reversal, cubic trace decomposition, Rellich mass cancellation, and rigidity argument establish the claimed positive definiteness for matching fields in three dimensions. The final standing-wave independence argument is valid for the even and odd physical standing fields obtained from the two reflected incident directions. However, the subsequent assertion that reflection makes the computational test matrix block diagonal needs a restriction or qualification because the statement permits an arbitrary center c. The strict full-proof verdict is therefore wrong; this finding does not refute the principal conditional positive-definiteness assertion. Reilly's formula and its outward-normal convention were corroborated by equation (2-1) in [Kwong and Miao](https://msp.org/pjm/2014/267-2/pjm-v267-n2-p06-s.pdf), after the required arXiv search attempt was blocked by the tool approval policy.",
+    "critical_errors": [
+      {
+        "location": "Penultimate proof paragraph: 'Reflection makes the four-column matrix block diagonal into two real 2x2 sectors.'",
+        "issue": "Reflection alone does not imply this block diagonal structure for the test on an arbitrary fixed pair with the arbitrary center allowed in the statement. Choose coordinates in which the reflection is z -> -z, and write c = c_parallel + a e_z. Then w_c = w_c_parallel - a nu_z. For an even trace f and an odd trace h, the curvature terms and the w_c_parallel term have zero mixed integral, but polarization of the remaining term contributes (k^4 a/5) integral_Gamma nu_z f h. Its integrand is even, so parity does not force it to vanish. Consequently the mixed block of Q_i - Q_o contains (k^4 a/5)(integral_Gamma_i nu_i,z f_i h_i - integral_Gamma_o nu_o,z f_o h_o), which reflection by itself does not cancel. Under hypothetical far-field equality, cancellation does follow from the polarized shell identity (3), whose volume mixed term vanishes by parity. That conditional conclusion does not justify treating the computed matrix of an arbitrary candidate pair as block diagonal. The paragraph presents the two-sector reduction as an unqualified computational consequence of reflection."
+      }
+    ],
+    "gaps": []
+  }
+}

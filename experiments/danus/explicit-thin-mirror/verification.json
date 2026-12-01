@@ -1,0 +1,34 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "d9fd3bf21772bf04",
+    "undefined_symbols": [
+      "(x,y)",
+      "D_j",
+      "D_x",
+      "D_x(y)",
+      "Delta",
+      "I(x',z)",
+      "O(1/|x'|)",
+      "O(|x'|^{-2})",
+      "T_k",
+      "d_z",
+      "kd_z",
+      "psi",
+      "x_horizontal",
+      "xi"
+    ]
+  },
+  "verification_id": "66d685acda731515",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The projection-neighborhood estimate gives A <= max(a,1/k), and the stated smallness hypothesis ensures all cutoff supports lie below the layer top. Reflection and linearity produce the normalized odd incident field. The zero extension, outgoing half-space boundary operator, and energy identity justify (3); the cutoff and reflected-kernel estimates justify (4), (5), and the constant 135/4 in (2). The odd distributional source representation has the correct factor after restriction to the positive layer. The sine lower bound and strict numerical separation exclude the comparison obstacle from every plane outside E. The final paragraph independently supplies the difference-chamber argument: regular openness provides a nonempty W for one ordering, equality on the unbounded common exterior gives zero boundary values, connectedness of the individual exterior ensures a nonzero total field in W, and compact positive truncations yield the stated vertical Poincare contradiction without requiring regularity of the chamber boundary. Disconnected comparison obstacles cause no additional difficulty. The angular-spectrum and variational statements are supported by Chandler-Wilde and Monk, equation (2.9), Theorem 2.3, and the boundary quadratic-form calculation, accounting for the opposite boundary-operator sign convention: [author manuscript](https://www.personal.rdg.ac.uk/~sms03snc/Monk1_final.pdf). The arXiv tool was blocked by its approval policy, so web retrieval supplied the reference check. The local link thin-mirror-slab-uniqueness.md could not be located; it is a redundant cross-reference, since the subsequent paragraph proves the needed chamber step directly. The undefined equation label (1) unambiguously refers to the initial smallness bound and creates no mathematical gap. No hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

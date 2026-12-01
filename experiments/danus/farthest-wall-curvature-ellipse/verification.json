@@ -1,0 +1,27 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "593cebbd0abc80a1",
+    "undefined_symbols": [
+      "B+",
+      "F(s,ω)",
+      "G(R)",
+      "G(s)",
+      "J+",
+      "u_r",
+      "u_rr+H"
+    ]
+  },
+  "verification_id": "41285ae66507548e",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct. A nonempty solid has R>0. At a maximizing boundary point, the enclosing ball gives the outward normal omega, and the surface maximum condition gives 4-2RH<=0, hence eta=H-2/R>=0. The boundary decomposition of the Laplacian, the zero boundary trace, and the Helmholtz equation imply u_rr+H u_r=0. Substituting u(s omega)=exp(iks)G(s)/s and G(R)=0 gives G''+(2ik+eta)G'=0 at R. Differentiating the incident term gives exactly B+eta a=-exp(i lambda R)(J+eta F'). The stated real-part identity, modulus identities, and strict positivity of beta hold. Expanding |B+eta a|^2, using eta>=0, and applying the triangle inequality and weighted Cauchy-Schwarz proves the claimed inequality after division by a strictly positive factor. Finally, beta^2/k^2=t^2(1-x)^2+4x with x=mu^2; its minimum is t^2 at x=0 for t^2<=2 and 4(1-1/t^2) at x=1-2/t^2 otherwise, giving the stated minimum of beta/k. Smoothness supplies the needed boundary derivatives. The outgoing condition and connected exterior specify the scattering setting but are not needed for this local estimate. The statement is self-contained, no external-paper or fact-graph references require checking, and no hard-prohibition violations occur.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

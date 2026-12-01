@@ -53,6 +53,7 @@ public import InverseScattering.ContactHeightSeparation
 public import InverseScattering.ConvexCarrierEscape
 public import InverseScattering.ConvexShellBand
 public import InverseScattering.ConvexShellTuning
+public import InverseScattering.CubicTraceEnergy
 public import InverseScattering.CuspidalWallJet
 public import InverseScattering.CyclicGeneratorSelection
 public import InverseScattering.CylindricalHelmholtz
@@ -65,6 +66,7 @@ public import InverseScattering.EllipticSection
 public import InverseScattering.EqualProbeEnergy
 public import InverseScattering.EquatorialCandidates
 public import InverseScattering.EquatorialChebyshev
+public import InverseScattering.EquatorialOddLayer
 public import InverseScattering.EquatorialSectionEscape
 public import InverseScattering.EquatorialCrossDeterminant
 public import InverseScattering.EquatorialFlux
@@ -73,10 +75,14 @@ public import InverseScattering.EscapeStability
 public import InverseScattering.EssentialMeridianZeros
 public import InverseScattering.ExceptionalFrequencies
 public import InverseScattering.ExceptionalMeasurements
+public import InverseScattering.ExplicitThinMirrorBounds
 public import InverseScattering.ExposedBoundary
 public import InverseScattering.ExteriorRellich
 public import InverseScattering.FarthestWallConfinement
 public import InverseScattering.FarZone
+public import InverseScattering.FarthestWallCurvature
+public import InverseScattering.FarthestWallGeometry
+public import InverseScattering.FarthestWallRadialJet
 public import InverseScattering.FilledChamberPacking
 public import InverseScattering.FiniteAngularProjection
 public import InverseScattering.FiniteSourceIncidenceBudget
@@ -164,6 +170,7 @@ public import InverseScattering.MirrorVariationalModes
 public import InverseScattering.MixedParityJet
 public import InverseScattering.MovingBallEstimate
 public import InverseScattering.NestedFoldOrder
+public import InverseScattering.NodalBridgeEnergy
 public import InverseScattering.NodalCandidates
 public import InverseScattering.NodalChamberTruncation
 public import InverseScattering.NodalJetRank
@@ -189,6 +196,8 @@ public import InverseScattering.ParabolicFocalChart
 public import InverseScattering.ParityGeneratorMatch
 public import InverseScattering.ParityGeneratorPencil
 public import InverseScattering.ParityMixingFlux
+public import InverseScattering.PeriodicIncidenceGap
+public import InverseScattering.PeriodicSlabChambers
 public import InverseScattering.PhysicalAxisGreen
 public import InverseScattering.PhysicalMeridianFlux
 public import InverseScattering.PointSourceTrialError
@@ -222,6 +231,7 @@ public import InverseScattering.RadiationGramRecovery
 public import InverseScattering.RankDeficientThreshold
 public import InverseScattering.ReachJacobian
 public import InverseScattering.RecordLobeClearance
+public import InverseScattering.ReducedPhaseSupport
 public import InverseScattering.RefinedSchwarzGeometry
 public import InverseScattering.ReflectedChordSupport
 public import InverseScattering.ReflectedMeridian
@@ -230,6 +240,7 @@ public import InverseScattering.RepeatedFoldPolynomial
 public import InverseScattering.RelativeFactorization
 public import InverseScattering.RelativeScattering
 public import InverseScattering.ResonantIncidences
+public import InverseScattering.ResonantPhaseCoverage
 public import InverseScattering.ResonantScatteringChannel
 public import InverseScattering.ResonantShapeDirections
 public import InverseScattering.ResonantTraceOrders
@@ -280,6 +291,7 @@ public import InverseScattering.StripSampleBudget
 public import InverseScattering.SwitchingWallJet
 public import InverseScattering.TangentWallJet
 public import InverseScattering.TargetProjectionMoments
+public import InverseScattering.ThinMirrorTraceProbe
 public import InverseScattering.ThinShellCurvaturePotential
 public import InverseScattering.TiltedSectionEscape
 public import InverseScattering.TraceODEWitness
@@ -297,6 +309,7 @@ public import InverseScattering.UpstreamCollarGap
 public import InverseScattering.UpstreamRay
 public import InverseScattering.VariationalShellMatching
 public import InverseScattering.VerticalResultant
+public import InverseScattering.VerticalSlabEnergy
 public import InverseScattering.WallIntersectionAngle
 public import InverseScattering.WallChartSlices
 public import InverseScattering.WallLoopRadiation

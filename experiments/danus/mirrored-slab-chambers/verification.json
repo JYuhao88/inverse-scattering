@@ -1,0 +1,29 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "35c68dbcd7b155c0",
+    "undefined_symbols": [
+      "D_j",
+      "D_other",
+      "d_h",
+      "d_z",
+      "u_D",
+      "u_D(Sx)",
+      "u_D(x)",
+      "u_j",
+      "x_z"
+    ]
+  },
+  "verification_id": "00ab20613ff394ec",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct. Equality of the complex far fields gives equality of the total fields on G by Rellich's lemma and unique continuation. The reflected maximizing-point construction correctly excludes the closure of O from every forbidden-height plane, using reflection invariance of O and the strict field-difference hypothesis. Those entire planes belong to G, so the filled union K lies in the disjoint open slabs of width 2t. If the solids differ, regular openness supplies a nonempty bounded open discrepancy W. Its boundary lies on the selected obstacle's wall or on the boundary of G, where continuity, the sound-soft conditions, and equality in G give zero boundary values. Connectedness of the selected obstacle's exterior and the incident plane wave ensure that its total field cannot vanish on W. A suitable real quadrature therefore has a nonzero positive part. Each positive truncation has compact support in W and is a valid weak test even when the walls touch or cross. Zero extension and the one-dimensional Dirichlet Poincare inequality yield the constant (pi/(2t))^2. Combining this inequality with the Helmholtz identity and passing to the limit on the bounded right-hand side and squared truncations contradicts k < pi/(2t). No prohibited justification or non-self-contained hypothesis was found. The theorem-search tool was unavailable; the web fallback confirmed the required Rellich statement and continuation argument in [Colton, Theorem 3.1](https://library2.msri.org/books/Book47/files/colton.pdf).",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

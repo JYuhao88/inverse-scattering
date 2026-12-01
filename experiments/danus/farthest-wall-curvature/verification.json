@@ -1,0 +1,27 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "05c4b34e72ad4a2b",
+    "undefined_symbols": [
+      "B+",
+      "F(s,ω)",
+      "F_r(r,ω)",
+      "F_rr(r,ω)",
+      "G(r)",
+      "G(s)",
+      "u_rr+Hu_r"
+    ]
+  },
+  "verification_id": "9fb287da6a729f87",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct. At a farthest boundary point the outward normal is radial, and the surface Laplacian identity gives H >= 2/r. For the total Helmholtz field, Delta u = -k^2 u = 0 at the Dirichlet boundary, so the stated boundary differential identity follows. The substitution defining G and the formulas for B and a are algebraically correct. The three cases for mu cover [-1,1] and establish |Z| >= k, while Re Z >= eta establishes |Z| >= eta. The triangle inequality and the final split according to |F'| yield the claimed derivative bound. A uniform bound strictly below 1 at radii greater than t excludes a farthest boundary point there, since kt >= 2 ensures the required radius condition. A centered outgoing monopole has constant reduced field and contributes to neither derivative. No symmetry assumptions are used, no external-paper or fact-graph references require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

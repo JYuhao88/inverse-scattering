@@ -1,0 +1,39 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "d25a8fa8c92fd419",
+    "undefined_symbols": [
+      "D_i",
+      "D_o",
+      "E(k^2)",
+      "G_i",
+      "G_i(Sx,y)",
+      "G_i(x,y)",
+      "S(x_h,z)",
+      "W(y)",
+      "dS_x",
+      "dS_y",
+      "d_h",
+      "d_z",
+      "kd_z",
+      "nu_o",
+      "u_i",
+      "u_i(Sx)",
+      "u_i(x)",
+      "u_o",
+      "x_h"
+    ]
+  },
+  "verification_id": "98e79503988256c7",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct. The statement supplies the required hypotheses, and no hard prohibition is triggered. Sequential verification: (1) Since 0<|d_z|<=1, the slabs of width 2/k can be enlarged to mutually disjoint slabs of a common width w<pi/k. If the shell were contained in them, applying the one-dimensional Dirichlet inequality to vertical slices of the zero extension of a shell eigenfunction would give integral |grad v|^2 >= (pi/w)^2 integral |v|^2 > k^2 integral |v|^2, contradicting its eigenfunction energy identity. The horizontal maximum therefore supplies the asserted boundary patch. (2) On this patch, r=dist(z,L Z)>1/k and theta=k|d_z|r lies in (|d_z|,pi/2]. Thus |sin(kd_z z)|=sin(theta)>=2theta/pi, which gives |b|>=2/(pi k). The patch lies in |z|>1/k and outside the inner solid, so the assumed bound on s applies. (3) Reflection invariance of the exterior Dirichlet Green function makes W odd. Its surface singularity is integrable uniformly on the compact smooth outer boundary, so W belongs to L2. (4) The pasted field minus u_i is outgoing, has zero inner boundary data, and has derivative jump g-partial_nu v. With the usual Green-function normalization it equals minus the corresponding single layer. Continuity at the outer boundary yields the stated identity. Comparing the reflected and averaged identities for arbitrary v and for v=0 proves annihilation of the entire trace space. (5) The pairing equals ik d_z times the averaged phase-corrected normalized odd field. Its real-part bound therefore yields the claimed positive lower bound. Oddness and Cauchy-Schwarz give both distance estimates, with W nonzero. The two relative links are local-file pointers rather than external-paper or fact_id citations; the verification does not depend on their contents, because the elementary slab inequality and the supplied transmission argument justify the relevant steps.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

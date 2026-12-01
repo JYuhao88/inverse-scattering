@@ -1,0 +1,32 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "e85e99df4a3781c3",
+    "undefined_symbols": [
+      "D_i",
+      "D_o",
+      "G_i",
+      "G_i(Sx,y)",
+      "G_i(x,y)",
+      "S(x',z)",
+      "W(y)",
+      "u_i",
+      "u_i(Sx)",
+      "u_i(x)",
+      "u_j",
+      "u_o"
+    ]
+  },
+  "verification_id": "a382b1bab945f5ee",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification: avoidance of the antinode lattice would place the shell in uniformly narrower slabs, and zero extension with the vertical Dirichlet Poincare inequality contradicts the existence of a nonzero eigenfunction at k^2. Maximizing a horizontal coordinate in a compact antinode slice gives a boundary point and hence the required open patch. The assumed scattered-field bound yields the strict signed real-part estimate 15/32 there. Reflection invariance of the inner exterior Green kernel makes W odd; the smooth scattered correction and uniformly integrable surface singularity make W bounded and thus square integrable. For each v in E, the pasted field minus u_i is outgoing, vanishes on the inner boundary, and has derivative jump g minus the outer normal derivative of v. With the convention (Delta+k^2)G_i=-delta, it equals the negative single layer, giving the stated boundary identity. The applicable exterior Dirichlet uniqueness result is confirmed by Lemma 2.1 and Remark 2.2 of [Albicker and Griesmaier, Monotonicity in inverse obstacle scattering on unbounded domains](https://ianm.math.kit.edu/downloads/rg-ip/griesmaier/monotonicityhelmholtzobstacle.pdf). Taking v=0 is legitimate because E is an eigenspace. The resulting pairing is i times the averaged odd-field expression, which preserves its modulus and gives the strict lower bound. Subtracting the identities for arbitrary v and zero proves annihilation of the entire shell trace space. Reflection preserves surface measure, so the odd part of g has the same pairing. Cauchy-Schwarz then proves both distance bounds, with W nonzero by its nonzero pairing. No hard-prohibition violations, logical errors, or missing necessary arguments were found.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

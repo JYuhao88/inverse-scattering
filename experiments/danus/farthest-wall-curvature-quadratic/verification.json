@@ -1,0 +1,41 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "Restate the full setting in the statement: let K be a smooth bounded solid, fix an origin, set r=max_{x in K}|x|>0, select a maximizing boundary point r omega, and take d and omega in the unit sphere. Specify k>0 and a sufficiently smooth total field u=exp(ik d dot x)+u_sc satisfying (Delta+k squared)u=0 in the exterior and u=0 on the boundary. Define F(t,omega)=t exp(-ikt)u_sc(t omega) on the exterior radial ray, and state that primes are radial t derivatives evaluated at t=r from the exterior. Define mu=d dot omega and reserve s=kr for the dimensionless minimization. With these hypotheses explicit, the supplied local proof and the claimed sharp minimum of beta/k are justified.",
+    "verification_report": {
+      "summary": "The geometric boundary calculation, differentiation identity, Cauchy-Schwarz estimate, positivity argument, and directional minimization are valid under the intended scattering-field definitions. However, those definitions and hypotheses are absent from the candidate statement, which refers to an unspecified preceding setting. The statement therefore fails the mandatory self-containedness check. No external-paper or fact_id citations occur. Connectedness of the exterior is not needed for the local calculation once the field is given.",
+      "critical_errors": [],
+      "gaps": [
+        {
+          "location": "Statement opening: 'In the preceding setting'",
+          "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. In particular, F and its normalization are undefined, the variable and evaluation point for F' and F'' are unspecified, d and omega are not declared to be unit vectors, and r is not identified as the maximum distance of the solid from a specified origin. The proof additionally relies on a total Helmholtz field with incident wave exp(ik d dot x) and the exact identity u(t omega)=exp(ikt)[t exp(-ik(1-mu)t)+F(t,omega)]/t. Sound-softness alone does not specify this incident field or define F. These missing definitions are needed both for the differentiation identity and for the minimization over mu squared in [0,1]; they cannot be recovered from the supplied statement's reference to a preceding setting."
+        }
+      ]
+    },
+    "undefined_symbols": [
+      "B+",
+      "F(s,ω)",
+      "J+",
+      "u_r",
+      "u_rr+H"
+    ]
+  },
+  "verification_id": "a3660c41a02c5c67",
+  "fact_stored": false,
+  "native_verdict": "wrong",
+  "verification_report": {
+    "summary": "The geometric boundary calculation, differentiation identity, Cauchy-Schwarz estimate, positivity argument, and directional minimization are valid under the intended scattering-field definitions. However, those definitions and hypotheses are absent from the candidate statement, which refers to an unspecified preceding setting. The statement therefore fails the mandatory self-containedness check. No external-paper or fact_id citations occur. Connectedness of the exterior is not needed for the local calculation once the field is given.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement opening: 'In the preceding setting'",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. In particular, F and its normalization are undefined, the variable and evaluation point for F' and F'' are unspecified, d and omega are not declared to be unit vectors, and r is not identified as the maximum distance of the solid from a specified origin. The proof additionally relies on a total Helmholtz field with incident wave exp(ik d dot x) and the exact identity u(t omega)=exp(ikt)[t exp(-ik(1-mu)t)+F(t,omega)]/t. Sound-softness alone does not specify this incident field or define F. These missing definitions are needed both for the differentiation identity and for the minimization over mu squared in [0,1]; they cannot be recovered from the supplied statement's reference to a preceding setting."
+      }
+    ]
+  }
+}

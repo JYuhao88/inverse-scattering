@@ -1,0 +1,44 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "e32550cfa0a6839d",
+    "undefined_symbols": [
+      "(t,a)",
+      "B_R",
+      "Delta",
+      "H_0",
+      "I(x)",
+      "M_{\\rm in}",
+      "M_{\\rm out}",
+      "O(\\log^{-1/2}(r_0/(2\\delta)",
+      "Omega",
+      "S(x_T,z)",
+      "V_D",
+      "d_T",
+      "d_z",
+      "e_1",
+      "h_l",
+      "h_l(kR)",
+      "kd_z",
+      "n_jL",
+      "r_0",
+      "se_1",
+      "t_l",
+      "x_1",
+      "x_T",
+      "z_j"
+    ]
+  },
+  "verification_id": "38e0272c5ec17959",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct, including its final clarifications. The statement supplies the necessary hypotheses. Sequential verification confirms the connectedness and zero volume of the limiting support, the uniform outgoing variational estimate via the supplied approximate-null-sequence argument, and the small boundary lifts. The logarithmic axial cutoff has vanishing H1 norm, and the combined lift handles the bridge without claiming that the incident field vanishes along it. Reflection symmetry supplies equal far fields for the normalized odd input. Compact-source estimates apply uniformly on the stated separated observation regions; the incident lower bound and escaping horizontal rays then confine both obstacles and their filled union. The strip-and-tube mass estimates give ||u||_2^2 <= (2k^2)^(-1)||grad u||_2^2 with the displayed constants. For distinct regular-open solids, one ordering yields a nonempty bounded region W outside that solid and outside the closure of the common unbounded exterior. The traveling total field vanishes continuously on its boundary and has a nonzero real quadrature after choosing a sign. Its positive-part truncations are compactly supported in W, so zero extension and the mass inequality are legitimate without boundary regularity of W. Testing and letting epsilon decrease to zero contradicts the spectral bound. This also covers disconnected comparisons and intersecting walls. The unavailable local cross-reference is not an essential dependency because the final paragraph supplies its required argument. The arXiv search tool was blocked by its approval policy; web fallback corroborated the difference-region construction in the proof of Proposition 1 of [Stefanov and Uhlmann, Local Uniqueness for the Fixed Energy Fixed Angle Inverse Problem in Obstacle Scattering](https://www.math.purdue.edu/~stefanop/publications/obst.pdf). Its obstacle definitions fit the present setting; its separate volume hypothesis is not invoked here. No hard-prohibition violations or unresolved mathematical gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

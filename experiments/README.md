@@ -1,5 +1,7 @@
 # Numerical searches and interval certificates
 
+[Curvature versus amplitude](certify_curvature_vs_amplitude.py) uses python-flint to certify a point on a physical sphere scattering ray where the scattered modulus equals one but the farthest-wall curvature condition fails. [Tail and interval estimates](../notes/curvature-vs-amplitude.md)
+
 The [fitted-inner certificate](../notes/refined-inner-maximality.md#reproduction-and-proof-scope) gives the replay commands for the accessible sphere and ray, the interior core, complex clearance and centered scalings. All use the first five coefficients of the fitted geometry.
 
 The [annular double-resonance certificate](certify_annulus_double_crossing.py) encloses the planar radius ratio and wavenumber that start the [exact three-dimensional construction](../notes/double-ring-physical-traces.md). Run `python experiments/certify_annulus_double_crossing.py` from the repository root in an environment with `python-flint`. The script checks the Bessel determinant signs and mode indices, and bounds the least singular values of the two physical disk probe matrices.

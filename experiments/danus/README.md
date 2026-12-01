@@ -187,3 +187,21 @@ This round used the native Danus worker gateway and direct Codex CLI for every s
 | Four equatorial cross moments and the boundary mismatch bound | [determinant](polar-axis-trace/det.json) | |
 | Cubic-scale variable thickness | [thin shell](polar-axis-trace/thin-final.json) | [Unrelated claims lacked supporting lemmas](polar-axis-trace/thin.json); [a full-collar formula used the nominal width for signed perturbations](polar-axis-trace/thin-revised.json). The corrected upper collar width is twice the nominal width. |
 | Dirichlet effective spectrum on a single maximum-width plateau | [plateau](polar-axis-trace/plateau-revised.json) | [The original statement omitted its precise fiber hypotheses](polar-axis-trace/plateau.json). |
+
+## Direct Codex reviews of the odd Neumann tests
+
+The native worker gateway ran eleven reviews through the direct Codex CLI, using the OpenAI provider with no LB profile. Each row retains its proposal and receipt, checked against the native verification ledger. The two rejected versions and their repairs are included. The curvature statement needed its own hypotheses. The Reilly sector calculation needed its center on the mirror to guarantee that the mixed blocks vanish for an arbitrary candidate pair. These reviews concern the stated propositions. The unrestricted double-resonance problem remains open in this repository.
+
+| Proposal | Verdict | Stored fact | Native receipt |
+|---|---|---|---|
+| [farthest-wall-curvature](farthest-wall-curvature/proposal.json) | correct | 05c4b34e72ad4a2b | [review](farthest-wall-curvature/verification.json) |
+| [farthest-wall-curvature-quadratic](farthest-wall-curvature-quadratic/proposal.json) | wrong | — | [review](farthest-wall-curvature-quadratic/verification.json) |
+| [farthest-wall-curvature-ellipse](farthest-wall-curvature-ellipse/proposal.json) | correct | 593cebbd0abc80a1 | [review](farthest-wall-curvature-ellipse/verification.json) |
+| [mirrored-slab-chambers](mirrored-slab-chambers/proposal.json) | correct | 35c68dbcd7b155c0 | [review](mirrored-slab-chambers/verification.json) |
+| [explicit-thin-mirror](explicit-thin-mirror/proposal.json) | correct | d9fd3bf21772bf04 | [review](explicit-thin-mirror/verification.json) |
+| [nodal-screens-bridge](nodal-screens-bridge/proposal.json) | correct | e32550cfa0a6839d | [review](nodal-screens-bridge/verification.json) |
+| [two-wall-reilly](two-wall-reilly/proposal.json) | wrong | — | [review](two-wall-reilly/verification.json) |
+| [two-wall-reilly-revised](two-wall-reilly-revised/proposal.json) | correct | efa2ef44fcafc366 | [review](two-wall-reilly-revised/verification.json) |
+| [odd-neumann-separation](odd-neumann-separation/proposal.json) | correct | d25a8fa8c92fd419 | [review](odd-neumann-separation/verification.json) |
+| [axial-antinode-trace](axial-antinode-trace/proposal.json) | correct | e85e99df4a3781c3 | [review](axial-antinode-trace/verification.json) |
+| [odd-weyl-antinode](odd-weyl-antinode/proposal.json) | correct | c7aafa3407ecd7ef | [review](odd-weyl-antinode/verification.json) |

@@ -1,5 +1,8 @@
 # Meridional current for a common nodal shell
 
+The [odd Neumann probe](thin-mirror-odd-trace-probe.md) now excludes every shell mode for an explicit class of thin mirror references and for sufficiently thin connected disk stacks with an axial bridge. For a general reference at axial incidence, a resonant outer wall necessarily meets an odd standing-wave antinode. A putative match must cancel the unit odd incident amplitude at every such wall point. The [odd angular-spectrum test](odd-weyl-antinode-data.md) can exclude this cancellation using the measured data. The unresolved case includes fields with large odd corrections at the accessible antinodes and no established nonzero trace test.
+
+
 For a putative nested match under the same axial plane wave, let \(u=e^{ikz}+u^s\) be the inner obstacle's total field. Exterior Rellich uniqueness and continuity give \(u=0\) on both boundaries of the shell. This note assumes an axisymmetric \(u\), classical through the shell interior, and one-sided \(C^1\) regularity up to each nodal boundary. The inner exterior is connected. The outgoing correction tends to zero uniformly as \(|x|\to\infty\). The repo proves this decay from the uniform far-field expansion. [Exterior equality](shell-matching.md) · [Uniform decay](../InverseScattering/FarZone.lean)
 
 ## Conservation and the stream function

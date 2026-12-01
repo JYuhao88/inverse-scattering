@@ -1,0 +1,32 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "c7aafa3407ecd7ef",
+    "undefined_symbols": [
+      "A_o",
+      "A_o(ξ/k,β/k)",
+      "A_o(ω)",
+      "A_o(√(1+(γ/k)",
+      "D_j",
+      "P+",
+      "e_z",
+      "x_h",
+      "x_h+i",
+      "x_z",
+      "y_h",
+      "y_z"
+    ]
+  },
+  "verification_id": "56a0ce9460d7302d",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct under the stated hypotheses. Sequential checking confirms that reflection produces the sine-incident far field, the zero extension produces a compact boundary single-layer source, and holomorphic uniqueness on the connected quadric makes its restriction independent of realization. The horizontal Fourier normalization and both changes of variables give exactly P and E. Their finiteness supplies domination at h=t and differentiated convergence for h>t; the initial representation is used only above all source heights, so no unprovided source-height bound is needed. The exterior-ray argument legitimately transports equality to each positive antinode wall point, including the limiting plane h=t, contradicting the strict bound. Reflection excludes negative antinodes. Compactness then places both solids in common node-centered slabs of width w<pi/k. Every horizontal plane outside these slabs belongs to the unbounded common exterior, so filling bounded complementary components preserves slab containment. If the solids differ, regular openness gives a nonempty open region W=R^3\\(cl(D_j) union cl(G)) for one ordering. Dirichlet boundary values and common-exterior equality make the traveling total field zero on its boundary; connectedness of the individual exterior ensures this field is not identically zero on W. The compact positive-part tests are admissible without regularity of the boundary of W. Vertical Poincare, the Helmholtz testing identity, and dominated convergence give the stated contradiction. Rellich's zero-far-field implication was verified by web fallback after the arXiv theorem-search tool was unavailable: [Colton and Kress, Looking Back on Inverse Scattering Theory, Lemma 2.1](https://num.math.uni-goettingen.de/kress/looking-back.pdf). It applies first outside an enclosing ball and then throughout G by unique continuation. No hard-prohibition violations or unresolved gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}
