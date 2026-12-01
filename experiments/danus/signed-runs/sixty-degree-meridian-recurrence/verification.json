@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms the leading harmonic and parity restrictions, the homogeneous recurrences, the degree n+6 forcing coefficients, the displaced-boundary contribution, and the algebra yielding the stated identity. For even n=3, the coinciding cosine frequencies have equal Laplace denominators and are correctly combined. The prescribed truncation suffices, and the quadratic identity gives at most two positive leading degrees for fixed potential and nonzero beta. No external references or internal fact citations require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

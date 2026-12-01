@@ -1,0 +1,7 @@
+Source HEAD 4766f1791b9a417441a447f837636a04e2a0f76a plus the synchronized working tree
+VM-208-8-tencentos
+Tue Dec  1 19:30:19 UTC 2026
+lake build InverseScattering.PeriodicRimWronskian
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [1826/1826] Built InverseScattering.PeriodicRimWronskian (1.7s)
+Build completed successfully (1826 jobs).

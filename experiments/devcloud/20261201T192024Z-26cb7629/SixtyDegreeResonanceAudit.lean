@@ -1,0 +1,7 @@
+import InverseScattering.SixtyDegreeResonance
+
+#print axioms InverseScattering.sixtyDegree_quarticDefect_pos
+#print axioms InverseScattering.sixtyDegree_pairedRoots_vieta
+#print axioms InverseScattering.sixtyDegreeProductRow
+#print axioms InverseScattering.sixtyDegree_productRow_pos
+#print axioms InverseScattering.sixtyDegree_no_rational_product

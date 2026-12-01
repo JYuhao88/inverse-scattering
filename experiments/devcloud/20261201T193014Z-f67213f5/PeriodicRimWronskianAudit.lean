@@ -1,0 +1,6 @@
+import InverseScattering.PeriodicRimWronskian
+
+#print axioms InverseScattering.rimDiscreteWronskian_step
+#print axioms InverseScattering.rimDiscreteWronskian_constant
+#print axioms InverseScattering.rimDiscreteWronskian_zero_of_tendsto
+#print axioms InverseScattering.rim_eigenvalue_offset_unique

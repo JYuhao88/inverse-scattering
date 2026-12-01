@@ -10,6 +10,7 @@ public import InverseScattering.AlternatingTraceFilter
 public import InverseScattering.AnalyticOrdinateRoot
 public import InverseScattering.AngularIntervalPoincare
 public import InverseScattering.AngularMeridianPolynomial
+public import InverseScattering.AnnularModeCutoff
 public import InverseScattering.AnnularTraceLimit
 public import InverseScattering.AnnulusTuningJacobian
 public import InverseScattering.AtomicOpticalInjection
@@ -234,6 +235,7 @@ public import InverseScattering.ParityGeneratorPencil
 public import InverseScattering.ParityMixingFlux
 public import InverseScattering.PeriodicIncidenceGap
 public import InverseScattering.PeriodicPhaseSelection
+public import InverseScattering.PeriodicRimWronskian
 public import InverseScattering.PeriodicSlabChambers
 public import InverseScattering.PhysicalAxisGreen
 public import InverseScattering.PhysicalCurrentTrapping
@@ -315,6 +317,7 @@ public import InverseScattering.ShellParity
 public import InverseScattering.RadialLayerEscape
 public import InverseScattering.Radiation
 public import InverseScattering.RayMultiplicity
+public import InverseScattering.SixtyDegreeResonance
 public import InverseScattering.SolidDefectSampling
 public import InverseScattering.SolidGapTraceProbes
 public import InverseScattering.SpectralBarrierVariance

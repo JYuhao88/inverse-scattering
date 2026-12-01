@@ -1,0 +1,4 @@
+import InverseScattering.AnnularModeCutoff
+#print axioms InverseScattering.annularMode_sq_lt
+#print axioms InverseScattering.annularMode_quartic_scaled_coefficient
+#print axioms InverseScattering.annularMode_double_scale_exclusion

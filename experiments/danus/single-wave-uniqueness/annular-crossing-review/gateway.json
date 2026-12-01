@@ -1,0 +1,32 @@
+{
+  "accepted": true,
+  "fact_id": "2456defb01105fe1",
+  "undefined_symbols": [
+    "A+",
+    "A_2",
+    "A_3",
+    "A_4",
+    "B_m",
+    "Delta",
+    "H_0",
+    "H_j",
+    "H_j(\\varphi)",
+    "H_{n+1}(\\varphi_0)",
+    "H_{n+2}",
+    "H_{n-2}",
+    "V_0+V_1r",
+    "V_0r",
+    "V_m",
+    "aA_2",
+    "aA_3",
+    "a_2",
+    "a_3",
+    "b_s",
+    "nH_n",
+    "x_1",
+    "x_2",
+    "x_3",
+    "z_0",
+    "{B}"
+  ]
+}

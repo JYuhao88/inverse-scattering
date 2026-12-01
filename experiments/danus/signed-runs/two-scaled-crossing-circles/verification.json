@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Both (A) and (B) pass sequential verification. Fact a25d15ab3759ba59 supplies the stated resonance identity for the prescribed jets and has no unproven conditional premise. In (A), scaling changes k to s_j k; irrationality of C forces N_2=4N_1, after which the integer equation is contradictory modulo four. In (B), isometry covariance transfers matching to e without requiring preservation of the marked circle. The cited fact's finite-order and jet arguments extend to the real span of both totals, giving an injective leading-coefficient map into a space of dimension at most two. The four quadratures are independent: distinct nonopposite directions are separated by ray averaging, while opposite directions are handled by incoming/outgoing uniqueness and the bounded obstacle's Dirichlet trace. The boundary finite-order input is applicable to the harmonic lift of each nonzero real combination; see [Kenig–Zhao, Theorem 1.1](https://arxiv.org/abs/2107.06324). The radiation and continuation uses agree with [Colton–Kress, Lemma 2.2](https://num.math.uni-goettingen.de/bibi/preprintserie/preprints/kress/colton-kress-2009.pdf#page=8). No hard-prohibition violation, critical error, or gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,19 @@
+Source HEAD 4766f1791b9a417441a447f837636a04e2a0f76a plus the synchronized working tree
+VM-208-8-tencentos
+Tue Dec  1 19:34:30 UTC 2026
+python -c 'from fractions import Fraction as Q
+l,h=Q(119148,100000),Q(119149,100000)
+f=lambda x:2*x**3-2*x-1
+C=lambda x:8*x*x+2*x-1
+assert f(l)<0<f(h)
+assert Q(2547,10)<20*C(l)<20*C(h)<Q(2549,10)
+assert 12*63*(2-Q(1,10000))>1201
+assert 12*(15+35)*Q(1,10000)<Q(1,5)
+print("2R^3-2R-1 at the endpoints:",f(l),f(h))
+print("20C lies between",20*C(l),"and",20*C(h))
+print("higher-order energy floor",12*63*(2-Q(1,10000)))
+print("maximum combined shift",12*(15+35)*Q(1,10000))'
+2R^3-2R-1 at the endpoints: -401453597/7812500000000 6896064949/500000000000000
+20C lies between 995309119/3906250 and 15925209201/62500000
+higher-order energy floor 3779811/2500
+maximum combined shift 3/50

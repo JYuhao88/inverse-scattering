@@ -1,0 +1,32 @@
+{
+  "accepted": true,
+  "fact_id": "94f4d1fdcedefdda",
+  "undefined_symbols": [
+    "B_m",
+    "Delta",
+    "E_{\\max}",
+    "H_0",
+    "H_j",
+    "H_{n+2}",
+    "H_{n+2}(\\theta_0)",
+    "H_{n-2}",
+    "H_{n-2}(\\theta_0)",
+    "N_n",
+    "N_{n'}",
+    "aB_m",
+    "a_2",
+    "a_3",
+    "b_s",
+    "c_m",
+    "c_{m+1}",
+    "c_{m-1}",
+    "d_m",
+    "d_{m+1}",
+    "e_3",
+    "r_{\\rm phys}",
+    "x_1",
+    "x_2",
+    "x_3",
+    "z_0"
+  ]
+}

@@ -1,0 +1,3 @@
+'InverseScattering.annularMode_sq_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.annularMode_quartic_scaled_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.annularMode_double_scale_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]

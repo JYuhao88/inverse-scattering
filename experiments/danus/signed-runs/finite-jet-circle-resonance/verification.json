@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential checking validates the common boundary jets, independence and finite transverse order of every nonzero real quadrature combination, conjugated equation, parity and Fourier projections, fourth-order resonance, injectivity and winding conclusions, and quartic arithmetic exclusions. The O(r^6) Cartesian wall discrepancy affects traces only at order n+5, beyond the recurrence used. The scalar recurrence in native fact ea9d34d447fc933a matches its use here, is independently derived in the submitted proof, and its statement has no prohibited conditional premise. [Colton–Kress, Lemma 2.2](https://num.math.uni-goettingen.de/bibi/preprintserie/preprints/kress/colton-kress-2009.pdf) supplies the asserted radiating uniqueness. [Kenig–Zhao, Theorem 1.1](https://arxiv.org/html/2107.06324) applies locally to the nontrivial harmonic lift on the smooth four-dimensional product domain: the boundary is Dini, the Dirichlet trace vanishes, and the frequency at a fixed sufficiently small radius is finite. Multiplication by sqrt(rho) changes the first transverse coefficient only by the constant sqrt(R), so the conclusions also hold for the original quadratures. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
