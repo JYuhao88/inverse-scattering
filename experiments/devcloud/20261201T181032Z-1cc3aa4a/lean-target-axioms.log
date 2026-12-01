@@ -1,0 +1,13 @@
+'InverseScattering.mapsTo_currentFlowWord' does not depend on any axioms
+'InverseScattering.subset_currentFlowSurvivor' does not depend on any axioms
+'InverseScattering.currentFlowSurvivor_subset' does not depend on any axioms
+'InverseScattering.mapsTo_currentFlowSurvivor' does not depend on any axioms
+'InverseScattering.currentFlowSurvivor_comp_eq_of_denseRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.currentFlowSurvivor_subset_prefix' does not depend on any axioms
+'InverseScattering.antitone_currentFlowPrefixSurvivor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.iInter_currentFlowPrefixSurvivor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.measure_currentFlowSurvivor_eq_iInf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.exists_currentFlowPrefixSurvivor_measure_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InverseScattering.measure_lt_of_currentFlowPrefixSurvivor' depends on axioms: [propext, Classical.choice, Quot.sound]

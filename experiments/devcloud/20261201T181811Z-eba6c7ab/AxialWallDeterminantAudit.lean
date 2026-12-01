@@ -1,0 +1,4 @@
+import InverseScattering.AxialWallDeterminant
+
+#print axioms InverseScattering.axialWallJetPolynomial_low_coeffs
+#print axioms InverseScattering.axialWallJetPolynomial_coeff_four

@@ -1,0 +1,13 @@
+import InverseScattering.PhysicalCurrentTrapping
+
+#print axioms InverseScattering.mapsTo_currentFlowWord
+#print axioms InverseScattering.subset_currentFlowSurvivor
+#print axioms InverseScattering.currentFlowSurvivor_subset
+#print axioms InverseScattering.mapsTo_currentFlowSurvivor
+#print axioms InverseScattering.currentFlowSurvivor_comp_eq_of_denseRange
+#print axioms InverseScattering.currentFlowSurvivor_subset_prefix
+#print axioms InverseScattering.antitone_currentFlowPrefixSurvivor
+#print axioms InverseScattering.iInter_currentFlowPrefixSurvivor
+#print axioms InverseScattering.measure_currentFlowSurvivor_eq_iInf
+#print axioms InverseScattering.exists_currentFlowPrefixSurvivor_measure_lt
+#print axioms InverseScattering.measure_lt_of_currentFlowPrefixSurvivor

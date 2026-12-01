@@ -4,6 +4,7 @@ These runs completed on `orbenchtest` (`VM-208-8-tencentos`, Linux x86-64) on 20
 
 | Check | Remote run | Outcome |
 |---|---|---|
+| Current-flow finite tests and axial wall determinant | `20261201T181032Z-1cc3aa4a` and `20261201T181811Z-eba6c7ab` | [Current-flow build](20261201T181032Z-1cc3aa4a/run.log) and [axioms](20261201T181032Z-1cc3aa4a/lean-target-axioms.log), [wall coefficient build](20261201T181811Z-eba6c7ab/run.log) and [axioms](20261201T181811Z-eba6c7ab/lean-target-axioms.log). The combined [4,024-job library build](20261201T181847Z-6b24268e/run.log) [exited zero](20261201T181847Z-6b24268e/exit-code). |
 | Robin focal-trace certificate at \(k=6\), \(\alpha=7\) | `20261201-k6-2307` | [Log](20261201-k6-2307/python-k6-robin-alpha7.log) and [exit 0](20261201-k6-2307/python-k6-robin-alpha7.status). The upper matrix has largest eigenvalue below \(-668.248925\). |
 | Morawetz shell mass at \(k=6\) | `20261201-k6-2307` | [Log](20261201-k6-2307/python-k6-morawetz-shell-mass.log) and [exit 0](20261201-k6-2307/python-k6-morawetz-shell-mass.status). The physical shell mass exceeds \(25.67424\). |
 | Finite Morawetz wall stress at \(k=6\) | `20261201T151110Z-8ec62e2c` | [Log](20261201T151110Z-8ec62e2c/run.log) and [exit 0](20261201T151110Z-8ec62e2c/exit-code). The finite-mode pressure maximum over all core centers is below \(3333.438\). |

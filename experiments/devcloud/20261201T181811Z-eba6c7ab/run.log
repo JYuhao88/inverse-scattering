@@ -1,0 +1,7 @@
+Source HEAD 1c0e6ecd86300a15a1604e3b49b3edf67e28db31 plus the synchronized working tree
+VM-208-8-tencentos
+Tue Dec  1 18:18:16 UTC 2026
+lake build InverseScattering.AxialWallDeterminant
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [1601/1601] Built InverseScattering.AxialWallDeterminant (2.8s)
+Build completed successfully (1601 jobs).

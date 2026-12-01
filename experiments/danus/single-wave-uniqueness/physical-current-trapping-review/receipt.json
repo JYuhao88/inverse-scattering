@@ -1,0 +1,41 @@
+{
+  "danus_revision": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "project_id": "single-wave-uniqueness",
+  "entry_point": "danus.gateway.server.fact_submit",
+  "route": "direct",
+  "model": "gpt-6-astra",
+  "effort": "high",
+  "exit_status": 0,
+  "fact_id": "80e6ed2f72523a96",
+  "verification_id": "bd808bd616980756",
+  "gateway_sha256": "98b6d7929051cccd73a513727c88c60892786970ad6ab2f3303390ba27cc8d8a",
+  "proposal_sha256": "15bff950149cde1d4c5ad76d61e2d366de9af20cf3a18e135bda8db6ab020dd6",
+  "original_proposal_sha256": "6d0f3d09711e4e776228c081427b93e168369a3116323e18ee49a5efee29d782",
+  "original_gateway_sha256": "7aae0664e4161deb21c1a208ee2408e14c33d226923f3d960aebf9c3884e6193",
+  "verifier_verdict": "correct",
+  "verification_sha256": "2b56bf03614184eafafc3ec0de52ece96bdac87b9d980a21b77c64b3e7a22a09",
+  "verification_ledger": {
+    "id": "bd808bd616980756",
+    "timestamp_utc": "2026-12-01T18:22:27.043533+00:00",
+    "author": "physical-current-trapping-repair-AHUblx",
+    "kind": "verification",
+    "claim": "Fix k>0 and d in the unit sphere in R^3. Let D be a nonempty bounded connected C-infinity sound-soft domain with connected exterior X_D = R^3 \\ closure(D). Its total u_D is C^2 up to the exterior wall, solves (Delta+k^2)u_D=0 in X_D, vanishes on the wall, and equals exp(ik d·x) plus an outgoing scattered field O(1/|x|) at infinity. Use the two real fields f_1=Re u_D, f_2=Im u_D. Alternatively, if D and every comparator considered are invariant under Sx=x−2(d·x)d, use as f_1,...,f_4 the real and imaginary parts of (u_D+u_D∘S)/2 and (u_D−u_D∘S)/(2i). In the selected list assume derivatives through order two are bounded on the closed exterior. For each a<b define V_ab=f_a grad f_b−f_b grad f_a in X_D and extend by zero on closure(D). These are C^1 divergence-free globally Lipschitz vector fields, whose complete flows Phi_ab^t preserve Lebesgue measure. Let Gflow be the group of finite compositions of these flows at arbitrary real times, including identity. Choose any R>0 with closure(D)⊂B_R and |u_D(x)|≥1/2 on |x|≥R, where B_r is the open origin-centered ball of radius r. Set K=closure(B_R)\\D and T=intersection_{g in Gflow} g^{-1}(K). For every real nonnegative h in L^1(K) with respect to Lebesgue measure,\n int_T h = inf_{(psi_ab), each psi_ab in C_c^infty(R^3;R)} int_K max(0, h + sum_{a<b} V_ab·grad psi_ab).\nFor any enumeration (g_j) of flow words with rational times starting with g_1 equal to the identity and K_n=intersection_{j<=n}g_j^{-1}(K), the sets K_n decrease to T and the integrals of h decrease to int_T h. Now let C be any comparison domain of the same smooth sound-soft class and with connected exterior X_C, whose total u_C has the same equation, Dirichlet, and outgoing conditions and whose complex far field equals that of D at (k,d) on the entire observation sphere. If C is not contained in D, let G be the unbounded component of X_D∩X_C, H=R^3\\G, and W any connected component of int(H)\\closure(D) meeting C\\closure(D). Such a W exists. Each selected f_a has zero continuous boundary values and belongs on restriction to H_0^1(W), and W is preserved by every g in Gflow. Thus W⊂T and |W|≥2|B_(pi/k)|=8pi^4/(3k^3), where the ball radius pi/k is normalized by first Dirichlet eigenvalue k^2. In particular each of |T|<2|B_(pi/k)|, |K_n|<2|B_(pi/k)| for some n, or one multiplier tuple in the displayed infimum giving value below 2|B_(pi/k)| with h=1 excludes every protruding equal-data C in the stated comparison class. The three strict certificate conditions are equivalent. In addition, if q is the dimension of the real span of the selected restrictions on W, the connected component of int(T), or of any int(K_n), containing W has (q+1)-st variational Dirichlet eigenvalue at most k^2. For the mirror choice q=4.",
+    "evidence": "verdict: correct",
+    "verifiable": false,
+    "status": "open",
+    "fact_id": "80e6ed2f72523a96",
+    "links": {
+      "source_id": null,
+      "predecessors": []
+    },
+    "glossary": {},
+    "verdict": "correct",
+    "write_error": null,
+    "verification_report": {
+      "summary": "The proof verifies the statement in textual order. The discrepancy construction yields a nonempty bounded open connected chamber W, with every selected field vanishing continuously on its boundary. The value-truncation argument establishes H_0^1(W) membership without assuming boundary regularity of W. Unique continuation and the incident-wave asymptotics establish independence of the traveling quadratures; their mean-zero combination supplies two nonempty sign sets and the claimed two-ball volume bound. The zero-extended currents are C^1, globally Lipschitz and divergence-free, and their complete measure-preserving flows preserve W. The minimax pairing satisfies the required compactness, convexity and continuity hypotheses. Its feasible densities are precisely the bounded densities supported in K invariant under all the flows; their supports lie in T, while the indicator of T is feasible. This proves the exact formula. Rational-time approximation and continuity from above prove the finite-test limit and equivalence of the three strict certificates. Ground-state simplicity on the bounded connected chamber and zero extension of the trial space justify the (q+1)-st variational eigenvalue bound, including for nonsmooth containing components. The parity and outgoing-field arguments establish q=4 in the mirror case. The cited Faber-Krahn inequality applies to arbitrary finite-measure open sets with the variational H_0^1 definition, as verified in [Brasco-De Philippis-Velichkov, equation (1.1)](https://arxiv.org/pdf/1306.0392). The one-compact-set minimax result matches [Sion's cited corollary](https://msp.org/pjm/1958/8-1/pjm-v8-n1-p14-p.pdf). The required arXiv theorem-search calls were attempted but blocked by the tool's approval policy; both references were instead checked directly through web retrieval. No hard-prohibition violations were found.",
+      "critical_errors": [],
+      "gaps": []
+    }
+  },
+  "fact_sha256": "e21af0b81dd4b3b0e607db26073547a583e3f208a6d389a8b85719b890e5c755"
+}

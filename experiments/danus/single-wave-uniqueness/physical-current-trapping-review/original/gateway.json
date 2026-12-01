@@ -1,0 +1,39 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "State the full hypotheses and definitions in the candidate statement, including k, the obstacle and comparator classes, the selected fields, K, T, and the derivative integrals. Define G as the unbounded common exterior, H as its closed complement, and W as a component of int(H) minus the closed reference obstacle meeting the protrusion. Prove its boundary vanishing and H_0^1 membership, for example by compactly supported field-value truncations followed by mollification, or cite a signed fact whose statement provides these conclusions. Supply the two-ball bound through a signed fact or a complete argument: unique continuation and incident phases imply independence of the traveling quadratures; a nonzero real combination with zero integral changes sign; testing its eigen-equation with its positive and negative parts gives Rayleigh quotient k^2 on both sign sets; an explicitly sourced Faber-Krahn inequality gives at least |B_(pi/k)| for each. Replace the substantive relative-note dependencies with identifiable signed facts or verified external references.",
+  "verification_report": {
+    "summary": "The flow-invariance argument, variational identity (1), rational-time exhaustion, and conditional spectral implication (2) are sound under the detailed hypotheses introduced in the proof. The one-compact-set minimax result was checked against Sion's original paper (https://msp.org/pjm/1958/8-1/pjm-v8-n1-p14-p.pdf), and its hypotheses fit this application. However, the candidate statement is not self-contained, and the chamber and two-ball-volume inputs are not adequately justified by the submitted text or identified signed dependencies. The full submission therefore does not pass the strict verification gate.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. It does not specify the three-dimensional smooth sound-soft obstacle class, the positive wavenumber, what equal data and shared fields mean, the regularity and boundary conditions required of those fields, or the definitions of the closed search window, trapped volume, and physical derivatives. These are introduced only in the proof. The two first-eigenvalue balls also need the explicit normalization lambda_1(B)=k^2."
+      },
+      {
+        "location": "Opening section, paragraph beginning 'Choose (R) enclosing the reference'",
+        "issue": "The discrepancy chamber is asserted without an explicit set construction, and its H_0^1 zero-boundary property at irregular boundary points is asserted without the needed approximation argument. Pointwise boundary vanishing is not itself a definition of Sobolev zero trace on an arbitrary open set. The links single-wave-finite-fiber.md and traveling-chamber-scattered-mass.md do not identify signed fact_ids that supply these missing steps. This input is needed for the later Dirichlet eigenvalue and volume arguments."
+      },
+      {
+        "location": "An exact variational formula and finite tests, paragraph concluding 'since its chamber would have at least that volume'",
+        "issue": "The essential lower bound |W| >= 2|B_(pi/k)| is used but not proved in this submission. In particular, the proof does not establish independence of the two traveling quadratures on W and derive the two-sign-set volume bound; the later conditional min-max discussion does not itself yield that numerical volume estimate. The relative link titled 'Physical quadratures and volume bound' supplies neither a signed fact_id nor a checkable external theorem citation. Thus the claimed exclusion of every protruding matching competitor lacks a justified quantitative premise."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "B_R",
+    "B_{\\pi/k}",
+    "C_c",
+    "FV_{ab}",
+    "K_n",
+    "V_{ab}",
+    "f_1",
+    "f_2",
+    "f_a",
+    "f_b",
+    "g_1",
+    "g_2",
+    "p_s+s_s",
+    "u_s"
+  ]
+}

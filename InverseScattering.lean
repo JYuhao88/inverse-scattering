@@ -24,6 +24,7 @@ public import InverseScattering.AxialLogMode
 public import InverseScattering.AxialThresholdConcentration
 public import InverseScattering.AxialTipJets
 public import InverseScattering.AxialTransferPressure
+public import InverseScattering.AxialWallDeterminant
 public import InverseScattering.AzimuthRootSeparation
 public import InverseScattering.AzimuthalEnergyCutoff
 public import InverseScattering.AzimuthalTraceGrowth
@@ -232,6 +233,7 @@ public import InverseScattering.PeriodicIncidenceGap
 public import InverseScattering.PeriodicPhaseSelection
 public import InverseScattering.PeriodicSlabChambers
 public import InverseScattering.PhysicalAxisGreen
+public import InverseScattering.PhysicalCurrentTrapping
 public import InverseScattering.PhysicalMeridianFlux
 public import InverseScattering.PointSourceTrialError
 public import InverseScattering.PolarCapCurrent

@@ -1,0 +1,18 @@
+{
+  "verification_report": {
+    "summary": "The sequential mathematical check found no substantive error in the discrepancy-chamber construction, Sobolev truncation arguments, two-sign volume bound, current extensions and flow invariance, minimax characterization, or spectral and mirror-independence arguments. The Faber–Krahn inequality applies to the possibly nonsmooth sign sets under the definition in [Brasco–De Philippis–Velichkov, equation (1.1)](https://arxiv.org/pdf/1306.0392). The affine pairing satisfies the one-compact-set minimax hypotheses in [Sion's cited corollary](https://msp.org/pjm/1958/8-1/pjm-v8-n1-p14-p.pdf). The required arXiv theorem searches were attempted but blocked by tool permissions; these original papers were checked directly instead. Strict acceptance is withheld because the weighted finite-test assertion needs a domain convention and the mandatory internal-reference chain checks could not be completed.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement: arbitrary enumeration and convergence of integrals; proof section 'An exact variational formula and finite tests', rational-time enumeration paragraph",
+        "issue": "The statement allows any enumeration of rational-time words, whereas the proof explicitly requires an enumeration starting with the identity. Before the identity appears, K_n need not be contained in K. Since h is specified only as an element of L^1(K), the expression integral over K_n of h is then not defined without an extension or intersection convention. Closedness and time-continuity do establish the set intersection for arbitrary enumerations, and the unweighted volume conclusions remain valid, but they do not supply the missing convention for the weighted integrals. The proof therefore establishes the weighted claim as written only for identity-first enumerations."
+      },
+      {
+        "location": "Discrepancy geometry and the two-ball volume bound: citations of Danus facts 1ff8c7f05119b044 and 9725e2053ca58799",
+        "issue": "Neither cited fact was supplied, and the provided verifier workspace has no runtime/projects fact graph containing their statements and proofs. The required inspection of each cited statement and P3-supplement chain check could therefore not be performed. This is an unresolved citation-verification gap, not evidence that either fact is false or contains an unproven conditional premise. The references are introduced as 'See also', and the present proof independently supplies the chamber and two-sign arguments, so their removal would not remove a necessary mathematical step."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "For the weighted finite-test assertion, either require g_1 to be the identity in the statement, define K_n = K intersect the intersection of g_j^{-1}(K) for j <= n, or explicitly extend h by zero outside K and use that extension throughout. Under the zero-extension convention, all K_n lie in the compact set g_1^{-1}(K), and continuity from above for the finite measure with density equal to the extended h gives the claimed convergence. Supply the two cited fact files so their statements can undergo the mandatory chain check, or delete these supplementary internal citations and retain the self-contained arguments already present."
+}

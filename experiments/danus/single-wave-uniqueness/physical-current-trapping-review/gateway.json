@@ -1,0 +1,32 @@
+{
+  "accepted": true,
+  "fact_id": "80e6ed2f72523a96",
+  "undefined_symbols": [
+    "B_R",
+    "B_r",
+    "B_{\\pi/k}",
+    "C_c",
+    "Delta",
+    "FV_{ab}",
+    "H_0",
+    "K_n",
+    "V_ab",
+    "V_{ab}",
+    "X_C",
+    "X_D",
+    "f_1",
+    "f_2",
+    "f_4",
+    "f_a",
+    "f_b",
+    "g_1",
+    "g_2",
+    "p_s+s_s",
+    "u_+",
+    "u_++i",
+    "u_C",
+    "u_D+u_D",
+    "u_s",
+    "v_+"
+  ]
+}
