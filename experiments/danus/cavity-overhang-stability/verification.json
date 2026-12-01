@@ -1,0 +1,30 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "1c0883d995f65f9add9a0a84fa835684e9d7a5bceec4dba13130d1290811ee3a",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "d17762af23bc5199",
+    "undefined_symbols": [
+      "A(x)",
+      "B_R",
+      "B_R(0)",
+      "C_A",
+      "Delta",
+      "kappa",
+      "nu_i",
+      "nu_i(p)",
+      "nu_i(x)"
+    ]
+  },
+  "verification_id": "34bfae10fb96644d",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct. Interpreting X as the energy norm in the statement and Gamma_i as the inner boundary, sequential verification confirms both integration identities, including the impedance cancellation at the outer sphere and the inner-wall normal signs. The second identity gives the stated normal-derivative estimate. The collar hypotheses ensure that the constructed field lies in G, extends by zero as a Lipschitz field, and has the required boundary values. Its derivative is symmetric with the displayed eigenvalues; the curvature condition bounds their absolute sum by C, which bounds both coefficient norms in three dimensions. Combining the identities absorbs the unfavorable inner-wall contribution because epsilon C is less than one. Cauchy–Schwarz then gives exactly the claimed constant, with X=0 handled trivially. The assumed H^2 regularity suffices, so the additional regularity remark is unnecessary. Connectedness is not needed for this a priori estimate. There are no external-paper or fact-graph citations to check and no hard-prohibition violations.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

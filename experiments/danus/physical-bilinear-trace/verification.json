@@ -1,0 +1,59 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "2032196d25046e031a080bfef8803e509aebef1c465b53b9760dce9b3b903b4c",
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "Replace the statement with an explicit three-dimensional formulation: specify smooth bounded obstacles with closure(D_i) contained in D_o and the usual exterior scattering assumptions; define the unit-amplitude incident plane wave, total fields, and far-field convention u_j^s(x,d)=e^{ik|x|}A_j(x/|x|,d)/|x|+O(|x|^{-2}). Define Γ, the outer normal trace g_e, the full complex shell Dirichlet eigenspace and its normal trace space T, r_e=(I−P_T)g_e, and the inner outgoing Green single-layer operator S. State equation (2) and the squared inequality explicitly, and require the forward-case reflection to preserve both obstacles. The supplied proof then supports these conclusions, including zero and arbitrary finite shell multiplicity.",
+    "verification_report": {
+      "summary": "The proof's mathematical argument is valid under the intended three-dimensional sound-soft scattering conventions: the derivative jump has the stated sign, projection onto the full shell trace space gives the residual layer representation, mixed reciprocity gives the bilinear identity, and the operator estimate yields the squared bound for backscattering and for forward scattering with a common reflection symmetry. No external-paper or fact_id citations require verification. However, the candidate statement is not self-contained, so the strict acceptance rule requires rejection.",
+      "critical_errors": [],
+      "gaps": [
+        {
+          "location": "Statement",
+          "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. It refers to equation (2) and 'the squared bound' without stating either, and does not define the residuals, the shell trace space, or the layer operator. It also omits the ambient dimension and far-field normalization needed for the displayed 4π identity in the proof. The common mirror condition should explicitly mean that a reflection preserves each obstacle and its linear part sends d to −d. These omissions leave the claimed identity and its precise scope dependent on the proof rather than specified by the statement."
+        }
+      ]
+    },
+    "undefined_symbols": [
+      "(x,y)",
+      "A(k)",
+      "A_i",
+      "A_o",
+      "D_o",
+      "Delta",
+      "G_i",
+      "S(k)",
+      "dS_y",
+      "g_d",
+      "g_e",
+      "omega",
+      "r_d",
+      "r_d(y)",
+      "r_e",
+      "r_{-\\omega}",
+      "u_i",
+      "u_i(.,e)",
+      "u_i(\\cdot,d)",
+      "u_i(y,-\\omega)",
+      "u_o(.,e)",
+      "u_o(\\cdot,d)"
+    ]
+  },
+  "verification_id": "1df19adbcfa2d2e1",
+  "fact_stored": false,
+  "native_verdict": "wrong",
+  "verification_report": {
+    "summary": "The proof's mathematical argument is valid under the intended three-dimensional sound-soft scattering conventions: the derivative jump has the stated sign, projection onto the full shell trace space gives the residual layer representation, mixed reciprocity gives the bilinear identity, and the operator estimate yields the squared bound for backscattering and for forward scattering with a common reflection symmetry. No external-paper or fact_id citations require verification. However, the candidate statement is not self-contained, so the strict acceptance rule requires rejection.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. It refers to equation (2) and 'the squared bound' without stating either, and does not define the residuals, the shell trace space, or the layer operator. It also omits the ambient dimension and far-field normalization needed for the displayed 4π identity in the proof. The common mirror condition should explicitly mean that a reflection preserves each obstacle and its linear part sends d to −d. These omissions leave the claimed identity and its precise scope dependent on the proof rather than specified by the statement."
+      }
+    ]
+  }
+}

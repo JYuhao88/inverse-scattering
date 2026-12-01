@@ -2,6 +2,8 @@
 
 There exist smooth strictly nested coaxial, equatorially symmetric sound-soft tori and a positive wavenumber for which the **axisymmetric even and odd Dirichlet eigenspaces of the shell each have dimension exactly two**. For these very same geometries and wavenumbers, neither parity's physical outer Neumann trace can match. In fact every nonzero real combination of its physical in-phase and quadrature traces is separated from the whole resonant trace space in its sector. This combines a tuned eigenvalue construction with an independent physical field calculation. The argument is on paper, with the indicated algebraic steps separately checked in Lean.
 
+A [full-sphere flux computation](double-ring-quadrature-flux.md) gives stronger constants on the same tuned three-dimensional family.
+
 ## The geometries and frequency are shared by both calculations
 
 Use polar coordinates \((r,\alpha)\) in the planar meridian with \(x=r\cos\alpha,\ z=r\sin\alpha\). Revolve the sections at cylindrical radius \(R+x\). For every sufficiently large \(R\), take the inner meridian to be the circle \(r=t_R\) and the outer meridian to be

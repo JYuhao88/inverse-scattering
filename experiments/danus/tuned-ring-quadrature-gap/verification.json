@@ -1,0 +1,38 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "430a93c57540c5bd06589b8685c843fe4162eeb271f6022fe07cb27d4781a4b0",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "a908cbc12f6418c9",
+    "undefined_symbols": [
+      "A_o",
+      "C_even",
+      "C_odd",
+      "C_s",
+      "D_even",
+      "D_odd",
+      "D_s",
+      "L_even",
+      "L_odd",
+      "L_s",
+      "P_{T+iT}",
+      "V_s",
+      "ik_R",
+      "k_R",
+      "m_even",
+      "m_odd",
+      "m_s"
+    ]
+  },
+  "verification_id": "f5f0a91d8fad4939",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct as a conditional statement under the explicitly assumed identities, limits, and numerical inequalities. Sequentially, projection onto the complexification of the real trace space commutes with conjugation, so Re(xi r) is the orthogonal residual of Re(xi g). Complex linearity gives the stated integral identity, and Cauchy-Schwarz together with the reverse triangle inequality yields the phase-independent distance bound. The normalization gives c/(8 pi i R) tending to C_s, and division by 2||Sr|| sqrt(R) yields a limiting lower bound 2||C_s|-|D_s||/sqrt(L_s). The assumed strict inequalities make |C_s|-|D_s| positive, giving exactly the claimed lower bound. Its independence of phase justifies taking the infimum before the liminf. The strict margins above the requested coefficients give a common sufficiently large R for both parities, and the chosen phase and homogeneity yield the conclusion for every real x,y. The geometric and multiplicity details require no further use once the displayed identities and limits are assumed; the proof does not establish their physical realization or a numerical onset. No external-paper or fact_id references require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

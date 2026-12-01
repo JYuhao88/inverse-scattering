@@ -1,0 +1,28 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "173705f0fc1ca1fbc08f9194c19e5bd4110885dbb2c5c57dd7b2ab02c855e269",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "f6a8568237945a44",
+    "undefined_symbols": [
+      "S_k",
+      "T_e",
+      "T_o",
+      "g_e",
+      "g_o",
+      "s_e",
+      "s_o"
+    ]
+  },
+  "verification_id": "761cf124f241639b",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct. Checked sequentially: absence of the shell Dirichlet eigenvalue makes its mode space, and hence both outer trace spaces, zero. For the zero extension U of the physical total field, the distributional identity (Delta+k^2)U=g delta_Gamma has the stated outward-normal sign. Subtracting the entire incident field and using uniqueness of the free outgoing problem gives U-I=-S_k g and therefore S_k g=I on Gamma. The identity |r(eta)eta-r(xi)xi|^2=(r(eta)-r(xi))^2+r(eta)r(xi)|eta-xi|^2 proves the distance estimate. The surface Jacobian bound and the spherical integral 4pi give both Schur bounds J/m, hence ||g||_2 >= m||I||_2/J. The radial area density is at least m^2. Integrating over the specified equatorial belts gives ||cos(kz)||_2^2 >= 2pi m^2 s_e and ||sin(kz)||_2^2 >= 16k^2 m^4 s_o^3/(3pi), which yield exactly the claimed constants. Since both trace spaces vanish, these norm bounds are the required distance bounds. Mirror symmetry and the parity restrictions are redundant for these particular estimates. The statement supplies the necessary hypotheses, no hard prohibition is violated, and there are no external-paper or fact-ID references requiring lookup.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "f654dca26af2f84e2d7138ae29566a16ed7a1a4ef7a763e913afd3726af25742",
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "Rewrite the candidate statement as a standalone theorem. State the bounded smooth strictly nested obstacles with connected exteriors, k > 0, the common incident plane wave, the enclosing radii and cutoff, G and the admissible ball C. Define U, w, f, the mixed Dirichlet/impedance operator H, and y. Define K, B, E, require N >= 1 and ||E^N||_HS <= e_N < 1, and define d_N, r, b, L, Gamma, g_o, T, and a valid trace constant C_Gamma. Include the actual far-field equivalence and the displayed distance inequality, and specify that finite certificates are asserted for mismatches in exact arithmetic. The supplied proof can then support that explicit statement; no change to its operator or interface estimates is indicated by this verification.",
+    "verification_report": {
+      "summary": "The proof was checked in textual order. Under the hypotheses and definitions supplied in its body, the collar equivalence, coercivity, invertibility, Hilbert–Schmidt argument, residual certificate, finite separation for mismatches, and interface trace-distance estimate are consistent. In particular, the interface jump has the stated sign, and the proposed tubular trace constant is sufficient. The impedance uniqueness argument agrees with the Green-identity argument discussed in [Moiola–Spence](https://people.bath.ac.uk/eas25/sirev_final.pdf). The two relative Markdown links are supplementary: the argument does not require their contents. No mathematical critical error was identified, but the candidate statement fails the mandatory self-containment requirement P6, so the strict verdict is wrong.",
+      "critical_errors": [],
+      "gaps": [
+        {
+          "location": "Statement",
+          "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The opening phrase refers to the pair and cavity 'defined in the proof', and the conclusion refers to an undefined 'certified e_N' and 'the displayed lower bound' without stating that bound. The statement itself omits the boundedness and connected-exterior assumptions, the real positive frequency and common incident plane wave, the admissible collar region, the boundary-value problem defining the correction, and the definitions and certification conditions for the quantities in the trace estimate. These are supplied in the proof, but the candidate fact cannot be interpreted independently as required."
+        }
+      ]
+    },
+    "undefined_symbols": [
+      "B_R",
+      "B_{R_1}",
+      "By_n",
+      "D_i",
+      "D_o",
+      "Delta",
+      "H+",
+      "K+",
+      "R_1",
+      "R_2",
+      "V(0)",
+      "V(s)",
+      "d_N",
+      "e_N",
+      "g_o",
+      "psi",
+      "u_o",
+      "y_0",
+      "y_n",
+      "y_n+B",
+      "y_{n+1}",
+      "{B}",
+      "{C}"
+    ]
+  },
+  "verification_id": "1b4746dfd048a2c1",
+  "fact_stored": false,
+  "native_verdict": "wrong",
+  "verification_report": {
+    "summary": "The proof was checked in textual order. Under the hypotheses and definitions supplied in its body, the collar equivalence, coercivity, invertibility, Hilbert–Schmidt argument, residual certificate, finite separation for mismatches, and interface trace-distance estimate are consistent. In particular, the interface jump has the stated sign, and the proposed tubular trace constant is sufficient. The impedance uniqueness argument agrees with the Green-identity argument discussed in [Moiola–Spence](https://people.bath.ac.uk/eas25/sirev_final.pdf). The two relative Markdown links are supplementary: the argument does not require their contents. No mathematical critical error was identified, but the candidate statement fails the mandatory self-containment requirement P6, so the strict verdict is wrong.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The opening phrase refers to the pair and cavity 'defined in the proof', and the conclusion refers to an undefined 'certified e_N' and 'the displayed lower bound' without stating that bound. The statement itself omits the boundedness and connected-exterior assumptions, the real positive frequency and common incident plane wave, the admissible collar region, the boundary-value problem defining the correction, and the definitions and certification conditions for the quantities in the trace estimate. These are supplied in the proof, but the candidate fact cannot be interpreted independently as required."
+      }
+    ]
+  }
+}

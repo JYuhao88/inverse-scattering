@@ -1,0 +1,45 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "1e383a2ed109d14370972550759bd418177dbd06650facbe42db3c97b4f5749b",
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "Replace 'the indicated reality, static pole and high-frequency asymptotics' with explicit conditions in the statement. For this construction, specify H_j(-conjugate(z)) = -conjugate(H_j(z)), H_i(z) = -a/z + O(1) and H_o(z) = -(a+c)/z + O(1) as z tends to zero, and H_i(z) tends to iL and H_o(z) tends to i(L+B) as |z| tends to infinity in the upper half-plane. Quantify a,B,c > 0 and L > B+2Nc/k0 as freely chosen parameters, and state the ordering as Im H_o(iκ) > Im H_i(iκ) for every κ > 0. If different or prescribed asymptotics are intended, state them explicitly and verify that the construction satisfies them.",
+    "verification_report": {
+      "summary": "The explicit construction is mathematically valid for the properties it actually establishes. The bound |r| <= 1 in the upper half-plane and the geometric-sum identity give |(1-r^N)/z| <= 2N/k0. Consequently Im H_o >= L-B-2Nc/k0 > 0, and H_i is also Herglotz. Both satisfy H_j(-conjugate(z)) = -conjugate(H_j(z)); their leading static terms are -a/z and -(a+c)/z, and their high-frequency limits are iL and i(L+B). On the positive imaginary axis, H_o(iκ)-H_i(iκ) = i(B+c/κ)r(iκ)^N has strictly positive imaginary part. The zero of r at k0 is simple and iB-c/k0 is nonzero, so the difference has exactly order N there. No external-paper or fact-graph citations require checking. Nevertheless, the submitted statement does not specify its referenced reality and asymptotic conditions, so it fails the mandatory self-contained statement check.",
+      "critical_errors": [],
+      "gaps": [
+        {
+          "location": "Statement: 'the indicated reality, static pole and high-frequency asymptotics'",
+          "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The word 'indicated' refers to conditions that are not stated: the reality identity, the static expansion, and the high-frequency asymptotics are unspecified. The proof establishes particular versions of these properties, but the statement does not identify them as the intended requirements or say whether their coefficients are freely chosen or prescribed. Thus compliance with the full asserted conclusion cannot be verified as written."
+        }
+      ]
+    },
+    "undefined_symbols": [
+      "B+",
+      "H_i",
+      "H_i+(iB-c/z)",
+      "H_o",
+      "N+",
+      "ik_0",
+      "k_0",
+      "kappa"
+    ]
+  },
+  "verification_id": "55388a1b658f24ce",
+  "fact_stored": false,
+  "native_verdict": "wrong",
+  "verification_report": {
+    "summary": "The explicit construction is mathematically valid for the properties it actually establishes. The bound |r| <= 1 in the upper half-plane and the geometric-sum identity give |(1-r^N)/z| <= 2N/k0. Consequently Im H_o >= L-B-2Nc/k0 > 0, and H_i is also Herglotz. Both satisfy H_j(-conjugate(z)) = -conjugate(H_j(z)); their leading static terms are -a/z and -(a+c)/z, and their high-frequency limits are iL and i(L+B). On the positive imaginary axis, H_o(iκ)-H_i(iκ) = i(B+c/κ)r(iκ)^N has strictly positive imaginary part. The zero of r at k0 is simple and iB-c/k0 is nonzero, so the difference has exactly order N there. No external-paper or fact-graph citations require checking. Nevertheless, the submitted statement does not specify its referenced reality and asymptotic conditions, so it fails the mandatory self-contained statement check.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement: 'the indicated reality, static pole and high-frequency asymptotics'",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The word 'indicated' refers to conditions that are not stated: the reality identity, the static expansion, and the high-frequency asymptotics are unspecified. The proof establishes particular versions of these properties, but the statement does not identify them as the intended requirements or say whether their coefficients are freely chosen or prescribed. Thus compliance with the full asserted conclusion cannot be verified as written."
+      }
+    ]
+  }
+}

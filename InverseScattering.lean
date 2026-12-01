@@ -28,6 +28,7 @@ public import InverseScattering.BaireFrequencyTail
 public import InverseScattering.BallDirichletGap
 public import InverseScattering.BallNodalProjection
 public import InverseScattering.BarrierEnclosure
+public import InverseScattering.BilinearRadiationResidual
 public import InverseScattering.BoundaryDensityTransfer
 public import InverseScattering.BoundaryGeneratorSpace
 public import InverseScattering.CapacityCapGap
@@ -35,6 +36,7 @@ public import InverseScattering.CapacityVolume
 public import InverseScattering.CarrierSpectralTest
 public import InverseScattering.CassiniLevels
 public import InverseScattering.CauchyWallTrace
+public import InverseScattering.CavityFarZoneError
 public import InverseScattering.ChamberCovariance
 public import InverseScattering.CharacteristicFoldJet
 public import InverseScattering.ChebyshevProjectionTail
@@ -66,6 +68,7 @@ public import InverseScattering.CylindricalQuarticGraph
 public import InverseScattering.CylindricalTangentFilter
 public import InverseScattering.DataSymmetry
 public import InverseScattering.DescendingOrdinateExample
+public import InverseScattering.DilatedNeumannDistance
 public import InverseScattering.DiskContactOrder
 public import InverseScattering.DiskTracePair
 public import InverseScattering.EllipsoidHerglotz
@@ -123,6 +126,7 @@ public import InverseScattering.FoldedPolynomialMeridian
 public import InverseScattering.FoldedPolynomialParameters
 public import InverseScattering.ForbiddenStripComparison
 public import InverseScattering.ForcedRadialWronskian
+public import InverseScattering.ForwardSchurGap
 public import InverseScattering.FrequencyAngleSeparation
 public import InverseScattering.FrequencyTranslationPressure
 public import InverseScattering.FrequencyWitness
@@ -139,6 +143,7 @@ public import InverseScattering.HelmholtzLineAnalytic
 public import InverseScattering.HelmholtzSphericalMean
 public import InverseScattering.HerglotzAtomicLimit
 public import InverseScattering.HolomorphicLayer
+public import InverseScattering.ImpedanceCavityIteration
 public import InverseScattering.ImpedanceTraceDistance
 public import InverseScattering.IncomingCoefficient
 public import InverseScattering.InterfaceJets
@@ -156,6 +161,8 @@ public import InverseScattering.LobedMeridianClearance
 public import InverseScattering.LocalizedRows
 public import InverseScattering.LocalWallRoot
 public import InverseScattering.LocalizedOuterSpeed
+public import InverseScattering.LowFrequencyParityBelt
+public import InverseScattering.MatchedCyclicRankBudget
 public import InverseScattering.MeridianChamberFlux
 public import InverseScattering.MeridianCharacteristicCrossing
 public import InverseScattering.MeridianContactOrder
@@ -297,7 +304,9 @@ public import InverseScattering.SphericalOddRay
 public import InverseScattering.SphericalShell
 public import InverseScattering.StandingAtomicLimit
 public import InverseScattering.StandingPathPencil
+public import InverseScattering.StandingQuadratureFluxGap
 public import InverseScattering.StandingWave
+public import InverseScattering.StarCavityCalibration
 public import InverseScattering.StripSampleBudget
 public import InverseScattering.SwitchingWallJet
 public import InverseScattering.TangentWallJet

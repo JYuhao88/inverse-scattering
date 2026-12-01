@@ -1,6 +1,6 @@
-"""Certify the ten-coefficient box about the refined pair on 0 < k <= 1.01.
+"""Certify the ten-coefficient box about the refined pair on 0 < k <= 1.08.
 
-Reuse the Arb far-field checker on exactly scaled copies across [0.94, 1.01].
+Reuse the Arb far-field checker on exactly scaled copies across [0.94, 1.08].
 A rational bound on the radial gap excludes a shell resonance below 0.94.
 """
 
@@ -20,8 +20,8 @@ import certify_refined_farfield as farfield
 
 
 START = Fraction(94, 100)
-STOP = Fraction(101, 100)
-CELLS = 256
+STOP = Fraction(108, 100)
+CELLS = 2048
 GAP_CELLS = 32
 COEFFICIENT_TOL = Fraction(1, 100000)
 
@@ -79,8 +79,21 @@ def cell_margin(pair, interval):
     margin = (separation - inner.error - outer.error) / farfield.exact_real(center)
     if not margin > 0:
         raise ArithmeticError(f"forward separation not certified on [{left}, {right}]: {margin}")
-    lower = margin.lower().fmpq()
-    return Fraction(int(lower.numerator), int(lower.denominator))
+    bounds = [margin]
+    for response in farfield.parity_response_bounds(inner, outer, 1 + farfield.arb(eps)):
+        bounds.append(response / farfield.exact_real(center))
+    lower = [bound.lower().fmpq() for bound in bounds]
+    return tuple(Fraction(int(x.numerator), int(x.denominator)) for x in lower)
+
+
+def low_frequency_parity_bounds(wall, upper_k):
+    """Lower bounds on the cosine trace and on the sine trace divided by k."""
+    pi = farfield.arb.pi()
+    even_width = min(farfield.arb(1), pi / (4 * upper_k * wall.upper))
+    odd_width = min(farfield.arb(1), pi / (2 * upper_k * wall.upper))
+    even = wall.lower**2 / wall.jacobian * (2 * pi * even_width).sqrt()
+    odd_per_k = 4 * wall.lower**3 / wall.jacobian * (odd_width**3 / (3 * pi)).sqrt()
+    return even, odd_per_k
 
 
 def main():
@@ -113,11 +126,12 @@ def main():
     pair = (inner, outer)
     with ProcessPoolExecutor(max_workers=args.workers) as pool:
         margins = list(pool.map(cell_margin, [pair] * CELLS, intervals))
-    index = min(range(CELLS), key=margins.__getitem__)
-    margin = farfield.exact_real(margins[index])
+    index = min(range(CELLS), key=lambda i: margins[i][0])
+    margin = farfield.exact_real(margins[index][0])
     shape_tol = farfield.exact_real(COEFFICIENT_TOL)
     wall_i = farfield.radial_bounds(list(map(farfield.exact_real, inner)), shape_tol)
     wall_o = farfield.radial_bounds(list(map(farfield.exact_real, outer)), 2 * shape_tol)
+    low_even, low_odd_per_k = low_frequency_parity_bounds(wall_o, farfield.exact_real(START))
     probe = farfield.reciprocal_probe_bound(wall_i, wall_o, farfield.exact_real(gap_lower),
                                             farfield.exact_real(STOP))
     # Below START no nonzero shell mode exists. The wall single-layer equation
@@ -125,15 +139,30 @@ def main():
     low_trace_margin = (4 * farfield.arb.pi()).sqrt() * wall_o.lower**2 / wall_o.jacobian
     if not low_trace_margin > 1:
         raise ArithmeticError("the low-frequency wall Neumann bound was not certified")
+    integral2, integral4 = farfield.separated_angular_integrals(wall_i, wall_o, farfield.exact_real(gap_lower))
+    green_bound = farfield.inner_green_layer_bound(wall_i, wall_o, integral2, integral4, farfield.exact_real(STOP))
+    trace_scale = 4 * farfield.arb.pi() / green_bound
+    quadratic_margin = (trace_scale * margin).sqrt()
+    parity_bounds = [farfield.exact_real(min(values[j] for values in margins)) for j in (1, 2)]
+    if not all(bound > 0 for bound in parity_bounds):
+        raise ArithmeticError("an axial parity combination was not separated on the band")
+    parity_trace = [(trace_scale * bound).sqrt() for bound in parity_bounds]
     trace_margin = 4 * farfield.arb.pi() * margin / probe
-    if not (margin > farfield.arb("14.9304") and trace_margin > farfield.arb("0.0066264")):
+    if not (margin > farfield.arb("42.1387") and quadratic_margin > farfield.arb("0.1981")
+            and low_even > farfield.arb("0.20548") and low_odd_per_k > farfield.arb("0.18258")
+            and parity_trace[0] > farfield.arb("0.1221") and parity_trace[1] > farfield.arb("0.1161")):
         raise ArithmeticError("the uniform bounds did not meet the stated margins")
     print(f"low-frequency shell trace L2 lower bound: {low_trace_margin.lower().str(12)}")
+    print(f"low-frequency even trace and odd trace/k lower bounds: "
+          f"{low_even.lower().str(12)}, {low_odd_per_k.lower().str(12)}")
     print(f"certified closed frequency cells: {CELLS}")
     print(f"smallest forward separation lower bound: {margin.lower().str(12)}")
     print(f"minimizing certificate cell: [{intervals[index][0]}, {intervals[index][1]}]")
     print(f"uniform reciprocal probe norm upper bound: {probe.upper().str(12)}")
     print(f"uniform shell trace L2 residual lower bound: {trace_margin.lower().str(12)}")
+    print(f"uniform quadratic trace lower bound: {quadratic_margin.lower().str(12)}")
+    print(f"band parity response lower bounds: {parity_bounds[0].lower().str(12)}, {parity_bounds[1].lower().str(12)}")
+    print(f"band parity trace lower bounds: {parity_trace[0].lower().str(12)}, {parity_trace[1].lower().str(12)}")
     print(f"elapsed seconds: {time.monotonic() - start_time:.1f}")
 
 

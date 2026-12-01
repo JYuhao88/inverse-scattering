@@ -1,0 +1,41 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "4a289308a503cf901f43ccdf0fcfb78768fff5696310c4bd60248f4c13ed87b9",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "ee47ac7575cae2d9",
+    "undefined_symbols": [
+      "P_8(1)",
+      "U_a",
+      "U_a(b,\\theta)",
+      "U_{a,8}(b)",
+      "Y(b,\\theta)",
+      "Y_8",
+      "Y_8(19/4)",
+      "Y_8(r_*)",
+      "bU_{a,8}(b)",
+      "beta",
+      "h_8",
+      "iY_8(5)",
+      "ix_3",
+      "j_8",
+      "j_8(1)",
+      "j_8(b)",
+      "psi",
+      "rY_8",
+      "theta",
+      "{b}"
+    ]
+  },
+  "verification_id": "45fb0a043cfc4fb4",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms the degree-eight incident and outgoing scattering coefficients, the reduced radial equation, and the transformed impedance condition. The alternating-series estimate agrees with [DLMF 10.53.1](https://dlmf.nist.gov/10.53.E1), and the positive Hankel modulus formula agrees with [DLMF 10.49.17–18](https://dlmf.nist.gov/10.49.iv) for positive real arguments. The arXiv search tool was unavailable; these references were checked directly through web retrieval. The wall bound exceeds 7/500. The nonnegative Volterra comparison is valid because the radial coefficient lies between zero and four throughout the interval. It establishes the stated bounds for p and q and ensures psi(b) is nonzero. The exponential estimates are justified; in particular, e < 11/4 < 25/9 implies exp(1/2) < 5/3. The resulting bounds |psi(b)| < 7 and |psi(19/4)| > 13/20 give a final lower bound of 208/190000, strictly greater than 1/1000. The statement is self-contained, all relevant hypotheses are used, and no hard-prohibition violations were found. Verification used text-only reasoning without mathematical computation tools.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

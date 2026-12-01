@@ -4,7 +4,9 @@ For every choice of the ten inner-radius and gap coefficients within \(10^{-5}\)
 \[
  \sqrt{\lambda^+_5}\ >\ 1.050271 .
 \]
-Therefore the two walls have different far fields under one axial traveling plane wave for every \(0<k\le1.050271\). This extends the previous \(k\le1.01\) exclusion and uses just the Dirichlet spectrum. The multiplicities observed in a truncated numerical search are not inputs. At a match there must be two physical modes of each parity. The odd ground state on the connected upper half-shell is simple, and successive even eigenvalues are strictly lower than the corresponding odd ones by the Dirichlet versus free equatorial boundary comparison. Together these give at least five even modes at or below \(k^2\). [Proof of the fifth-mode requirement](parity-spectral-count.md) · [Earlier far-field certificate](refined-frequency-band.md)
+Therefore the two walls have different far fields under one axial traveling plane wave for every \(0<k\le1.050271\). This improved on the initial \(k\le1.01\) exclusion and uses just the Dirichlet spectrum. The multiplicities observed in a truncated numerical search are not inputs. At a match there must be two physical modes of each parity. The odd ground state on the connected upper half-shell is simple, and successive even eigenvalues are strictly lower than the corresponding odd ones by the Dirichlet versus free equatorial boundary comparison. Together these give at least five even modes at or below \(k^2\). [Proof of the fifth-mode requirement](parity-spectral-count.md) · [Earlier far-field certificate](refined-frequency-band.md)
+
+The [validated physical far-field and parity trace estimates](refined-frequency-band.md) now extend through \(k=1.08\) on the same ten-coefficient box.
 
 ## A comparison on latitude strips
 

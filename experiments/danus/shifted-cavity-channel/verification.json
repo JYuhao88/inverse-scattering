@@ -1,0 +1,63 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "9d8414dcd57a13cfaedeb77c3a7100fb034468b8cd10d064b3f38edcf3ea7eed",
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "Supply a complete written numerical certificate. Give explicit rational enclosures for the constants and elementary function values entering the finite Hankel formulas, with proved remainder bounds; derive the Taylor coefficients through degree 20 using stated finite coefficient recurrences and justify the bounds propagated through the series division. Likewise derive a rigorous enclosure for U_{a,8}(b), for example from the finite spherical Bessel formulas with justified sine and cosine bounds. Exhibit rational bounds A <= |-(b/r_*) U_{a,8}(b) sum_{j=0}^{20} 2^j w_j(r_*)| and B >= (b/r_*) |U_{a,8}(b)| 16(4/7)^21/(1-4/7), and prove A-B > 1177698/100000000. Code and a reported successful run may accompany this written argument but cannot replace it under this verification contract.",
+    "verification_report": {
+      "summary": "The statement is self-contained. Sequential checking validates the reduced radial boundary condition, the negative-energy coefficient recurrence, the coercivity and holomorphic dependence argument, the uniform bound of 16, and the Cauchy remainder estimate. The finite radial solutions agree with [DLMF 10.49.6-7](https://dlmf.nist.gov/10.49), and the incident-wave normalization agrees with [DLMF 10.60.7](https://dlmf.nist.gov/10.60.E7). The required arXiv searches were attempted but blocked by tool permissions; the formulas were checked through the web fallback. No incorrect analytic inference or hard-prohibition violation was identified. However, the decisive numerical enclosure is supported only by code and a reported execution result, without reconstruction as a complete written argument. Under the required text-only verification rule, this leaves the strict lower bound unproved and requires rejection.",
+      "critical_errors": [],
+      "gaps": [
+        {
+          "location": "Reproducible Arb calculation: numerical evaluation and final paragraph reporting the directed lower bound",
+          "issue": "The inequality |Y_8(r_*)| > 0.01177698 depends on the asserted Arb enclosure 0.01177698043943281491220130058977. The proof provides a program, approximate values, and a claim of successful execution, but no complete written derivation of rigorous enclosures for the degree-20 polynomial evaluation and the physical wall coefficient. The analytic Taylor bound controls truncation only; it does not establish those numerical evaluations or their rounding errors. The reported ball radius is itself an unreconstructed computational claim. Thus the final numerical certificate, including the scaled tail bound below 6.899e-6, cannot be accepted under the instruction to record a gap whenever validity depends on machine computation not reconstructed as a complete written argument. No program was executed during verification."
+        }
+      ]
+    },
+    "undefined_symbols": [
+      "(v,v)",
+      "F(b)",
+      "F(x)",
+      "N+",
+      "P_8(1)",
+      "U_a",
+      "U_a(b,\\theta)",
+      "U_{a,8}(b)",
+      "V(x)",
+      "V+",
+      "W_+(R)",
+      "W_+(x)",
+      "Y(b,\\theta)",
+      "Y_8(r_*)",
+      "bU_{a,8}(b)",
+      "beta",
+      "ix_3",
+      "theta",
+      "w_j",
+      "w_j(R)",
+      "w_j(b)",
+      "w_j(x)",
+      "w_{j-1}",
+      "y_error",
+      "y_poly",
+      "{L}"
+    ]
+  },
+  "verification_id": "229fdeb35ef38917",
+  "fact_stored": false,
+  "native_verdict": "wrong",
+  "verification_report": {
+    "summary": "The statement is self-contained. Sequential checking validates the reduced radial boundary condition, the negative-energy coefficient recurrence, the coercivity and holomorphic dependence argument, the uniform bound of 16, and the Cauchy remainder estimate. The finite radial solutions agree with [DLMF 10.49.6-7](https://dlmf.nist.gov/10.49), and the incident-wave normalization agrees with [DLMF 10.60.7](https://dlmf.nist.gov/10.60.E7). The required arXiv searches were attempted but blocked by tool permissions; the formulas were checked through the web fallback. No incorrect analytic inference or hard-prohibition violation was identified. However, the decisive numerical enclosure is supported only by code and a reported execution result, without reconstruction as a complete written argument. Under the required text-only verification rule, this leaves the strict lower bound unproved and requires rejection.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Reproducible Arb calculation: numerical evaluation and final paragraph reporting the directed lower bound",
+        "issue": "The inequality |Y_8(r_*)| > 0.01177698 depends on the asserted Arb enclosure 0.01177698043943281491220130058977. The proof provides a program, approximate values, and a claim of successful execution, but no complete written derivation of rigorous enclosures for the degree-20 polynomial evaluation and the physical wall coefficient. The analytic Taylor bound controls truncation only; it does not establish those numerical evaluations or their rounding errors. The reported ball radius is itself an unreconstructed computational claim. Thus the final numerical certificate, including the scaled tail bound below 6.899e-6, cannot be accepted under the instruction to record a gap whenever validity depends on machine computation not reconstructed as a complete written argument. No program was executed during verification."
+      }
+    ]
+  }
+}

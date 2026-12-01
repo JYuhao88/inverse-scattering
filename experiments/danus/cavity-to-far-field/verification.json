@@ -1,0 +1,34 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "94b8bfec7566f1ec46cc76509dee6984e3ecade02120736a318aca1f13a736b5",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "d2b1b1492f1cd438",
+    "undefined_symbols": [
+      "A_{\\rm meas}",
+      "A_{\\rm trial}",
+      "B_R",
+      "B_b",
+      "B_b(0)",
+      "D+",
+      "H+",
+      "omega",
+      "u_{\\rm meas}",
+      "u_{\\rm trial}",
+      "y_R",
+      "y_R(R\\,\\cdot)",
+      "{G}"
+    ]
+  },
+  "verification_id": "a0f6d1c2e51e4be2",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms that z=w+y_R-u_1 is homogeneous Helmholtz in G, vanishes on the inner boundary, and has outer impedance datum -(partial_r-ik)W. Its imaginary Green identity gives the stated boundary estimate. The two point-source estimates are valid with D=R-b; integrating against the physical Neumann densities and using the exact identity ||R h(R·)||_{L²(S²)}=||h||_{L²(Σ_R)} gives precisely epsilon. The negative single-layer representation and far-field normalization are consistent with the distributional argument in the proof and with [Scherzer, Theorem 5.25](https://www.csc.univie.ac.at/files/InverseProblems_SS15/InverseProblems_full.pdf#page=77). For the a posteriori bound, v=K(f+2k²t) belongs to the operator domain, f-(H-k²)v=2k²r, and the resolvent estimate combined with imaginary Green identity gives the stated factor 2k² sqrt(L/k). Orthogonal projections preserve both inequalities by contraction. Coercivity at -k², compactness of the bounded-domain embedding, and uniqueness from zero outer Cauchy data establish the required inverses; connected exteriors and containment inside B_b ensure the relevant cavity is connected. The cutoff makes the construction valid even for intersecting obstacles. The linked construction is not needed as an additional premise because the statement specifies the operators and the proof supplies the requisite identities. No hard-prohibition violations, critical errors, or gaps were found. The arXiv search tool was unavailable under the approval policy; supplementary reference checking used web search instead.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

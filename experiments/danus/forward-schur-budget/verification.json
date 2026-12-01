@@ -1,0 +1,77 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "0a32ea59df7c15a00f4ca4a516cb744648b2795a1458e9414509728f1159b696",
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "Rewrite the statement as a standalone analytic theorem: specify holomorphic H_j on the upper half-plane with positive imaginary part, finite continuous boundary values at nonzero real k, H_j(-conjugate(z))=-conjugate(H_j(z)), fixed kappa>0 with H_j(i*kappa)=i*h_j and h_o>h_i>0, and A_j=z*H_j. Define alpha>0, F, q, the harmonic measure, and the zero multiplicities, and state (1) and each band estimate explicitly. For the fixed-frequency estimates specify 0<h<k_0 and differentiability with the stated derivative bound on [k_0-h,k_0+h]. Remove the optional geometry-only assertion or supply its precise inequalities, geometric hypotheses, and a verifiable signed fact or a complete written derivation. The existing conditional analytic derivation can otherwise be retained.",
+    "verification_report": {
+      "summary": "The analytic argument is valid under the explicit hypotheses given in the proof: the Cayley subtraction and optimal scale are correct; Jensen on circles without zeros, monotone convergence of the zero sum, Fatou's lemma, and reality symmetry give (1); the finite-band, half-measure, and conditional fixed-frequency estimates follow. The cited Jensen formula matches [Garrett, Theorem 3.1](https://www-users.cse.umn.edu/~garrett/m/mfms/notes_2019-20/05g_Jensen_formula.pdf). The arXiv search was attempted but blocked by tool approval policy, so the prescribed web fallback was used. The physical Herglotz and strict-order assertions are treated as hypotheses of this conditional result, not as independently established scattering theorems. Nevertheless, the submission fails the mandatory self-contained-statement check, and its optional geometry-only assertion lacks available supporting evidence.",
+      "critical_errors": [],
+      "gaps": [
+        {
+          "location": "Statement",
+          "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The phrases 'the stated Herglotz property, real-axis limits and reality symmetry' do not specify the domain, boundary regularity, symmetry identity, or the definition of h_j at i*kappa. The conclusions likewise refer to '(1)' and estimates 'in the proof' without stating them or defining F, alpha, q, the harmonic measure, or the derivative hypothesis. These definitions and quantifiers must appear in the candidate fact's statement."
+        },
+        {
+          "location": "Proof paragraph 2, optional clearance-based choice of scale and lower bound for q",
+          "issue": "The claim that bounding geometry supplies an explicit common upper scale and a positive lower bound for q is supported only by imaginary-forward-finite-clearance.md. That document is absent from the supplied workspace, no signed fact_id is provided, and neither its hypotheses nor its quantitative estimates are reproduced. Thus this additional geometry-only claim cannot be checked. It is unnecessary for the analytic estimates with alpha and q defined from the assumed imaginary-axis values."
+        }
+      ]
+    },
+    "undefined_symbols": [
+      "A(k)",
+      "A(k_0)",
+      "A_i(k)",
+      "A_j",
+      "A_j(z)",
+      "A_o(k)",
+      "A_{D_j}(z;d,d)",
+      "D_i",
+      "D_o",
+      "Delta",
+      "F(i\\kappa)",
+      "F(k)",
+      "F(z)",
+      "H_i",
+      "H_j",
+      "H_j(i\\kappa)",
+      "H_j(z)",
+      "H_o",
+      "alpha",
+      "h_i",
+      "h_i+",
+      "h_o",
+      "h_o+",
+      "h_oh_i",
+      "ih_j",
+      "k_0",
+      "k_0+h",
+      "kappa",
+      "omega",
+      "u_j",
+      "w_J",
+      "w_j"
+    ]
+  },
+  "verification_id": "764c94d1a141f811",
+  "fact_stored": false,
+  "native_verdict": "wrong",
+  "verification_report": {
+    "summary": "The analytic argument is valid under the explicit hypotheses given in the proof: the Cayley subtraction and optimal scale are correct; Jensen on circles without zeros, monotone convergence of the zero sum, Fatou's lemma, and reality symmetry give (1); the finite-band, half-measure, and conditional fixed-frequency estimates follow. The cited Jensen formula matches [Garrett, Theorem 3.1](https://www-users.cse.umn.edu/~garrett/m/mfms/notes_2019-20/05g_Jensen_formula.pdf). The arXiv search was attempted but blocked by tool approval policy, so the prescribed web fallback was used. The physical Herglotz and strict-order assertions are treated as hypotheses of this conditional result, not as independently established scattering theorems. Nevertheless, the submission fails the mandatory self-contained-statement check, and its optional geometry-only assertion lacks available supporting evidence.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The phrases 'the stated Herglotz property, real-axis limits and reality symmetry' do not specify the domain, boundary regularity, symmetry identity, or the definition of h_j at i*kappa. The conclusions likewise refer to '(1)' and estimates 'in the proof' without stating them or defining F, alpha, q, the harmonic measure, or the derivative hypothesis. These definitions and quantifiers must appear in the candidate fact's statement."
+      },
+      {
+        "location": "Proof paragraph 2, optional clearance-based choice of scale and lower bound for q",
+        "issue": "The claim that bounding geometry supplies an explicit common upper scale and a positive lower bound for q is supported only by imaginary-forward-finite-clearance.md. That document is absent from the supplied workspace, no signed fact_id is provided, and neither its hypotheses nor its quantitative estimates are reproduced. Thus this additional geometry-only claim cannot be checked. It is unnecessary for the analytic estimates with alpha and q defined from the assumed imaginary-axis values."
+      }
+    ]
+  }
+}

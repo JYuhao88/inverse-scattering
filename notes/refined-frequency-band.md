@@ -2,7 +2,7 @@
 
 Use the exact decimal coefficients in [refined_pair.json](../experiments/baseline/refined_pair.json) as the center and independently vary each of its ten radius and gap coefficients by at most \(\delta=10^{-5}\). Fix axial unit plane-wave incidence. Let \(R_i\) be the inner radius, \(R_o=R_i+G\) the outer radius, and \(G\) the gap. Each is expressed in \(P_0,P_2,P_4,P_6,P_8\) evaluated at \(x=\cos\theta\). The effective outer coefficient uncertainty is at most \(2\delta\). Reflection covers the reversed axial incidence. No spectral multiplicity of the numerically fitted pair is an input.
 
-The relevant code is [certify_refined_band.py](../experiments/certify_refined_band.py). Its first part is an exact radial eigenvalue bound. Its second part checks 256 closed frequency intervals with rational endpoints covering \([0.94,1.01]\). Run it with the same NumPy, SciPy and python-flint environment as the [single-box far-field checker](../experiments/certify_refined_farfield.py):
+The relevant code is [certify_refined_band.py](../experiments/certify_refined_band.py). Its first part is an exact radial eigenvalue bound. Its second part checks 2048 closed frequency intervals with rational endpoints covering \([0.94,1.08]\). Run it with the same NumPy, SciPy and python-flint environment as the [single-box far-field checker](../experiments/certify_refined_farfield.py):
 
 ```sh
 OPENBLAS_NUM_THREADS=1 python -B experiments/certify_refined_band.py
@@ -10,9 +10,7 @@ OPENBLAS_NUM_THREADS=1 python -B experiments/certify_refined_band.py
 
 The four-worker default can be changed with `--workers`. The script uses 192-bit Arb, 1536 periodic quadrature nodes per central wall, and outgoing multipoles through degree 70. The floating-point fits only propose trials.
 
-The complete four-worker run passed in 34.6 seconds using python-flint 0.6.0, NumPy 2.0.2 and SciPy 1.13.1. On \([0.94,1.01]\) it certified a uniform forward amplitude separation greater than \(14.9304\) and a shell normal-trace \(L^2\) distance greater than \(0.0066264\). The lowest forward certificate occurred on \([47/50,24071/25600]\). Together with the radial cutoff, this excludes matches throughout the ten-coefficient box for every \(0<k\le1.01\).
-
-A separate exact comparison of the fifth axisymmetric even shell eigenvalue extends the exclusion for this same shape box to every \(0<k\le1.050271\). The amplitude and trace margins above still apply on their original frequency bands. [Rational latitude-strip certificate](refined-shell-bracketing.md)
+The 2048-cell run at 192-bit precision certified a uniform forward amplitude separation greater than 42.1387 on \([0.94,1.08]\). The lowest certificate was on \([47/50,96263/102400]\). The [operator and parity bounds](fitted-pair-parity-trace-gap.md) give a traveling-wave Neumann distance greater than 0.1981, an even standing-wave distance greater than 0.1221 and an odd standing-wave distance greater than 0.1161 on that band. With the low-frequency proof below, **both standing-wave pressures are individually separated from their respective shell spaces at every \(0<k\le1.08\)** throughout the ten-coefficient box. The [complex-wall argument](refined-goursat-certificate.md) already gives qualitative separation of the traveling wave at every frequency on a larger shape box. The estimates here quantify the physical distance separately in both parities. A separate [rational eigenvalue count](refined-shell-bracketing.md) proves qualitative traveling-wave exclusion through \(k=1.050271\) by a different method.
 
 ## The low-frequency interval from the radial gap
 
@@ -38,7 +36,7 @@ There is a quantitative trace bound even below the first numerical cell. There t
 \[
  \|g_o\|_{L^2(\Gamma_o)}\ \ge\ \sqrt{4\pi}\,m_o^2/J_o>1 .
 \]
-The last strict inequality is evaluated by the checker over the whole shape box. Combining the two frequency ranges gives the physical trace distance bound \(0.0066264\) on **all** \(0<k\le1.01\). [Dirichlet layer equation](capacity-obstruction.md)
+The last strict inequality is evaluated by the checker over the whole shape box. Combining the two frequency ranges gives a physical traveling-wave trace distance greater than \(0.1981\) on **all** \(0<k\le1.08\). [Dirichlet layer equation](capacity-obstruction.md)
 
 ## Finite far-field certificates beyond the radial cutoff
 
@@ -57,7 +55,7 @@ Every cell must pass a strict Arb positivity check. The exact rational partition
 
 ## Uniform shell trace bound on the numerical band
 
-The forward separation bound also gives a normal-trace residual via the reciprocal probe \(b=u_i(\cdot;-d)|_{\Gamma_o}\). Use the unscaled radius and gap bounds and the largest frequency \(1.01\) to bound \(\|b\|_{L^2(\Gamma_o)}\) uniformly, then divide \(4\pi\) times the certified forward separation by that bound. This applies to the entire exact shell trace space, even at resonance. [Reciprocal trace identity and probe estimate](refined-farfield-certificate.md#turning-the-observed-gap-into-a-shell-trace-distance)
+The forward separation bound also gives a normal-trace residual via the reciprocal probe \(b=u_i(\cdot;-d)|_{\Gamma_o}\). Use the unscaled radius and gap bounds and the largest frequency \(1.08\) to bound \(\|b\|_{L^2(\Gamma_o)}\) uniformly, then divide \(4\pi\) times the certified forward separation by that bound. This applies to the entire exact shell trace space, even at resonance. [Reciprocal trace identity and probe estimate](refined-farfield-certificate.md#turning-the-observed-gap-into-a-shell-trace-distance)
 
 For the norm bound let \(g>0\) be the uniform radial gap lower bound, \(m_i,m_o\) the two radius lower bounds, and \(T_i\) the inner polar derivative upper bound. For directions \(\xi,\eta\in S^2\) and corresponding outer and inner points, the squared distance equals
 \[
@@ -67,4 +65,15 @@ On the other hand, \(g\le |R_o(\xi)-R_i(\eta)|+(\pi T_i/2)\|\xi-\eta\|\). Since 
 \[
  \frac{\pi}{m_i m_o}\left(1+\log\frac{4m_i m_o}{d_*^2}\right).
 \]
-The checker verifies \(d_*^2<4m_i m_o\), then combines the integral, the surface Jacobian bounds and the physical inner normal-derivative estimate to bound the reciprocal probe norm by \(28314\).
+The checker verifies \(d_*^2<4m_i m_o\), then combines the integral, the surface Jacobian bounds and the physical inner normal-derivative estimate to bound the reciprocal probe norm by \(30269\).
+
+The improved bounds use the [quadratic inner Green-layer estimate](fitted-pair-parity-trace-gap.md). Each frequency-cell pair of trials is split into even and odd Legendre coefficient sums before restoring physical units. The lower bounds for the half-sum and half-difference of the two axial receivers over the whole band are 16.0090 and 14.4720. The same unscaled upper bound for the inner Green operator at the largest frequency applies across all cells.
+
+## Low-frequency standing traces
+
+For \(0<k<0.94\) the radial spectral cutoff makes both shell target spaces zero. On the outer wall the free single layer applied to the corresponding total Neumann trace equals its incident cosine or sine. Its operator norm is at most \(J_o/m_o\) as above. Write \(M_o\) for the outer radius upper bound, and use the direction cosine \(\mu\) about the incident axis. The physical surface area density is at least \(m_o^2\) per unit solid angle. On \(|\mu|\le s_e=\min(1,\pi/(4kM_o))\) we have \(\cos^2(kz)\ge1/2\). On \(|\mu|\le s_o=\min(1,\pi/(2kM_o))\), sine concavity gives \(\sin^2(kz)\ge4k^2m_o^2\mu^2/\pi^2\). Integrating these true incident fields on the two belts proves
+\[
+ \|g_e\|_2\ge (m_o^2/J_o)\sqrt{2\pi s_e},\qquad
+ \|g_o^{\rm odd}\|_2\ge (4km_o^3/J_o)\sqrt{s_o^3/(3\pi)}.
+\]
+Taking \(k=0.94\) only in the two belt widths gives a uniform even distance greater than 0.20548 and an odd distance greater than \(0.18258 k\) for every \(0<k\le0.94\). The odd total field vanishes in the static limit, so the factor of \(k\) is essential. Combining the two ranges gives even distance greater than 0.1221 and odd distance greater than \(0.1161\min(k,1)\) on the entire interval \(0<k\le1.08\). [Angular integrals in Lean](../InverseScattering/LowFrequencyParityBelt.lean)

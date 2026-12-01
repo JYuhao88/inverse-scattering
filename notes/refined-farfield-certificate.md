@@ -11,9 +11,9 @@ For every pair and frequency in this box, the [interval checker](../experiments/
 | Physical forward amplitude difference \(\lvert A_i(d)-A_o(d)\rvert\) | \(50\) |
 | Physical amplitude difference throughout the forward cap of polar angle \(0.02\) radians | \(39\) |
 | \(\|A_i-A_o\|_{L^2(S^2)}\) | \(1.39\) |
-| \(\|g_o-\partial_{\nu_o}v\|_{L^2(\Gamma_o)}\) for every complex shell Dirichlet mode at \(k^2\), including \(v=0\) | \(0.0226\) |
+| \(\|g_o-\partial_{\nu_o}v\|_{L^2(\Gamma_o)}\) for every complex shell Dirichlet mode at \(k^2\), including \(v=0\) | \(0.2240\) |
 
-Here \(g_o\) is the outer obstacle's physical total-field Neumann trace. The fourth inequality applies to all linear combinations and all multiplicities. The certificate uses no spectral data. The earlier computation fitted one eigenvalue per parity close to \(1\); it did not establish double resonance in either sector.
+Here \(g_o\) is the outer obstacle's physical total-field Neumann trace. The [squared Green-pairing estimate](fitted-pair-parity-trace-gap.md) gives the fourth inequality and separate cosine and sine bounds of 0.1516 and 0.1540. All three estimates apply to all linear combinations and all multiplicities. The certificate uses no spectral data. The earlier computation fitted one eigenvalue per parity close to \(1\); it did not establish double resonance in either sector.
 
 ## Converting a trial residual into a physical observation
 
@@ -82,7 +82,7 @@ Here \(t=1-\cos\alpha\) and the area bound \(J_i\) applies to the surface measur
  \frac{J_i}{h_i}\sqrt{1+4(1+\epsilon)^2 R_{\max,i}^2}
  \sqrt{\frac{1+\log(4P/d_*^2)}P}\right).
 \]
-Combining with the forward gap gives the fourth bound in the table. It quantifies exclusion of the prescribed normal derivative even if the shell spectrum in the box has high multiplicity.
+Combining with the forward gap gives the original linear bound of 0.0226; the stronger table entry follows from the quadratic pairing. It quantifies exclusion of the prescribed normal derivative even if the shell spectrum in the box has high multiplicity.
 
 ## An all-frequency test after shrinking the inner wall
 

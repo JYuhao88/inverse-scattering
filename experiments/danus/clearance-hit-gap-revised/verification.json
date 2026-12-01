@@ -1,0 +1,44 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "038db17e7d317c24a597cd5d78f1fde93f53b2f67ffc809162d9828386f78ae5",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "824550ed6ffdb13a",
+    "undefined_symbols": [
+      "B_B(0)",
+      "B_r(c)",
+      "B_s",
+      "D_i",
+      "D_j",
+      "D_o",
+      "Delta",
+      "V(x)",
+      "W_t",
+      "X_s",
+      "a_0",
+      "alpha",
+      "dx_{\\rm plane}",
+      "h_i",
+      "h_j",
+      "h_o",
+      "kappa",
+      "p_i",
+      "p_i(x)",
+      "p_j(x)",
+      "p_o",
+      "p_o(x)",
+      "{B}"
+    ]
+  },
+  "verification_id": "44f78bf1644c8e00",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct for the stated probabilistic theorem. Sequential verification confirms that the clearance ball lies in D_o, the transverse support construction separates it from D_i, and the tilted coordinate has the stated positive drift and variance. The exponential-martingale barrier formula gives exactly the claimed cap escape factor. The first cap-reaching event avoids D_i throughout and ends in the cap; the killed cosine calculation and independence give the exponent 144*pi^2*B/(kappa*delta^2). Conditioning at T and integrating over the starting disk give the factor delta^2/128. The Yukawa majorant is nonnegative, is harmonic for the drift generator outside the containing sphere, and has boundary values at least one. Stopping with finite cutoffs justifies its hitting-probability bound; the transverse integral gives h_o <= (9/2)*B^2+B/kappa. Nesting also proves finiteness of h_i, and the square-root identity gives the stated denominator. Finally, the reflected transition density and the two independent Gaussian endpoint bounds give the polynomial alternative with the stated constant; eta_T >= eta justifies taking the maximum P. All constants are independent of d, and all asserted positive factors are strictly positive. Smoothness and connected exteriors are redundant for this probabilistic argument. No hard-prohibition violations were found. The arXiv search was attempted but blocked by tool permissions. Web fallback confirmed the general Brownian-hitting/scattering context of the [Knessl-Keller paper](https://epubs.siam.org/doi/abs/10.1137/S003613998346270). Its full theorem text and the local scattering note were not available; neither is needed for the stated inequalities, whose required probabilistic estimates are derived in the proof. The concluding physical interpretation is not part of the candidate statement being certified.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

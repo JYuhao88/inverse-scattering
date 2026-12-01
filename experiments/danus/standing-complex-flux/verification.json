@@ -1,0 +1,52 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "738552ec07b8d2f4f9a1f9612516d8778120efeb59652079c7ed1f3dd37a2033",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "32873266b1d47149",
+    "undefined_symbols": [
+      "A_i",
+      "A_j",
+      "A_o",
+      "D_i",
+      "D_j",
+      "D_o",
+      "Delta",
+      "F+",
+      "G_i",
+      "G_i(\\cdot,y)",
+      "G_i(x,y)",
+      "L+",
+      "O(L^{-2})",
+      "P_T",
+      "P_Tg",
+      "P_i",
+      "P_i(-d)",
+      "P_i(d)",
+      "P_j",
+      "P_j(R\\omega)",
+      "P_j(\\omega)",
+      "P_o",
+      "P_o(-d)",
+      "P_o(d)",
+      "dS_y",
+      "omega",
+      "psi",
+      "theta",
+      "u_i",
+      "u_j",
+      "u_o"
+    ]
+  },
+  "verification_id": "87043a3008f49248",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms that the shell eigenfunction exists and the glued field has interface source r with the stated sign, so its boundary trace is Sr and its far field is a. Shell Green identities and conjugation invariance of T justify replacing r by g in both pairings. The exterior Wronskian calculation gives b-c=2ik times the integral of a times the conjugate of A_o[h], and the energy identity gives Im(c)=k times the squared L2 norm of a. Conjugation-compatible orthogonal projection, Cauchy-Schwarz, and the reverse triangle inequality establish both estimates for every theta. Green-kernel symmetry and the normalized distant-source limit establish the mixed far-field formula with factor 4pi. Reflection covariance then gives the stated standing-wave amplitudes and b=2pi(F+B) for cosine and b=2pi(F-B) for sine. Thus the measured rows determine b and c. The statement is self-contained; all invoked boundary-value and spectral properties apply under its smoothness, nesting, connected-exterior, and positive-frequency hypotheses. No external-paper or fact_id citations require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

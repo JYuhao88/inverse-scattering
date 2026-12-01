@@ -1,0 +1,41 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "09f11c201fd2306af09c2841cad1f99e222f8ad2dfb068003bd730659fdd8e90",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "0c6bda775854e698",
+    "undefined_symbols": [
+      "A_i",
+      "A_o",
+      "B_R",
+      "B_R(0)",
+      "B_{R₁}",
+      "B_{R₁}(0)",
+      "By_n",
+      "D_i",
+      "D_o",
+      "H+",
+      "K+",
+      "d_N",
+      "e_N",
+      "g_o",
+      "r_n",
+      "u_i",
+      "u_o",
+      "y_n",
+      "y_n+B",
+      "y_{n+1}"
+    ]
+  },
+  "verification_id": "940405353b03c549",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification establishes the coercive resolvent and its Hilbert–Schmidt property, invertibility at the Helmholtz frequency, the far-field equivalence, the positive contraction estimate for E, the residual certificate and finite exact-arithmetic iteration assertion, and the interface-source duality estimate with the stated constant. The interface derivative jump and adjoint impedance signs are consistent. The statement is self-contained, no hard prohibition is violated, and there are no external-paper or fact-graph citations requiring reference checks.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

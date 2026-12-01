@@ -1,0 +1,55 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "a3203a287b348f605e5085c4079eaeb7626e20b424c5ef66ba70cb7fea9ce0bf",
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "Rewrite the candidate statement as a standalone theorem: specify B>0, κ>0, a unit vector d in R^3, and nonempty bounded obstacle domains with closure(D_i) contained in D_o and closure(D_o) contained in B_B(0); include the smoothness assumptions if retaining the scattering formulation. Define δ=dist(closure(D_i),D_o^c)>0, α=δ/(16B), the process X_t=x-td+κ^(-1/2)W_t, p_j(x)=P_x(hit closure(D_j)), and h_j=(2π)^(-1) times the integral of p_j on {d·x=B}. State the boxed normalized inequality explicitly. Define η=min(1,δ sqrt(κ)/(16 sqrt(2B))) and explicitly state that the exponential cap-reaching factor may be replaced by its maximum with 4 exp(-3/2) η^3(1-exp(-2η^2))/(2π)^(3/2). The probabilistic derivations and numerical constants in the supplied proof need no correction.",
+    "verification_report": {
+      "summary": "The sequential mathematical check found no error in the estimates under the explicit geometric assumptions in the proof. The support-plane separation, exponential escape probability, Brownian confinement estimate, Markov-property multiplication, plane integration, Yukawa upper bound, and normalization give the displayed constants. The reflection-density argument also gives the claimed polynomial replacement, uniformly in direction. Smoothness and exterior connectedness are not essential to the probabilistic cap argument. The cited [Knessl–Keller paper](https://epubs.siam.org/doi/abs/10.1137/S003613998346270) supports the general hitting-probability/scattering connection; arXiv search was attempted but blocked by the tool approval policy. The exact plane-integral identity is an explicit hypothesis of this submission, so it need not be established from the unavailable local link. Nevertheless, the candidate statement is not self-contained, which forces rejection under P6 and the strict verdict rule.",
+      "critical_errors": [],
+      "gaps": [
+        {
+          "location": "Statement",
+          "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The statement does not specify the ambient dimension or explicitly require nonempty obstacle domains, while the proof works with nonempty smooth obstacles in three dimensions and selects a point of the inner solid. Its conclusion refers to 'the first display' and 'the improved small-κ hitting bound in the proof' instead of stating either inequality. The clearance δ, parameter α, polynomial parameter η, and precise observation plane are supplied only in the proof. Consequently the standalone fact does not specify the quantitative conclusion or all the geometric assumptions used to establish it."
+        }
+      ]
+    },
+    "undefined_symbols": [
+      "A_j(i\\kappa;d,d)",
+      "B_B(0)",
+      "B_r(c)",
+      "B_s",
+      "D_i",
+      "D_o",
+      "X_s",
+      "a_0",
+      "alpha",
+      "h_i",
+      "h_j",
+      "h_o",
+      "kappa",
+      "p_i",
+      "p_i(x)",
+      "p_o",
+      "p_o(x)",
+      "{B}"
+    ]
+  },
+  "verification_id": "9be92cda0b9a6763",
+  "fact_stored": false,
+  "native_verdict": "wrong",
+  "verification_report": {
+    "summary": "The sequential mathematical check found no error in the estimates under the explicit geometric assumptions in the proof. The support-plane separation, exponential escape probability, Brownian confinement estimate, Markov-property multiplication, plane integration, Yukawa upper bound, and normalization give the displayed constants. The reflection-density argument also gives the claimed polynomial replacement, uniformly in direction. Smoothness and exterior connectedness are not essential to the probabilistic cap argument. The cited [Knessl–Keller paper](https://epubs.siam.org/doi/abs/10.1137/S003613998346270) supports the general hitting-probability/scattering connection; arXiv search was attempted but blocked by the tool approval policy. The exact plane-integral identity is an explicit hypothesis of this submission, so it need not be established from the unavailable local link. Nevertheless, the candidate statement is not self-contained, which forces rejection under P6 and the strict verdict rule.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The statement does not specify the ambient dimension or explicitly require nonempty obstacle domains, while the proof works with nonempty smooth obstacles in three dimensions and selects a point of the inner solid. Its conclusion refers to 'the first display' and 'the improved small-κ hitting bound in the proof' instead of stating either inequality. The clearance δ, parameter α, polynomial parameter η, and precise observation plane are supplied only in the proof. Consequently the standalone fact does not specify the quantitative conclusion or all the geometric assumptions used to establish it."
+      }
+    ]
+  }
+}

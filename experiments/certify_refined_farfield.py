@@ -177,17 +177,50 @@ def amplitude_disk(shape_values, error_per_radius_coefficient, frequency_tol=WAV
     return TrialDisk(trial, numerator, error, rms, wall_rms, wall)
 
 
-def reciprocal_probe_bound(wall_i, wall_o, gap_lower, k_upper):
-    """Bound the reciprocal inner total field on the outer wall in surface L2."""
+def separated_angular_integrals(wall_i, wall_o, gap_lower):
+    """Uniform bounds on integrals of inverse squared and fourth-power distance on S²."""
     pi = arb.pi()
     distance = gap_lower / (1 + (pi * wall_i.slope / (2 * wall_i.lower))**2).sqrt()
     product = wall_i.lower * wall_o.lower
     if not distance**2 < 4 * product:
         raise ArithmeticError("expected the near-angle cutoff to lie on the sphere")
-    angular_integral = 1 + (4 * product / distance**2).log()
+    integral2 = pi / product * (1 + (4 * product / distance**2).log())
+    integral4 = pi / product * (2 / distance**2 - 1 / (4 * product))
+    return integral2, integral4
+
+
+def reciprocal_probe_bound(wall_i, wall_o, gap_lower, k_upper):
+    """Bound the reciprocal inner total field on the outer wall in surface L2."""
+    pi = arb.pi()
+    integral2, _ = separated_angular_integrals(wall_i, wall_o, gap_lower)
     trace_source = (1 + 4 * k_upper**2 * wall_i.upper**2).sqrt()
     return (4 * pi * wall_o.jacobian).sqrt() * (
-        1 + wall_i.jacobian * trace_source / wall_i.support * (angular_integral / product).sqrt())
+        1 + wall_i.jacobian * trace_source / wall_i.support * (integral2 / pi).sqrt())
+
+
+def inner_green_layer_bound(wall_i, wall_o, integral2, integral4, k_upper):
+    """L²(outer wall) norm bound for the inner outgoing Dirichlet Green single layer."""
+    pi = arb.pi()
+    weight = wall_i.upper + wall_i.slope**2 / wall_i.lower
+    point_source = (weight * integral2).sqrt() / (4 * pi)
+    point_multiplier = (weight * (
+        wall_o.upper**2 * integral4 + 4 * k_upper**2 * wall_i.upper**2 * integral2
+    )).sqrt() / (4 * pi)
+    free = wall_o.jacobian / wall_o.lower
+    smooth = 4 * pi * wall_o.jacobian * 2 * point_source * point_multiplier
+    return free + smooth
+
+
+def parity_response_bounds(inner, outer, k_upper):
+    """Lower moduli for half the sum and half the difference of the two axial receivers."""
+    responses = []
+    for parity in (0, 1):
+        numerator = sum(
+            (inner.coefficients[ell] - outer.coefficients[ell]) * (-I)**(ell + 1)
+            for ell in range(parity, DEGREE + 1, 2)
+        )
+        responses.append(abs(numerator) / k_upper - inner.error - outer.error)
+    return responses
 
 
 def main():
@@ -216,8 +249,15 @@ def main():
     # Bound the reciprocal inner total field on the outer boundary. Its pairing
     # annihilates every shell Neumann trace and equals 4π times the amplitude gap.
     pi = arb.pi()
-    probe = reciprocal_probe_bound(disk_i.wall, disk_o.wall, gap_lower, 1 + arb(WAVENUMBER_TOL))
+    integral2, integral4 = separated_angular_integrals(disk_i.wall, disk_o.wall, gap_lower)
+    k_upper = 1 + arb(WAVENUMBER_TOL)
+    probe = reciprocal_probe_bound(disk_i.wall, disk_o.wall, gap_lower, k_upper)
+    green_bound = inner_green_layer_bound(disk_i.wall, disk_o.wall, integral2, integral4, k_upper)
+    quadratic_margin = (4 * pi * margin / green_bound).sqrt()
     trace_margin = 4 * pi * margin / probe
+    parity_margins = [(4 * pi * response / green_bound).sqrt()
+                      for response in parity_response_bounds(disk_i, disk_o, k_upper)]
+    combined_margin = sum(x**2 for x in parity_margins).sqrt()
     print(f"central wall RMS upper bounds: {disk_i.center_rms.upper().str(12)}, {disk_o.center_rms.upper().str(12)}")
     print(f"parameter-box wall RMS upper bounds: {disk_i.box_rms.upper().str(12)}, {disk_o.box_rms.upper().str(12)}")
     print(f"forward amplitude error radii: {disk_i.error.upper().str(12)}, {disk_o.error.upper().str(12)}")
@@ -226,6 +266,16 @@ def main():
     print(f"forward-cap separation lower bound: {cap_margin.lower().str(12)}")
     print(f"full-sphere L2 separation lower bound: {l2_margin.lower().str(12)}")
     print(f"shell trace L2 residual lower bound: {trace_margin.lower().str(12)}")
+    print(f"inner Green layer operator norm upper bound: {green_bound.upper().str(12)}")
+    print(f"quadratic shell trace L2 residual lower bound: {quadratic_margin.lower().str(12)}")
+    print(f"even and odd trace lower bounds: {parity_margins[0].lower().str(12)}, "
+          f"{parity_margins[1].lower().str(12)}")
+    print(f"combined parity trace lower bound: {combined_margin.lower().str(12)}")
+    if not (parity_margins[0] > arb(fmpq(1516, 10000))
+            and parity_margins[1] > arb(fmpq(1540, 10000))):
+        raise ArithmeticError("the two standing-wave traces did not attain their stated bounds")
+    if not quadratic_margin > arb(fmpq(224, 1000)):
+        raise ArithmeticError("quadratic trace lower bound missed its stated margin")
     if not trace_margin > arb(fmpq(226, 10000)):
         raise ArithmeticError("shell trace mismatch was not certified")
     if not (margin > 50 and cap_margin > 39 and l2_margin > arb(fmpq(139, 100))):

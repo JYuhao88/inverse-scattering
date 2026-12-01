@@ -1,0 +1,33 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "c8aff365836ac1781e72bc2b5f77748f3c4727271530642872aa290f27d06be9",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "090956544100f510",
+    "undefined_symbols": [
+      "B+",
+      "H_i",
+      "H_i(iκ)",
+      "H_i(z)",
+      "H_j",
+      "H_j(z)",
+      "H_o",
+      "H_o(iκ)",
+      "H_o(z)",
+      "L+",
+      "N+",
+      "O(1)"
+    ]
+  },
+  "verification_id": "1e461f6bc516791a",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct. In textual order, the rational construction has no poles in the open upper half-plane; the bounds |r| <= 1 and |(1-r^N)/z| <= 2N/k0 give Im H_o >= L-B-2Nc/k0+(a+c)Im(z)/|z|^2 > 0, while Im H_i = L+a Im(z)/|z|^2 > 0. The reflection identities give both required symmetries. Holomorphy of r at zero with r(0)=1 establishes the stated principal parts and bounded remainders. The identity 1-r=2ik0 z/(z+ik0)^2 establishes uniform convergence r -> 1 at infinity in the upper half-plane and hence both specified limits. Evaluation at i kappa proves the strict imaginary-part inequality. Both functions are holomorphic near k0, where r has a simple zero and iB-c/z is nonzero, so their difference has exactly the required order N. The statement is self-contained, all hypotheses are accounted for, and no external references, fact citations, or hard-prohibition violations occur.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

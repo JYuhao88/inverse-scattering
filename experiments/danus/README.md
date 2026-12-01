@@ -229,3 +229,35 @@ The native worker gateway sent each proof to a direct Codex verifier. The revise
 | [lifted-odd-volume](lifted-odd-volume/proposal.json) | wrong | — | [review](lifted-odd-volume/verification.json) |
 | [lifted-odd-volume-revised](lifted-odd-volume-revised/proposal.json) | correct | 1ae389232dc9e71e | [review](lifted-odd-volume-revised/verification.json) |
 | [resonant-neumann-shape-slope](resonant-neumann-shape-slope/proposal.json) | correct | c3358ff939522854 | [review](resonant-neumann-shape-slope/verification.json) |
+
+## Fixed-wall Neumann traces, standing-wave flux and the impedance cavity
+
+The native Danus worker gateway used the direct Codex CLI, without an LB profile, with gpt-6-astra at high reasoning effort. Each linked receipt is matched to the native verification ledger and the SHA-256 of the submitted proposal; accepted claims and proofs are also checked against the stored fact. Two initial parallel batches of repairs received provider HTTP 429 responses before a verdict. A serial direct retry completed all five submissions.
+
+The initial collar, clearance, Schur, passivity, bilinear and fitted-parity statements were rejected for missing definitions or assumptions in their standalone statements. Their revised submissions include those hypotheses. The two submitted high-order spherical numerical certificates were rejected because their numerical arithmetic was outside the native reviewer's written-proof checks. The local Arb and exact rational calculations give the degree-eight bound 0.01177698. A separate hand calculation for the same physical field received a correct verdict for the smaller bound 0.001. The tuned-ring implication explicitly assumes its convergence limits and numerical input inequalities. The proofs of those limits and the independently run interval checker are linked in the [physical result](../../notes/double-ring-quadrature-flux.md). These verdicts concern the individual claims listed here.
+
+| Proposal | Native verdict | Stored fact | Receipt |
+|---|---|---|---|
+| [cavity-collar-gap](cavity-collar-gap/proposal.json) | wrong | — | [review](cavity-collar-gap/verification.json) |
+| [cavity-collar-gap-revised](cavity-collar-gap-revised/proposal.json) | correct | 0c6bda775854e698 | [review](cavity-collar-gap-revised/verification.json) |
+| [cavity-overhang-stability](cavity-overhang-stability/proposal.json) | correct | d17762af23bc5199 | [review](cavity-overhang-stability/verification.json) |
+| [cavity-to-far-field](cavity-to-far-field/proposal.json) | correct | d2b1b1492f1cd438 | [review](cavity-to-far-field/verification.json) |
+| [clearance-hit-gap](clearance-hit-gap/proposal.json) | wrong | — | [review](clearance-hit-gap/verification.json) |
+| [clearance-hit-gap-revised](clearance-hit-gap-revised/proposal.json) | correct | 824550ed6ffdb13a | [review](clearance-hit-gap-revised/verification.json) |
+| [cyclic-rank-frame](cyclic-rank-frame/proposal.json) | correct | 18aa93bd6205a835 | [review](cyclic-rank-frame/verification.json) |
+| [fitted-parity-green-bound](fitted-parity-green-bound/proposal.json) | wrong | — | [review](fitted-parity-green-bound/verification.json) |
+| [fitted-parity-green-bound-revised](fitted-parity-green-bound-revised/proposal.json) | correct | 00c82216c5aa2527 | [review](fitted-parity-green-bound-revised/verification.json) |
+| [forward-passivity-real-zero](forward-passivity-real-zero/proposal.json) | wrong | — | [review](forward-passivity-real-zero/verification.json) |
+| [forward-passivity-real-zero-revised](forward-passivity-real-zero-revised/proposal.json) | correct | 090956544100f510 | [review](forward-passivity-real-zero-revised/verification.json) |
+| [forward-schur-budget](forward-schur-budget/proposal.json) | wrong | — | [review](forward-schur-budget/verification.json) |
+| [forward-schur-budget-revised](forward-schur-budget-revised/proposal.json) | correct | 574c69b8a5f01c34 | [review](forward-schur-budget-revised/verification.json) |
+| [low-frequency-parity-belt](low-frequency-parity-belt/proposal.json) | correct | f6a8568237945a44 | [review](low-frequency-parity-belt/verification.json) |
+| [physical-bilinear-trace](physical-bilinear-trace/proposal.json) | wrong | — | [review](physical-bilinear-trace/verification.json) |
+| [physical-bilinear-trace-revised](physical-bilinear-trace-revised/proposal.json) | correct | b7a518760f3f23e5 | [review](physical-bilinear-trace-revised/verification.json) |
+| [shifted-cavity-channel](shifted-cavity-channel/proposal.json) | wrong | — | [review](shifted-cavity-channel/verification.json) |
+| [shifted-cavity-channel-revised](shifted-cavity-channel-revised/proposal.json) | wrong | — | [review](shifted-cavity-channel-revised/verification.json) |
+| [spherical-cavity-analytic-gap](spherical-cavity-analytic-gap/proposal.json) | correct | ee47ac7575cae2d9 | [review](spherical-cavity-analytic-gap/verification.json) |
+| [standing-complex-flux](standing-complex-flux/proposal.json) | correct | 32873266b1d47149 | [review](standing-complex-flux/verification.json) |
+| [standing-quadrature-flux](standing-quadrature-flux/proposal.json) | correct | c3211d4de94c8d19 | [review](standing-quadrature-flux/verification.json) |
+| [star-cavity-resolvent](star-cavity-resolvent/proposal.json) | correct | 627c300d960f1246 | [review](star-cavity-resolvent/verification.json) |
+| [tuned-ring-quadrature-gap](tuned-ring-quadrature-gap/proposal.json) | correct | a908cbc12f6418c9 | [review](tuned-ring-quadrature-gap/verification.json) |

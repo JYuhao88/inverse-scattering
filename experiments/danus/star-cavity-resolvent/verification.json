@@ -1,0 +1,26 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "034ef952c16c35b2df6185a59ec5d8fd2f06dcb0aa215fb2f0a746e477abf0b5",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "627c300d960f1246",
+    "undefined_symbols": [
+      "B_R",
+      "D_i",
+      "H+",
+      "I+",
+      "nu_i"
+    ]
+  },
+  "verification_id": "c1c3cd32416dbe6b",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct. Reading sequentially, D_i is the obstacle D of the statement; the opening discussion of physical shells and plane waves is contextual and supplies no premise needed for the claimed operator estimates. The multiplier identity has the correct signs for (-Delta-k^2)u=f. The inner contribution is -(x dot nu_D)|partial_nu_D u|^2, and the spherical impedance condition gives Mu=u and outer contribution -R|grad_T u|^2. Both are nonpositive. The two-coordinate Cauchy-Schwarz estimate gives exactly C=2 sqrt(2R^2+k^(-2)) and the L2 resolvent bound C/k. Smoothness and separation of the boundary components justify elliptic regularity and the integrated identity for L2 forcing. Conjugation gives the adjoint estimate. The shifted form is coercive for k>0, so Lax-Milgram yields K; compact embedding makes K compact on L2. The a priori estimate makes I-2k^2 K injective, and the Fredholm alternative makes it invertible, establishing H-k^2 invertibility without circularity. The squared-norm difference and Re(Hv,v)=||grad v||^2 establish contraction. The stated inverse formula gives the lower bound with d=(1+2kC)^(-1), and the final positive-operator inequality gives the requested norm bound. The connected-exterior assumption requires no additional argument in this multiplier proof. No hard prohibition is triggered. The arXiv search tool was attempted but blocked by tool policy; web retrieval verified the cited paper. Its Lemmas 2.1, 3.6, and 3.7 supply the Green and Rellich identities consistent with the explicitly derived multiplier specialization: [Spence, Wavenumber-Explicit Bounds in Time-Harmonic Acoustic Scattering](https://doi.org/10.1137/130932855).",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

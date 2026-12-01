@@ -1,0 +1,93 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "b39db257f07e105557d1be42f5f2ca6058fae7e4fd0e196cb243e4b4dddb7306",
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "State explicitly that, for j = i,o, u_j(x,d) = exp(ik d dot x) + u_j^s(x,d) is the exterior Helmholtz total field with u_j = 0 on Gamma_j and outgoing scattered field u_j^s, where d is the axial unit direction. Define F and B_0 from the corresponding inner-minus-outer scattered far fields and g = partial_nu_o u_o on Gamma_o. With these sound-soft scattering hypotheses added, the supplied proof supports the claimed bounds.",
+    "verification_report": {
+      "summary": "The proof establishes the claimed estimates for sound-soft exterior scattering, but that essential boundary condition is missing from the candidate statement. With homogeneous Dirichlet conditions on both physical total fields, the sequential argument is valid: the shell correction produces the residual Green layer at arbitrary eigenspace multiplicity; reciprocity and reflection give the bilinear parity identities; the angular integrals, weighted correction estimate, and Schur bounds give the stated constant M with d_* = delta and k_+ = k. The two linked identities are reconstructed in the supplied proof, and the point-source estimate is an explicit hypothesis, so no external-paper result is needed from those links. The missing physical boundary condition prevents acceptance of the statement as written.",
+      "critical_errors": [],
+      "gaps": [
+        {
+          "location": "Statement and proof paragraph 1",
+          "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The scattering boundary conditions defining F, B_0, and g are not specified. The proof assumes u_o = 0 on Gamma_o to make its piecewise field continuous and u_i = 0 on Gamma_i to give it homogeneous inner Dirichlet data. Its subsequent identification of the Green far field with the physical total field also requires Dirichlet scattering. Specifying a Dirichlet Green function and Dirichlet shell eigenfunctions does not itself impose Dirichlet boundary conditions on the physical scattering fields. These are necessary additional hypotheses, not consequences of the stated geometric or point-source assumptions."
+        }
+      ]
+    },
+    "undefined_symbols": [
+      "(y,x)",
+      "B(r_+,r_+)",
+      "B(r_+,r_-)",
+      "B(r_-,r_+)",
+      "B(r_-,r_-)",
+      "B(v,w)",
+      "B_0",
+      "B_0+F",
+      "D_i",
+      "D_o",
+      "Delta",
+      "G_i",
+      "G_i(\\cdot,y)",
+      "G_i(x,y)",
+      "G_i(y,x)",
+      "H(x,z)",
+      "I_2",
+      "I_4",
+      "I_4+4k_+",
+      "J_j",
+      "J_o",
+      "J_oH",
+      "M_i+T_i",
+      "M_j",
+      "M_o",
+      "O(r^2)",
+      "P_T",
+      "P_Tg_e",
+      "T_j",
+      "dS_i",
+      "dS_y",
+      "g_d",
+      "g_o",
+      "k_+",
+      "m_i",
+      "m_j",
+      "m_o",
+      "m_o+4",
+      "nu_i(y)",
+      "omega",
+      "r_+",
+      "r_d",
+      "r_d(y)",
+      "r_e",
+      "r_j",
+      "r_j(ω)",
+      "r_{-\\omega}",
+      "r_{-d}",
+      "u_i(\\cdot,e)",
+      "u_i(y,-\\omega)",
+      "u_o",
+      "u_o(Rx,d)",
+      "u_o(\\cdot,e)",
+      "u_o(x,-d)",
+      "w_{\\rm exterior}",
+      "w_{\\rm shell}"
+    ]
+  },
+  "verification_id": "6548922efc961144",
+  "fact_stored": false,
+  "native_verdict": "wrong",
+  "verification_report": {
+    "summary": "The proof establishes the claimed estimates for sound-soft exterior scattering, but that essential boundary condition is missing from the candidate statement. With homogeneous Dirichlet conditions on both physical total fields, the sequential argument is valid: the shell correction produces the residual Green layer at arbitrary eigenspace multiplicity; reciprocity and reflection give the bilinear parity identities; the angular integrals, weighted correction estimate, and Schur bounds give the stated constant M with d_* = delta and k_+ = k. The two linked identities are reconstructed in the supplied proof, and the point-source estimate is an explicit hypothesis, so no external-paper result is needed from those links. The missing physical boundary condition prevents acceptance of the statement as written.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement and proof paragraph 1",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The scattering boundary conditions defining F, B_0, and g are not specified. The proof assumes u_o = 0 on Gamma_o to make its piecewise field continuous and u_i = 0 on Gamma_i to give it homogeneous inner Dirichlet data. Its subsequent identification of the Green far field with the physical total field also requires Dirichlet scattering. Specifying a Dirichlet Green function and Dirichlet shell eigenfunctions does not itself impose Dirichlet boundary conditions on the physical scattering fields. These are necessary additional hypotheses, not consequences of the stated geometric or point-source assumptions."
+      }
+    ]
+  }
+}

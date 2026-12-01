@@ -1,0 +1,53 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "22cefb8ba9fb21fbf4af4ce762021eba2d19d47b339d2902c003ea7e5da102c6",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "574c69b8a5f01c34",
+    "undefined_symbols": [
+      "A(k)",
+      "A(k_0)",
+      "A_i",
+      "A_j(z)",
+      "A_o",
+      "C_+",
+      "Delta",
+      "F(i\\kappa)",
+      "F(k)",
+      "F(z)",
+      "H_i",
+      "H_i(k)",
+      "H_j",
+      "H_j(i\\kappa)",
+      "H_j(z)",
+      "H_o",
+      "H_o(k)",
+      "alpha",
+      "h_i",
+      "h_i+",
+      "h_o",
+      "h_o+",
+      "h_o+h_i+h_oh_i",
+      "h_oh_i",
+      "ih_j",
+      "k_0",
+      "k_0+h",
+      "kappa",
+      "omega",
+      "w_J",
+      "w_l",
+      "zH_j(z)"
+    ]
+  },
+  "verification_id": "8823593ef49e8b4e",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The statement is self-contained, and the proof is correct in its written order. The Cayley transform estimates, symmetry, value F(i kappa)=q, and optimization over alpha are valid. The supplied derivation of Jensen's formula correctly counts zeros with multiplicity. The zero sums increase to the claimed sum, and Fatou's lemma applies to the nonnegative logarithmic integrands; the two exceptional boundary points have angular measure zero. The change of variables and symmetry give exactly the stated positive-axis harmonic measure, and the boundary comparison proves the combined budget. The supremum estimate and Markov inequality yield both band conclusions. The real projection mean value argument gives the required Lipschitz estimate, including band endpoints by continuity, and consequently both local bounds. Monotone convergence justifies a strictly positive lower bound when the trial integral at zero exceeds the budget, including infinite integrals and M=0. No external-paper or internal fact citations require verification, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

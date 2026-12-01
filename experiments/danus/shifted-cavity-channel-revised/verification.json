@@ -1,0 +1,91 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "47fc5a64cf170923aa58ced51d64d96f6aa739270f4278989b5a8fd20dd6370a",
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "Retain the analytic disk and remainder arguments. Replace the unverified computational output with a written exact-arithmetic certificate: give intermediate bounds sufficient to check the Hankel-jet combinations, certify exclusion of zero for the interval denominators, and derive bounds for P and U_{a,8}(b) that imply |Y_pol| > 11783879099/10^12 and (b/r_*)|U_{a,8}(b)| times the Cauchy remainder < 6898661610/10^15. Coarser intermediate enclosures are sufficient if their explicitly justified margins establish these inequalities. Provide the finite arithmetic derivations rather than relying on the supplied program being executed or its assertions being true.",
+    "verification_report": {
+      "summary": "The statement is self-contained. In textual order, the radial reduction, fixed-boundary Taylor recurrence, complex-energy coercivity argument, uniform bound, and Cauchy remainder estimate are valid. The finite Hankel formulas and the described outward-rounded arithmetic are consistent with the intended calculation. However, the decisive numerical endpoint enclosures are reported computational outputs, without a complete written arithmetic derivation establishing them. Consequently the strict physical-channel lower bound is not established under the required text-only verification standard. This verdict identifies an incomplete certificate, not a demonstrated counterexample to the claimed bound. No external-paper theorem or signed fact_id is used substantively in the argument.",
+      "critical_errors": [],
+      "gaps": [
+        {
+          "location": "Reproducible Arb calculation — reported endpoint table and final integer program",
+          "issue": "The proof asserts that the finite recurrences produce the displayed enclosures for P, U_{a,8}(b), and Y_pol. It supplies an executable program, but does not reconstruct the calculation as a complete written argument establishing those enclosures or equivalent sufficient bounds. Proving that each interval operation preserves inclusion establishes soundness conditional on the actual propagated intervals; it does not establish that those intervals lie inside the reported table, that the interval denominators encountered exclude zero, or that the terminal assertions succeed. The short inequalities involving A and B yield the claimed lower bound only after these computational premises are justified. Under the explicit prohibition on executing mathematical computations, the program and its assertions cannot substitute for that missing verification. Thus the claimed |Y_8(r_*)| > 0.01177698 remains unsupported by a fully verified certificate."
+        }
+      ]
+    },
+    "undefined_symbols": [
+      "(a, b)",
+      "(a,x)",
+      "(n,d)",
+      "(s,v)",
+      "(t,p)",
+      "(v,a)",
+      "(v,v)",
+      "(v,x)",
+      "(x,y)",
+      "(z,p)",
+      "(z,x)",
+      "A(s)",
+      "A_0",
+      "A_j",
+      "B_0",
+      "B_n",
+      "B_{n-j}",
+      "E(s)",
+      "E_j",
+      "F(b)",
+      "F(x)",
+      "G(b)",
+      "G(r)",
+      "G(r_*)",
+      "G(x)",
+      "N+",
+      "P_8(1)",
+      "U_a",
+      "U_a(b,\\theta)",
+      "U_{a,8}(b)",
+      "V(x)",
+      "V+",
+      "W_+(R)",
+      "W_+(x)",
+      "Y(b,\\theta)",
+      "Y_8(r_*)",
+      "Y_pol",
+      "bU_{a,8}(b)",
+      "beta",
+      "c_j",
+      "c_j(i/x)",
+      "h_8",
+      "ix_3",
+      "j_8(a)",
+      "j_8(b)",
+      "j_8(x)",
+      "pm_i",
+      "theta",
+      "w_j",
+      "w_j(R)",
+      "w_j(b)",
+      "w_j(x)",
+      "w_{j-1}",
+      "{L}"
+    ]
+  },
+  "verification_id": "78858f1fcfa4f001",
+  "fact_stored": false,
+  "native_verdict": "wrong",
+  "verification_report": {
+    "summary": "The statement is self-contained. In textual order, the radial reduction, fixed-boundary Taylor recurrence, complex-energy coercivity argument, uniform bound, and Cauchy remainder estimate are valid. The finite Hankel formulas and the described outward-rounded arithmetic are consistent with the intended calculation. However, the decisive numerical endpoint enclosures are reported computational outputs, without a complete written arithmetic derivation establishing them. Consequently the strict physical-channel lower bound is not established under the required text-only verification standard. This verdict identifies an incomplete certificate, not a demonstrated counterexample to the claimed bound. No external-paper theorem or signed fact_id is used substantively in the argument.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Reproducible Arb calculation — reported endpoint table and final integer program",
+        "issue": "The proof asserts that the finite recurrences produce the displayed enclosures for P, U_{a,8}(b), and Y_pol. It supplies an executable program, but does not reconstruct the calculation as a complete written argument establishing those enclosures or equivalent sufficient bounds. Proving that each interval operation preserves inclusion establishes soundness conditional on the actual propagated intervals; it does not establish that those intervals lie inside the reported table, that the interval denominators encountered exclude zero, or that the terminal assertions succeed. The short inequalities involving A and B yield the claimed lower bound only after these computational premises are justified. Under the explicit prohibition on executing mathematical computations, the program and its assertions cannot substitute for that missing verification. Thus the claimed |Y_8(r_*)| > 0.01177698 remains unsupported by a fully verified certificate."
+      }
+    ]
+  }
+}

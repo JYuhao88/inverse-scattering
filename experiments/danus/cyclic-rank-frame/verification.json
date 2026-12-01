@@ -1,0 +1,38 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "7b6922d9938ad0f4960eb6fda69669c359aff298e3b2427c7e79fcb0c7f7808e",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "18aa93bd6205a835",
+    "undefined_symbols": [
+      "D(Jf)",
+      "FD+",
+      "FF_i",
+      "F_i",
+      "F_iF",
+      "I+",
+      "K_0",
+      "P_{Z\\ominus Z_0}",
+      "P_{Z_0}",
+      "QK_0",
+      "Z_0",
+      "alpha",
+      "beta",
+      "c_j",
+      "f_s",
+      "kappa",
+      "v_j"
+    ]
+  },
+  "verification_id": "560a708f45850289",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "Verified the proof sequentially under the stated hypotheses. Paragraph 1 correctly establishes that K_0 and Z_0 have dimension four, so m >= 4. Paragraph 2 correctly obtains an infinite signed cyclic channel and uses the highest-power coefficient after applying S to establish frame independence modulo K_0. Paragraph 3 correctly proves sigma > 0, selects a unit coefficient vector by the dimension inequality m - 4 < N, and derives the lower bound for ||DV||. The identity <AQv,Qv> = 4*pi*<Dv,Sv> has the correct constant and respects inner products linear in the first slot. Paragraph 4 correctly expands the commutator and applies the shift contractions to obtain the claimed lower bound for ||W||. The hypotheses not needed by these arguments are redundant rather than evidence of a missing step. The statement is self-contained, no hard prohibition is triggered, and there are no external-paper or fact-graph citations requiring verification. No critical errors or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}
