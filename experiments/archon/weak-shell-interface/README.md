@@ -30,3 +30,5 @@ Revision `270e011` saves the native module and `InverseScattering/NativeWeakShel
 The existing classical theorem `soundSoftPlaneWaveField_piecewise_of_shellNormalMatch` already constructs the physical result under strict separation `closure inner ⊆ outer`, pointwise actual Cauchy traces, and C² ambient representatives at the outer wall. The new compact-test proof uses `inner ⊆ outer` and does not derive the weak-to-classical analytic upgrade. Identification with a separately specified physical inner solution uses exterior Dirichlet uniqueness.
 
 Targeted builds and axiom checks for the four companion commits were run independently of the native loop. The audited declarations depend only on `propext`, `Classical.choice`, and `Quot.sound`.
+
+In the main research checkout, the native source and bridge were integrated at `60a15d7`. The umbrella Lake build completed all 4,011 jobs. Native Danus handoff `ba58bed5014d43e1` records the analytic assumptions returned to the discovery workflow.
