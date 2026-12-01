@@ -26,6 +26,8 @@ public import InverseScattering.CassiniLevels
 public import InverseScattering.CauchyWallTrace
 public import InverseScattering.ChamberCovariance
 public import InverseScattering.CharacteristicFoldJet
+public import InverseScattering.ClearLineKernel
+public import InverseScattering.ClearLineShellTest
 public import InverseScattering.CollarAveragedGap
 public import InverseScattering.ComplexCylindricalRadius
 public import InverseScattering.ComplexEscape
@@ -35,10 +37,13 @@ public import InverseScattering.ComponentMonodromyAveraging
 public import InverseScattering.CompressedTrace
 public import InverseScattering.ConeTiltEnvelope
 public import InverseScattering.ContactHeightSeparation
+public import InverseScattering.ConvexShellBand
+public import InverseScattering.ConvexShellTuning
 public import InverseScattering.CyclicGeneratorSelection
 public import InverseScattering.CylindricalHelmholtz
 public import InverseScattering.DataSymmetry
 public import InverseScattering.DescendingOrdinateExample
+public import InverseScattering.DiskContactOrder
 public import InverseScattering.DiskTracePair
 public import InverseScattering.EllipticSection
 public import InverseScattering.EqualProbeEnergy
@@ -116,6 +121,7 @@ public import InverseScattering.MeridianSlices
 public import InverseScattering.MeridianSupportSlope
 public import InverseScattering.MeridianTurningOrder
 public import InverseScattering.MeridianVisibility
+public import InverseScattering.MeridionalBoundaryPhase
 public import InverseScattering.MeridionalProjection
 public import InverseScattering.MeridionalRayMismatch
 public import InverseScattering.MirrorShellModes
@@ -136,6 +142,7 @@ public import InverseScattering.OddNodalShell
 public import InverseScattering.OpposedAtomicChannels
 public import InverseScattering.OrdinateReflectionSupport
 public import InverseScattering.OrdinateRootPassage
+public import InverseScattering.OscillatoryBeltPairing
 public import InverseScattering.OuterSphereContinuation
 public import InverseScattering.ParityGeneratorMatch
 public import InverseScattering.ParityGeneratorPencil
@@ -193,6 +200,7 @@ public import InverseScattering.Radiation
 public import InverseScattering.RayMultiplicity
 public import InverseScattering.SolidDefectSampling
 public import InverseScattering.SolidGapTraceProbes
+public import InverseScattering.SpectralBarrierVariance
 public import InverseScattering.SpectralModeLocalization
 public import InverseScattering.SpectralObstruction
 public import InverseScattering.SpectralWeights
@@ -208,6 +216,7 @@ public import InverseScattering.SphericalShell
 public import InverseScattering.StandingAtomicLimit
 public import InverseScattering.StandingPathPencil
 public import InverseScattering.StandingWave
+public import InverseScattering.StripSampleBudget
 public import InverseScattering.SwitchingWallJet
 public import InverseScattering.TangentWallJet
 public import InverseScattering.TraceODEWitness
