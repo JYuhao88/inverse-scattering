@@ -1,0 +1,17 @@
+python experiments/certify_triaxial_core_k6_partial_slit.py
+Angular cutoff 44, Arb precision 128 bits.
+sector=000 count=79 inertia margin>0.2294 angle<=4.151e-09
+sector=001 count=74 inertia margin>0.4753 angle<=1.987e-08
+sector=010 count=72 inertia margin>0.03729 angle<=3.018e-08
+sector=011 count=67 inertia margin>0.0353 angle<=1.119e-08
+sector=100 count=66 inertia margin>0.3365 angle<=6.715e-08
+sector=101 count=62 inertia margin>3.209 angle<=9.83e-07
+sector=110 count=73 inertia margin>0.03641 angle<=2.253e-08
+sector=111 count=68 inertia margin>0.0353 angle<=3.67e-09
+Angular count and retained count: 561 416
+Upper H1 squared budget on low slit filling: [39707.465242134450720848343024765750182 +/- 1.06e-34]
+Full slit finite-block upper bound: [-709.83860448947295810698041814810750061 +/- 7.64e-36]
+Fixed radial contraction amount: [4.0000000000000000000000000000000000000e-9 +/- 4.37e-47]
+Phase-uniform contracted slit defect upper bound: [-160.9226049822063113419729241737457701 +/- 1.84e-35]
+
+Exit status 0.

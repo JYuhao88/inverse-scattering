@@ -1,0 +1,15 @@
+python experiments/certify_triaxial_core_k6_slit.py
+Angular cutoff 44, Arb precision 128 bits.
+sector=000 count=79 inertia margin>0.2294 angle<=4.151e-09
+sector=001 count=74 inertia margin>0.4753 angle<=1.987e-08
+sector=010 count=72 inertia margin>0.03729 angle<=3.018e-08
+sector=011 count=67 inertia margin>0.0353 angle<=1.119e-08
+sector=100 count=66 inertia margin>0.3365 angle<=6.715e-08
+sector=101 count=62 inertia margin>3.209 angle<=9.83e-07
+sector=110 count=73 inertia margin>0.03641 angle<=2.253e-08
+sector=111 count=68 inertia margin>0.0353 angle<=3.67e-09
+Angular modes counted and exact low modes retained: 561 416
+Finite upper matrix Q00, Q01, Q11: [-713.53309 +/- 3.51e-6] [3.69448 +/- 6.60e-6] [-736.8782 +/- 4.42e-5]
+Gershgorin upper bound on the largest eigenvalue: [-709.83860448947299363400805413239056738 +/- 7.20e-36]
+
+Exit status 0.

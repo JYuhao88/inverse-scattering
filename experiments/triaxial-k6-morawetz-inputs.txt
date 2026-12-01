@@ -1,0 +1,25 @@
+Core flux and fiber term. Reproduce with screen_triaxial_k6_morawetz.py --arb-core
+sector=000 count=79 inertia margin>0.2294 angle<=4.151e-09
+sector=001 count=74 inertia margin>0.4753 angle<=1.987e-08
+sector=010 count=72 inertia margin>0.03729 angle<=3.018e-08
+sector=011 count=67 inertia margin>0.0353 angle<=1.119e-08
+sector=100 count=66 inertia margin>0.3365 angle<=6.715e-08
+sector=101 count=62 inertia margin>3.209 angle<=9.83e-07
+sector=110 count=73 inertia margin>0.03641 angle<=2.253e-08
+sector=111 count=68 inertia margin>0.0353 angle<=3.67e-09
+Arb upper sum for raw core flux: [-563.8660 +/- 1.23e-5]
+Arb lower sum for the core fiber term: [809.92801 +/- 6.77e-6]
+Exact modes retained: 416
+
+Wall tail. Reproduce with screen_triaxial_k6_morawetz.py --arb-wall-tail
+sector=000 count=79 inertia margin>0.2294 angle<=4.151e-09
+sector=001 count=74 inertia margin>0.4753 angle<=1.987e-08
+sector=010 count=72 inertia margin>0.03729 angle<=3.018e-08
+sector=011 count=67 inertia margin>0.0353 angle<=1.119e-08
+sector=100 count=66 inertia margin>0.3365 angle<=6.715e-08
+sector=101 count=62 inertia margin>3.209 angle<=9.83e-07
+sector=110 count=73 inertia margin>0.03641 angle<=2.253e-08
+sector=111 count=68 inertia margin>0.0353 angle<=3.67e-09
+Angular count and upper bound on largest retained tau: 561 [118.52138048325000000869768435052264977 +/- 4.60e-36]
+Arb residual in L², angular form, and radial L²: [1.092e-5 +/- 5.37e-9] [0.00679 +/- 4.73e-6] [0.0001145 +/- 6.95e-8]
+Upper bound on the omitted weighted wall normal: [0.8334776301755632412845255495574840475 +/- 2.54e-38]

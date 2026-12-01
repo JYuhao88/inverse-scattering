@@ -1,0 +1,44 @@
+Finite focal Robin pin on the r=9/25 measuring core at k=6.
+Angular truncation degree 44, Arb precision 128 bits.
+Even initial radial data (1,alpha), odd (0,1).
+Reproduction from the repository root:
+
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 uv run --offline --python 3.12 --with python-flint --with numpy --with scipy python -u experiments/certify_triaxial_core_k6_robin.py --alpha 100 --alpha 10
+
+sector=000 count=79 inertia margin>0.2294 angle<=4.151e-09
+sector=001 count=74 inertia margin>0.4753 angle<=1.987e-08
+sector=010 count=72 inertia margin>0.03729 angle<=3.018e-08
+sector=011 count=67 inertia margin>0.0353 angle<=1.119e-08
+sector=100 count=66 inertia margin>0.3365 angle<=6.715e-08
+sector=101 count=62 inertia margin>3.209 angle<=9.83e-07
+sector=110 count=73 inertia margin>0.03641 angle<=2.253e-08
+sector=111 count=68 inertia margin>0.0353 angle<=3.67e-09
+Angular modes counted: 561
+Exact low modes retained, even and odd: 218 198
+Slit finite upper matrix Gershgorin bound: [-709.83860448947297942315333893038684995 +/- 3.22e-37]
+Alpha: 100.00000000000000000000000000000000000
+Finite upper matrix Q00, Q01, Q11: [-709.23545 +/- 4.15e-6] [3.41599 +/- 5.69e-6] [-732.4542 +/- 5.43e-5]
+Gershgorin upper bound on the largest eigenvalue: [-705.81945253797516181510046195819435047 +/- 3.41e-36]
+Alpha: 10.000000000000000000000000000000000000
+Finite upper matrix Q00, Q01, Q11: [-679.36854 +/- 7.37e-6] [1.44075 +/- 6.11e-6] [-701.6752 +/- 5.30e-5]
+Gershgorin upper bound on the largest eigenvalue: [-677.92777967168248982400273148593041072 +/- 1.15e-36]
+
+Exit status 0. The direct Robin assembly and the slit-plus-Wronskian
+assembly agreed entrywise. The tabulated matrix encloses the retained
+finite sum. The exact full matrix is bounded above by that sum in
+quadratic-form order, using the separate nonpositive high-mode sign.
+
+Independent second run at alpha=7 with a strict acceptance threshold:
+
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 uv run --offline --python 3.12 --with python-flint --with numpy --with scipy python -u experiments/certify_triaxial_core_k6_robin.py --alpha 7 --threshold=-650
+
+Angular modes counted: 561
+Exact low modes retained, even and odd: 218 198
+Slit finite upper matrix Gershgorin bound: [-709.83860448947297942315333893038684995 +/- 3.22e-37]
+Alpha: 7.0000000000000000000000000000000000000
+Finite upper matrix Q00, Q01, Q11: [-668.98873 +/- 6.94e-6] [0.73980 +/- 5.04e-6] [-690.9680 +/- 1.93e-5]
+Gershgorin upper bound on the largest eigenvalue: [-668.24892515223609627834333021076273727 +/- 4.03e-36]
+
+Exit status 0. Exact rational Gershgorin arithmetic on the displayed
+rounded input intervals also gives bounds below -705, -677 and -668,
+respectively for alpha=100, 10 and 7.
