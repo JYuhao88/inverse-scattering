@@ -2,6 +2,8 @@
 
 This experiment uses a separate Python environment and the installed `codex -p lb` profile. It calls Danus's worker-role `fact_submit` over MCP, with a fresh loopback verifier for each invocation. Danus writes the accepted fact and verification trace into the supplied project.
 
+Four fixed-wall proof reviews cover the [finite coupling and trace distance](parity-generator/verification.jsonl), the [mixed angular moment coefficient](equatorial-cross-flux/verification.jsonl), the [one-derivative kernel at a double](axial-double-leakage/verification.jsonl), and the [first-lobe wall test](cone-wall/verification.jsonl). The one-derivative review takes layer intertwining and two-column angular independence as hypotheses. These are model reviews; Lean verification is reported in the [formalization roadmap](../../notes/lean-roadmap.md).
+
 Install the [pinned Danus checkout](https://github.com/frenzymath/Danus/tree/6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c) outside this repository. Set `DANUS_CHECKOUT` to its checkout path and `DANUS_PROJECT` to the project root you want to write.
 
 ```sh

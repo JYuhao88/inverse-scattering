@@ -6,6 +6,10 @@ For a specified real \(k\), [the positive-resolvent mass test](yukawa-trace-iter
 
 [Equatorial escape](equatorial-section-escape.md) gives an unperturbed all-frequency geometric class. On the [regular exact-resonance set](equatorial-essential-resonance.md), analytic perturbations that preserve any finite equatorial jet distinguish every nonzero entire incident wave at all positive wavenumbers. These results leave the prescribed arbitrary unperturbed pair open.
 
+The [single axial derivative](one-axial-generator.md) identifies the physical traveling line using only the axisymmetric exterior solver. Under a match at exact double multiplicity in both parities it also [recovers both standing lines in one step](axial-leakage-at-a-double.md). At any such resonance the [boundary generator matrix](parity-generator-pencil.md) gives an exact equality test. For [eightfold noncircular meridian limits](cyclic-meridian-resonance.md) both parities can be kept exactly double while the normalized coupling tends to zero. The [cubic boundary jet](translated-shell-correlation.md), [axial transfer pressure](axial-transfer-pressure.md), and [transverse flux determinant](transverse-ring-flux.md) test the wall data directly. [Complex observation growth](complex-observation-pressure.md) identifies a cancellation that precludes a naive real-support estimate.
+
+The [two-wall transfer identity](two-wall-density-transfer.md) gives a criterion for which outer densities are genuine eigentraces. In the exact-double and triple regimes, nearby [cone-averaged tilts](cone-tilt-at-resonance.md) give an independent obstruction for the corresponding change of incidence.
+
 ## Exact Cauchy matching criterion
 
 Write \(E_\Omega(k^2)=\{v\in H^1_0(\Omega;\mathbb C): -\Delta v=k^2v\}\). Use the outward normal of \(D_{\rm out}\) on both sides of \(\Gamma\). Then equal complex far fields are equivalent to

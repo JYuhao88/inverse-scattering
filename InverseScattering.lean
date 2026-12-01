@@ -9,10 +9,16 @@ public import InverseScattering.AnnulusTuningJacobian
 public import InverseScattering.AtomicResidual
 public import InverseScattering.AtomicWallEscape
 public import InverseScattering.AxialCapacityCross
+public import InverseScattering.AxialDerivativeNonproportional
+public import InverseScattering.AxialLeakagePlane
+public import InverseScattering.AxialLogMode
+public import InverseScattering.AxialTransferPressure
 public import InverseScattering.AzimuthalEnergyCutoff
 public import InverseScattering.AzimuthalTraceGrowth
 public import InverseScattering.BaireFrequencyTail
 public import InverseScattering.BallNodalProjection
+public import InverseScattering.BoundaryDensityTransfer
+public import InverseScattering.BoundaryGeneratorSpace
 public import InverseScattering.CapacityCapGap
 public import InverseScattering.CapacityVolume
 public import InverseScattering.CarrierSpectralTest
@@ -27,7 +33,9 @@ public import InverseScattering.ComplexRaySpeed
 public import InverseScattering.ComplexSourceDecay
 public import InverseScattering.ComponentMonodromyAveraging
 public import InverseScattering.CompressedTrace
+public import InverseScattering.ConeTiltEnvelope
 public import InverseScattering.ContactHeightSeparation
+public import InverseScattering.CyclicGeneratorSelection
 public import InverseScattering.CylindricalHelmholtz
 public import InverseScattering.DataSymmetry
 public import InverseScattering.DescendingOrdinateExample
@@ -129,6 +137,8 @@ public import InverseScattering.OpposedAtomicChannels
 public import InverseScattering.OrdinateReflectionSupport
 public import InverseScattering.OrdinateRootPassage
 public import InverseScattering.OuterSphereContinuation
+public import InverseScattering.ParityGeneratorMatch
+public import InverseScattering.ParityGeneratorPencil
 public import InverseScattering.PhysicalMeridianFlux
 public import InverseScattering.PoleAxialWeights
 public import InverseScattering.PolePhaseSeparation
@@ -203,7 +213,9 @@ public import InverseScattering.TangentWallJet
 public import InverseScattering.TraceODEWitness
 public import InverseScattering.TracePerturbation
 public import InverseScattering.TraceWitness
+public import InverseScattering.TranslatedShellCorrelation
 public import InverseScattering.TransparentOrdinateContacts
+public import InverseScattering.TransverseModeMoments
 public import InverseScattering.TransverseOscillatoryIntegral
 public import InverseScattering.TransverseSupportGap
 public import InverseScattering.TrialFarField
