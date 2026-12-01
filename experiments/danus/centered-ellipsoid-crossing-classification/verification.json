@@ -1,0 +1,49 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "71f684be0f20087765494e35c72c7dba16310db6614b613de8cee878d8750e49",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "3ff71273254f3806",
+    "undefined_symbols": [
+      "B+",
+      "B_{2\\times2}",
+      "I+",
+      "L+",
+      "TB_{2\\times2}",
+      "a_1",
+      "a_2",
+      "a_i",
+      "alpha",
+      "b_1",
+      "b_2",
+      "b_i",
+      "b_j",
+      "beta",
+      "g_0",
+      "gamma",
+      "kappa",
+      "p_3",
+      "p_i",
+      "r_1",
+      "r_2",
+      "r_3",
+      "r_i",
+      "x_1",
+      "x_2",
+      "x_3",
+      "x_i",
+      "y_i"
+    ]
+  },
+  "verification_id": "413040423f166a8a",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms that the rank-two case contradicts continuity of the constant angle at a tangent endpoint, and that the invertible case yields a global squared cosine with 0<C<1. For three distinct eigenvalues of K, the four simple complex roots justify proportionality of the restricted quadratics, simultaneous diagonalization, and the moment argument forcing repeated transverse entries. The all-equal ratio case is excluded by indefiniteness. For a repeated eigenvalue of K, the Fourier argument forces a scalar transverse block, and the displayed coefficient comparisons correctly imply a contradiction to the Schur complement inequality whenever the cross vector is nonzero. Thus both matrices have the claimed common-axis diagonal form. The statement is self-contained; no external-paper references, fact citations, prohibited justifications, or computational dependencies occur.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

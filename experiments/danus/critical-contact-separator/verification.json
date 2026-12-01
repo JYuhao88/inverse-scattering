@@ -1,0 +1,35 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "bdab43fde6f4c68b2503a2a11ad526573619e6acd724a135969e84e0cb8e4cfc",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "3f54a17b0b0b198b",
+    "undefined_symbols": [
+      "(x,t)",
+      "A_C",
+      "K_C",
+      "O(\\epsilon^2)",
+      "X_C",
+      "X_D",
+      "Z_C",
+      "nu_C",
+      "nu_D",
+      "u_C",
+      "u_C(q)",
+      "u_D",
+      "u_D(q)",
+      "x_n"
+    ]
+  },
+  "verification_id": "a2381301f9052426",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Noncontainment and connected exteriors ensure that each exposed wall set is nonempty and relatively open. Its frontier consists of common contact points; the local implicit-function argument forces the second field's gradient to vanish there, and equality in the common exterior transfers this vanishing to the first field. The separation argument is valid: if the exposed set exhausted the frontier complement, the interiors would be disjoint, the common exterior would be connected, and matching values and gradients would permit gluing across the smooth second wall. This would produce an entire outgoing scattered field, contradicting the nonvanishing incident plane wave on that wall. Compactness of the frontiers follows from compactness of the walls. The manifold nonseparation result recalled on page 1 of [Krupski–Valov](https://arxiv.org/pdf/0901.1329) ensures a nondegenerate continuum in each separator. Boundary Cauchy uniqueness ensures that both sides contain points with nonzero physical Neumann trace, proving the final obstruction. The harmonic lift is nontrivial and satisfies the local smooth-domain, zero-boundary-data and finite-frequency hypotheses of [Kenig–Zhao, Definition 2.4 and Theorem 1.1](https://arxiv.org/pdf/2102.07281). Their singular set explicitly includes boundary points. The product-neighborhood inclusion correctly converts its four-dimensional, two-dimensional Minkowski bound into a three-dimensional, one-dimensional Minkowski bound. Remark 2.8 and a finite compact-wall cover therefore give finite length of the Neumann zero set. [Alberti–Ottolini, Proposition 3.4](https://arxiv.org/pdf/1705.09941#page=11) applies to each resulting finite-length continuum and supplies the claimed injective rectifiable arc. The statement is self-contained, and no hard-prohibition violations occur. The required arXiv theorem-search calls were attempted but blocked by the environment's approval policy; the cited statements and contextual definitions were instead verified directly in the papers through web retrieval. No mathematical computation was executed.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

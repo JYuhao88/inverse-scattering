@@ -89,3 +89,8 @@ Run `python3 experiments/certify_late_maximum_real_curvature.py` from the reposi
 The [two-channel standing-wave certificate](certify_standing_path_sphere.py) verifies the [larger sphere example and its strict margins](../notes/standing-path-sphere-certificate.md) using only Python’s standard library. Run `python3 -B experiments/certify_standing_path_sphere.py` from the repository root.
 
 The [double-ring polar amplitude certificate](certify_double_ring_poles.py) encloses the two disk samples throughout the annulus crossing box with Arb. Run `python -B experiments/certify_double_ring_poles.py` with python-flint installed. The [polar receiver proof](../notes/double-ring-polar-receivers.md) transfers the strict power differences to the finite tuned three-dimensional obstacles.
+
+
+[Translated ellipsoid crossings](certify_translated_ellipsoid_crossing.py) uses exact SymPy arithmetic over the rationals to test projective smoothness, eight simple normal-form zeros and two real boundary signs. [Geometry and limitations](../notes/translated-ellipsoid-crossings.md)
+
+[High-frequency upstream certificate](certify_sphere_upstream_high_band.py) checks a nonround inner obstacle's field at one prescribed point with python-flint. The flag `--point-only` runs this part alone. The full calculation also checks 5,120 closed cells for the reference sphere. [Physical point estimate](../notes/high-frequency-nonround-axial-point.md)

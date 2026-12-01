@@ -1,0 +1,45 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "d2a02859047711f2413969d85245e21b2b10969115ff2101dbe0b69b23997482",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "a6a9f382c26c6cfa",
+    "undefined_symbols": [
+      "A(x-sw)",
+      "A+",
+      "AB+",
+      "A_{ii}",
+      "D_A",
+      "D_B",
+      "I_V",
+      "O(-2)",
+      "O(-4)",
+      "O_V",
+      "O_V(2)",
+      "O_V(4)",
+      "Q_A",
+      "Q_A+",
+      "Q_B",
+      "TA(x-sw)",
+      "TA(x-w)",
+      "XY+",
+      "alpha",
+      "b_i",
+      "b_i+b_j",
+      "beta",
+      "gamma",
+      "x_0"
+    ]
+  },
+  "verification_id": "5f7b671ddee4d608",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct under the explicitly assumed smooth-wall angle implication. Checked sequentially: the distinct nonsingular quadrics form a degree-four complete intersection; the Koszul sequence establishes connectedness and the description of quadrics vanishing on V, while smoothness gives irreducibility. Convex supporting half-spaces expose a real transverse arc, so the assumed angle implication and analytic continuation yield h^2 = Cfg globally. For C > 0, the eight simple zeros of g and the degree-eight zero divisors force f/g and h/g to be constant. The coefficient comparisons, transformed matrix identities, and Cauchy–Schwarz factorization are valid. The argument establishes commutation before using simultaneous eigenvectors, forces scalar A and B, and contradicts the simple-zero hypothesis through g = b s^2. For C = 0, the coefficient identities imply positive alpha and beta, commutation, the common eigenvector w, and both strict center inequalities. The final single-zero exclusion tests are also valid. The external algebraic facts were confirmed in [Stacks Project, Koszul regularity](https://stacks.math.columbia.edu/tag/062F) and [Cohomology of projective space, Lemma 30.8.1](https://stacks.math.columbia.edu/tag/01XS); the cited complete-intersection section also supports the Koszul application. The required arXiv searches were attempted but unavailable under the tool approval policy, so reference checking used the permitted web fallback. No logical errors, substantive gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

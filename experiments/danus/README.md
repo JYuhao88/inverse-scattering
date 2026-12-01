@@ -261,3 +261,14 @@ The initial collar, clearance, Schur, passivity, bilinear and fitted-parity stat
 | [standing-quadrature-flux](standing-quadrature-flux/proposal.json) | correct | c3211d4de94c8d19 | [review](standing-quadrature-flux/verification.json) |
 | [star-cavity-resolvent](star-cavity-resolvent/proposal.json) | correct | 627c300d960f1246 | [review](star-cavity-resolvent/verification.json) |
 | [tuned-ring-quadrature-gap](tuned-ring-quadrature-gap/proposal.json) | correct | a908cbc12f6418c9 | [review](tuned-ring-quadrature-gap/verification.json) |
+
+## Smooth crossings and ellipsoid identifiability
+
+Four standalone submissions passed the direct Codex native gateway. The centered classification concerns constant-angle geometry. The translated result assumes the smooth-wall angle theorem and its stated simple complex zeros. The complete centered scattering argument also uses the earlier axial spheroid continuation result.
+
+| Submission | Stored fact | Native verdict |
+|---|---|---|
+| [centered-ellipsoid-crossing-classification](centered-ellipsoid-crossing-classification/proposal.json) | `3ff71273254f3806` | [correct](centered-ellipsoid-crossing-classification/verification.json) |
+| [critical-contact-separator](critical-contact-separator/proposal.json) | `3f54a17b0b0b198b` | [correct](critical-contact-separator/verification.json) |
+| [smooth-exposed-crossing-angle](smooth-exposed-crossing-angle/proposal.json) | `60d55acb78c90189` | [correct](smooth-exposed-crossing-angle/verification.json) |
+| [translated-ellipsoid-angle](translated-ellipsoid-angle/proposal.json) | `a6a9f382c26c6cfa` | [correct](translated-ellipsoid-angle/verification.json) |

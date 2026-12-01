@@ -71,6 +71,8 @@ public import InverseScattering.DescendingOrdinateExample
 public import InverseScattering.DilatedNeumannDistance
 public import InverseScattering.DiskContactOrder
 public import InverseScattering.DiskTracePair
+public import InverseScattering.EllipsoidCircularCone
+public import InverseScattering.EllipsoidCrossingMoments
 public import InverseScattering.EllipsoidHerglotz
 public import InverseScattering.EllipticSection
 public import InverseScattering.EqualProbeEnergy
@@ -86,6 +88,7 @@ public import InverseScattering.EssentialMeridianZeros
 public import InverseScattering.ExceptionalFrequencies
 public import InverseScattering.ExceptionalMeasurements
 public import InverseScattering.ExplicitThinMirrorBounds
+public import InverseScattering.ExposedCrossingAngle
 public import InverseScattering.ExponentialChristoffel
 public import InverseScattering.ExponentialMomentUniqueness
 public import InverseScattering.ExposedBoundary
@@ -189,6 +192,7 @@ public import InverseScattering.NestedFoldOrder
 public import InverseScattering.NodalBridgeEnergy
 public import InverseScattering.NodalCandidates
 public import InverseScattering.NodalChamberTruncation
+public import InverseScattering.NodalEscapePath
 public import InverseScattering.NodalJetRank
 public import InverseScattering.NodalResidualCores
 public import InverseScattering.NodalContactClearance

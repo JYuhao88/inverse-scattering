@@ -1,0 +1,22 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "c228666b6edc42be632588e371158fd79cce893ffd4172d9037aa8373770f26b",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "60d55acb78c90189",
+    "undefined_symbols": [
+      "H(x,y)"
+    ]
+  },
+  "verification_id": "3caaf54acf2d1949",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct. The statement specifies the required hypotheses and violates none of the hard prohibitions. Sequentially, scattered-field decay along full incident periods proves that each real total field is nonzero. Rellich uniqueness applies to the outgoing difference of the complex scattered fields; unique continuation then gives equality of the total fields, and hence their real parts, on the unbounded common exterior. The exposure hypothesis places the local common wedge in this component. Smooth boundary regularity permits taking limits of every derivative from that wedge, so the two boundary Taylor jets agree.\n\nThe harmonic lift exp(kt) Re u satisfies the Laplace equation in four dimensions and has zero data on the smooth product boundary. It is locally nontrivial by unique continuation and connectedness of the original exterior. Smoothness supplies the Dini regularity and finite fixed-radius frequency required by [Kenig–Zhao, Theorem 1.1](https://arxiv.org/pdf/2107.06324). Its nonzero finite-degree boundary expansion rules out a flat spatial jet. The leading spatial Taylor polynomial is therefore nonzero and harmonic, and the common jets and the two Dirichlet parametrizations force it to vanish on both tangent planes.\n\nThe highest-z coefficient argument is valid: its planar Laplacian is zero because no higher z coefficient can contribute, and it vanishes on both transverse lines. Its degree n is positive and at most m. Its angular factor is a nonzero multiple of sin(n phi), giving n theta in pi times the integers. Supplementary angles have the same reduced denominator, so the outward-normal angle has denominator at most m. Continuity on a connected arc makes its rational-valued normalization constant. The closing exclusion concerns two unequal angle values; their separation and transverse intersection persist under sufficiently small smooth perturbations along the stated compact subarc, conditional on continued exposure.\n\nThe related flat-plane results in [Cao–Diao–Liu–Zou, Theorems 2.7 and 4.3](https://arxiv.org/pdf/1909.10174) were checked. They concern interior nodal planes, not curved boundary walls; the submitted proof correctly supplies its own polynomial argument rather than applying those theorems directly to curved walls. Both arXiv theorem-search calls were blocked by the tool approval policy; the references were verified through the permitted web fallback using the original papers.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}
