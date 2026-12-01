@@ -1,0 +1,29 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "dcabd90cff1e024774166a63947b9230c4e634a704802347e3306991f9472aad",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "1ae389232dc9e71e",
+    "undefined_symbols": [
+      "D_i",
+      "D_o",
+      "J_{3/2}",
+      "O(x_T,|Y|)",
+      "Omega",
+      "j_{3/2,1}",
+      "omega",
+      "x_T"
+    ]
+  },
+  "verification_id": "3ed474babf003660",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct. The statement is self-contained, and the argument was checked in textual order, including the final justification of quadrature independence. Equality of the complex far fields, Rellich uniqueness, and reflection symmetry give an odd total field with incident part sin(kz), an outgoing scattered correction, and zero trace on both shell walls. If its real quadratures were dependent on an open subset, unique continuation in the connected exterior would make a fixed phase of the total field real everywhere. Decay of the scattered correction along incident antinodes forces that phase to be real; the scattered correction would then be both outgoing and incoming and hence vanish. The resulting boundary condition sin(kz)=0 on the entire obstacle boundary is impossible for a bounded nonempty solid. Thus the two quadratures are independent. Writing O=zW gives the five-dimensional equation through O_zz=zW_zz+2W_z. Odd smooth division makes W even and smooth at the axis. Mirror symmetry of a smooth solid supplies equatorial wall charts invariant under z reflection, so the lifted boundary is smooth and the zero trace extends to its equator. The displayed continuous-image argument correctly proves connectedness of the lift. Consequently the two lifted Dirichlet eigenfunctions imply lambda_2 <= k^2. The Krahn-Szego inequality and its equality characterization were verified in [Brasco-Pratelli, Corollary 3.2](https://cvgmt.sns.it/media/doc/paper/1034/brascopratelli_SI_revised.pdf#page=8); connectedness and smoothness exclude equality. The arXiv theorem-search call was unavailable under the session approval policy, so web search and the cited paper were used. The Bessel identities agree with [DLMF 10.47.3](https://dlmf.nist.gov/10.47.E3) and [DLMF 10.49.3](https://dlmf.nist.gov/10.49.E3). The five-ball eigenvalue and volume, together with |Omega_hat|=2*pi*integral_Omega(z^2), give precisely the claimed strict constant 8*pi/15. The relative link to the lifted-pressure note was unavailable locally, but its needed lifting identity and regularity argument are supplied in the proof and are directly checkable; no substantive dependence on that unavailable note remains. No hard-prohibition violation, critical error, or mathematical gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

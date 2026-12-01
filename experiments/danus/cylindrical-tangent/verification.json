@@ -1,0 +1,32 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "9986f4757a47dbd2bb3fc0711eb2344e4199b88a459d0b1f8af4190261b9208f",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "68f90599fecd1ba8",
+    "undefined_symbols": [
+      "A(µ)",
+      "A(ξ/k)",
+      "A(ω)",
+      "D_j",
+      "H_0",
+      "J_0",
+      "J_0(βρ_y)",
+      "e_z",
+      "j_{0,1}",
+      "x_horizontal",
+      "y_horizontal"
+    ]
+  },
+  "verification_id": "878b8e56ba3d45c7",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement supplies the necessary geometric, scattering, and integrability hypotheses. Rellich uniqueness followed by unique continuation justifies rotational averaging outside the maximal-radius cylinder and equality in the unbounded common exterior; the relevant outgoing Helmholtz implication is confirmed in [Enciso–Poyato–Soler, Section 2.1](https://arxiv.org/pdf/1605.06626). The layer-potential sign, axial Fourier multiplier i/4, source-to-amplitude factor 4π, and inverse-transform factor 1/(2π) correctly give the coefficient i/2. Graf's angular averaging applies because the observation radius exceeds every source radius, including for imaginary transverse frequency. Its hypotheses match [DLMF 10.23.7](https://dlmf.nist.gov/10.23#E7). The entire dependence of J₀ on its squared argument establishes the claimed continuation; logarithmic thresholds and the radial separation justify the integral representation and differentiation.\n\nThe strict radial modulus decrease follows from [Nicholson's integral, DLMF 10.9.30](https://dlmf.nist.gov/10.9#E30), the [Hankel–K connection, DLMF 10.27.8](https://dlmf.nist.gov/10.27#E8), and the positive integral representation [DLMF 10.32.9](https://dlmf.nist.gov/10.32#E9). Consequently R>t gives a bound strictly below one at R, with the zero-integrand case also covered. Dominated convergence and smooth boundary regularity transfer this bound to a farthest boundary point. There the axial direction is tangent, so both u and its axial derivative vanish, contradicting a+bk=1.\n\nFor uniqueness, the enclosing finite cylinder has Dirichlet eigenvalue j₀,₁²/(t+ε)²+π²/(4L²)>k² for sufficiently small ε, including the equality case kt=j₀,₁. Its connected exterior places the filled union and discrepancy inside that cylinder. Regular openness supplies a nonempty discrepancy for one ordering. Its boundary lies on the candidate boundary or the boundary of the unbounded common exterior, so the selected total field vanishes continuously there. Connectedness of the individual exterior and unique continuation exclude an identically zero field. A suitable real quadrature f has nonzero positive part. The compactly supported Sobolev tests hδ=(f−δ)₊ satisfy λ∫hδ²≤∫|∇hδ|²=k²∫f hδ. Letting δ decrease to zero contradicts λ>k². This requires no smoothness of the discrepancy boundary and accommodates crossing and disconnected solids. L is chosen after fixing the two bounded candidates, so no prior height bound is assumed. No hard-prohibition violations were found. The arXiv theorem-search tool was attempted but blocked by its approval requirement; the permitted web fallback verified the named reference statements.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

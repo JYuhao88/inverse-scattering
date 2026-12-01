@@ -1,0 +1,36 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "12e8d0d7437fd370f3f4492eb3c47b2a7bde92b5127ecf7c303b3026ebb4e6de",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "8680d8ba7c4534ef",
+    "undefined_symbols": [
+      "M+",
+      "O(1/r)",
+      "P_x",
+      "P_x(T)",
+      "Q_x",
+      "Q_x(T)",
+      "Xu_m",
+      "a_M",
+      "a_m",
+      "a_m+O(1/r)",
+      "a_{−N}",
+      "r_n",
+      "u_0",
+      "u_m",
+      "u_m(x)"
+    ]
+  },
+  "verification_id": "99a5b739a814e2b8",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms that angular projection and Rellich uniqueness transfer finite azimuthal support to the exterior field, and commutation with the Helmholtz operator followed by unique continuation extends the annihilating polynomial identity throughout the connected exterior. The interpolation operators consequently give analytic components satisfying Xu_m = im u_m. A transverse boundary patch supplies an open exterior collar on which the Dirichlet condition produces a unit-circle root; the padded Sylvester determinant therefore vanishes there and, by real analyticity, throughout the exterior. Padding causes no difficulty because the chosen far-field ray makes both endpoint coefficients nonzero for all sufficiently large radii. The resulting reciprocal-conjugate root pair escapes every compact annulus. The one-sided cases contradict the dominant incident term. In the two-sided case, the large-root and reciprocal-root equations give the two stated nonzero limits: their moduli force M = N, and a freely chosen relative phase contradicts the resulting equality of extremal coefficients. Thus nonzero occupied orders force boundary tangency, after which rotational invariance and forward uniqueness exclude those orders. When only order zero is present, a nontangent patch would force both Cauchy traces to vanish there; local zero extension and unique continuation contradict the nontrivial incident field. Smoothness, boundedness, regular openness, connected exterior, and k > 0 supply the required boundary regularity, global flow invariance, continuation, and phase variation. No prohibited justification or unresolved mathematical gap was found. The named Rellich and exterior Dirichlet uniqueness results agree with Lemmas 2.7–2.8 and Corollary 2.9 in [Chandler-Wilde et al., Acta Numerica (2012)](https://www.personal.rdg.ac.uk/~sms03snc/chandlerwilde120405X.pdf). The theorem-search tool was unavailable under the approval policy; the web-search fallback supplied these statements. No explicit external-paper or fact-graph citations occur in the submitted proof.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

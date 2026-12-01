@@ -1,0 +1,81 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "5c3bae531ca19c1229c408e3be8555e9dec0e5a1ff4ce145c248de20bcdff117",
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "Supply a written radial-monotonicity lemma or an admissible specific reference proving that |H_m^{(1)}(x)| decreases for x > 0 for every integer m; combine it with the K-mode comparison and positivity to obtain M_1(R) >= M_1(2.41) for R <= j_{0,1}/k < 2.41, allowing infinity. Also supply the tangential confinement and cylinder-gap uniqueness proofs, or cite accessible signed facts with their precise hypotheses. If the intended fact concerns only the two multiplier inequalities, remove the additional confinement and uniqueness claims. The fixed-radius continuity argument and the stipulated numerical inputs can be retained.",
+    "verification_report": {
+      "summary": "The moving-source estimates justify continuity of both majorants at the two fixed test radii. The cited Dirichlet-to-Neumann continuity result has the required hypotheses and operator spaces; see [Theorem 4.3 and Corollary 4.4](https://arxiv.org/html/2110.05393). The numerical sphere inequalities are explicit hypotheses and require no recertification here. However, the submitted proof leaves the radial comparison needed for the full unweighted-radius conclusion unsupported by an accessible proof or admissible reference. Its additional confinement and uniqueness assertions also depend on an unavailable local document. These are gaps, rather than demonstrated counterexamples to the claimed inequalities, but they prevent acceptance under the required strict rule.",
+      "critical_errors": [],
+      "gaps": [
+        {
+          "location": "An open family separating the cylindrical data tests; Applying both strict margins, sentence asserting confinement and uniqueness",
+          "issue": "The implication from the normalized weighted majorant being less than one and kT < j_{0,1} to confinement of every realization and uniqueness in the stated comparison class is not proved. The only supporting reference is cylindrical-tangent-confinement.md, whose contents are not supplied or present in the workspace; no signed fact_id or identifiable external theorem is given. In particular, the submitted text does not establish the tangential boundary argument or the cylinder spectral-gap uniqueness argument for all the stated competitors. These additional conclusions go beyond the numerical multiplier inequalities in the candidate statement, but remain unverified assertions in the full markdown proof."
+        },
+        {
+          "location": "Applying both strict margins, sentence beginning 'Since the ordinary majorant is nonincreasing in the radius'",
+          "issue": "Extending M_1(2.41) > 1 to every 0 < R <= j_{0,1}/k requires radial monotonicity of the ordinary majorant. This nontrivial comparison is asserted without derivation and supported only by cylinder-side-mie.md, which is not supplied or present in the workspace and is not a signed fact citation. The explicit numerical hypotheses do not include radial monotonicity. The earlier source estimates prove continuity at fixed radii, not this comparison. The cited integral for K establishes the evanescent-mode monotonicity, but the proof still needs a justified monotonicity result for |H_m^{(1)}(x)| on positive real x for every integer m, followed by the nonnegative sum/integral comparison, including divergent cases."
+        }
+      ]
+    },
+    "undefined_symbols": [
+      "A(\\omega)",
+      "A_m(\\xi)",
+      "A_m(ξ)",
+      "A_{h,k}(\\omega)",
+      "D_h",
+      "F_{h,k}",
+      "F_{h,k}(v)",
+      "H_0",
+      "H_m",
+      "H_m(Tβ)",
+      "I_{|m|}",
+      "J_m",
+      "K_0(\\gamma(T-r_0)",
+      "K_{|m|}",
+      "M_1",
+      "M_1(2.41)",
+      "M_w(12/5)",
+      "M_w(T)",
+      "O(r^{-2})",
+      "T_+",
+      "Y_0",
+      "alpha",
+      "beta",
+      "dS_v",
+      "gamma",
+      "j_{0,1}",
+      "kT_+",
+      "nu_h",
+      "omega",
+      "r_0",
+      "theta",
+      "u_{h,k}",
+      "xi",
+      "y_h(\\omega)",
+      "y_h(v)",
+      "z_y"
+    ]
+  },
+  "verification_id": "3ec978dec6d60c1b",
+  "fact_stored": false,
+  "native_verdict": "wrong",
+  "verification_report": {
+    "summary": "The moving-source estimates justify continuity of both majorants at the two fixed test radii. The cited Dirichlet-to-Neumann continuity result has the required hypotheses and operator spaces; see [Theorem 4.3 and Corollary 4.4](https://arxiv.org/html/2110.05393). The numerical sphere inequalities are explicit hypotheses and require no recertification here. However, the submitted proof leaves the radial comparison needed for the full unweighted-radius conclusion unsupported by an accessible proof or admissible reference. Its additional confinement and uniqueness assertions also depend on an unavailable local document. These are gaps, rather than demonstrated counterexamples to the claimed inequalities, but they prevent acceptance under the required strict rule.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "An open family separating the cylindrical data tests; Applying both strict margins, sentence asserting confinement and uniqueness",
+        "issue": "The implication from the normalized weighted majorant being less than one and kT < j_{0,1} to confinement of every realization and uniqueness in the stated comparison class is not proved. The only supporting reference is cylindrical-tangent-confinement.md, whose contents are not supplied or present in the workspace; no signed fact_id or identifiable external theorem is given. In particular, the submitted text does not establish the tangential boundary argument or the cylinder spectral-gap uniqueness argument for all the stated competitors. These additional conclusions go beyond the numerical multiplier inequalities in the candidate statement, but remain unverified assertions in the full markdown proof."
+      },
+      {
+        "location": "Applying both strict margins, sentence beginning 'Since the ordinary majorant is nonincreasing in the radius'",
+        "issue": "Extending M_1(2.41) > 1 to every 0 < R <= j_{0,1}/k requires radial monotonicity of the ordinary majorant. This nontrivial comparison is asserted without derivation and supported only by cylinder-side-mie.md, which is not supplied or present in the workspace and is not a signed fact citation. The explicit numerical hypotheses do not include radial monotonicity. The earlier source estimates prove continuity at fixed radii, not this comparison. The cited integral for K establishes the evanescent-mode monotonicity, but the proof still needs a justified monotonicity result for |H_m^{(1)}(x)| on positive real x for every integer m, followed by the nonnegative sum/integral comparison, including divergent cases."
+      }
+    ]
+  }
+}

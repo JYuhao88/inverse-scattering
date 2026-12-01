@@ -1,0 +1,69 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "bec96fc1603dda64aa5e46de4cd70be28fd9588e1f231d8ecfb6c4aa65f60487",
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "Define the Green Neumann-distance and the witness class explicitly. For a nonzero D_j, give the localized test function, transfer derivatives using the wall-chart surface Jacobian and the modulation e^{-ikz}, and state the Green identity and norm bound that yield a strictly positive distance certificate without a shell inverse. Alternatively, cite an available signed fact whose statement supplies precisely this construction. For the straight-line claim, provide a precise polynomial/Christoffel theorem and verify its hypotheses for the effective spectral measure, or include a self-contained argument producing the required strict majorant inequality. Supply verifiable references rather than the unresolved markdown link, or remove the unsupported auxiliary claims from both the statement and proof.",
+    "verification_report": {
+      "summary": "The main Taylor-jet criterion is valid in the intended sound-soft Helmholtz scattering setting, taking the separated expansion and finiteness of the spectral measure as the expressly permitted inputs. The complex-disk bounds justify differentiation and the stated tail estimate; the connected analytic boundary permits propagation of the zero trace. The quotient-space Hahn–Banach argument correctly proves the equivalence between the infimum of normalized finite absolute majorants being at least one and cancellation by some measurable density of modulus at most one. The cited special-function formulas are appropriately identified by [DLMF 10.32.9](https://dlmf.nist.gov/10.32.E9) and [DLMF 10.8.2](https://dlmf.nist.gov/10.8.E2). However, the full submitted proof contains two unsupported additional claims delegated to an unavailable markdown reference. The strict zero-gap acceptance rule therefore requires rejection. The arXiv theorem-search calls were blocked by the tool approval policy; fallback web searches did not locate the missing witness or straight-line results.",
+      "critical_errors": [],
+      "gaps": [
+        {
+          "location": "Fixed-pair criterion: 'A certified nonzero D_j gives a Green Neumann-distance witness'",
+          "issue": "The statement does not define the Green Neumann-distance, its norm, or the admissible witnesses. The proof explains how a nonzero derivative can yield a nonzero localized trace pairing, but does not supply the Green identity and bounded functional estimate that turn this pairing into the asserted Neumann-distance witness. That substantive step is delegated to cylindrical-polynomial-contact.md, which is absent from the supplied workspace and is not identified by a signed fact_id or a retrievable external theorem. The local trace argument alone does not verify the additional distance-witness conclusion or its asserted independence from a shell inverse."
+        },
+        {
+          "location": "The exact limit of using absolute spectral mass: final sentence, 'On a straight generator the atomless Christoffel argument constructs the separating finite derivative combination directly'",
+          "issue": "The submitted proof neither states the Christoffel result with its hypotheses nor constructs the claimed normalized finite derivative combination. Its only reference is the unavailable cylindrical-polynomial-contact.md. Atomlessness alone is not a complete justification for the requisite polynomial approximation on an unbounded spectral support; the relevant integrability and approximation hypotheses must be stated and checked for the effective spectral measure. The preceding Hahn–Banach equivalence by itself does not establish the strict inequality needed for this straight-line assertion."
+        }
+      ]
+    },
+    "undefined_symbols": [
+      "A_0(\\xi)",
+      "D_0",
+      "D_j",
+      "F(0,\\xi)",
+      "F(w,\\xi)",
+      "F(w,ξ)",
+      "F_0",
+      "F_0h_{\\rm phys}",
+      "F_j",
+      "F_j(\\xi)",
+      "F_jh_{\\rm phys}",
+      "H_0",
+      "K_0",
+      "R_0",
+      "R_i",
+      "beta",
+      "gamma",
+      "h_{\\rm phys}",
+      "h_{\\rm phys}(\\xi)",
+      "iA_0(\\xi)",
+      "u_i(b(z)",
+      "xi",
+      "z_0",
+      "z_0+w"
+    ]
+  },
+  "verification_id": "7a09e14bba8329de",
+  "fact_stored": false,
+  "native_verdict": "wrong",
+  "verification_report": {
+    "summary": "The main Taylor-jet criterion is valid in the intended sound-soft Helmholtz scattering setting, taking the separated expansion and finiteness of the spectral measure as the expressly permitted inputs. The complex-disk bounds justify differentiation and the stated tail estimate; the connected analytic boundary permits propagation of the zero trace. The quotient-space Hahn–Banach argument correctly proves the equivalence between the infimum of normalized finite absolute majorants being at least one and cancellation by some measurable density of modulus at most one. The cited special-function formulas are appropriately identified by [DLMF 10.32.9](https://dlmf.nist.gov/10.32.E9) and [DLMF 10.8.2](https://dlmf.nist.gov/10.8.E2). However, the full submitted proof contains two unsupported additional claims delegated to an unavailable markdown reference. The strict zero-gap acceptance rule therefore requires rejection. The arXiv theorem-search calls were blocked by the tool approval policy; fallback web searches did not locate the missing witness or straight-line results.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Fixed-pair criterion: 'A certified nonzero D_j gives a Green Neumann-distance witness'",
+        "issue": "The statement does not define the Green Neumann-distance, its norm, or the admissible witnesses. The proof explains how a nonzero derivative can yield a nonzero localized trace pairing, but does not supply the Green identity and bounded functional estimate that turn this pairing into the asserted Neumann-distance witness. That substantive step is delegated to cylindrical-polynomial-contact.md, which is absent from the supplied workspace and is not identified by a signed fact_id or a retrievable external theorem. The local trace argument alone does not verify the additional distance-witness conclusion or its asserted independence from a shell inverse."
+      },
+      {
+        "location": "The exact limit of using absolute spectral mass: final sentence, 'On a straight generator the atomless Christoffel argument constructs the separating finite derivative combination directly'",
+        "issue": "The submitted proof neither states the Christoffel result with its hypotheses nor constructs the claimed normalized finite derivative combination. Its only reference is the unavailable cylindrical-polynomial-contact.md. Atomlessness alone is not a complete justification for the requisite polynomial approximation on an unbounded spectral support; the relevant integrability and approximation hypotheses must be stated and checked for the effective spectral measure. The preceding Hahn–Banach equivalence by itself does not establish the strict inequality needed for this straight-line assertion."
+      }
+    ]
+  }
+}

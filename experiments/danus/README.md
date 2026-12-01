@@ -205,3 +205,27 @@ The native worker gateway ran eleven reviews through the direct Codex CLI, using
 | [odd-neumann-separation](odd-neumann-separation/proposal.json) | correct | d25a8fa8c92fd419 | [review](odd-neumann-separation/verification.json) |
 | [axial-antinode-trace](axial-antinode-trace/proposal.json) | correct | e85e99df4a3781c3 | [review](axial-antinode-trace/verification.json) |
 | [odd-weyl-antinode](odd-weyl-antinode/proposal.json) | correct | c7aafa3407ecd7ef | [review](odd-weyl-antinode/verification.json) |
+
+## Cylindrical contacts and physical trace separation
+
+The native worker gateway sent each proof to a direct Codex verifier. The revised cylindrical, shape-continuity, moment, and lift submissions include explicit hypotheses and the dependencies needed by the isolated reviewer. The quartic graph review assumes the numerical derivative bounds, which are independently checked by the Arb scripts. The resonance retuning review assumes the physical separated Fourier representation. The finite-azimuth review covers the traveling incident wave.
+
+| Submitted proof | Native verdict | Stored fact | Verifier report |
+|---|---|---|---|
+| [cylindrical-all-orders](cylindrical-all-orders/proposal.json) | wrong | — | [review](cylindrical-all-orders/verification.json) |
+| [cylindrical-all-orders-revised](cylindrical-all-orders-revised/proposal.json) | correct | 4696a925e41cc330 | [review](cylindrical-all-orders-revised/verification.json) |
+| [cylindrical-curved-phase-test](cylindrical-curved-phase-test/proposal.json) | wrong | — | [review](cylindrical-curved-phase-test/verification.json) |
+| [cylindrical-curved-phase-test-revised](cylindrical-curved-phase-test-revised/proposal.json) | correct | 0b9dbd8350aa9515 | [review](cylindrical-curved-phase-test-revised/verification.json) |
+| [cylindrical-neumann-gap](cylindrical-neumann-gap/proposal.json) | wrong | — | [review](cylindrical-neumann-gap/verification.json) |
+| [cylindrical-neumann-gap-revised](cylindrical-neumann-gap-revised/proposal.json) | correct | ae36cfc00cdb0c09 | [review](cylindrical-neumann-gap-revised/verification.json) |
+| [cylindrical-polynomial-contact](cylindrical-polynomial-contact/proposal.json) | wrong | — | [review](cylindrical-polynomial-contact/verification.json) |
+| [cylindrical-polynomial-contact-revised](cylindrical-polynomial-contact-revised/proposal.json) | correct | 1e01f3e2b4110c37 | [review](cylindrical-polynomial-contact-revised/verification.json) |
+| [cylindrical-quartic-graph](cylindrical-quartic-graph/proposal.json) | correct | 15f82e567d33cebc | [review](cylindrical-quartic-graph/verification.json) |
+| [cylindrical-resonance-retuning](cylindrical-resonance-retuning/proposal.json) | correct | b1b3cc9f5acaa763 | [review](cylindrical-resonance-retuning/verification.json) |
+| [cylindrical-shape-stability](cylindrical-shape-stability/proposal.json) | wrong | — | [review](cylindrical-shape-stability/verification.json) |
+| [cylindrical-shape-stability-revised](cylindrical-shape-stability-revised/proposal.json) | correct | d6f176a2934e6c35 | [review](cylindrical-shape-stability-revised/verification.json) |
+| [cylindrical-tangent](cylindrical-tangent/proposal.json) | correct | 68f90599fecd1ba8 | [review](cylindrical-tangent/verification.json) |
+| [finite-azimuth](finite-azimuth/proposal.json) | correct | 8680d8ba7c4534ef | [review](finite-azimuth/verification.json) |
+| [lifted-odd-volume](lifted-odd-volume/proposal.json) | wrong | — | [review](lifted-odd-volume/verification.json) |
+| [lifted-odd-volume-revised](lifted-odd-volume-revised/proposal.json) | correct | 1ae389232dc9e71e | [review](lifted-odd-volume-revised/verification.json) |
+| [resonant-neumann-shape-slope](resonant-neumann-shape-slope/proposal.json) | correct | c3358ff939522854 | [review](resonant-neumann-shape-slope/verification.json) |

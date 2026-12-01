@@ -21,6 +21,7 @@ public import InverseScattering.AxialLeakagePlane
 public import InverseScattering.AxialLogMode
 public import InverseScattering.AxialTipJets
 public import InverseScattering.AxialTransferPressure
+public import InverseScattering.AzimuthRootSeparation
 public import InverseScattering.AzimuthalEnergyCutoff
 public import InverseScattering.AzimuthalTraceGrowth
 public import InverseScattering.BaireFrequencyTail
@@ -56,7 +57,13 @@ public import InverseScattering.ConvexShellTuning
 public import InverseScattering.CubicTraceEnergy
 public import InverseScattering.CuspidalWallJet
 public import InverseScattering.CyclicGeneratorSelection
+public import InverseScattering.CylinderDirichletGap
+public import InverseScattering.CylinderEnergyUniqueness
+public import InverseScattering.CylindricalChristoffel
 public import InverseScattering.CylindricalHelmholtz
+public import InverseScattering.CylindricalPolynomialFilter
+public import InverseScattering.CylindricalQuarticGraph
+public import InverseScattering.CylindricalTangentFilter
 public import InverseScattering.DataSymmetry
 public import InverseScattering.DescendingOrdinateExample
 public import InverseScattering.DiskContactOrder
@@ -76,6 +83,8 @@ public import InverseScattering.EssentialMeridianZeros
 public import InverseScattering.ExceptionalFrequencies
 public import InverseScattering.ExceptionalMeasurements
 public import InverseScattering.ExplicitThinMirrorBounds
+public import InverseScattering.ExponentialChristoffel
+public import InverseScattering.ExponentialMomentUniqueness
 public import InverseScattering.ExposedBoundary
 public import InverseScattering.ExteriorRellich
 public import InverseScattering.FarthestWallConfinement
@@ -197,10 +206,12 @@ public import InverseScattering.ParityGeneratorMatch
 public import InverseScattering.ParityGeneratorPencil
 public import InverseScattering.ParityMixingFlux
 public import InverseScattering.PeriodicIncidenceGap
+public import InverseScattering.PeriodicPhaseSelection
 public import InverseScattering.PeriodicSlabChambers
 public import InverseScattering.PhysicalAxisGreen
 public import InverseScattering.PhysicalMeridianFlux
 public import InverseScattering.PointSourceTrialError
+public import InverseScattering.PolarCapCurrent
 public import InverseScattering.PoleAxialWeights
 public import InverseScattering.PolePhaseSeparation
 public import InverseScattering.PolarAxisAngularMoment

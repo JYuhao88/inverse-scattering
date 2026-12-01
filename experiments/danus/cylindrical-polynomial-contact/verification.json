@@ -1,0 +1,99 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "3743f725750729ab39ed6deb1af8741429f5f53528f41cf97d7117232ca24b76",
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "Restrict the submission to the candidate theorem: retain the cylindrical representation, Hankel monotonicity, fixed-source propagating and evanescent estimates, polynomial-density argument, and wall-jet argument; remove the unrelated cylinder uniqueness claim, perturbation-continuity claim, and Applying both strict margins section. Alternatively, prove the cylinder uniqueness step including the threshold endpoint; define the h-dependent obstacle family and prove pointwise spectral convergence with uniform source bounds; and provide a complete written sphere calculation with certified analytic remainder bounds, or specific accessible signed facts establishing both strict margins. The relative markdown links cannot substitute for those missing arguments.",
+    "verification_report": {
+      "summary": "The core argument for the stated finite-jet conclusion is sound: radial separation gives an atomless spectral measure with an exponential moment; polynomial density supplies a normalized filter of norm below one; radial monotonicity and the wall-jet calculation give the contradiction uniformly for R >= t. The Christoffel variational formula matches [Simon, Theorem 9.2](https://web.ma.utexas.edu/mp_arc/c/08/08-107.pdf). The outer obstacle is unnecessary for the straight-line assertion and enters only the wall interpretation. Nevertheless, the full submitted markdown contains three unsupported additional claims, so it fails the required whole-proof acceptance rule. This verdict does not identify a counterexample to the stated finite-jet theorem.",
+      "critical_errors": [],
+      "gaps": [
+        {
+          "location": "Confinement and uniqueness; repeated in Applying both strict margins",
+          "issue": "The claim that kt <= j_{0,1} gives at most one realization is asserted without proving or specifically citing the cylinder uniqueness theorem. The support-point argument proves confinement only. To obtain uniqueness for arbitrary smooth realizations with unrestricted topology, one must connect equality of far fields to an appropriate bounded difference region carrying a nonzero Dirichlet Helmholtz solution, justify its boundary/energy properties, and establish a strict spectral lower bound exceeding k^2, including the endpoint kt = j_{0,1}. None of this is supplied by the phrase 'by the cylinder gap'."
+        },
+        {
+          "location": "A wall probe from the polynomial, paragraph beginning 'These estimates allow dominated convergence'",
+          "issue": "The asserted joint continuity of the two majorants in (h,k) does not follow from the displayed kernel envelopes alone. The parameter h, its obstacle family, and the dependence of the physical boundary source on h are not defined. Dominated convergence additionally requires convergence of the source-dependent spectral integrands and a source bound uniform over the proposed neighborhood. Only fixed-source kernel estimates have been established. The relative link cylinder-side-perturbations.md is not an available signed fact or supplied proof of these missing assertions."
+        },
+        {
+          "location": "Applying both strict margins",
+          "issue": "The proof invokes a sphere calculation giving a weighted majorant below one at T = 12/5 and an ordinary majorant above one at T_+ = 241/100, but supplies neither the reference sphere and its amplitude nor the calculation or rigorous bounds establishing these margins. The relative link cylinder-side-mie.md is unavailable in the supplied workspace, and no signed fact_id or identifiable external theorem is provided. Consequently the claimed common neighborhood and open family are unsupported. These numerical-looking premises cannot be accepted as an unprovided computation, and they are unnecessary for the candidate finite-jet theorem."
+        }
+      ]
+    },
+    "undefined_symbols": [
+      "A(\\omega)",
+      "A_m",
+      "A_m(\\xi)",
+      "D_i",
+      "D_o",
+      "H_0",
+      "H_m",
+      "H_n",
+      "I_{|m|}",
+      "J_0",
+      "J_m",
+      "J_m(\\beta\\rho_y)",
+      "K_0",
+      "K_0((t-a)",
+      "K_0(\\gamma(T-r_0)",
+      "K_{|m|}",
+      "O(\\beta^{|m|})",
+      "O(r^{-2})",
+      "P(-i\\partial_z)",
+      "P(k)",
+      "R_i",
+      "T_+",
+      "Y_0",
+      "Y_m",
+      "alpha",
+      "beta",
+      "gamma",
+      "iH_0",
+      "j_{0,1}",
+      "kT_+",
+      "mu_t",
+      "mu_t(\\xi)",
+      "mu_t+",
+      "omega",
+      "q_n",
+      "q_n(x)",
+      "r_0",
+      "theta",
+      "u_i",
+      "v_n",
+      "v_n(k)",
+      "v_n(x)",
+      "xi",
+      "y_z",
+      "z_0",
+      "{i}"
+    ]
+  },
+  "verification_id": "4086515d9d87e384",
+  "fact_stored": false,
+  "native_verdict": "wrong",
+  "verification_report": {
+    "summary": "The core argument for the stated finite-jet conclusion is sound: radial separation gives an atomless spectral measure with an exponential moment; polynomial density supplies a normalized filter of norm below one; radial monotonicity and the wall-jet calculation give the contradiction uniformly for R >= t. The Christoffel variational formula matches [Simon, Theorem 9.2](https://web.ma.utexas.edu/mp_arc/c/08/08-107.pdf). The outer obstacle is unnecessary for the straight-line assertion and enters only the wall interpretation. Nevertheless, the full submitted markdown contains three unsupported additional claims, so it fails the required whole-proof acceptance rule. This verdict does not identify a counterexample to the stated finite-jet theorem.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Confinement and uniqueness; repeated in Applying both strict margins",
+        "issue": "The claim that kt <= j_{0,1} gives at most one realization is asserted without proving or specifically citing the cylinder uniqueness theorem. The support-point argument proves confinement only. To obtain uniqueness for arbitrary smooth realizations with unrestricted topology, one must connect equality of far fields to an appropriate bounded difference region carrying a nonzero Dirichlet Helmholtz solution, justify its boundary/energy properties, and establish a strict spectral lower bound exceeding k^2, including the endpoint kt = j_{0,1}. None of this is supplied by the phrase 'by the cylinder gap'."
+      },
+      {
+        "location": "A wall probe from the polynomial, paragraph beginning 'These estimates allow dominated convergence'",
+        "issue": "The asserted joint continuity of the two majorants in (h,k) does not follow from the displayed kernel envelopes alone. The parameter h, its obstacle family, and the dependence of the physical boundary source on h are not defined. Dominated convergence additionally requires convergence of the source-dependent spectral integrands and a source bound uniform over the proposed neighborhood. Only fixed-source kernel estimates have been established. The relative link cylinder-side-perturbations.md is not an available signed fact or supplied proof of these missing assertions."
+      },
+      {
+        "location": "Applying both strict margins",
+        "issue": "The proof invokes a sphere calculation giving a weighted majorant below one at T = 12/5 and an ordinary majorant above one at T_+ = 241/100, but supplies neither the reference sphere and its amplitude nor the calculation or rigorous bounds establishing these margins. The relative link cylinder-side-mie.md is unavailable in the supplied workspace, and no signed fact_id or identifiable external theorem is provided. Consequently the claimed common neighborhood and open family are unsupported. These numerical-looking premises cannot be accepted as an unprovided computation, and they are unnecessary for the candidate finite-jet theorem."
+      }
+    ]
+  }
+}

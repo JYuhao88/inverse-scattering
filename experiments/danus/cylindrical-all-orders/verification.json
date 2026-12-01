@@ -1,0 +1,65 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "4f3774400fc3a213c5dde7abe087cf4b49ca02d055e03a8562462f37f9c5e975",
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "Replace the discrepancy-theorem link with a specific signed fact_id whose statement covers the stated obstacle class, or provide a precise external citation and verify its hypotheses, or include the argument directly. Establish equality on the unbounded common exterior, existence of a bounded discrepancy region, membership of its nonzero Helmholtz field in H_0^1 despite possible boundary irregularity, and the resulting Rayleigh-quotient contradiction. Ikehata, arXiv:1912.05139, Section 1.1, provides a concrete starting reference. Supply the exact rational polynomial certificate and its written verification, cite a signed fact containing it, or remove the optional certificate claim. The finite-cylinder endpoint estimate can be retained.",
+    "verification_report": {
+      "summary": "The proof does not pass the required completeness check because two substantive linked dependencies cannot be verified from the supplied material. Sequential checking found no incorrect normalization in (2), no error in the tangential identity (3), and no error in the strict contraction argument, including the case B=1. The monotonicity argument is supported by [Nicholson's integral](https://dlmf.nist.gov/10.9.E30) and the [positive integral for K](https://dlmf.nist.gov/10.32.E9). The finite-height contribution also correctly gives a strict spectral margin at kt=j_{0,1}. Rejection concerns missing proof dependencies, not a demonstrated counterexample to confinement or uniqueness. ArXiv theorem-search calls were blocked by the tool approval policy; web retrieval was used as fallback.",
+      "critical_errors": [],
+      "gaps": [
+        {
+          "location": "Final paragraph: application of the common-exterior discrepancy theorem",
+          "issue": "The essential theorem is cited only through measured-containing-balls.md#spectral-tests-after-intersecting-the-balls. That document and a corresponding signed fact are absent from the supplied workspace, and the proof does not supply the theorem's precise statement or its argument. In particular, it does not establish, for every pair of distinct solids in the stated class, a nonempty bounded open discrepancy region carrying a nonzero total field in H_0^1 that solves the Helmholtz equation. This matters because intersections of smooth obstacle boundaries can produce nonsmooth discrepancy regions; pointwise vanishing alone should not be silently substituted for the required energy-space justification. A closely matching construction and its H_0^1 justification appear in [Ikehata, arXiv:1912.05139, Section 1.1, Steps 2-5](https://arxiv.org/pdf/1912.05139), but the submitted proof does not identify that source or establish the scope of its unavailable linked theorem for the full class asserted here. The spectral estimate only yields uniqueness after this dependency is supplied."
+        },
+        {
+          "location": "Final sentence: polynomial energy certificate and the threshold kt<=12/5",
+          "issue": "The claimed fully rational polynomial certificate is supplied solely by the link cylinder-dirichlet-gap.md, which is absent from the supplied workspace and has no signed fact_id. No polynomial, exact inequality, or written certificate is given. The displayed decimal approximation to j_{0,1} is consistent with the stated threshold, but does not verify the asserted fully rational certificate. This additional claim remains unsupported even though it is unnecessary for the main j_{0,1} criterion."
+        }
+      ]
+    },
+    "undefined_symbols": [
+      "A(\\omega)",
+      "A_m",
+      "A_m(\\xi)",
+      "H_m",
+      "J_0",
+      "J_m",
+      "J_m(\\beta\\rho_y)",
+      "K_0",
+      "K_{|m|}",
+      "O(\\beta^{|m|})",
+      "O(r^{-2})",
+      "Y_m",
+      "beta",
+      "iH_0",
+      "j_{0,1}",
+      "omega",
+      "theta",
+      "xi",
+      "y_z",
+      "{i}"
+    ]
+  },
+  "verification_id": "1ba696352e62f9bd",
+  "fact_stored": false,
+  "native_verdict": "wrong",
+  "verification_report": {
+    "summary": "The proof does not pass the required completeness check because two substantive linked dependencies cannot be verified from the supplied material. Sequential checking found no incorrect normalization in (2), no error in the tangential identity (3), and no error in the strict contraction argument, including the case B=1. The monotonicity argument is supported by [Nicholson's integral](https://dlmf.nist.gov/10.9.E30) and the [positive integral for K](https://dlmf.nist.gov/10.32.E9). The finite-height contribution also correctly gives a strict spectral margin at kt=j_{0,1}. Rejection concerns missing proof dependencies, not a demonstrated counterexample to confinement or uniqueness. ArXiv theorem-search calls were blocked by the tool approval policy; web retrieval was used as fallback.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Final paragraph: application of the common-exterior discrepancy theorem",
+        "issue": "The essential theorem is cited only through measured-containing-balls.md#spectral-tests-after-intersecting-the-balls. That document and a corresponding signed fact are absent from the supplied workspace, and the proof does not supply the theorem's precise statement or its argument. In particular, it does not establish, for every pair of distinct solids in the stated class, a nonempty bounded open discrepancy region carrying a nonzero total field in H_0^1 that solves the Helmholtz equation. This matters because intersections of smooth obstacle boundaries can produce nonsmooth discrepancy regions; pointwise vanishing alone should not be silently substituted for the required energy-space justification. A closely matching construction and its H_0^1 justification appear in [Ikehata, arXiv:1912.05139, Section 1.1, Steps 2-5](https://arxiv.org/pdf/1912.05139), but the submitted proof does not identify that source or establish the scope of its unavailable linked theorem for the full class asserted here. The spectral estimate only yields uniqueness after this dependency is supplied."
+      },
+      {
+        "location": "Final sentence: polynomial energy certificate and the threshold kt<=12/5",
+        "issue": "The claimed fully rational polynomial certificate is supplied solely by the link cylinder-dirichlet-gap.md, which is absent from the supplied workspace and has no signed fact_id. No polynomial, exact inequality, or written certificate is given. The displayed decimal approximation to j_{0,1} is consistent with the stated threshold, but does not verify the asserted fully rational certificate. This additional claim remains unsupported even though it is unnecessary for the main j_{0,1} criterion."
+      }
+    ]
+  }
+}

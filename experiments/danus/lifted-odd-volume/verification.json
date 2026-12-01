@@ -1,0 +1,45 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "3d643fc2950b88a5ef95b85dc567e2f2a6c934319ee3eab5bd855b210d9fca56",
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "Replace the Statement with an explicit theorem: Let D_i compactly contained in D_o be bounded smooth sound-soft solids in R^3, both invariant under (x_T,z) -> (x_T,-z), with connected exteriors and connected shell Omega = D_o minus the closure of D_i. Fix k > 0 and the incident wave exp(ikz). If their outgoing scattered far-field patterns agree for every observation direction, then integral_Omega z^2 dx > (8*pi/15)*(j_{3/2,1}/k)^5, where j_{3/2,1} is the smallest positive zero of the Bessel function J_{3/2}. This removes the dependence on equation numbering and supplies the hypotheses and conclusion within the Statement itself. No change to the central mathematical argument is required for the issue identified here.",
+    "verification_report": {
+      "summary": "The mathematical argument establishes the displayed inequality under the explicit three-dimensional hypotheses in the opening proof paragraph. Sequential checking validates reflection and exterior equality, the two zero wall traces, odd division and the five-dimensional Helmholtz equation, preservation of independence, connectedness of the lift, and the min-max and volume calculations. The final paragraph supplies the earlier independence justification: unique continuation extends any real linear dependence to the connected exterior, decay eliminates a nonreal constant phase, and outgoing uniqueness then contradicts the sound-soft boundary condition for sin(kz). Smooth mirror-invariant wall charts justify the lifted boundary regularity and zero trace. The spectral inequality and its equality case match [Brasco–Pratelli, Corollary 3.2](https://cvgmt.sns.it/media/doc/paper/1034/brascopratelli_SI_revised.pdf#page=8); connectedness excludes equality. The Bessel identities agree with [DLMF 10.47.3](https://dlmf.nist.gov/10.47.E3) and [DLMF 10.49.3](https://dlmf.nist.gov/10.49.E3). The prescribed arXiv search was attempted but blocked by tool permissions, so the cited primary sources were checked through web retrieval. No substantive mathematical error was found. Nevertheless, the separate candidate Statement fails the mandatory self-containedness requirement, so the submission cannot receive a correct verdict as written.",
+      "critical_errors": [],
+      "gaps": [
+        {
+          "location": "Statement",
+          "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The candidate refers to 'the strict second-moment bound (1) in the following argument' without stating that bound, specifying the ambient space R^3, or defining the coordinate z relative to the common mirror plane and the positive wavenumber k. These essential specifications and the actual conclusion occur only in the Proof. The opening proof paragraph repairs the intended mathematical meaning but does not make the separately submitted Statement self-contained."
+        }
+      ]
+    },
+    "undefined_symbols": [
+      "D_i",
+      "D_o",
+      "J_{3/2}",
+      "O(x_T,|Y|)",
+      "Omega",
+      "j_{3/2,1}",
+      "omega",
+      "x_T"
+    ]
+  },
+  "verification_id": "5ea323941f496e15",
+  "fact_stored": false,
+  "native_verdict": "wrong",
+  "verification_report": {
+    "summary": "The mathematical argument establishes the displayed inequality under the explicit three-dimensional hypotheses in the opening proof paragraph. Sequential checking validates reflection and exterior equality, the two zero wall traces, odd division and the five-dimensional Helmholtz equation, preservation of independence, connectedness of the lift, and the min-max and volume calculations. The final paragraph supplies the earlier independence justification: unique continuation extends any real linear dependence to the connected exterior, decay eliminates a nonreal constant phase, and outgoing uniqueness then contradicts the sound-soft boundary condition for sin(kz). Smooth mirror-invariant wall charts justify the lifted boundary regularity and zero trace. The spectral inequality and its equality case match [Brasco–Pratelli, Corollary 3.2](https://cvgmt.sns.it/media/doc/paper/1034/brascopratelli_SI_revised.pdf#page=8); connectedness excludes equality. The Bessel identities agree with [DLMF 10.47.3](https://dlmf.nist.gov/10.47.E3) and [DLMF 10.49.3](https://dlmf.nist.gov/10.49.E3). The prescribed arXiv search was attempted but blocked by tool permissions, so the cited primary sources were checked through web retrieval. No substantive mathematical error was found. Nevertheless, the separate candidate Statement fails the mandatory self-containedness requirement, so the submission cannot receive a correct verdict as written.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The candidate refers to 'the strict second-moment bound (1) in the following argument' without stating that bound, specifying the ambient space R^3, or defining the coordinate z relative to the common mirror plane and the positive wavenumber k. These essential specifications and the actual conclusion occur only in the Proof. The opening proof paragraph repairs the intended mathematical meaning but does not make the separately submitted Statement self-contained."
+      }
+    ]
+  }
+}

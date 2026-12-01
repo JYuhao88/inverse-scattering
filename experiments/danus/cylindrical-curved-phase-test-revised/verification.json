@@ -1,0 +1,46 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "b9c21726ed650fbdf27024b5b383de130f9d6c06a478200d03baef05627e0035",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "0b9dbd8350aa9515",
+    "undefined_symbols": [
+      "A_0(\\xi)",
+      "D_0",
+      "D_j",
+      "F(0,\\xi)",
+      "F(w,\\xi)",
+      "F(w,ξ)",
+      "F_0",
+      "F_0h_{\\rm phys}",
+      "F_j",
+      "F_j(\\xi)",
+      "F_jh_{\\rm phys}",
+      "H_0",
+      "K_0",
+      "R_0",
+      "R_i",
+      "beta",
+      "gamma",
+      "h_phys(ξ)",
+      "h_{\\rm phys}",
+      "h_{\\rm phys}(\\xi)",
+      "iA_0(\\xi)",
+      "u_i(b(z)",
+      "xi",
+      "z_0",
+      "z_0+w"
+    ]
+  },
+  "verification_id": "33f30baad2cfc285",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct under the stated scattering hypotheses and the explicitly assumed physical outgoing expansion and finiteness of the spectral measure. Sequential verification confirms that the D_j are the Taylor derivatives of the dephased total-field trace. Axisymmetry extends a zero meridional germ to an open surface patch; strict enclosure ensures analyticity of the inner field near the outer wall, and connectedness and real analyticity propagate the zero trace over that wall. Exterior Dirichlet uniqueness proves one implication, while Rellich uniqueness gives common exterior equality for the reverse implication. The evanescent estimate, grazing bound, L1-valued holomorphy, and Cauchy derivative tail estimate are valid. The distance criterion follows correctly from complex Hahn–Banach and finite-measure L1 duality, including the endpoint delta=1; holomorphy then gives the asserted cancellation germ. The physical expansion is an explicit hypothesis, so the relative cylindrical-formula link is not an unverified additional premise. The cited integral and logarithmic expansion match [DLMF 10.32.E9](https://dlmf.nist.gov/10.32.E9) and [DLMF 10.8.E2](https://dlmf.nist.gov/10.8.E2). The required arXiv searches were attempted but blocked by tool approval policy; direct web verification of DLMF succeeded. No hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "490156376bb24048a5d52942d637fc600b4098050a1446045c96af3d3fcdb2fd",
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "Rewrite the candidate statement with explicit obstacle hypotheses, incidence and axis, definitions of B, g and T, filter normalization a+bk=1, and the conclusion for each 0<sigma<1-B(R_o) under B(R_o)<1; state B(t)<=1 and kt<=j_{0,1} as a sufficient special case. Supply the exact polynomial and a written rational verification for the polynomial certificate, or remove that ancillary certification claim. Specify the certified sphere, filter parameters, and a complete written bound implying d>0.24 for every relevant outer radius, or remove the sigma=0.24 assertion. Replace unavailable substantive links with supplied proofs, signed fact_ids, or identifiable references.",
+    "verification_report": {
+      "summary": "The main conditional trace-distance argument is mathematically consistent: the cylindrical filter gives a nonzero patch functional, the glued Green identity has the correct source sign, and the bilinear functional annihilates the entire complex shell trace space. The cited special-function identities were confirmed in [DLMF](https://dlmf.nist.gov/10.9.E30), and the difference-domain uniqueness argument is supported by Section 1.1 of [Ikehata, arXiv:1912.05139](https://arxiv.org/pdf/1912.05139). Nevertheless, the submission fails the strict acceptance rule because the candidate statement is not self-contained and additional certification claims lack their supporting arguments. The arXiv theorem-search tool was attempted but blocked by the approval policy; web retrieval was used instead. No mathematical computation was executed.",
+      "critical_errors": [],
+      "gaps": [
+        {
+          "location": "Statement",
+          "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The phrases 'filtered cylindrical amplitude', 'gap stated below', and 'the integral at t' leave the filter, integral, trace space, and quantitative conclusion undefined. The statement also does not explicitly impose the general condition B_{a,b,c}(R_o)<1, specify a+bk=1, or state strict nesting, boundedness, and connected exteriors. These are supplied only inside the proof. Shell resonance alone is not the hypothesis used to obtain the asserted positive witness."
+        },
+        {
+          "location": "Why the cylinder bounds a real obstacle — final sentence about the polynomial energy certificate",
+          "issue": "The assertion of a fully rational polynomial energy certificate is supported only by the unavailable relative link cylinder-dirichlet-gap.md. No polynomial, exact inequalities, or signed fact_id is supplied, and no matching certificate was located through web search. The weaker threshold kt<=12/5 is consistent with the preceding Bessel-zero criterion; what remains unverified is the additional assertion that a fully rational certificate establishes it."
+        },
+        {
+          "location": "at shell resonance — 'For the certified sphere at k=1 ... sigma=0.24'",
+          "issue": "The sphere and its certification parameters are not specified, and cylinder-side-mie.md is unavailable. No written estimate proves d>0.24 for every strictly enclosing resonant shell, as needed to choose sigma=0.24 in the displayed construction. The preceding qualitative reasoning establishes only d>0. Neither a signed fact nor a retrievable matching numerical certificate supports this stronger assertion."
+        }
+      ]
+    },
+    "undefined_symbols": [
+      "A(\\omega)",
+      "A_D",
+      "A_m",
+      "A_m(\\xi)",
+      "D_i",
+      "D_o",
+      "Delta",
+      "G_D",
+      "G_i",
+      "H_D",
+      "H_D(x,y)",
+      "H_m",
+      "J_0",
+      "J_b",
+      "J_m",
+      "J_m(\\beta\\rho_y)",
+      "K_0",
+      "K_b",
+      "K_b(y)",
+      "K_{|m|}",
+      "O(\\beta^{|m|})",
+      "O(r^{-2})",
+      "Omega",
+      "R_i",
+      "R_o",
+      "W(\\cdot)",
+      "W(y)",
+      "X_T",
+      "Y_m",
+      "Z_T",
+      "bZ_T+cX_T",
+      "beta",
+      "dS_x",
+      "dS_y",
+      "e_z",
+      "iH_0",
+      "j_{0,1}",
+      "kR_o",
+      "omega",
+      "theta",
+      "u_D",
+      "u_D(x)",
+      "u_O",
+      "u_i",
+      "u_o",
+      "x_0",
+      "x_1",
+      "x_2",
+      "xi",
+      "y_z",
+      "{i}"
+    ]
+  },
+  "verification_id": "62cc71fb6ff47ae6",
+  "fact_stored": false,
+  "native_verdict": "wrong",
+  "verification_report": {
+    "summary": "The main conditional trace-distance argument is mathematically consistent: the cylindrical filter gives a nonzero patch functional, the glued Green identity has the correct source sign, and the bilinear functional annihilates the entire complex shell trace space. The cited special-function identities were confirmed in [DLMF](https://dlmf.nist.gov/10.9.E30), and the difference-domain uniqueness argument is supported by Section 1.1 of [Ikehata, arXiv:1912.05139](https://arxiv.org/pdf/1912.05139). Nevertheless, the submission fails the strict acceptance rule because the candidate statement is not self-contained and additional certification claims lack their supporting arguments. The arXiv theorem-search tool was attempted but blocked by the approval policy; web retrieval was used instead. No mathematical computation was executed.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The phrases 'filtered cylindrical amplitude', 'gap stated below', and 'the integral at t' leave the filter, integral, trace space, and quantitative conclusion undefined. The statement also does not explicitly impose the general condition B_{a,b,c}(R_o)<1, specify a+bk=1, or state strict nesting, boundedness, and connected exteriors. These are supplied only inside the proof. Shell resonance alone is not the hypothesis used to obtain the asserted positive witness."
+      },
+      {
+        "location": "Why the cylinder bounds a real obstacle — final sentence about the polynomial energy certificate",
+        "issue": "The assertion of a fully rational polynomial energy certificate is supported only by the unavailable relative link cylinder-dirichlet-gap.md. No polynomial, exact inequalities, or signed fact_id is supplied, and no matching certificate was located through web search. The weaker threshold kt<=12/5 is consistent with the preceding Bessel-zero criterion; what remains unverified is the additional assertion that a fully rational certificate establishes it."
+      },
+      {
+        "location": "at shell resonance — 'For the certified sphere at k=1 ... sigma=0.24'",
+        "issue": "The sphere and its certification parameters are not specified, and cylinder-side-mie.md is unavailable. No written estimate proves d>0.24 for every strictly enclosing resonant shell, as needed to choose sigma=0.24 in the displayed construction. The preceding qualitative reasoning establishes only d>0. Neither a signed fact nor a retrievable matching numerical certificate supports this stronger assertion."
+      }
+    ]
+  }
+}

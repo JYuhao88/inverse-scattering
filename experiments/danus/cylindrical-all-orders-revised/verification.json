@@ -1,0 +1,42 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "c5e7541d4caeb6d9e309d5ad7742102961e6e24364dedd17e7bebe3c993f6b53",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "4696a925e41cc330",
+    "undefined_symbols": [
+      "A(\\omega)",
+      "A_m",
+      "A_m(\\xi)",
+      "H_m",
+      "J_0",
+      "J_m",
+      "J_m(\\beta\\rho_y)",
+      "K_0",
+      "K_{|m|}",
+      "O(\\beta^{|m|})",
+      "O(r^{-2})",
+      "Y_m",
+      "beta",
+      "f_+",
+      "iH_0",
+      "j_{0,1}",
+      "omega",
+      "theta",
+      "xi",
+      "y_z",
+      "{i}"
+    ]
+  },
+  "verification_id": "fbd54708703b5f7f",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct under the stated hypotheses. Sequential checking confirms the single-layer normalization and the factor i/2 in (2), the cancellation of nonzero angular-order grazing singularities, and the integrability of the remaining logarithm. The cited identities and their argument restrictions agree with [Graf's formula](https://dlmf.nist.gov/10.23.E7), [the small-argument series](https://dlmf.nist.gov/10.8), and [the modified Bessel connection](https://dlmf.nist.gov/10.27.E8). At a maximal-radius boundary point the two derivatives are tangential, and a+bk=1 gives (3). [Nicholson's integral](https://dlmf.nist.gov/10.9.E30) and [the integral for K](https://dlmf.nist.gov/10.32.E9) justify strict radial decrease. The finite weighted integral supplies uniform domination for the filtered field, yielding the required strict contradiction whenever R>t, including when (1) equals one. For uniqueness, regular openness supplies a nonempty W; boundedness and confinement place it in a finite cylinder. Equality of the exterior fields and the sound-soft conditions give zero boundary values on W. Connectedness of the exterior ensures the total field is nontrivial there. Positive truncations have compact support in W and justify the energy test without boundary regularity of W. The axial Dirichlet contribution makes the cylinder bound strictly greater than k squared even at kt=j_{0,1}, after choosing sufficiently small epsilon. No hard-prohibition violations were found. The required arXiv searches were attempted but blocked by tool permissions; the cited references were verified through the web fallback.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

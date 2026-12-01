@@ -1,0 +1,46 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "f5ead524ec9e90f5a85d38abd4834ac5a8f55c05c1c8fac12a9680fa434042e8",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "c3358ff939522854",
+    "undefined_symbols": [
+      "O(|t|/|x-y|)",
+      "O_0",
+      "O_t",
+      "Pi_{T_t}",
+      "S_0",
+      "S_0e",
+      "S_0r",
+      "S_t",
+      "T_0",
+      "T_t",
+      "X_t",
+      "X_t(x)",
+      "X_t(y)",
+      "e_0",
+      "e_t",
+      "f_0",
+      "f_t",
+      "g_0",
+      "g_0+o(t)",
+      "g_t",
+      "hg_0",
+      "nu_0",
+      "nu_t",
+      "u_D",
+      "u_{O_t}"
+    ]
+  },
+  "verification_id": "7d2347b0d46fb978",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct under the explicitly stated hypotheses. Checked sequentially: the unitary pullback preserves distances and orthogonality; the assumed signed-layer identity and kernel description give S_t e_t=f_t; and the vanishing base trace removes the Jacobian contribution to its first variation. The local weak-singularity estimate and separation from the fixed inner obstacle justify operator-norm continuity. For any sequence realizing a finite lower slope, boundedness of e_t/t gives a weakly convergent subsequence, and operator-norm continuity implies S_0 e=h g_0. Minimality of the kernel-orthogonal solution and weak lower semicontinuity give the asserted bound. The same argument rules out a finite lower slope when h g_0 is outside the range, without assuming that the range is closed. The constant-multiplicity spectral-contour and trace-frame argument justifies differentiability of the projections in the stated smooth setting. The cited exterior regularity results concern outgoing scattered solutions; applying them to the negative incident Dirichlet datum and adding the incident normal derivative gives the claimed regularity of the physical total Neumann trace. Theorem 4.3 and Corollary 4.4 were verified in [Dalla Riva, Luzzini and Musolino, arXiv:2110.05393](https://arxiv.org/pdf/2110.05393). The required theorem-search call was attempted but blocked by the tool approval policy; the paper was then checked through the permitted web fallback. Differentiating e_t at zero establishes both its kernel orthogonality and S_0 e'_0=h g_0, proving the exact limit. Boundary Cauchy nonvanishing makes h g_0 nonzero for every nonzero continuous speed, establishing strict positivity. Finally, the stated smooth-data range characterization follows from Green's identity, the shell Dirichlet compatibility condition, and the outgoing gluing construction. The local signed-source hyperlink is not needed as an additional premise because the relevant identities are explicit hypotheses of the candidate statement. No hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}
