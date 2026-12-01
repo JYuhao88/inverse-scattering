@@ -24,6 +24,7 @@ public import InverseScattering.AxialTransferPressure
 public import InverseScattering.AzimuthalEnergyCutoff
 public import InverseScattering.AzimuthalTraceGrowth
 public import InverseScattering.BaireFrequencyTail
+public import InverseScattering.BallDirichletGap
 public import InverseScattering.BallNodalProjection
 public import InverseScattering.BarrierEnclosure
 public import InverseScattering.BoundaryDensityTransfer
@@ -35,6 +36,7 @@ public import InverseScattering.CassiniLevels
 public import InverseScattering.CauchyWallTrace
 public import InverseScattering.ChamberCovariance
 public import InverseScattering.CharacteristicFoldJet
+public import InverseScattering.ChebyshevProjectionTail
 public import InverseScattering.ClearLineKernel
 public import InverseScattering.ClearLineShellTest
 public import InverseScattering.CollarAveragedGap
@@ -44,9 +46,11 @@ public import InverseScattering.ComplexRaySpeed
 public import InverseScattering.ComplexSourceDecay
 public import InverseScattering.ComponentMonodromyAveraging
 public import InverseScattering.CompressedTrace
+public import InverseScattering.CommonExteriorChamber
 public import InverseScattering.ConeTiltEnvelope
 public import InverseScattering.ConjugateMeridianLayer
 public import InverseScattering.ContactHeightSeparation
+public import InverseScattering.ConvexCarrierEscape
 public import InverseScattering.ConvexShellBand
 public import InverseScattering.ConvexShellTuning
 public import InverseScattering.CuspidalWallJet
@@ -71,6 +75,7 @@ public import InverseScattering.ExceptionalFrequencies
 public import InverseScattering.ExceptionalMeasurements
 public import InverseScattering.ExposedBoundary
 public import InverseScattering.ExteriorRellich
+public import InverseScattering.FarthestWallConfinement
 public import InverseScattering.FarZone
 public import InverseScattering.FilledChamberPacking
 public import InverseScattering.FiniteAngularProjection
@@ -108,6 +113,9 @@ public import InverseScattering.FrequencyTranslationPressure
 public import InverseScattering.FrequencyWitness
 public import InverseScattering.FutureMeridianFloor
 public import InverseScattering.GapIntegral
+public import InverseScattering.GreenTraceProbe
+public import InverseScattering.HarmonicLiftEnergy
+public import InverseScattering.HarmonicReceiverTail
 public import InverseScattering.HarmonicSphereOrthogonality
 public import InverseScattering.HelmholtzBallMean
 public import InverseScattering.HelmholtzDirectionalDerivative
@@ -128,6 +136,7 @@ public import InverseScattering.InwardRay
 public import InverseScattering.IrrationalRadialOrbit
 public import InverseScattering.LaurentMeridianWidth
 public import InverseScattering.LemniscateFocus
+public import InverseScattering.LevelCollarSqueeze
 public import InverseScattering.LobedMeridianClearance
 public import InverseScattering.LocalizedRows
 public import InverseScattering.LocalWallRoot
@@ -156,6 +165,7 @@ public import InverseScattering.MixedParityJet
 public import InverseScattering.MovingBallEstimate
 public import InverseScattering.NestedFoldOrder
 public import InverseScattering.NodalCandidates
+public import InverseScattering.NodalChamberTruncation
 public import InverseScattering.NodalJetRank
 public import InverseScattering.NodalResidualCores
 public import InverseScattering.NodalContactClearance
@@ -167,6 +177,8 @@ public import InverseScattering.NormalPatchMismatch
 public import InverseScattering.NormalRayGap
 public import InverseScattering.ObstacleMembershipPacking
 public import InverseScattering.OddNodalShell
+public import InverseScattering.OneSmallObstacleBound
+public import InverseScattering.OneSmallObstacleUniqueness
 public import InverseScattering.OpposedAtomicChannels
 public import InverseScattering.OppositePolynomialPhases
 public import InverseScattering.OrdinateReflectionSupport
@@ -192,6 +204,7 @@ public import InverseScattering.PolynomialMeridians
 public import InverseScattering.PolynomialRadiusNodal
 public import InverseScattering.PositiveOrbitPolynomial
 public import InverseScattering.ProbePhase
+public import InverseScattering.ProjectedDiskTrace
 public import InverseScattering.ProlateSeparation
 public import InverseScattering.PuncturedExterior
 public import InverseScattering.QuarticExterior
@@ -199,6 +212,7 @@ public import InverseScattering.QuarticFarField
 public import InverseScattering.QuarticMeridianChart
 public import InverseScattering.QuarticMeridianLayer
 public import InverseScattering.QuarticShellTrace
+public import InverseScattering.RadialBallTraceEnergy
 public import InverseScattering.RadialCollarPoincare
 public import InverseScattering.RadialIntervalTrace
 public import InverseScattering.RadialPressureKernel
@@ -219,6 +233,7 @@ public import InverseScattering.ResonantIncidences
 public import InverseScattering.ResonantScatteringChannel
 public import InverseScattering.ResonantShapeDirections
 public import InverseScattering.ResonantTraceOrders
+public import InverseScattering.ResonantWallProbe
 public import InverseScattering.RingFrequencySplit
 public import InverseScattering.RingTraceObservation
 public import InverseScattering.ScaleFiniteness
@@ -264,6 +279,7 @@ public import InverseScattering.StandingWave
 public import InverseScattering.StripSampleBudget
 public import InverseScattering.SwitchingWallJet
 public import InverseScattering.TangentWallJet
+public import InverseScattering.TargetProjectionMoments
 public import InverseScattering.ThinShellCurvaturePotential
 public import InverseScattering.TiltedSectionEscape
 public import InverseScattering.TraceODEWitness
@@ -282,6 +298,7 @@ public import InverseScattering.UpstreamRay
 public import InverseScattering.VariationalShellMatching
 public import InverseScattering.VerticalResultant
 public import InverseScattering.WallIntersectionAngle
+public import InverseScattering.WallChartSlices
 public import InverseScattering.WallLoopRadiation
 public import InverseScattering.WallObservationPropagation
 public import InverseScattering.WallPointProbe
