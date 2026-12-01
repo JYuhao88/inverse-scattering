@@ -353,6 +353,8 @@ public import InverseScattering.WallLoopRadiation
 public import InverseScattering.WallObservationPropagation
 public import InverseScattering.WallPointProbe
 public import InverseScattering.WallResidue
+public import InverseScattering.WeakShellInterfaceCancellation
+public import InverseScattering.WeakShellZeroExtension
 public import InverseScattering.WireCutoffEnergy
 public import InverseScattering.YukawaChebyshev
 public import InverseScattering.YukawaMassCertificate

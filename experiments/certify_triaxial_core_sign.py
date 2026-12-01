@@ -5,13 +5,15 @@ Run with python-flint, NumPy and SciPy from the repository root:
 """
 
 import argparse
-from pathlib import Path
 import json
-
-from flint import acb, arb, ctx
+from pathlib import Path
 
 from certify_triaxial_core_angular import run_sector
-from certify_triaxial_radial_transfer import outgoing_log_derivative, real_radial_branches
+from certify_triaxial_radial_transfer import (
+    outgoing_log_derivative,
+    real_radial_branches,
+)
+from flint import acb, arb, ctx
 
 
 def angular_records(degree):

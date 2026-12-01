@@ -261,7 +261,7 @@ def incident_vectors(modes, sin_sector):
     return values, derivatives
 
 
-def run_sector(nmax, sin_sector, m_parity, z_parity):
+def run_sector(nmax, sin_sector, m_parity, z_parity, *, return_trials=False):
     cutoff = arb(fmpq(135, 4))
     mix = arb(fmpq(1, 20))
     tail_floor = arb(fmpq(3 * (nmax + 1) * (nmax + 2), 20)) - arb(fmpq(245, 4))
@@ -312,6 +312,7 @@ def run_sector(nmax, sin_sector, m_parity, z_parity):
     values, derivatives = incident_vectors(modes[:count], sin_sector)
     records = []
     max_angle = arb(0)
+    trial_errors = []
     for j, value in enumerate(center):
         gaps = [cutoff - value]
         if j:
@@ -327,6 +328,14 @@ def run_sector(nmax, sin_sector, m_parity, z_parity):
         max_angle = max(max_angle, angle.abs_upper())
         distance = root(2) * angle
         overlap = (1 - angle**2).sqrt()
+        if return_trials:
+            # With K the kinetic part of L, K >= (3/20)(-Delta)
+            # on each round degree, and ||L-K|| <= 245/4.
+            h2_error = distance + arb(fmpq(20, 3)) * (
+                2 * l_error[j] + (abs(value) + arb(fmpq(245, 4))) * distance
+            )
+            sup_error = h2_error / (2 * arb.pi()).sqrt()
+            trial_errors.append((distance, sup_error))
         incidence = sum((v[i, j] * values[i] for i in range(count)), acb(0))
         incidence_r = sum((v[i, j] * derivatives[i] for i in range(count)), acb(0))
         primal = distance * (4 * arb.pi()).sqrt()
@@ -352,6 +361,8 @@ def run_sector(nmax, sin_sector, m_parity, z_parity):
         f"inertia margin>{float(margin.lower()):.4g} angle<={float(max_angle):.4g}",
         flush=True,
     )
+    if return_trials:
+        return records, modes[:count], v, trial_errors
     return records
 
 

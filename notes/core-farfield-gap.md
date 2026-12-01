@@ -27,7 +27,7 @@ On the outer sphere write \(T\) for the outgoing spherical DtN map. The source t
 \[
        \|\nabla v_j\|^2_{B_R}\le k^2\|v_j\|^2_{B_R}+C\|v_j\|_{H^1(B_R)}.   \tag{3}
 \]
-The integral norms apply to the zero extensions. [Spherical DtN and fixed-ball identity](flattening-screen-data.md)
+The integral norms apply to the zero extensions. For the sphere, Theorem 3.4(ii)–(iii) of Gräßle and Sauter gives boundedness in the trace spaces and the nonpositive real part for dimension three at \(s=-ik\); the radial derivative points out of the ball. [Gräßle and Sauter, Theorem 3.4](https://arxiv.org/html/2503.18837v1#S3) · [Spherical multiplier calculation](flattening-screen-data.md)
 
 If \(N_j=\|v_j\|_{H^1(B_R)}\to\infty\), normalize \(V_j=v_j/N_j\) and extract a weak \(H^1\), strong \(L^2\) limit \(V\). The outgoing extensions of \(V_j-h_j/N_j\) from the fixed outer sphere have traces converging weakly in \(H^{1/2}\) and far fields tending to zero. The fixed-sphere exterior Dirichlet solution and its far-field map are bounded linear maps. The extension of the limiting trace is therefore zero by Rellich. It agrees across the outer sphere with the interior limit by passage to the weak Green identity on a fixed free collar (the inhomogeneity \(b_j/N_j\) tends to zero). Unique continuation gives \(V=0\) throughout the exterior of \(B\) in \(B_R\) and on a full collar of \(\partial B\), since \(\overline B_0\Subset B\). Interior elliptic estimates upgrade strong local \(L^2\) convergence on this free collar to strong convergence of the Dirichlet and Neumann traces there.
 
@@ -46,6 +46,8 @@ For each \(j\), the [core energy identity](confocal-core-index-test.md) and (2) 
      \langle\partial_n v_j-\Lambda_B\gamma v_j,\gamma v_j\rangle
       = q_B(v_j-P_B\gamma v_j,v_j-P_B\gamma v_j)\ge0 .
 \]
-Its limit is the value of the reference defect on the nonzero quadrature \(\operatorname{Re}(a u_*)\), strictly negative. This contradiction proves (1).
+Indeed Green's identity in the perforated core gives \(q_B(v_j,v_j)=\langle\partial_n v_j,\gamma v_j\rangle\) since its value on the inner boundary is zero. Green's identity in the empty core gives \(q_B(P_B\gamma v_j,P_B\gamma v_j)=\langle\Lambda_B\gamma v_j,\gamma v_j\rangle\). The difference \(v_j-P_B\gamma v_j\) has zero trace on the core, so its cross term with the free filling vanishes by the weak free equation. Subtraction gives the displayed identity. Its limit is the value of the reference defect on the nonzero quadrature \(\operatorname{Re}(a u_*)\), strictly negative. This contradiction proves (1).
 
 For the [triaxial benchmark](affine-radial-benchmark-certificate.md), take \(B\) at \(r=9/25\) and \(B_0\) at \(r=357/1000\). The [confinement threshold](affine-radial-confocal-depth.md) is strictly smaller than both. The certificate therefore gives a positive measured separation from **all** smooth obstacles in this specific smaller core. Continuity of the direct far-field map at the reference gives at least half this separation for its sufficiently small smooth perturbations against the same core class. No bound is asserted for arbitrary competitors elsewhere; constructions that approach an outer wall with a shrinking aperture need not fit inside this core.
+
+The [whole-sphere bound at five](triaxial-core-all-directions.md) also gives a uniform positive measured gap over all incident directions for these fixed cores. Otherwise extract a violating sequence of directions converging on the compact sphere. In the same proof, the incident plane waves converge on compact balls with all derivatives, and the reference traces and far field converge to those of the limiting direction. The strictly negative limiting matrix yields the same contradiction.

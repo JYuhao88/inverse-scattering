@@ -26,6 +26,23 @@ The free core DtN map is fixed and bounded at this energy. Convergence in step 1
 
 For strict nesting, this also gives a wall test against the complete shell eigenspace for each proposed inner obstacle. Let \(P\) be the \(L^2(\partial D_\varepsilon)\) orthogonal projection onto the complex span of all outer Neumann traces of Dirichlet shell modes at 25. Write \(g\) for the physical outward flux. If \(Pg=g\), the [shell gluing theorem](../experiments/danus/single-wave-uniqueness/first-results/e377db8f0205219e.md) gives an equal-data comparator, which has just been excluded. Thus \(w=g-Pg\) is smooth and nonzero. Testing with \(\overline w\) annihilates every modal trace and gives \(\|w\|_2^2>0\) on the physical flux. Extend this smooth test off the wall with a compact tubular cutoff inside the inner exterior. Here the positive conclusion comes from the core and confinement proof; the projector alone provides no lower bound. The test depends on the proposed inner wall and on its full eigenspace.
 
+The [whole-sphere certificate](triaxial-core-all-directions.md) gives a uniform bound below −41 for every direction at this frequency. Thus a single common perturbation tolerance works for every choice of the illuminating plane wave.
+
+## An open set of actual affine-radial walls
+
+The same core certificate works for an infinite-dimensional set of nonsymmetric reference walls. Let \(M_0=\operatorname{diag}(3,2,1)\). Fix a tube width
+\[
+ s>L:=\int_{9/25}^1\frac{dr}{\sqrt{3+r^2}}
+       =\operatorname{arsinh}(1/\sqrt3)-\operatorname{arsinh}(9/(25\sqrt3)).
+\]
+The cost \(L\) is about \(0.34293\) and is strictly below \(\operatorname{atanh}(1/3)\). Write \(Q_s=\{z\cdot z=1,\ |\operatorname{Im}z|<\sinh s\}\). For all sufficiently small \(\|M-M_0\|+\sup_{Q_s}|h|\), with \(M\) real, \(h\) holomorphic and real on the real sphere, the wall \(M(1+h(\theta))\theta\) is identified by the prescribed single wave against every smooth comparator with connected exterior. The tolerance may depend on \(s\).
+
+Indeed choose a radius \(r'<9/25\) still above \(1/(2\sqrt2)\) and numbers \(\tau<\sigma<\min(s,\operatorname{atanh}(1/3))\) so that the propagation cost from \(r'\) to a fixed slice just above 1 is strictly below \(\tau\). These choices exist by the two strict inequalities. With the **fixed** reference confocal chart \(X(r,\omega)\), set \(W=M^{-1}X(r,\omega)\). Uniformly on \(\overline Q_\sigma\), at \(M=M_0,h=0,r=1\) the normalized argument \(W/\sqrt{W\cdot W}\) equals \(\omega\), and the radial derivative of \(\sqrt{W\cdot W}-1\) has strictly positive real part. On a small radial neighborhood the normalized arguments stay in \(Q_s\). The same uniform implicit-function argument as in the [affine oblate calculation](affine-oblate-single-wave.md#continuation-on-every-fixed-shell) solves
+\[
+   \sqrt{W\cdot W}-1-h(W/\sqrt{W\cdot W})=0
+\]
+for a confocal height with supremum norm on \(\overline Q_\sigma\) bounded by \(C(\|M-M_0\|+\sup_{Q_s}|h|)\). The latitude estimate then controls its [weighted multiplier norm](analytic-confocal-height-neighborhood.md) at \(\tau\). The [radial estimate](affine-radial-confocal-depth.md#radial-exponent-with-no-excess-angular-loss) yields holomorphic convergence on a collar of the measuring core and down to \(r'\). The exposure and reduced-zero argument uses only this convergence and small real wall deformations, so any distinct comparator lies compactly inside the measuring core. The strict negative matrix argument above applies without imposing any coordinate reflection on \(h\), \(M\) or the competitor. The whole-sphere certificate and the same compactness proof permit every direction and a sufficiently small closed interval about the original frequency, with one common shape tolerance.
+
 ## Scope and reproduction
 
 The interval step covers the exact reference. Transfer to deformed shapes uses qualitative analyticity and the [reference inputs listed for the cold review](../experiments/danus/single-wave-uniqueness/affine-depth-review/input.json), including the reduced common-zero set and contact/confinement results. The [review](../experiments/danus/single-wave-uniqueness/affine-depth-review/verification.json) checked the transfer conditional on those inputs. The unrestricted question for arbitrary smooth references remains open in this project. The conclusion extends to a sufficiently small neighborhood of the specified \((k,d)\) by the same proof: the two strict core eigenvalue inequalities persist, the reference traces and free core DtN depend continuously on \((k,d)\), and the continuation and confinement hold uniformly on a compact parameter neighborhood. Every experiment still uses one prescribed wave. No angular aperture size is claimed here.
