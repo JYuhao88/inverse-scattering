@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially. The Cauchy uniqueness argument, wall expansion, density of W≠0, Hessian formula, and local sheet identification establish (1). Analytic stratification and Sard's theorem establish (2); the cited stratification results match [Bierstone–Milman, Proposition 2.10 and Corollary 2.11](https://www.numdam.org/item/PMIHES_1988__67__5_0.pdf). The support-point construction, initial nonvanishing, and far-zone estimate give the escaping patches and finite ray zero sets. Comparison-wall analyticity satisfies the equal-dimension hypothesis of [Lebl, Theorem 2.1](https://arxiv.org/pdf/0710.3801), which also identifies the cited Malgrange result. [Colton–Kress, Lemma 2.2 and Theorem 2.4](https://num.math.uni-goettingen.de/bibi/preprintserie/preprints/kress/colton-kress-2009.pdf) support the scattering uniqueness step. Fact 11869d7475e9851c was inspected and has no prohibited conditional premise. Analytic divisibility gives the fourth-power multiplicity bound, and connected compact analytic walls sharing a germ coincide. Thus (3), including nongeneric rays and the almost-everywhere refinement, follows. No hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
