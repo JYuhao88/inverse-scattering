@@ -1,0 +1,2 @@
+'InverseScattering.effectiveOverlap_heatEnergy_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.effectiveOverlap_normalizedMass_lt_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -57,3 +57,27 @@ For mirror-symmetric matching at the axial traveling wave the four real standing
 The criterion applies with arbitrarily high shell multiplicities. Whether the joint trapped region of a given unrestricted reference can support the required chamber remains an analytic question about its actual fields.
 
 [Lean4 flow-word and finite-volume exhaustion](../InverseScattering/PhysicalCurrentTrapping.lean) checks chamber containment from generator invariance, dense-time sampling on a closed window, and passage from a strict limiting volume bound to a finite-prefix witness. The physical chamber, Faber–Krahn and minimax arguments above are classical.
+
+## Signed plane tests in the exterior window
+
+Use the traveling current \(J=\operatorname{Im}(\overline{u_D}\nabla u_D)\) and the enclosing radius \(R\) chosen above. Fix a unit vector \(e\) and heights \(-R=t_0<t_1<\cdots<t_N=R\). On each interior plane \(e\cdot x=t_j\), test the sign of \(J(x)\cdot e\) only in the known exterior window \(X_D\cap B_R\). Suppose it is strictly positive almost everywhere there or strictly negative almost everywhere there, with the sign allowed to differ between planes. Empty slices impose no condition. If every consecutive spacing is at most \(\pi/k\), no equal-data comparison can protrude beyond \(D\).
+
+To see this, take a discrepancy component \(W\) from the exposed-reference construction above. Write \(v=u_D|_W\in H^1_0(W)\). Testing its weak Helmholtz equation with \(\psi v\) for a real-valued \(\psi\in C_c^\infty(\mathbb R^3)\) and taking imaginary parts gives
+\[
+                     \int_W J\cdot\nabla\psi=0 .
+\]
+Thus \(J_W=\mathbf1_W J\) is divergence-free on all of space. This avoids any divergence theorem on the possibly irregular chamber. The zero extension is continuous and compactly supported because \(v\) vanishes continuously on \(\partial W\) and the reference gradient is bounded there. The planar flux
+\[
+             F(t)=\int_{e^\perp}J_W(y+te)\cdot e\,dy
+\]
+is therefore continuous by dominated convergence on a fixed disk. Test the weak divergence equation with a function of \(t\) times a transverse cutoff equal to one near the support. This yields \(F'=0\) distributionally. Compact support then gives \(F(t)=0\) on every plane. If \(W\) met a certified plane, its intersection would contain a relatively open planar disk. The strict almost-everywhere sign and zero flux are incompatible on that intersection.
+
+Connectedness now places \(W\) inside one open slab of width \(L=t_{j+1}-t_j\). Extend the nonzero \(v\) by zero from \(W\) into the slab. For compact smooth slab tests the one-dimensional Dirichlet inequality on lines parallel to \(e\), followed by integration over \(e^\perp\), gives \(\|\partial_e v\|_2^2\ge(\pi/L)^2\|v\|_2^2\) by density. The transverse gradient has strictly positive squared norm. Otherwise almost every transverse slice of the extension is constant and square integrable on \(e^\perp\), hence zero. The chamber energy identity then gives
+\[
+                    k^2\|v\|_2^2
+          =\|\partial_e v\|_2^2+\|\nabla_{e^\perp}v\|_2^2
+          >(\pi/L)^2\|v\|_2^2 .
+\]
+A discrepancy chamber would require \(L>\pi/k\), even at the endpoint of the one-dimensional inequality. [Sharp coordinate-slab energy in Lean](../InverseScattering/VerticalSlabEnergy.lean)
+
+The tests are clipped to disks of radius \(\sqrt{R^2-t_j^2}\), with the reference solid removed. No field inside the reference is used. This combines the [planar flux identity in the axial shell](current-obstruction.md) with a slab spectral gap, using the sign of the actual traveling current in place of the [odd-field plane exclusions](odd-weyl-antinode-data.md). The conclusion uses the exposed exterior of the fixed reference and only excludes protrusions, including crossing comparisons. It does not test a strictly smaller comparison hidden inside the reference. This section supplies a certificate criterion. No specific obstacle is numerically certified by it here.

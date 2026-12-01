@@ -1,0 +1,4 @@
+import InverseScattering.EffectiveOverlapCapacityBound
+
+#print axioms InverseScattering.effectiveOverlap_heatEnergy_bounds
+#print axioms InverseScattering.effectiveOverlap_normalizedMass_lt_cutoff

@@ -90,3 +90,5 @@ Since \(kR_W\ge2^{1/3}\pi\), the normalized contribution of the first term in th
 Indeed its square is at most \(15.46372224/(2\cdot15.578168)<(141/200)^2\) by the [rational constants in the capacity proof](weighted-capacity-one-fifth.md#checking-the-thresholds-against-a-physical-chamber). Since \(1/\sqrt2>707/1000\), the remaining two terms exceed \(1/500\), proving (1).
 
 In particular, a small effective capacity can be used even with pockets if the two indicated physical errors are jointly small. A nonpositive mixed energy removes the energy term from (1), leaving a necessary lower bound on the pocket mass. If a discrepancy component misses \(P\), the same inequality forces positive mixed energy. The carrier includes the pocket closures, and an estimate from bare overlap capacity would require separate control of those closures and of the two pocket terms.
+
+The [heat estimate on the discrepancy sets](arbitrary-pocket-capacity-gap.md) bounds both pocket terms without field measurements and gives a geometry-only exclusion at the threshold \(1/10\).

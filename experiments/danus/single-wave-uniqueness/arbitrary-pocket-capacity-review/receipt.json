@@ -1,0 +1,37 @@
+{
+  "danus_revision": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "project_id": "single-wave-uniqueness",
+  "entry_point": "danus.gateway.server.fact_submit",
+  "fact_id": "77e6ca38e4140d32",
+  "verification_id": "49236a58983e0ee8",
+  "verdict": "correct",
+  "predecessors": [
+    "50e0080bf69cf914",
+    "99289cbc8fafac4b",
+    "aa1c5703dc5c23a3",
+    "80e6ed2f72523a96"
+  ],
+  "native_verification_result_directory": "20261201T183212Z_d67c2ebca197",
+  "artifacts": {
+    "gateway.json": {
+      "file": "gateway.json",
+      "sha256": "d83770d0cc65f75eded872b126ee859b162657c0f46ac2c0de9f93d279d88bae"
+    },
+    "proposal.json": {
+      "file": "proposal.json",
+      "sha256": "75aed69c0f48d7efc084a0c936464877ed21464ae330ade7fca9f1356fe7892a"
+    },
+    "fact": {
+      "file": "77e6ca38e4140d32.md",
+      "sha256": "c13a8e65482f1896ca01a09934187d7fd1f590145799e0d8eaa29364eeca6f57"
+    },
+    "verification_ledger": {
+      "file": "verification-ledger.jsonl",
+      "sha256": "9a1df73acc2b448cd96315855dfc9e7e6f04d2b2598883c141d63d3552c4d008"
+    },
+    "local_verifier_result": {
+      "file": "verification.json",
+      "sha256": "caca15978c45e2fedf8eabb8e9de14933fe6738f8e45fca440cee4e2c87af514"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "accepted": true,
+  "fact_id": "77e6ca38e4140d32",
+  "undefined_symbols": [
+    "(f,g)",
+    "B_R",
+    "B_r",
+    "B_r(x)",
+    "Delta",
+    "E_P",
+    "J+",
+    "N+",
+    "R_B",
+    "R_W",
+    "W_1",
+    "W_2",
+    "W_i",
+    "X_i",
+    "cR_B",
+    "s_i",
+    "u_1",
+    "u_1+",
+    "u_1+u_2",
+    "u_1u_2",
+    "u_2",
+    "u_G",
+    "u_i+",
+    "u_{3-i}",
+    "w_i",
+    "w_i(x)",
+    "w_i(y)"
+  ]
+}
