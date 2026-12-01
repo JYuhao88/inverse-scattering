@@ -1,0 +1,33 @@
+{
+  "codex_route": "direct",
+  "provider": "openai",
+  "model": "gpt-6-astra",
+  "proposal_sha256": "f40038f48d227fe1b30a9b4fc09795bc401173bce224076bb8dbd4cc4c60ea92",
+  "proposal": {
+    "statement": "Let F_j(p,q;τ)=P_j(p,q)+τ Q_j(p,q) on p=exp τ, with P_j,Q_j holomorphic on |p|,|q|<r, converging locally uniformly to P,Q, where Q(0,q) is not identically zero as a holomorphic germ. Write F_j# for the holomorphic function obtained conjugating coefficients in (p,q,τ); use F,F# for the limit. Assume that for all sufficiently small real p>0 and |q|≤r₁, 0<r₁<r, points with F(p,q;log p)=F#(p,q;log p)=0 form a countable subset of real-p × complex-q space. Then there exist δ>0, ε>0, and j₀ such that the simultaneous zero set of F_j,F_j# on {Re τ<log ε, |q|<δ} contains no positive-dimensional complex analytic germ for any j≥j₀. Show that a smooth physical wall of zeros for this same germ through a point of the positive real p axis q=0 in that domain is impossible if the lift (p,q)↦(z,ρ²)=(α+(p+q)/2,−pq) is used there. You may invoke Remmert's proper mapping theorem, the one-variable identity theorem, and local decomposition of analytic sets.",
+    "proof": "Choose δ<r₁ with Q(0,q) nonzero all around |q|=δ, using isolated zeros. On |p|≤ε and |q|=δ all large j then have |Q_j|≥c>0, |P_j|≤M by compactness. Choose ε<1 even smaller so c|log ε|>M. Thus for p=e^τ, Re τ<log ε, F_j never vanishes on the vertical side. The simultaneous zero set Z_j is closed in the product half-plane × closed disk, and projection is proper because the closed disk is compact and the side has no zeros. Its fibers are finite since F_j(τ,·) is holomorphic through the closed disk and nonzero on the side. A positive-dimensional common germ therefore yields a nonconstant projection germ; by Remmert the analytic image of the entire closed analytic set contains a nondiscrete set in the connected half-plane and so is the entire half-plane. By the countability assumption choose one real p₀∈(0,ε) not in the projection of any limiting simultaneous zero for |q|≤δ. The sum |F|+|F#| on this compact q-disk at real τ₀=log p₀ has a strictly positive minimum. Uniform convergence keeps the disk free of simultaneous zeros for all sufficiently large j, contradicting surjectivity. Near any real axial point p>0,q=0, the Jacobian of (p,q)↦(z,ρ²) has nonzero determinant (q−p)/2 up to orientation, hence these meridian coordinates are regular and τ=log p is regular there. A real smooth surface patch of zeros gives infinitely many meridian common zeros accumulating at an interior point: a finite collection of rotation circles and axis points cannot contain an open surface patch, and conjugation fixes real coordinates. A nonisolated common zero belongs to a positive-dimensional complex germ. This contradicts the result."
+  },
+  "verification": {
+    "id": "ec3687b72e2b2468",
+    "timestamp_utc": "2026-12-01T04:25:21.698082+00:00",
+    "author": "direct-submission-0e4e04ccbbe6",
+    "kind": "verification",
+    "claim": "Let F_j(p,q;τ)=P_j(p,q)+τ Q_j(p,q) on p=exp τ, with P_j,Q_j holomorphic on |p|,|q|<r, converging locally uniformly to P,Q, where Q(0,q) is not identically zero as a holomorphic germ. Write F_j# for the holomorphic function obtained conjugating coefficients in (p,q,τ); use F,F# for the limit. Assume that for all sufficiently small real p>0 and |q|≤r₁, 0<r₁<r, points with F(p,q;log p)=F#(p,q;log p)=0 form a countable subset of real-p × complex-q space. Then there exist δ>0, ε>0, and j₀ such that the simultaneous zero set of F_j,F_j# on {Re τ<log ε, |q|<δ} contains no positive-dimensional complex analytic germ for any j≥j₀. Show that a smooth physical wall of zeros for this same germ through a point of the positive real p axis q=0 in that domain is impossible if the lift (p,q)↦(z,ρ²)=(α+(p+q)/2,−pq) is used there. You may invoke Remmert's proper mapping theorem, the one-variable identity theorem, and local decomposition of analytic sets.",
+    "evidence": "verdict: correct",
+    "verifiable": false,
+    "status": "open",
+    "fact_id": "520a60e5f8e3f701",
+    "links": {
+      "source_id": null,
+      "predecessors": []
+    },
+    "glossary": {},
+    "verdict": "correct",
+    "write_error": null,
+    "verification_report": {
+      "summary": "The proof is correct. The uniform boundary bound excludes side zeros because |tau| >= |Re tau|. Consequently the common-zero set projects properly to the half-plane with finite fibers. Any positive-dimensional germ forces a nondiscrete analytic image, which by Remmert's theorem and the identity theorem is the entire connected half-plane. Countability of the limiting real-p common-zero set supplies a real slice without limiting common zeros, and compactness and uniform convergence exclude common zeros on that slice for all sufficiently large j, contradicting surjectivity. At a positive real axial point, the coordinate lift and the local logarithm are regular. A smooth physical surface patch cannot project to finitely many meridian points, since their physical preimages are circles or axis points. Its accumulating real meridian zeros are common zeros of the germ and its coefficient conjugate, forcing a positive-dimensional complex analytic germ by local decomposition. The named theorems are expressly permitted; no external-paper or fact-graph citations require verification.",
+      "critical_errors": [],
+      "gaps": []
+    }
+  }
+}

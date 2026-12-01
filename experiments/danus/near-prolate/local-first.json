@@ -1,0 +1,38 @@
+{
+  "codex_route": "direct",
+  "provider": "openai",
+  "model": "gpt-6-astra",
+  "proposal_sha256": "4c1e44d6e2b76d66a9062e97d7e4f0c730a07d3122825882c7f28be5705370a6",
+  "proposal": {
+    "statement": "Stability of the absence of matched nested smooth walls at regular axial heights including a reference wall pole. Prove the stated local perturbation result in two complex variables using the stated fixed-field zero-set hypothesis. Standard analytic set facts and elliptic uniqueness for a Helmholtz field with zero Cauchy data are allowed.",
+    "proof": "Use real coordinates (t,z)=(rho squared, axial height), complexified in a neighborhood of (0,h). The holomorphic meridian pair F_j,F_j^# converges uniformly on smaller balls to F,F^# (conjugation of both variables and output defines #); the real physical total is their common zero on a nodal surface. Assume the only positive-dimensional complex common zero germ through (0,h), if present, is the given known real analytic wall z=psi(t). If no such germ, the limiting zero is absent or isolated. Take a closed ball centered at the point in the common holomorphy domain whose boundary avoids all simultaneous zeros. Compactness yields positive minimum of |F|+|F^#| on the sphere and the sphere remains zero-free for large j. The simultaneous zeros in the ball are compact analytic subsets of C^2 (closed inside ball, no boundary zeros, hence also closed analytically in C^2 by extension by the empty set). Every compact complex analytic subset of C^2 is finite by maximum principle on irreducible components applied to each coordinate and local finiteness. At a reference wall instead assume F_j and F vanish along analytic real graphs psi_j→psi holomorphically and F is the meridian of a genuine nonzero smooth solution of Helmholtz at this pole, with that physical wall a regular graph there. Divide F_j and F_j^# by the same factor z-psi_j(t), using integrals of their z derivatives along linear segments in a smaller polydisk to get holomorphic convergence of the quotients. Any positive-dimensional common component of the limiting quotients through the point would have to be the graph in the hypothesis. Then F is divisible by (z-psi(t))^2 on a neighborhood, so its total field and its gradient vanish on the actual real wall patch. Boundary Cauchy uniqueness contradicts nontriviality. Thus the quotient pair has at most an isolated common zero and the argument on the ball applies to it. A smooth physical nodal wall patch through (or at an axial height tending to) this point produces infinitely many distinct meridian points in the smaller ball: a smooth surface patch cannot lie in a finite union of rotation circles and points. For strictly nested candidates take a patch disjoint from the known real wall and sufficiently small to stay in the ball. All its meridian points are common zeros of the quotient pair in the pole case. This contradicts finiteness. This local statement assumes that the same continued physical germ vanishes on the candidate patch, and does not assume derivative nonvanishing at the pole or uniform candidate curvature."
+  },
+  "verification": {
+    "id": "c71f48085da14d78",
+    "timestamp_utc": "2026-12-01T04:22:47.479294+00:00",
+    "author": "direct-submission-c3998cbfa347",
+    "kind": "verification",
+    "claim": "Stability of the absence of matched nested smooth walls at regular axial heights including a reference wall pole. Prove the stated local perturbation result in two complex variables using the stated fixed-field zero-set hypothesis. Standard analytic set facts and elliptic uniqueness for a Helmholtz field with zero Cauchy data are allowed.",
+    "evidence": "Replace the title-like statement with an explicit local theorem. Define the meridian-to-physical-field correspondence and the candidate wall class; specify a common complex neighborhood, holomorphic convergence of the conjugate pairs, and the fixed limiting common-zero-germ hypothesis. State the reference-wall assumptions, including real holomorphic graphs converging to the limiting graph and a genuine nonzero Helmholtz field smooth at the pole. Quantify the conclusion as exclusion, for all sufficiently large j in one fixed smaller neighborhood, of the specified nodal wall patches (off the reference wall in the nested case), and explicitly require the same continued physical germ. The proof's compact-analytic-set and division arguments can then establish that precise conditional theorem.",
+    "verifiable": false,
+    "status": "open",
+    "fact_id": null,
+    "links": {
+      "source_id": null,
+      "predecessors": []
+    },
+    "glossary": {},
+    "verdict": "wrong",
+    "write_error": null,
+    "verification_report": {
+      "summary": "The local analytic argument is valid under the hypotheses introduced in the proof: isolated common zeros admit a zero-free enclosing sphere, compact analytic zero sets are finite, and division by the real reference graph reduces the pole case to this situation because a repeated wall factor would contradict Helmholtz Cauchy uniqueness. The final surface-patch contradiction then applies to patches of the same continued physical germ inside that neighborhood. However, the candidate statement does not specify these hypotheses or a quantified perturbation conclusion, so it fails the required self-contained statement check. No external-paper or fact_id citations occur; the analytic-set facts and Helmholtz uniqueness used here are expressly allowed.",
+      "critical_errors": [],
+      "gaps": [
+        {
+          "location": "Statement",
+          "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The statement refers to a 'stated local perturbation result' and a 'stated fixed-field zero-set hypothesis' without giving either. It does not define matched nested walls or regular axial heights, specify the holomorphic pairs and their convergence, state the restriction on positive-dimensional common zero germs, or list the additional reference-graph and nonzero Helmholtz-field assumptions. These assumptions are introduced only in the proof. It also omits the precise neighborhood and eventual-in-j exclusion being asserted and the requirement that candidate patches belong to the same continued physical germ. Consequently the sound conditional argument cannot be checked against a fully specified theorem statement."
+        }
+      ]
+    }
+  }
+}

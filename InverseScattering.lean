@@ -173,8 +173,10 @@ public import InverseScattering.OrdinateReflectionSupport
 public import InverseScattering.OrdinateRootPassage
 public import InverseScattering.OscillatoryBeltPairing
 public import InverseScattering.OuterSphereContinuation
+public import InverseScattering.ParabolicFocalChart
 public import InverseScattering.ParityGeneratorMatch
 public import InverseScattering.ParityGeneratorPencil
+public import InverseScattering.ParityMixingFlux
 public import InverseScattering.PhysicalAxisGreen
 public import InverseScattering.PhysicalMeridianFlux
 public import InverseScattering.PointSourceTrialError
@@ -278,6 +280,7 @@ public import InverseScattering.TwoWallResidual
 public import InverseScattering.UpstreamCollarGap
 public import InverseScattering.UpstreamRay
 public import InverseScattering.VariationalShellMatching
+public import InverseScattering.VerticalResultant
 public import InverseScattering.WallIntersectionAngle
 public import InverseScattering.WallLoopRadiation
 public import InverseScattering.WallObservationPropagation

@@ -1,0 +1,52 @@
+# A proper projection excludes false tips near a prolate focal endpoint
+
+Fix a nonspherical prolate spheroid with focal distance \(c>0\), centered at the origin, with incidence along its axis. Work at a fixed positive reference wavenumber \(k_0\). For nearby Laurent profiles and frequencies, assume the [polar axis continuation](polar-axis-abel.md) and its local parabolic form around the moving incoming fold \(\alpha\). Concretely, put \(u=z-\alpha\) and use the complex variables \(\zeta,\omega\) with
+\[
+ u=(\zeta+\omega)/2,\qquad \rho^2=-\zeta\omega .
+\]
+On the real upper axial ray, \(\zeta=2(z-\alpha)>0,\ \omega=0\). The continued axisymmetric field takes the form
+\[
+ U(\zeta,\omega)=A(\zeta,\omega)+B(\zeta,\omega)\log\zeta
+\]
+on the principal local determination there. The two coefficients are holomorphic in a common bidisk and converge locally uniformly to the corresponding reference coefficients as the parameters converge. The parabolic representation comes from the exact holomorphic-plus-logarithm axis expansion and the circular Helmholtz reconstruction. The following argument needs no assumption that \(B(0,0)\) is nonzero, and yields a whole uniform interval above \(\alpha\) containing no compatible smooth nodal tip for nearby profiles. It concerns the physical matched inner field, rather than a test of whether the axial value alone ever vanishes.
+
+## A side boundary that works on every logarithm sheet
+
+For the exact reference, \(\alpha=c\) and the coefficient \(B(0,\omega)\) is not identically zero. To identify it, use the focal square roots
+\[
+ r_+=(\zeta-\omega)/2,\qquad
+ r_-=\sqrt{4c^2+2c(\zeta+\omega)+(\zeta-\omega)^2/4},
+\]
+with the positive real branch at the upper reference axial ray. The ordinary prolate coordinates are \(\xi_s=(r_-+r_+)/(2c)\) and \(\eta_s=(r_--r_+)/(2c)\). At \(\zeta=0\) one has \(\xi_s=1,\ \eta_s=1+\omega/(2c)\). Also \(\xi_s-1=\zeta g(\zeta,\omega)\) with \(g(0,0)=1/(2c)>0\). Thus the \(\log\zeta\) coefficient at \(\zeta=0\) is the physical focal angular \(\log(\xi_s-1)\) coefficient at that \(\eta_s\), since \(\log g\) is bounded and holomorphic near the origin. This angular coefficient is a nonzero analytic function: sufficiently high spheroidal radial modes have nonzero Frobenius logarithmic coefficients, and angular orthogonality prevents their sum from vanishing identically. Alternatively the identification of \(B(0,\omega)\) first follows by taking the limit of \(U/\log\zeta\) for real \(\omega<0\) and \(\zeta\downarrow0\), on the physical chart. The spheroidal angular limit is known locally normally, and the holomorphic identity extends it to a disk in \(\omega\). [Nonzero prolate focal logarithm](spheroidal-focal-obstruction.md#prolate-focal-segment)
+
+Choose a sufficiently small \(\delta>0\) so that \(B(0,\omega)\ne0\) all along \(|\omega|=\delta\) for the exact reference. Such a circle exists by isolated zeros, even if \(B(0,0)=0\) to a high order. Uniform continuity and parameter convergence give constants \(b>0,M<\infty\) and a positive \(\varepsilon\) so that on \(|\zeta|\le\varepsilon,\ |\omega|=\delta\) every nearby field satisfies \(|B|\ge b\), \(|A|\le M\). Decrease \(\varepsilon\) until \(-\log\varepsilon>M/b\). On the logarithm cover, let \(\tau=\log\zeta\) and set
+\[
+ F(\tau,\omega)=A(e^\tau,\omega)+\tau B(e^\tau,\omega)
+ \qquad
+ (\Re\tau<\log\varepsilon,\quad |\omega|<\delta).
+\]
+The reflected function \(F^\#(\tau,\omega)=\overline{F(\bar\tau,\bar\omega)}\) is holomorphic on the same domain. The side boundary is zero-free for \(F\), uniformly over the full half-plane, because \(|F|\ge b|\tau|-M>0\) at \(|\omega|=\delta\). No choice of a bounded interval of arguments is required for this step.
+
+Let \(Z=\{F=F^\#=0\}\) in this product. The projection \(Z\to\{\Re\tau<\log\varepsilon\}\) is proper. Over a compact set of \(\tau\)'s the ambient closed \(\omega\)-disk is compact and the zero-free side keeps all common zeros away from its boundary. Every fiber is finite, since \(F(\tau,\cdot)\) is holomorphic on a neighborhood of the closed disk and nonzero on the circle. By the proper mapping theorem its image is an analytic subset of the half-plane. If a common-zero curve exists, finite fibers force its image to accumulate inside the half-plane. The analytic image must then be the whole connected half-plane. One empty fiber consequently rules out every common-zero curve in the product. [Proper holomorphic images and local analytic sets](https://www-fourier.ujf-grenoble.fr/~demailly/source_files/analgeom/agbook.pdf)
+
+### Reduction to two vertical polynomials
+
+In this bidisk one can also prove the projection step by the one-variable argument principle. The side bound holds for both functions, since the disk and the half-plane are invariant under conjugation. For each of them, say \(H\), form the power sums of its vertical zeros, with multiplicities,
+\[
+ s_m(\tau)=\frac{1}{2\pi i}\oint_{|v|=\delta} v^m\frac{\partial_vH(\tau,v)}{H(\tau,v)}\,dv .
+\]
+These are holomorphic on the full half-plane by local uniform clearance on the contour. The count \(s_0\) is a nonnegative integer and is constant there. Newton's identities give a monic polynomial of that degree with holomorphic coefficients and exactly the vertical zeros inside the circle. A degree-zero polynomial is 1. Apply this to both functions. The resultant of the two monic polynomials is holomorphic in the base. A common root forces it to vanish, and a fiber without a common root makes it nonzero. Its zeros in the half-plane are isolated, and each fiber there is finite, excluding a complex curve. The [Lean elimination proof](../InverseScattering/VerticalResultant.lean) checks holomorphy of the Sylvester determinant, the common-root equivalence, and the connected-base implication, including a version with local preparations. The construction of the polynomials by contour integrals is on paper.
+
+## A reference fiber without any common zeros
+
+Here it matters that the spheroidal zero-set theorem controls complex curves. Keep \(|\omega|\) in a disk slightly larger than \(\delta\), and let \(\zeta\) range in a small open sector about the positive real ray. Shrinking both sizes, the factorization \(\xi_s-1=\zeta g\) gives \(\Re(\xi_s-1)>0\). Hence \(q_s=\xi_s+\sqrt{\xi_s^2-1}\) lies in \(|q_s|>1\) on the branch continued from the positive real ray. The coordinate map to \((\xi_s,\eta_s)\) is holomorphically invertible near \((\zeta,\omega)=(0,0)\): its linear part there is diagonal with entries \(1/(2c)\). Off the focal point, the further maps to the spheroidal complex variables are locally invertible. They respect Schwarz reflection on this sector. Equality on an open real physical patch near the upper axial ray therefore identifies the parabolic \(F,F^\#\), using the real logarithm determination, with the globally continued spheroidal pair throughout this sector.
+
+The [spheroidal common-zero projection](spheroidal-nodal-projection.md#curves-of-common-zeros) forces any positive-dimensional component of that pair to have \(q_s\) constant. A constant *complex* radial level sufficiently close to \(q_s=1\) is also impossible in the right focal sector. Indeed, choose one full radial mode with nonzero logarithmic coefficient at \(\xi_s=1\); any sufficiently high mode works. On \(\Re t>0\) near \(t=\xi_s-1=0\), its analytic continuation is \(a_n(t)+b_n(t)\log t\), with \(a_n,b_n\) holomorphic and \(b_n(0)\ne0\). Thus it cannot vanish there for all sufficiently small \(|t|\), as \(|\log t|\ge|\log|t||\) dominates the bounded analytic part. On a constant-\(q_s\) common-zero component, \(U(q_s,\cdot)\) would vanish identically by angular analytic continuation, forcing that radial coefficient to be zero. This argument excludes complex as well as real levels in the chosen right focal sector. [Radial Frobenius coefficient](spheroidal-focal-obstruction.md#prolate-focal-segment)
+
+It follows that the exact spheroidal common-zero set in the open \((\zeta,\omega)\) sector just used is discrete. It is countable by second countability. Choose one real \(0<\zeta_0<\varepsilon\), small enough to be in the sector and avoiding all \(\zeta\)-coordinates of those isolated zeros. In particular the compact fiber \(\zeta=\zeta_0,\ |\omega|\le\delta\) has no common zero. Write \(\tau_0=\log\zeta_0\) real. The positive minimum of \(|F(\tau_0,\omega)|+|F^\#(\tau_0,\omega)|\) on that fiber persists for every sufficiently small perturbation of the two holomorphic coefficients. This is the required empty fiber for the proper projection argument, including at a frequency where the reference leading axial coefficient \(B(0,0)\) vanishes.
+
+## Consequence for arbitrary smooth strict inners
+
+A smooth strictly nested same-data comparison at height \(0<h-\alpha<\varepsilon/2\) gives an actual zero wall patch near \((\rho,z)=(0,h)\) of the continued reference field. The upper open ray beyond the last contact is in the comparison exterior, where equality with the measured reference germ propagates from infinity. Continue that equality in a local connected exterior chart at the contact, then take the zero Dirichlet trace. The physical reference is rotationally invariant under axial incidence, so the complex meridian representation is valid even if the comparison wall is not assumed axisymmetric. Near the upper axis with \(h>\alpha\), the map \((\rho^2,z)\leftrightarrow(\zeta,\omega)\) is holomorphic and has a nonzero Jacobian. Use the logarithm sheet containing the real value \(\tau=\log(2(h-\alpha))\). The wall patch maps to an accumulating set of common zeros of \(F,F^\#\): at any off-axis point the meridian projection has one-dimensional kernel in space, so on a two-dimensional wall patch its differential has rank at least one. No wall patch is confined to the axis. A non-isolated point of a complex analytic zero set lies on a positive-dimensional component, contrary to the projection conclusion. This excludes the tip without a curvature bound or a lower bound on \(h-\alpha\).
+
+All constants here may depend on the fixed prolate reference and \(k_0\). The argument is local to the focal endpoint. On a compact frequency band a finite-subcover argument can be used once one has the uniform parabolic representation and the separate continuation on the intervening axis and physical pole collars. This note supplies the focal step at every positive reference frequency, including those where the leading axial logarithmic coefficient vanishes.

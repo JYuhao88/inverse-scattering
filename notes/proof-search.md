@@ -1,5 +1,13 @@
 # Parallel proof search and independent checks
 
+### Near-prolate perturbations on a compact frequency band
+
+Three Codex subagents worked on the focal expansion, the wall projection and the parity flux. For this round the native Danus gateway launched the standalone Codex CLI directly. The archived submissions record the exact claim, proof and verdict. The [first local statement](../experiments/danus/near-prolate/local-first.json) lacked quantified hypotheses. The [corrected local wall statement](../experiments/danus/near-prolate/local.json), [logarithmic Abel inversion and circular lift](../experiments/danus/near-prolate/log.json), and [empty-fiber projection](../experiments/danus/near-prolate/focus.json) were accepted. The [synthesis review](../experiments/danus/near-prolate/synthesis.json) accepted the deduction from its four stated component results. Its verdict gives no independent certification of those inputs. The [paper proof](near-prolate-arbitrary-inner.md) links the underlying arguments. The [Lean roadmap](lean-roadmap.md) identifies the kernel-checked parts.
+
+The [shape-parameter test](meridian-parameter-projection.md) and [signed-frequency test](static-frequency-wall-pair.md) identify what extension beyond this neighborhood would require. The [compact pole clearance](laurent-polar-compact-clearance.md) also supplies a test at a fixed, possibly large Laurent deformation under quantitative tip regularity.
+
+## Earlier parallel searches
+
 On 2026-11-30 four independent Codex CLI jobs ran concurrently using the installed `lb` profile. Their run headers reported provider `codex-lb` and model `gpt-6.2-sol`. Each received a self-contained mathematical problem. Two further jobs at high reasoning effort independently audited the meridional operator calculation and the category argument. The provider evidence identifies the route and model. It does not identify the upstream account serving any individual request.
 
 | Search question | Outcome used in the research |
