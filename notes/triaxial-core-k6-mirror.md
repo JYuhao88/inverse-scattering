@@ -8,7 +8,7 @@ Use the triaxial reference \(E\) with semiaxes \(3,2,1\), the affine radial defo
 \]
 and the incident direction \(d=(1,1,1)/\sqrt3\), now at \(k=6\). Let \(B\) be the same confocal core at \(r_0=9/25\). The [affine depth and confinement theorem](affine-radial-confocal-depth.md) applies at this prescribed positive wavenumber. It gives the actual continued core Cauchy data and puts every distinct same-data comparison compactly inside \(B\) for sufficiently small \(|\varepsilon|\). Here we additionally impose \(z\)-reflection invariance on the comparison, the same mirror already obeyed by \(\Gamma_\varepsilon\). This reflection need not preserve the incident direction.
 
-For all sufficiently small \(|\varepsilon|\), the original single traveling-wave datum at \(k=6\) distinguishes \(\Gamma_\varepsilon\) from every distinct smooth sound-soft comparison invariant under \(z\mapsto-z\), subject to the exterior and wall hypotheses of the confinement theorem. The odd core form must be positive semidefinite at a match. The exact high-mode sign and an Arb enclosure give a strict upper bound of \(-370\) on its measured real odd quadratic form at the exact ellipsoid. The strict sign persists for small \(\varepsilon\).
+For all sufficiently small \(|\varepsilon|\), the original single traveling-wave datum at \(k=6\) distinguishes \(\Gamma_\varepsilon\) from every distinct smooth sound-soft comparison invariant under \(z\mapsto-z\), subject to the exterior and wall hypotheses of the confinement theorem. The odd core form must be positive semidefinite at a match. The exact high-mode sign and an Arb enclosure give a strict upper bound of \(-340\) on its measured odd quadratic form for every unit real quadrature at the exact ellipsoid. For the real odd quadrature itself the upper bound sharpens to \(-370\). Both bounds persist for small \(\varepsilon\).
 
 ## One datum supplies the odd synthetic incidence under the common mirror
 
@@ -98,13 +98,13 @@ A second run at degree 28, height 12, and a different angular mixture, retaining
  \end{pmatrix},
  \qquad \lambda(Q^-_{\rm low})\simeq(-379.19388992,-349.99453778).
 \]
-These screens motivate certifying the first diagonal entry alone. The following enclosure carries the exact angular and radial errors.
+The following enclosures certify both the real odd quadrature and a uniform upper bound on the full matrix.
 
     python experiments/screen_triaxial_core_k6_odd.py
     python experiments/screen_triaxial_core_k6_odd.py \
       --degree 28 --height 12 --mix 0.071 --low-only
 
-## Validated negative odd direction
+## Validated bound for every real odd quadrature
 
 Use \(L=T+H/20\) to isolate the joint eigenmodes in each of the four
 real \(z\)-odd harmonic sectors. For \(\tau<38\) the angular energy identity
@@ -131,27 +131,40 @@ numerical quadrature. [Angular enclosure method](triaxial-core-finite-certificat
 For a real unit odd angular mode \(Y\), the coefficient of \(p_-\) is
 \(-i\) times that of the original traveling wave. The same relation holds
 for the radial derivative, since the signed radial charts commute with
-short-axis reflection. The real quadrature wall derivative for \(p_-\) is
-therefore the imaginary part of the original traveling coefficient
+short-axis reflection. Thus the complex odd wall derivative is \(-i a_Y\)
+with
 \[
                   a_Y=I_Y'(1)-\frac{v_Y'(1)}{v_Y(1)}I_Y(1).
 \]
+Its real and imaginary parts are \(\Im a_Y\) and \(-\Re a_Y\), respectively.
 The [Arb driver](../experiments/certify_triaxial_core_k6_odd.py) includes
 every exact odd mode with \(\tau<38\), starts the outgoing enclosure at
 \(1+9i\) from the unit terminal disk, and uses validated local steps of
 length at most \(1/20\) on the outgoing contour. It also checks the odd free
 filling denominator on each low mode. The counted dimensions of the
 four \(L<50\) sectors are \(74,67,62,68\). In total it retains 198 exact
-low modes and encloses the sum of their real odd contributions in
+low modes. It sums the real symmetric rank-one contributions to all
+three entries of the finite matrix \(Q^-_{\rm low}\), which satisfies
+\(Q^-\preceq Q^-_{\rm low}\) by the high-mode sign. The diagonal enclosure
+for the real quadrature remains
 \[
-                    (-373.171,-373.170).
+                    (Q^-_{\rm low})_{11}\in(-373.171,-373.170).
 \]
-The analytic sign of the other terms gives \(Q^-_{11}<-370\). The core
-Cauchy data converge as \(\varepsilon\to0\) by the affine continuation
-theorem. The free odd Dirichlet filling on the fixed core is bounded by its
-vertical Poincaré gap, so \(Q^-_{11}\) is continuous in the continued
-Cauchy data. Its negativity gives the claimed uniqueness within the
-reflection-invariant comparison class at the prescribed \(k,d\).
+The program also checks the rational threshold
+\[
+ \lambda_{\max}(Q^-)
+ \le \lambda_{\max}(Q^-_{\rm low})
+ \le \max\{(Q^-_{\rm low})_{11},(Q^-_{\rm low})_{22}\}
+                    +|(Q^-_{\rm low})_{12}|<-340 .
+\]
+The run gives a Gershgorin upper bound less than \(-344.2028\). Consequently \(Q^-_{11}<-370\) and \(c^\mathsf{T}Q^-c<-340\) for every
+real unit vector \(c\). The core Cauchy data converge as
+\(\varepsilon\to0\) by the affine continuation theorem. The free odd
+Dirichlet filling on the fixed core is bounded by its vertical Poincaré
+gap, so all entries of \(Q^-\) are continuous in the continued Cauchy
+data. Continuity of the largest eigenvalue preserves the strict
+phase-uniform bound for small \(|\varepsilon|\). The negative form gives
+the claimed uniqueness within the reflection-invariant comparison class.
 
     python experiments/certify_triaxial_core_k6_odd.py
 
@@ -162,3 +175,5 @@ in a sufficiently small neighborhood of that incident pair, with a common
 smallness tolerance for \(\varepsilon\). The size of that neighborhood is
 implicit. Comparisons without the short-axis reflection symmetry remain
 open at \(k=6\).
+
+The [reflected-wall identity](triaxial-k6-reflected-wall.md) gives a quantitative necessary condition for competitors which do not share the short-axis reflection.

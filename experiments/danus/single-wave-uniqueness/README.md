@@ -40,6 +40,8 @@ The [conditional final deduction](benchmark-results/4c8cad19333cae89.md) takes t
 
 The noncontained lane also recovered [coaxial uniqueness for oblique incidence](benchmark-results/2d4fc7ecd322baec.md) and the more general [rotation-invariant discrepancy chamber restriction](benchmark-results/c389d32fe32be44c.md). The [existing oblique-incidence theorem](../../../notes/uniqueness.md) gives the literature context. The exact-construction lane submitted [finitely many real point multipole centers](benchmark-results/f11eeef6b5de0d2b.md) and a [C¹ zero-patch extension](benchmark-results/7c70050ed810ab50.md). These records are native model reviews of written arguments.
 
+The new [cut-domain index inequality](benchmark-results/21f79feef85fb4ad.md) counts equality modes in both cut pieces. Its native submission was accepted after explicitly specifying the sound-soft trace and the weak trace dualities on the measuring surface. Native direction `48e5595831a4c92a` identifies the remaining six-frequency benchmark with the [asymmetric reflected-wall flux requirement](../../../notes/triaxial-k6-reflected-wall.md). The numerical values come from the repository's Arb runs.
+
 ## Inspecting this deployment
 
 From `/Users/felixjjiang/code/dev-local/research/math/danus-single-wave`, run `bin/danus status single-wave-uniqueness --json` for current worker rounds and liveness. Project-relative paths `workers/<name>/TASK.md` and `workers/<name>/logs/round_1.log` identify assignments and actual first-round execution. Native strategy records live in `global_memory/master_guidance.jsonl`. A verified mathematical result must have its own fact and verification record. The launch records establish execution.

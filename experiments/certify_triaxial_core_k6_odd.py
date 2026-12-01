@@ -1,4 +1,4 @@
-"""Certify a negative odd core defect at k=6 for body-diagonal incidence.
+"""Certify a phase-uniform odd core defect at k=6 for body-diagonal incidence.
 
 Run with python-flint, NumPy and SciPy from the repository root:
     python experiments/certify_triaxial_core_k6_odd.py
@@ -18,7 +18,7 @@ def certify_negative_odd_defect(degree):
     k = 6
     radius = arb("9/25")
     surface_factor = ((radius**2 + 8) * (radius**2 + 3)).sqrt()
-    upper_form = arb(0)
+    q00, q01, q11 = arb(0), arb(0), arb(0)
     retained = counted = 0
     for sine in (0, 1):
         for m_parity in (0, 1):
@@ -46,12 +46,14 @@ def certify_negative_odd_defect(degree):
                 )
                 incident = acb(*map(arb, mode["inc"]))
                 incident_r = acb(*map(arb, mode["inc_r"]))
-                # Real part of the true odd input (p - p composed with S)/(2i)
-                # is the imaginary traveling quadrature on the odd sector.
-                odd_real_wall = (incident_r - exterior * incident).imag
-                upper_form += weight * odd_real_wall**2
+                # The true odd input divides the odd traveling coefficient by i.
+                wall = (incident_r - exterior * incident) / acb(0, 1)
+                x, y = wall.real, wall.imag
+                q00 += weight * x**2
+                q01 += weight * x * y
+                q11 += weight * y**2
                 retained += 1
-    return counted, retained, upper_form
+    return counted, retained, (q00, q01, q11)
 
 
 def main():
@@ -60,12 +62,16 @@ def main():
     parser.add_argument("--precision", type=int, default=128)
     args = parser.parse_args()
     ctx.prec = args.precision
-    counted, retained, upper_form = certify_negative_odd_defect(args.degree)
+    counted, retained, (q00, q01, q11) = certify_negative_odd_defect(args.degree)
+    upper = max(q00.upper(), q11.upper()) + abs(q01).upper()
     print("Odd angular modes counted below the mixed cutoff:", counted)
     print("Exact low odd modes included:", retained)
-    print("Enclosure of finite upper form:", upper_form)
-    if not (arb("-373.171") < upper_form < arb("-373.170")):
+    print("Entries Q00, Q01, Q11 of the finite upper matrix:", q00, q01, q11)
+    print("Gershgorin upper bound on its largest eigenvalue:", upper)
+    if not (arb("-373.171") < q00 < arb("-373.170")):
         raise ArithmeticError("odd real quadrature interval was not certified")
+    if not upper < -340:
+        raise ArithmeticError("phase-uniform odd gap below -340 was not certified")
 
 
 if __name__ == "__main__":

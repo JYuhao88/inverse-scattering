@@ -196,6 +196,7 @@ public import InverseScattering.MirrorShellModes
 public import InverseScattering.MirrorVariationalModes
 public import InverseScattering.MixedParityJet
 public import InverseScattering.MovingBallEstimate
+public import InverseScattering.NativeWeakShellActualInner
 public import InverseScattering.NestedFoldOrder
 public import InverseScattering.NodalBridgeEnergy
 public import InverseScattering.NodalCandidates
@@ -354,6 +355,7 @@ public import InverseScattering.WallObservationPropagation
 public import InverseScattering.WallPointProbe
 public import InverseScattering.WallResidue
 public import InverseScattering.WeakShellActualInner
+public import InverseScattering.WeakShellGluing
 public import InverseScattering.WeakShellInterfaceCancellation
 public import InverseScattering.WeakShellZeroExtension
 public import InverseScattering.WireCutoffEnergy
