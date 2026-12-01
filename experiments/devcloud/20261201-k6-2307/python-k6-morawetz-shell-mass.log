@@ -1,0 +1,19 @@
+job=k6-morawetz-shell-mass host=VM-208-8-tencentos started=2026-12-01T15:13:22Z
+sector=000 count=79 inertia margin>0.2294 angle<=4.151e-09
+sector=000 retained=45 mass_lower=[3.1651829177102241574418829862726607651 +/- 8.11e-39]
+sector=001 count=74 inertia margin>0.4753 angle<=1.987e-08
+sector=001 retained=40 mass_lower=[3.2552425749622945630851597439931937220 +/- 4.64e-38]
+sector=010 count=72 inertia margin>0.03729 angle<=3.018e-08
+sector=010 retained=40 mass_lower=[3.1581376489141733187554741495753296465 +/- 3.44e-39]
+sector=011 count=67 inertia margin>0.0353 angle<=1.119e-08
+sector=011 retained=36 mass_lower=[3.2454341210506771849490100516424719178 +/- 2.55e-38]
+sector=100 count=66 inertia margin>0.3365 angle<=6.715e-08
+sector=100 retained=36 mass_lower=[3.1727208713596417027554146653385689032 +/- 4.31e-38]
+sector=101 count=62 inertia margin>3.209 angle<=9.83e-07
+sector=101 retained=32 mass_lower=[3.2439688763942319272055410539174842545 +/- 1.93e-38]
+sector=110 count=73 inertia margin>0.03641 angle<=2.253e-08
+sector=110 retained=40 mass_lower=[3.1800543613991663449668844281533953428 +/- 1.06e-38]
+sector=111 count=68 inertia margin>0.0353 angle<=3.67e-09
+sector=111 retained=36 mass_lower=[3.2535033978336813810751391475871322598 +/- 3.16e-38]
+Certified lower bound on the physical shell mass: [25.674244769624090580234506226480236811 +/- 2.16e-37]
+exit=0 ended=2026-12-01T15:15:58Z

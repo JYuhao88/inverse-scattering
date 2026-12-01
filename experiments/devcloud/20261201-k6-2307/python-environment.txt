@@ -1,0 +1,10 @@
+VM-208-8-tencentos
+Linux x86_64
+/data/home/felixjjiang/research-compute/inverse-scattering/tools/python/bin/python
+3.12.13+ (main, Nov  6 2026, 09:46:23) [GCC 12.3.1 20230912 (OpenCloudOS 12.3.1.8-9)]
+0.9.0 2.5.5 1.18.1
+Using Python 3.12.13 environment at: research-compute/inverse-scattering/tools/python
+numpy==2.5.5
+python-flint==0.9.0
+scipy==1.18.1
+Compatibility: host CPython 3.12.13+ uses the cp312 ABI. The previous macOS validation used 3.12.3; Linux package versions match exactly.

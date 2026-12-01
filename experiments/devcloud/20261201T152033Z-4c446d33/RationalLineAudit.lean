@@ -1,0 +1,5 @@
+import InverseScattering.RationalLineWitness
+
+#print axioms InverseScattering.exists_distinct_rational_fiber_sites
+#print axioms InverseScattering.not_eqOn_zero_of_rational_fiber_nonzero
+#print axioms InverseScattering.subset_of_same_farField_of_no_four_rational_line_zeros

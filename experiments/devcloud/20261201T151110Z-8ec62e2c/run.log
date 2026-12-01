@@ -1,0 +1,19 @@
+Source HEAD 0dce9ccb5a08f9e27f87036a4b25ce03405a693d plus the synchronized working tree
+VM-208-8-tencentos
+Tue Dec  1 15:11:14 UTC 2026
+python experiments/certify_triaxial_k6_wall_stress.py --threshold 3333.438
+sector=000 count=79 inertia margin>0.2294 angle<=4.151e-09
+sector=001 count=74 inertia margin>0.4753 angle<=1.987e-08
+sector=010 count=72 inertia margin>0.03729 angle<=3.018e-08
+sector=011 count=67 inertia margin>0.0353 angle<=1.119e-08
+sector=100 count=66 inertia margin>0.3365 angle<=6.715e-08
+sector=101 count=62 inertia margin>3.209 angle<=9.83e-07
+sector=110 count=73 inertia margin>0.03641 angle<=2.253e-08
+sector=111 count=68 inertia margin>0.0353 angle<=3.67e-09
+Counted L<50 modes: 561
+Gauss and azimuth nodes: 141 282
+L² reconstruction error: [1.0939546495401092693211162530333798847e-9 +/- 4.96e-47]
+Wall annular quadrature coefficients: [2.276e+3 +/- 0.470] [-235.3 +/- 0.0888] [-4.21e+2 +/- 0.608] [-9.22e+2 +/- 0.635]
+Quadrature reciprocal correction: [0.18433210695768687996092513999119664243 +/- 2.58e-39]
+Center-zero exact finite weighted norm upper: [47.713357164970713507457811034539042769 +/- 2.48e-37]
+Finite exact pressure maximum over the core upper: [3333.4377322413951494930214210710816365 +/- 1.06e-35]

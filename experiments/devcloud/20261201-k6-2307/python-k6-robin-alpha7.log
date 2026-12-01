@@ -1,0 +1,16 @@
+job=k6-robin-alpha7 host=VM-208-8-tencentos started=2026-12-01T15:09:41Z
+sector=000 count=79 inertia margin>0.2294 angle<=4.151e-09
+sector=001 count=74 inertia margin>0.4753 angle<=1.987e-08
+sector=010 count=72 inertia margin>0.03729 angle<=3.018e-08
+sector=011 count=67 inertia margin>0.0353 angle<=1.119e-08
+sector=100 count=66 inertia margin>0.3365 angle<=6.715e-08
+sector=101 count=62 inertia margin>3.209 angle<=9.83e-07
+sector=110 count=73 inertia margin>0.03641 angle<=2.253e-08
+sector=111 count=68 inertia margin>0.0353 angle<=3.67e-09
+Angular modes counted: 561
+Exact low modes retained, even and odd: 218 198
+Slit finite upper matrix Gershgorin bound: [-709.83860459633428282359006226940628020 +/- 1.99e-36]
+Alpha: 7.0000000000000000000000000000000000000
+Finite upper matrix Q00, Q01, Q11: [-668.98873 +/- 6.86e-6] [0.73980 +/- 4.98e-6] [-690.9680 +/- 1.92e-5]
+Gershgorin upper bound on the largest eigenvalue: [-668.24892526167311374327675287717020761 +/- 4.98e-36]
+exit=0 ended=2026-12-01T15:13:12Z

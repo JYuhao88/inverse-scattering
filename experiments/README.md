@@ -1,5 +1,7 @@
 # Numerical searches and interval certificates
 
+Dispatch the Python and Lake commands below through the [DevCloud launcher](../AGENTS.md). The [validation receipts](devcloud/README.md) record the remote interval certificates, full Lean build and axiom audits.
+
 Run `python experiments/certify_triaxial_core_sign.py` from the repository root with python-flint, NumPy and SciPy to reproduce the [one-wave triaxial certificate](../notes/affine-radial-benchmark-certificate.md). It recomputes the angular modes, the outgoing and interior radial enclosures, and the negative eigenvalue upper bound at \(k=5\). The [run record](triaxial-core-sign.txt) gives the tested versions.
 
 Run `python experiments/certify_triaxial_core_directions.py --grid 150` with the same environment for the [whole incidence sphere](../notes/triaxial-core-all-directions.md). The checker encloses the angular projection at calibration directions, verifies the modal approximation at 22,801 tensor-grid nodes and uses Bernstein bounds between nodes. The sharper body-diagonal certificate above uses the same physical normalization.

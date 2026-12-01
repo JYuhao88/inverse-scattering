@@ -1,0 +1,5 @@
+'InverseScattering.exists_distinct_rational_fiber_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.not_eqOn_zero_of_rational_fiber_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.subset_of_same_farField_of_no_four_rational_line_zeros' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

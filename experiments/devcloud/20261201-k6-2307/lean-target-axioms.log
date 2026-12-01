@@ -1,0 +1,8 @@
+'InverseScattering.exists_zero_patch_of_exposed_reference_wall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InverseScattering.subset_of_same_farField_of_no_local_nodal_patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InverseScattering.measure_pos_norm_gt_of_quadrature_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.focalTrace_measure_pos_norm_gt_at_six' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,5 +1,13 @@
 # Archon handoff for Danus e377db8f0205219e
 
+## Where to run follow-up work
+
+Run Archon’s Lean compilation, heavy elaboration, cache preparation and numerical certificates on DevCloud `orbenchtest`. The existing Mac orchestration can continue to plan, edit, submit and review. For each proof worktree, use the repository launcher with `--source /absolute/proof/worktree` and the requested Lake arguments. For example, from the main repository:
+
+    python3 experiments/run_remote.py --source /tmp/scattering-archon-shell-lean lake build InverseScattering.NativeWeakShellActualInner
+
+A full Archon phase may also run on DevCloud when its harness is configured there. Keep each source snapshot under `~/research-compute/inverse-scattering/runs/<run-id>/src`, with build logs and exit status in its sibling `logs` directory. Keep Archon checkpoints with the corresponding run and retrieve the proof source and bounded evidence for review. If a remote compile fails, diagnose it in the existing remote run. The Mac remains available for edits and scheduling.
+
 The handoff concerns the reverse implication in the weak interface fact. A shell Dirichlet energy mode is matched to the actual outer flux on every compact smooth test in the inner exterior. The two zero extensions should then yield a Dirichlet Helmholtz field for the inner obstacle, with the outer far field. The paper statement permits boundary contact.
 
 Archon v0.3.3 was installed in an isolated Python 3.12 virtual environment from upstream revision `3fe2618870808d8c20912ab8b5aff80af275a1de`. The detached Lean worktree starts at `af82587`, uses the repository's pinned Lean 4.35.0 and mathlib, and has a separate Lake cache. The native semantic initialization used the documented headless Codex harness and wrote the precise single-module handoff objective. Baseline Lake build, dependency axioms, and Lean LSP checks are recorded in `init.log` and the full runtime directory.
@@ -7,6 +15,7 @@ Archon v0.3.3 was installed in an isolated Python 3.12 virtual environment from 
 The first native loop selected whole-stage serial proving. This runner always injects the stage default `formalize`, so it ignored the selected per-file `mathlib-build` mode and asked for a blueprint chapter. The prover stopped at that mismatch. See `first-prover-result.md`. Resume from the same plan and use the normal per-file runner with a concurrency cap of one.
 
 ```bash
+cd "$HOME/research-compute/inverse-scattering/runs/<run-id>/src"
 archon loop . --safe --stage autoformalize --from prover --parallel \
   --max-parallel 1 --max-objectives 1 --max-iterations 1 \
   --no-dashboard --no-finalize --no-review

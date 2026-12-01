@@ -1,0 +1,7 @@
+import InverseScattering.NonanalyticWallExposure
+import InverseScattering.FocalTracePeak
+
+#print axioms InverseScattering.exists_zero_patch_of_exposed_reference_wall
+#print axioms InverseScattering.subset_of_same_farField_of_no_local_nodal_patch
+#print axioms InverseScattering.measure_pos_norm_gt_of_quadrature_energy
+#print axioms InverseScattering.focalTrace_measure_pos_norm_gt_at_six
