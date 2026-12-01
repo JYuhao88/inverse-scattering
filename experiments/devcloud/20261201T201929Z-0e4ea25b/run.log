@@ -1,0 +1,8 @@
+Source HEAD 756e5ec97e5809a4da2bf6c5de500b8ccd30a452 plus the synchronized working tree
+VM-208-8-tencentos
+Tue Dec  1 20:19:36 UTC 2026
+python experiments/certify_quartic_cone_return_area.py
+c=1 k=6 h0=1/4  Y=9/5  m=3/80
+ball-chain steps: 172
+log10(-log10(explicit area lower bound)): [53.34618336454788356381489965074178070973069730743978652638012256454712066956 +/- 2.32e-75]
+This bound is below the geometric upper bound 23*pi/36.

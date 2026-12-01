@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct conditional on the explicitly assumed ball inclusions, spectral lower bound, and sign-specific physical scattered-field measurements. The statements of signed facts 7898d4310152bd32, 2485c8ba7f3cae8b, and cb9f734c8dce2b32 were inspected; their hypotheses fit the applications and their statements contain no prohibited conditional narrowing. Sequential checking confirms the cone clearance, the single-layer estimates giving G>5 and sqrt(pi)*a/G<1/15, the global constant lower bounds, and the two-dimensional trial-space estimate 36<lambda<=405/8. These imply that the trace denominator exceeds 21/40 and sqrt(A_cert)<1/7. Convexity of I follows from its defining convex function; the surface-area monotonicity used in the proof follows from Cauchy's projection formula, checked in [Tsukerman and Veomett, Theorem 1](https://arxiv.org/pdf/1604.05815) after the arXiv theorem search returned no matching statement. The visibility sign, meridian surface density, and band estimate establish area(F_h)>pi/2 for every h>=2. Consequently the displayed global certificate, even with the favorable relaxation T=0, cannot contradict the entire-cap area comparison on this branch. This verifies the stated limitation of the method; it does not independently certify the numerical premises or assert existence of a matching obstacle. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

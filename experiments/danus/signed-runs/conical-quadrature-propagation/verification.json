@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement is self-contained. Facts 7898d4310152bd32 and 2485c8ba7f3cae8b have compatible hypotheses and supply the common exterior cone, field agreement, chamber containment, Neumann mass bound, and downstream trace and area estimates; neither cited statement contains an unproven residual-narrowing premise. The tail witness follows from the physical single-layer bound and one full incident-wave period, for either axial direction. Cone clearance gives the claimed uniform bound M, including on V. The lift e^{kt}v is harmonic in four dimensions. Its homogeneous expansion and orthogonality justify the normalized three-ball inequality. After an arXiv-first search found no matching reference, Axler–Bourdon–Ramey Corollary 5.34 was verified directly in [Harmonic Function Theory](https://axler.net/HFT.pdf#page=106); its harmonic-ball hypotheses apply here. Ball inclusion gives the factor 1/4 and hence D0=16M exp(4kR*). The reverse iteration, replacement of the actual step count by N, and zero-step endpoint are valid. Since R0/delta=cos(theta)/2<1, slicing the four-ball yields the stated L2 constant. Common field agreement permits a common mean-zero phase, and the L-infinity bound and Cauchy–Schwarz give the stated positive lower bound for both sign norms. Substitution into the cited return estimates is valid. No hard-prohibition violation, critical error, or gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

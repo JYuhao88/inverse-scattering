@@ -148,6 +148,7 @@ public import InverseScattering.FrequencyWitness
 public import InverseScattering.FutureMeridianFloor
 public import InverseScattering.GapIntegral
 public import InverseScattering.GreenTraceProbe
+public import InverseScattering.HarmonicBallChain
 public import InverseScattering.HarmonicLiftEnergy
 public import InverseScattering.HarmonicReceiverTail
 public import InverseScattering.HarmonicSphereOrthogonality
@@ -266,6 +267,7 @@ public import InverseScattering.QuarticFarField
 public import InverseScattering.QuarticHalfspace
 public import InverseScattering.QuarticMeridianChart
 public import InverseScattering.QuarticMeridianLayer
+public import InverseScattering.QuarticReturnAreaCeiling
 public import InverseScattering.QuarticShellTrace
 public import InverseScattering.QuarticVisibleCap
 public import InverseScattering.RadialBallTraceEnergy

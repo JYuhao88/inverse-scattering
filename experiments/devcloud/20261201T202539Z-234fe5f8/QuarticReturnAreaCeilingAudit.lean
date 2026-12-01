@@ -1,0 +1,8 @@
+import InverseScattering.QuarticReturnAreaCeiling
+
+#print axioms InverseScattering.quarticReturnAreaCert_lt
+#print axioms InverseScattering.quarticReturnAreaMargin_two_six_sevenths
+#print axioms InverseScattering.quarticReturnAreaMargin_band_le
+#print axioms InverseScattering.quarticReturnAreaDensity_lower
+#print axioms InverseScattering.quarticReturnAreaDensity_bound
+#print axioms InverseScattering.quarticReturnAreaBand_gt

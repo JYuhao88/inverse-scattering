@@ -1,0 +1,4 @@
+'InverseScattering.harmonicBall_tsum_sq_le_mul_of_sq_le_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.harmonicBall_three_radii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.harmonicBall_step_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.harmonicBall_chain_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

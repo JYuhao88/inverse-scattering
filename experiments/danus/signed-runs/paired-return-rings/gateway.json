@@ -1,0 +1,25 @@
+{
+  "accepted": true,
+  "fact_id": "f1bd15037ab9d972",
+  "undefined_symbols": [
+    "(x,t)",
+    "B_{3d_*/4}(p_j)",
+    "B_{\\sigma d_*/2}",
+    "Delta",
+    "F_{h_g}",
+    "M_h(r)",
+    "M_{h_D}(5/6)",
+    "U_C",
+    "U_C(p'_j)",
+    "U_C(p)",
+    "U_C(x)",
+    "b_g",
+    "b_g+",
+    "b_g+sigma_ray(p_j−b_g)",
+    "h_g",
+    "h_ge_3",
+    "he_3",
+    "nu_I(p'_j)",
+    "p_j"
+  ]
+}

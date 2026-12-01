@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The phase selection and exterior unique continuation justify a>0. Supporting-half-space comparison gives the stated Poisson kernel bound and hemisphere integral constant. The Sobolev argument, positive-part truncations on possibly irregular W, and two-dimensional min-max argument establish the L1 trace lower bound using the full second Dirichlet eigenvalue. The projection argument proves the convex area bound, and the single-layer representation with the layer-cake estimate gives A+G sqrt(A)/sqrt(pi)>=c_V. For the quartic, the enclosing ball, spherical-mode comparison, alternating-series certificate, and rational estimates establish the stated spectral bound and denominator constant 2765. The cited spherical Bessel identities were confirmed in [DLMF 10.49.3](https://dlmf.nist.gov/10.49#E3) after the required arXiv search did not return a matching statement. The statement is self-contained, and no prohibited premises, unsupported references, or mathematical gaps were found. No field-amplitude upper bound near F is used.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

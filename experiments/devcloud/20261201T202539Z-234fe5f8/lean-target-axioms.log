@@ -1,0 +1,6 @@
+'InverseScattering.quarticReturnAreaCert_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.quarticReturnAreaMargin_two_six_sevenths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.quarticReturnAreaMargin_band_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.quarticReturnAreaDensity_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.quarticReturnAreaDensity_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.quarticReturnAreaBand_gt' depends on axioms: [propext, Classical.choice, Quot.sound]

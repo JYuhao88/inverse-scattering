@@ -1,0 +1,27 @@
+{
+  "accepted": true,
+  "fact_id": "b99a6b2e799b531e",
+  "undefined_symbols": [
+    "A_cert",
+    "A_{\\rm cert}",
+    "B_r(y)",
+    "B_{2/3}(-e_3/3)",
+    "B_{3/4}(-e_3/3)",
+    "L_I",
+    "M_h(r)",
+    "T+",
+    "c_tr",
+    "c_{\\rm tr}",
+    "he_3",
+    "nu_C(y)",
+    "nu_I(p)",
+    "u_C",
+    "u_C(p)",
+    "v_+",
+    "x_i(1-|x|^2/R^2)",
+    "z_0",
+    "z_0t(1+t^2)",
+    "ze_3",
+    "{a}"
+  ]
+}

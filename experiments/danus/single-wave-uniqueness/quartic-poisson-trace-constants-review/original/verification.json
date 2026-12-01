@@ -1,0 +1,18 @@
+{
+  "verification_report": {
+    "summary": "The general Poisson estimate, Sobolev estimate, two-sign min-max argument, convex area bound, and single-layer consequence pass the sequential check. The cited spherical Bessel identities match DLMF 10.49.3 (https://dlmf.nist.gov/10.49.E3), checked after the arXiv search returned no matching statement. The full submission is not accepted because the quartic specialization has an undefined coordinate and lacks a written certificate for its crucial numerical positivity claim. No mathematical code was executed.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement and Explicit numbers for the prescribed inner quartic at six",
+        "issue": "Hard Prohibition P6: statement is not self-contained. The expression I={r^2+r+z<1} does not define r. The wall-distance identity used in the proof requires r=|x| and z=x_3, rather than cylindrical radius or another radial parameter. The project glossary does not resolve this: its entry for r is (xi-1)/(xi+1). State the intended Euclidean coordinates explicitly."
+      },
+      {
+        "location": "Explicit numbers for the prescribed inner quartic at six: positivity of the partial sum through m=10",
+        "issue": "The alternating-series argument correctly reduces the spectral claim to positivity of an explicit rational partial sum, but the decisive assertion that this sum exceeds 1/30000 is not accompanied by a written arithmetic certificate. Its supplied verification is a Python assertion. Under the required text-only verification contract, that assertion cannot replace a reconstructed written argument. Until this small positive margin is established, the claimed Bessel-root lower bound, and consequently the stated explicit spectral bound and denominator 2765, remain unsupported."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "Define x=(x_1,x_2,x_3), r=|x|, and z=x_3 in the statement. For t_0=22467/5000, provide a written rational certificate that sum_{m=1}^{10} (-1)^{m+1} 2m t_0^{2m+1}/(2m+1)! > 1/30000, for example a common positive denominator with an explicitly positive numerator for the difference, or rigorous rational term bounds whose signed sum exceeds 1/30000. Retain the alternating-tail justification and present the subsequent numerical comparisons as written inequalities so the specialization can be checked without executing the code."
+}

@@ -1,0 +1,8 @@
+Source HEAD 756e5ec97e5809a4da2bf6c5de500b8ccd30a452 plus the synchronized working tree
+VM-208-8-tencentos
+Tue Dec  1 20:25:45 UTC 2026
+lake build InverseScattering.QuarticReturnAreaCeiling
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [2832/2833] Built InverseScattering.QuarticVisibleCap (2.5s)
+✔ [2833/2833] Built InverseScattering.QuarticReturnAreaCeiling (2.6s)
+Build completed successfully (2833 jobs).
