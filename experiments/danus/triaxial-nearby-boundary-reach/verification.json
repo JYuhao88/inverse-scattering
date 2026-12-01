@@ -1,0 +1,44 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "64195a5f60217d3cb560545218461006572367b0eb8bcfc8fe72fb7291f92231",
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "Rewrite the statement with explicit quantified hypotheses. Specify the homothetic squeeze about the ellipsoid's center; state that, within a tolerance uniform over 0<k≤K and all incident directions, any unequal matching comparison is contained in D; and state the fixed-ball low-frequency exclusion and the direct-field convergence for sequences D_j squeezing to the ellipsoid, k_j→k_*>0 and d_j→d_*. Identify the resulting reference total field and the precise local convergence used to obtain equality near infinity. Define D_b as the reference ellipsoid and K_* as the frequency bound, and use distinct symbols for the ellipsoid, exterior component, frequency bound and focal disk. Replace 'the same sequence as above' with the explicit contradiction sequence. These reductions need not be proved again if the theorem is expressly conditional on them; they must be stated precisely enough to check their use.",
+    "verification_report": {
+      "summary": "The appendix gives a coherent conditional compactness argument: boundary reach supplies signed-distance convergence and a transverse collar preserving exterior connectedness; the fixed-sphere normalization argument supplies field compactness; nodal-patch classification identifies the limit obstacle; and a vanishing common layer yields uniqueness. The external references were checked using primary-source web retrieval after the required arXiv theorem-search calls were blocked by the tool approval policy. [Privat–Robin–Sigalotti, Proposition 1, Appendix B and Lemma 2](https://arxiv.org/html/2206.04357) support the reach compactness and topology discussion. [Stefanov–Uhlmann, Theorem 1](https://www.math.purdue.edu/~stefanop/publications/obst.pdf) applies to the final smooth obstacles between common inner and outer bounds; its volume threshold can be chosen uniformly for k≤K. No incorrect external theorem application was found. Acceptance nevertheless fails the required self-contained-statement check: essential assumed reductions are named through unavailable context rather than specified as mathematical hypotheses. This verdict identifies a formulation gap, not a counterexample to the intended conditional result.",
+      "critical_errors": [],
+      "gaps": [
+        {
+          "location": "Statement, beginning with 'Assume the stated one-sided confinement'; proof paragraphs 1–2 and 4",
+          "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. In particular, 'the stated one-sided confinement' does not specify its implication, applicability conditions, or uniformity in k and incident direction. The proof needs this premise to put every unequal matching comparison inside D and hence in a common fixed ball. Likewise, the named direct-field compactness assumption does not specify the convergence and identification with the reference field needed when k_j and d_j vary. The references to a sequence 'as above' and to hausdorff-near-ball.md do not supply those missing statements in this submission. The proof also uses D_b and K_* without explicitly identifying them with the statement's reference ellipsoid and frequency bound. These assumptions may legitimately remain hypotheses of a conditional theorem, but their mathematical content and quantifiers must be stated rather than imported from an unspecified surrounding document."
+        }
+      ]
+    },
+    "undefined_symbols": [
+      "C_j",
+      "D_b",
+      "D_j",
+      "b_j",
+      "d_j",
+      "k_j",
+      "t_j(y)"
+    ]
+  },
+  "verification_id": "be08c24226c8008e",
+  "fact_stored": false,
+  "native_verdict": "wrong",
+  "verification_report": {
+    "summary": "The appendix gives a coherent conditional compactness argument: boundary reach supplies signed-distance convergence and a transverse collar preserving exterior connectedness; the fixed-sphere normalization argument supplies field compactness; nodal-patch classification identifies the limit obstacle; and a vanishing common layer yields uniqueness. The external references were checked using primary-source web retrieval after the required arXiv theorem-search calls were blocked by the tool approval policy. [Privat–Robin–Sigalotti, Proposition 1, Appendix B and Lemma 2](https://arxiv.org/html/2206.04357) support the reach compactness and topology discussion. [Stefanov–Uhlmann, Theorem 1](https://www.math.purdue.edu/~stefanop/publications/obst.pdf) applies to the final smooth obstacles between common inner and outer bounds; its volume threshold can be chosen uniformly for k≤K. No incorrect external theorem application was found. Acceptance nevertheless fails the required self-contained-statement check: essential assumed reductions are named through unavailable context rather than specified as mathematical hypotheses. This verdict identifies a formulation gap, not a counterexample to the intended conditional result.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement, beginning with 'Assume the stated one-sided confinement'; proof paragraphs 1–2 and 4",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. In particular, 'the stated one-sided confinement' does not specify its implication, applicability conditions, or uniformity in k and incident direction. The proof needs this premise to put every unequal matching comparison inside D and hence in a common fixed ball. Likewise, the named direct-field compactness assumption does not specify the convergence and identification with the reference field needed when k_j and d_j vary. The references to a sequence 'as above' and to hausdorff-near-ball.md do not supply those missing statements in this submission. The proof also uses D_b and K_* without explicitly identifying them with the statement's reference ellipsoid and frequency bound. These assumptions may legitimately remain hypotheses of a conditional theorem, but their mathematical content and quantifiers must be stated rather than imported from an unspecified surrounding document."
+      }
+    ]
+  }
+}

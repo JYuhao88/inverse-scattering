@@ -1,0 +1,22 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "60c5e9020312df66513882134ff49b3f61852eefd7e3e79f392e283dcc91cf31",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "21e54c1c70c3f249",
+    "undefined_symbols": [
+      "D_b"
+    ]
+  },
+  "verification_id": "5b35f34113649967",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct under the explicitly assumed one-sided confinement conclusion, with D_b identified with E and K_* with K. Sequential verification: the strict spectral margin permits a positive squeeze tolerance satisfying (1+epsilon)^(-2) lambda_3(E)>K^2. Confinement places any matching competitor C inside D; distinct smooth solids then leave a nonempty open component Omega of D minus closure(C). Equality of far fields gives equality of total fields in the connected exterior of D, so the total field for C vanishes on the outer portions of the chamber boundary; its own Dirichlet condition gives vanishing on the remaining portions, including contact points. Smoothness of C gives finite H^1 norm and continuous boundary values on the bounded chamber. The stated zero-trace truncation is valid even for an irregular chamber: for either real component f, the functions sign(f)(|f|-delta)_+ have compact support in Omega and converge to f in H^1, establishing membership in H_0^1(Omega). A real linear dependence of the two components on Omega would extend by analytic continuation to the connected exterior of C. Along the incident direction, the resulting identity would read a cos(kr)+b sin(kr)+O(1/r)=0, which forces a=b=0 for k>0. Thus k^2 has at least two independent real chamber eigenfunctions. Simplicity of the first Dirichlet eigenvalue on a bounded connected open set gives a ground-state eigenvalue strictly below k^2; this fact does not require a smooth chamber boundary (also confirmed in [Ramification of multiple eigenvalues for the Dirichlet-Laplacian in perforated domains](https://www.sciencedirect.com/science/article/abs/pii/S002212362200338X)). Orthogonality between distinct eigenspaces makes the three-dimensional trial space have Rayleigh quotient at most k^2. Zero extension, min-max, domain monotonicity, and homothetic scaling yield the claimed contradiction uniformly over the stated frequency band and directions. The one-dimensional slab Poincare estimate proves the sufficient condition 2cK<pi; the other semiaxes can grow without changing it, establishing the size observation. The relative nodal-count.md link is unavailable locally, but no additional premise from it is needed for this argument. No hard-prohibition violation, critical error, or mathematical gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

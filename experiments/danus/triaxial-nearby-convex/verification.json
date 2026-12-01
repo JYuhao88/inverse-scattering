@@ -1,0 +1,53 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "a606a81c5692055211a1bf9c0e679fe447b1e5f78c430cb46fa038bc491917f5",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "4c741de2b2abf8f8",
+    "undefined_symbols": [
+      "A_T",
+      "B_j",
+      "C_j",
+      "D_b",
+      "D_j",
+      "G_j",
+      "L_1",
+      "L_2",
+      "L_i",
+      "O(r^{-1})",
+      "O(|x|^{-1})",
+      "P(r)",
+      "U(0,\\omega)",
+      "X(q,\\omega_e(q,t)",
+      "Y_j",
+      "Y_j(0)",
+      "Y_j(r)",
+      "Y_j(r_b)",
+      "a_1",
+      "a_2",
+      "a_3",
+      "a_3+r",
+      "a_3I",
+      "a_3T",
+      "a_3t_j",
+      "d_j",
+      "h_j",
+      "k_j",
+      "omega",
+      "q_b",
+      "r_b",
+      "t_j"
+    ]
+  },
+  "verification_id": "c937ae433bb8b04c",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct under the continuation, complex-meridian, separated-operator, endpoint-regularity, and compactness hypotheses explicitly assumed in the statement. This verdict does not independently establish those assumed triaxial results. Sequential verification confirms the following. Uniform far-zone control confines all comparisons to a fixed ball; the discrepancy-volume bound then excludes sequences of distinct matches with frequencies tending to zero. The discrete axial zeros and analytic transverse dependence give only countably many exceptional meridians. Measurability, Fubini, and the moving-coordinate diffeomorphism justify the almost-everywhere zero-free escape curves. These curves imply vanishing one-sided discrepancy volume, and the nonzero Dirichlet chamber eigenfunction yields the claimed containment. The chamber argument, including irregular-boundary approximation, agrees with [Stefanov–Uhlmann, Proposition 1 and its proof](https://www.math.purdue.edu/~stefanop/publications/obst.pdf). For convex comparisons, homogeneous Dirichlet lifting makes [Graham–Pembery–Spence, Theorem 2.5](https://arxiv.org/pdf/1801.08095) applicable with constant coefficients and uniformly bounded source radius on a positive frequency band; its estimate requires no uniform inradius. Connectedness of the complement of the two convex compact sets and the assumed nonextension property force the focal disk into the Hausdorff limit. In the flat case, the fiber estimate forces zero face traces. Angular compactness forces the deficit eigenvalues to diverge, so radial integration by parts eliminates all high modes; weak decay of the incident waves contradicts the remaining finite angular span. For a full-dimensional limit, Sobolev traces and coarea exclude boundary patches away from the reference wall and focal disk. Convexity and connectedness then identify the limit with the reference ellipsoid, and Stefanov–Uhlmann Theorem 1 excludes distinct matches in the resulting thin layer. The compactness argument provides uniformity in incident direction and positive frequency, including frequencies approaching zero. External theorem search was attempted but blocked by the tool approval policy; the cited primary papers were checked through web retrieval instead. No applicable hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

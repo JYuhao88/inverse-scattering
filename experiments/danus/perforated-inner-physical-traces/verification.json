@@ -1,0 +1,49 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "86b99b88c94c98621e70dcc6e50f1947c28d159a8bd734a6754fd9d03099ced2",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "013c41b2e29b8172",
+    "undefined_symbols": [
+      "A_Cj",
+      "A_D",
+      "A_E",
+      "A_{C_\\delta}",
+      "A_{C_j}",
+      "A_{E_{h_j}",
+      "B_L",
+      "C_j",
+      "C_k",
+      "Delta",
+      "E_h",
+      "E_{h_1}",
+      "E_{h_2}",
+      "E_{h_j}",
+      "O(\\delta)",
+      "T_k",
+      "d_H",
+      "gamma",
+      "h_1",
+      "h_2",
+      "h_j",
+      "p_0",
+      "u_Cj",
+      "u_D",
+      "u_E",
+      "u_j",
+      "u_{C_j}(\\cdot-v_j)",
+      "v_j"
+    ]
+  },
+  "verification_id": "1f46fa5fdfdb2802",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct under the explicitly permitted scattering, spectral, and trace results. Sequential verification: (1) Connectedness of E and its exterior implies connectedness of its smooth boundary. The regular-level construction produces a smooth connected wall with a window connecting its inner and outer complementary regions; containment, vanishing volume, and Hausdorff convergence follow from the tubular coordinates. (2) The fiber estimate forces every bounded weak limit of zero-extended lifts to have zero trace on the reference boundary. Nonresonance inside and outgoing uniqueness outside identify normalized limits as zero, and the signed DtN energy estimate excludes unbounded norms. For the unnormalized sequence, the energy identity and weak lower semicontinuity of the nonnegative boundary quadratic form correctly upgrade convergence to strong H1 convergence. Interior estimates and the enclosing-sphere representation give uniform far-field convergence. (3) The min-max and unique-continuation argument proves strict monotonicity of each ordered Dirichlet eigenvalue for the nested inner references, allowing a sequence avoiding resonance. Convergence for these references requires only exterior uniqueness because their zero extensions vanish on every fixed compact subset of E. The diagonal choice therefore works at every fixed positive frequency. Small translations preserve containment, topology, volume, and convergence, while their angular phase factor ensures strictly positive discrepancy whenever equality previously occurred. (4) Strong H1 convergence on a fixed exterior collar gives the Dirichlet trace convergence and, through the displayed Green-identity estimate, the physical normal-trace convergence with the specified common normal. No exact shell resonance is inferred. No hard-prohibition violation was found. The relative markdown reference was unavailable in the supplied workspace; its DtN content is explicitly permitted by the statement and was independently corroborated by Lemma 2.3 and equations (3.3)-(3.4) of [Lafontaine, Spence and Wunsch, A sharp relative-error bound for the Helmholtz h-FEM at high frequency](https://www.math.univ-toulouse.fr/~dlafonta/papers/NM_LSW21.pdf). The required theorem-search call was blocked by the tool approval policy, so reference verification used the web-search fallback. No mathematical computation was executed.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

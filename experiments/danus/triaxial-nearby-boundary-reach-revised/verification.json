@@ -1,0 +1,28 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "4d920ce134a2d2429135a0ab1fdf0d36c8212a5a03eaab326e1520ee3de5e148",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "029855f69fce4524",
+    "undefined_symbols": [
+      "C_j",
+      "D_b",
+      "D_j",
+      "b_j",
+      "d_j",
+      "k_j",
+      "t_j(y)"
+    ]
+  },
+  "verification_id": "29e3df68fcf2ed97",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct conditional on the explicitly assumed facts (1)-(4); it does not independently establish those hypotheses. Sequential checking gives the following conclusions. Confinement places all competitors in a fixed ball, and the low-frequency exclusion in (2) ensures a positive limiting frequency. Uniform boundary reach gives a nonempty C^{1,1} limit with signed-distance convergence. The transverse-collar construction supplies ambient diffeomorphisms preserving the interior and exterior sides, so connectedness of the exterior survives. The cited compactness and topology results use the same two-sided boundary-reach convention: see [Privat-Robin-Sigalotti, Proposition 1, Appendix B, and Lemma 2](https://arxiv.org/html/2206.04357). The proof also supplies the ambient extension needed for the exterior-connectivity conclusion.\n\nThe normalized variational argument is valid under (4): zero extensions have a weak H^1 and strong L^2 limit, compact-subset inclusion gives zero trace on the limit obstacle, and exterior test-function density together with strong convergence of the DtN adjoints gives the homogeneous limiting problem. Exterior uniqueness annihilates this limit; the nonpositive real DtN quadratic part then forces the gradient norms to vanish, contradicting normalization. Restoring the incident lift and using (2) identifies the physical limit with U outside the enclosing ball.\n\nFor the unbounded component E, every boundary point off K admits a connected local exterior graph chart. Its wall has zero trace for U, so hypothesis (3) places that wall in Gamma. The nonempty interior of L meets D_b minus K because K has empty three-dimensional interior. Connectedness of D_b minus K therefore excludes it from E. This yields E equal to the exterior of D_b; connectedness of the exterior of L then forces L to equal the closed reference solid. Signed-distance convergence gives a common homothetic squeeze for C_j and D_j. Its volume eventually falls below (4 pi/3) K_*^{-3}, which is no larger than (4 pi/3) k_j^{-3}; [Stefanov-Uhlmann, Theorem 1](https://www.math.purdue.edu/~stefanop/publications/obst.pdf#page=2) applies to the smooth obstacles and proves the contradiction. No hard-prohibition violation or substantive gap was found. The required arXiv theorem-search calls were attempted but blocked by the session approval policy; the cited statements and their definitions were verified directly in the primary papers using web retrieval.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

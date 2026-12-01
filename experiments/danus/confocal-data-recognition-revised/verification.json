@@ -1,0 +1,41 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "9071269cbde48a5e10fff6e94c5e1910cabf3663afbf790cc30b7c1662e0e368",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "d4f23747725c3dd0",
+    "undefined_symbols": [
+      "A_0",
+      "A_{\\ell h}",
+      "B_0",
+      "D(r)",
+      "D_b",
+      "Delta",
+      "O(r^{-1})",
+      "O(r^{-2})",
+      "Y_{\\ell h}",
+      "a_3",
+      "a_j",
+      "beta",
+      "h_{\\ell h}",
+      "omega",
+      "p_{\\ell h}",
+      "p_{\\ell h}(r)",
+      "p_{\\ell h}(r_*)",
+      "t_{\\ell h}",
+      "x_3",
+      "x_j"
+    ]
+  },
+  "verification_id": "0c648210836c8959",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "Correct as a conditional recognition lemma under the explicitly adopted separation, spectral, continuation, nodal-patch, and shell-exclusion hypotheses. These hypotheses are not independently proved or certified by this verdict. Sequentially: the auxiliary ellipsoid Dirichlet problem constructs a nonzero outgoing single mode; Rellich uniqueness establishes its normalization and identifies the projected coefficients of every realizing body's scattered field on the far tail. The eigenvalue bounds give an O(1+ell) bound for the scaled first-order radial system on compact positive intervals, so propagation changes only the exponential constant in the factorial estimate. This proves testing-radius independence and, using hypothesis (a), necessity. For sufficiency, hypothesis (a) supplies continuation and angular growth, hypothesis (b) supplies the nodal-level conclusion, and hypothesis (c) supplies uniqueness of the positive nodal level. A nonempty open realizing solid guarantees an exposed boundary patch outside the focal disk. The final topology argument correctly uses connectedness of the ellipsoid interior minus the disk, its exterior, and the realizing body's exterior to exclude hidden solid components and cavities and obtain equality of the solids. The linked specialist notes are used for results expressly adopted as hypotheses or proved in the supplied topology section; no additional unverified result from those notes is needed. No hard-prohibition violation was found. The arXiv theorem-search call was blocked by tool approval policy; web fallback verified the applicable exterior Dirichlet and Rellich results in Colton and Kress, Lemma 2.2 and Theorems 2.4–2.5, with matching positive real frequency, radiation condition, and smooth-obstacle context: [Inverse Scattering](https://num.math.uni-goettingen.de/bibi/preprintserie/preprints/kress/colton-kress-2009.pdf).",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

@@ -1,0 +1,63 @@
+# Vanishing-volume inner walls can approximate the full far field
+
+Let \(E\subset\mathbb R^3\) be a nonempty bounded connected smooth solid with connected exterior. Fix \(k>0\) and one real unit incident direction \(d\). There are nonempty smooth connected sound-soft solids \(C_j\Subset E\), each with connected exterior, such that
+\[
+       |C_j|\longrightarrow0,\qquad
+       \left\|A_{C_j}(\cdot;k,d)-A_E(\cdot;k,d)\right\|_{C(S^2)}
+           \longrightarrow0 .
+\]
+Their closures can moreover converge in Hausdorff distance to \(\partial E\), while staying a positive Hausdorff distance away from the solid \(\overline E\). At the prescribed \(k,d\) the approximating amplitudes can be chosen different from \(A_E\) at every step. This excludes a uniform positive separation bound over all strictly contained smooth comparators under a volume deficit alone. The asserted convergence concerns the complete complex amplitude. Exact equality at any finite step is a separate question.
+
+## A smooth connected inner wall with one window
+
+Write \(\Gamma=\partial E\), which is connected. Indeed, each connected component of the smooth boundary separates space into two sides by Jordan–Brouwer. Connectedness puts \(E\) and its exterior entirely on opposite sides of that component. A neighborhood of any other boundary component disjoint from the first would contain points of both sides, which is impossible.
+
+Use inward tubular coordinates \(x=p-t\nu(p)\), \(p\in\Gamma\), with \(|t|<t_*\), and fix \(p_0\in\Gamma\). In a coordinate disk centered at \(p_0\), choose a smooth radial bump \(0\le b_\delta\le2\), supported on a disk of coordinate radius tending to zero. It is larger than one near the center and strictly decreasing through the value one, with \(\{b_\delta\ge1\}\) a closed disk contained in the coordinate chart. Set
+\[
+ C_\delta=\left\{p-t\nu(p):
+           \left(\frac{t-2\delta}{\delta}\right)^2+b_\delta(p)<1\right\}
+\]
+inside the tubular region, for \(3\delta<t_*\). This is equivalently \((t-2\delta)^2<\delta^2(1-b_\delta(p))\), with \(1-b_\delta\) valued in \([-1,1]\) and identically one off the shrinking chart disk. Its closure lies in \(\delta\le t\le3\delta\). The defining level is regular: its \(t\)-derivative vanishes only at \(t=2\delta\), where a level-one point has \(b_\delta=1\) and \(db_\delta\ne0\). This yields a smooth boundary, including its rounded window edge. The wall retracts along its interval fibers to \(\{b_\delta<1,\ t=2\delta\}\), which is connected because removing a closed coordinate disk from a connected surface leaves a connected surface. The exterior is connected as well. In each normal fiber, a point outside the closed wall can move directly to either its inner or its outer side. The truncated core on the inner side is connected for small \(\delta\) by the tubular deformation, and the original exterior is connected. A normal fiber through \(b_\delta>1\) joins these two open regions. Thus every exterior point can reach infinity. The tubular Jacobian is bounded independently of \(\delta\), so \(|C_\delta|=O(\delta)\). Outside the shrinking window \(C_\delta\) lies a distance \(2\delta\) from the reference boundary at its fiber centers. The shrinking window and this observation give Hausdorff convergence of \(\overline C_\delta\) to \(\Gamma\).
+
+## Field convergence away from an interior resonance
+
+First suppose \(k^2\) is outside the Dirichlet spectrum of the solid \(E\). Choose a fixed enclosing ball \(B_L\) and a smooth cutoff \(\eta\) equal to one near \(\overline E\) and zero near \(\partial B_L\). Set \(p(x)=e^{ikd\cdot x}\). If \(u_\delta^s\) is the outgoing correction for \(C_\delta\), then \(w_\delta=u_\delta^s+\eta p\) has zero Dirichlet values on \(\partial C_\delta\) and extends by zero in \(C_\delta\) to \(H^1(B_L)\). Its fixed volume source is \((-\Delta-k^2)(\eta p)\), supported away from \(\overline E\). The exact outgoing Dirichlet-to-Neumann map \(T_k\) acts at the outer sphere. Its real quadratic form is nonpositive in this spherical geometry. [Fixed-sphere estimates and the outgoing variational formulation](hausdorff-near-ball.md#direct-fields-under-a-two-sided-squeeze)
+
+Any sequence of these lifted fields bounded in \(H^1(B_L)\) has all its weak limits zero in trace on \(\Gamma\). The same claim holds after normalization by the \(H^1\) norm. To see it, take a compact wall patch disjoint from \(p_0\). For small \(\delta\) every normal fiber over this patch contains an interval of \(C_\delta\) centered at \(t=2\delta\). In almost every fiber the \(H^1\) representative of the zero-extended function therefore vanishes at \(2\delta\). The one-dimensional Cauchy–Schwarz inequality bounds the squared trace at \(t=0\) by \(2\delta\) times its normal derivative energy on \(0<t<2\delta\). Integrate over the patch, using the fixed positive Jacobian lower bound. The traces converge strongly to zero in \(L^2\) on each such patch. By the fixed trace map and exhaustion, the limit has zero trace on \(\Gamma\), since the omitted point has surface measure zero.
+
+If the \(H^1(B_L)\) norms were unbounded, divide by them and take a weak \(H^1\), strong \(L^2\) subsequential limit \(w\). Its limits separately in \(E\) and in \(B_L\setminus\overline E\) solve the homogeneous equation. Indeed, tests supported away from \(\Gamma\) eventually avoid every \(C_\delta\), and tests up to the fixed outer sphere pass the outgoing condition through weak trace convergence. Density gives the corresponding weak Dirichlet problems, using the zero trace just proved. The interior limit vanishes by nonresonance, and the exterior limit vanishes by outgoing uniqueness. On the other hand the real part of the normalized energy identity and \(\Re\langle T_k g,g\rangle\le0\) give
+\[
+ \|\nabla w_\delta^{\rm norm}\|_2^2
+     \le k^2\|w_\delta^{\rm norm}\|_2^2+o(1).
+\]
+The right side tends to zero, contradicting the unit \(H^1\) norm. This proves the uniform bound.
+
+The same limit argument for the unnormalized fields now gives zero inside \(E\), and the lifted physical field for \(E\) outside, by uniqueness on both sides with the fixed source. On any annulus separated from \(\overline E\) and the artificial sphere, interior estimates upgrade convergence to \(C^1\) on compact subsets. In particular a common real enclosing sphere strictly inside \(B_L\) gives convergence of the scattered Cauchy data. The far-field Green formula on that sphere then gives uniform convergence of \(A_{C_\delta}\) on \(S^2\).
+
+In fact the zero-extended lifts converge strongly in \(H^1(B_L)\). With \(g_\delta=\gamma w_\delta\) on the enclosing sphere, the real energy identity reads
+\[
+ \|\nabla w_\delta\|_2^2-\Re\langle T_k g_\delta,g_\delta\rangle
+ =k^2\|w_\delta\|_2^2+\Re\langle f,w_\delta\rangle .
+\]
+The right side tends to its counterpart for the weak limit. This limit obeys the same identity by the two limiting Dirichlet problems. The nonnegative continuous quadratic form \(-\Re\langle T_k g,g\rangle\) is weakly lower semicontinuous in the trace space. Subtract its lower bound from the identity and use weak lower semicontinuity of the gradient norm to obtain convergence of gradient norms, hence strong convergence. The same argument applies to the inner parallel reference sequence below. The incident term added back to the lift, \((1-\eta)p\), vanishes near every solid in question. Thus the conclusion holds for total fields extended by zero through their own solids.
+
+## Arbitrary fixed frequency by nested nonresonant references
+
+For small \(h>0\), let \(E_h\) be the inward parallel solid of \(E\). The tubular isotopy keeps the solid and its exterior connected. These are strictly nested smooth domains with \(E_{h_2}\Subset E_{h_1}\) for \(h_2>h_1\). Every ordered Dirichlet eigenvalue, counted with multiplicity, increases strictly as \(h\) increases. For strictness, if two such ordered eigenvalues agreed, extend the first \(m\) eigenfunctions of the smaller region by zero into the larger. A nonzero vector in their span orthogonal to the first \(m-1\) larger-domain modes would attain the common Rayleigh value there, hence be a larger-domain eigenfunction. Its vanishing on the open removed collar contradicts interior unique continuation. Consequently each ordered eigenvalue takes the value \(k^2\) for at most one \(h\). One can choose \(h_j\downarrow0\) avoiding this countable set.
+
+The same fixed-sphere limit method gives \(A_{E_{h_j}}\to A_E\) uniformly. In this application any \(H^1\) limit of zero-extended lifted fields already vanishes throughout \(E\), since the inward solids eventually contain every fixed compact interior subset. No interior nonresonance of \(E\) is needed for this step. Apply the nonresonant construction to each \(E_{h_j}\), choosing its wall sufficiently thin, and its window sufficiently small, that \(|C_j|<1/j\), \(d_H(\overline C_j,\partial E_{h_j})<1/j\), \(\|A_{C_j}-A_{E_{h_j}}\|_{C(S^2)}<1/j\), and the two zero-extended total fields differ by less than \(1/j\) in \(H^1(B_L)\). The two asserted limits follow by the triangle inequality. For strict discrepancy at every step, if an approximant has \(A_{C_j}=A_E\), translate it by any nonzero \(v_j\) with \(|v_j|<1/j\) and less than half its clearance from \(\partial E\). Its far field is multiplied by \(e^{ik(d-\widehat x)\cdot v_j}\). The old amplitude is nonzero on an open angular patch: identically zero would make the outgoing part zero by Rellich, contrary to the Dirichlet condition for the incident plane wave. On an open sphere patch the phase cannot equal one identically for \(v_j\ne0\), since \(\widehat x\cdot v_j\) is nonconstant there. For each fixed approximant the translated total is exactly \(e^{ikd\cdot v_j}u_{C_j}(\cdot-v_j)\), including its zero extension. Strong continuity of translations locally in \(H^1\) allows a further reduction of \(|v_j|\) so that the change in this norm on \(B_L\) is below \(1/j\). This gives a strict discrepancy while preserving containment, topology, volume and convergence. In particular \(d_H(\overline C_j,\overline E)\to d_H(\partial E,\overline E)>0\), since \(E\) contains an interior ball.
+
+## Consequence for the Neumann matching strategy
+
+Use the same outward normal of \(E\) for both fields and denote the two physical total fields by \(u_j,u_E\). In a fixed smooth exterior collar of \(\Gamma\), their difference solves the homogeneous Helmholtz equation and tends to zero strongly in \(H^1\). Continuity of the Dirichlet trace and of the weak normal trace on this solution space give
+\[
+ \|u_j|_\Gamma\|_{H^{1/2}(\Gamma)}\to0,\qquad
+ \|\partial_\nu u_j-\partial_\nu u_E\|_{H^{-1/2}(\Gamma)}\to0.
+\]
+For the second bound lift any \(H^{1/2}(\Gamma)\) test to \(H^1\) of the collar with zero trace on its other boundary. Green's identity bounds the pairing by the product of its trace norm and \(C_k\|u_j-u_E\|_{H^1(\text{collar})}\). This compares the two **physical** Cauchy data. The constructed inner fields have a small Dirichlet residual on the outer wall; they are not asserted to lie in an exact Dirichlet shell eigenspace at \(k^2\).
+
+These perforated walls can therefore evade a uniform far-field gap while having smooth connected solid and exterior at every finite step. This does not decide whether any distinct strictly inner wall can have *exactly* the same datum. For example the [triaxial reference uniqueness theorem](triaxial-moving-meridian.md) excludes exact equality for its reference even though this approximation applies.
+
+## Axial and equatorial symmetry
+
+For a sphere or a spheroid of revolution centered at the origin, take the two congruent shrinking coordinate disks at the two axis poles as windows, with bumps invariant under axial rotation and interchanged by equatorial reflection. For example on the reference wall one can use two smooth functions of the signed normalized axial coordinate supported close to its maximum and minimum, each crossing the value one on a regular latitude. The projected wall is the sphere minus two closed caps and stays connected. Either window joins the connected core to the exterior. The above trace argument omits just the two poles and is unchanged. At a resonant frequency one can use smaller homothetic references avoiding the countable resonant scales, so the construction preserves both symmetries throughout the diagonal choice. The exact one-wave reference theorems for the [sphere](ball-nodal-rigidity.md) and [spheroid](spheroidal-oblique-projection.md) already distinguish every finite approximant, so the translations are unnecessary here. This construction imposes no prescribed shell eigenspace multiplicities.

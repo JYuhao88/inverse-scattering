@@ -1,0 +1,39 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "4a5349164f10ee82a116d8daaff17235fc8e2e67b0fff4103871cc50e809dd13",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "3c86f7ed78950089",
+    "undefined_symbols": [
+      "K_1",
+      "K_2",
+      "O(1/|\\log\\epsilon|)",
+      "O(r)",
+      "V_0(R\\omega)",
+      "V_0(\\omega)",
+      "V_1(R\\omega)",
+      "V_1(\\omega)",
+      "X(s,\\omega)",
+      "X(s,ω)",
+      "alpha",
+      "beta",
+      "omega",
+      "s_b",
+      "theta",
+      "x_1",
+      "x_2",
+      "x_3"
+    ]
+  },
+  "verification_id": "70602ff968ff7cf0",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct under the stated continuation and regularity hypotheses. Checked in textual order: the signed chart parametrizes the disk complement and is locally invertible across each open face; the assumed analytic Cartesian germs make both face Cauchy traces real analytic, so their matching on one patch propagates throughout the connected disk interior. The sign in the first-derivative matching identity is correct. Smoothness on the entire signed cylinder, together with compactness of the sphere, supplies uniform boundedness near the rim. The logarithmic cutoff has vanishing Dirichlet energy; the stated Caccioppoli and distributional arguments therefore remove the rim after the interior faces have been glued. Entire outgoing uniqueness then contradicts the sound-soft boundary condition for the nonvanishing incident plane wave. The separating-half-space ray argument proves connectedness of the complement of two disks, allowing Rellich uniqueness and analytic continuation to identify the fields there. Any unequal disks would then furnish a forbidden bilateral extension patch. Finally, the common disk determines the center, principal axis lines and squared-semiaxis differences, hence the confocal family. The scattering uniqueness results match [Colton, Theorem 3.1](https://library2.msri.org/books/Book47/files/colton.pdf) and [Erhard, Theorem 6.10](https://ediss.uni-goettingen.de/bitstream/handle/11858/00-1735-0000-0006-B402-4/erhard.pdf), whose theorem texts were available through web search after the required arXiv-tool attempts were blocked by the environment. No hard-prohibition violation, critical error, or mathematical gap was found. This acceptance is conditional on the explicitly assumed continuation properties; it does not establish those properties for arbitrary triaxial scatterers.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

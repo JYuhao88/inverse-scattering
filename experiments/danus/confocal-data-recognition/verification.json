@@ -1,0 +1,51 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "f912a5e86d4b3bb078e6478d81f4b7dbb7c8d51d73f4b11053149698d4c5be54",
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "Make the statement self-contained by specifying the confocal coordinate map and focal disk in terms of the two gaps, the joint angular operators and degree indexing, and the radial ODE with its separation constants. State the separation identities being assumed. For the quantitative compact-interval transfer claim, supply the uniform coefficient/spectral bounds that make the scaled first-order matrix O(1+ell), followed by the Gronwall argument, or explicitly include that transfer estimate among the hypotheses. Hypotheses (a)-(c) may remain assumptions of this conditional lemma; they need not be reproved merely to establish the conditional conclusion.",
+    "verification_report": {
+      "summary": "The proof was checked in textual order. Hypotheses (a)-(c) are explicitly assumed, so their use is not an unproven reduction or a prohibited citation of the problem statement. Conditional on a precise separation framework and those hypotheses, the necessity, nodal-level argument, and exterior-component topology are coherent; connectedness of the realizing body's exterior is used in the final identification. However, the submission does not supply the definitions and separation identities needed to specify and check its coefficient criterion. Strict acceptance therefore fails on self-containment, rather than on a demonstrated counterexample to the conditional recognition implication.",
+      "critical_errors": [],
+      "gaps": [
+        {
+          "location": "Statement, definition of the angular basis and radial solutions; Radial normalization and propagation",
+          "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The statement imports the joint angular basis from triaxial-complex-modes.md, defines p_{ell h} only by that note's equation (4), and adopts unspecified 'classical confocal separation identities'. The angular operators, their degree indexing, the radial equation, and the relation between r and the later coordinate lambda are not supplied. The linked note is absent from the supplied workspace, and reference retrieval did not recover it; this does not establish that the note is nonexistent. These omissions are substantive because the factorial weight depends on the degree indexing and the normalization/projection argument depends on the exact separated equation. The asserted uniform exp(C'(1+ell)) transfer estimate also cannot be checked against an unspecified equation. Listing the qualitative propagation, nodal-patch, and shell hypotheses (a)-(c) does not define these underlying objects."
+        }
+      ]
+    },
+    "undefined_symbols": [
+      "A_{\\ell h}",
+      "D_b",
+      "O(r^{-1})",
+      "O(r^{-2})",
+      "Y_{\\ell h}",
+      "a_3",
+      "a_j",
+      "beta",
+      "omega",
+      "p_{\\ell h}",
+      "p_{\\ell h}(r)",
+      "p_{\\ell h}(r_*)",
+      "x_3",
+      "x_j"
+    ]
+  },
+  "verification_id": "ffdd4cd13c5568ec",
+  "fact_stored": false,
+  "native_verdict": "wrong",
+  "verification_report": {
+    "summary": "The proof was checked in textual order. Hypotheses (a)-(c) are explicitly assumed, so their use is not an unproven reduction or a prohibited citation of the problem statement. Conditional on a precise separation framework and those hypotheses, the necessity, nodal-level argument, and exterior-component topology are coherent; connectedness of the realizing body's exterior is used in the final identification. However, the submission does not supply the definitions and separation identities needed to specify and check its coefficient criterion. Strict acceptance therefore fails on self-containment, rather than on a demonstrated counterexample to the conditional recognition implication.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement, definition of the angular basis and radial solutions; Radial normalization and propagation",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The statement imports the joint angular basis from triaxial-complex-modes.md, defines p_{ell h} only by that note's equation (4), and adopts unspecified 'classical confocal separation identities'. The angular operators, their degree indexing, the radial equation, and the relation between r and the later coordinate lambda are not supplied. The linked note is absent from the supplied workspace, and reference retrieval did not recover it; this does not establish that the note is nonexistent. These omissions are substantive because the factorial weight depends on the degree indexing and the normalization/projection argument depends on the exact separated equation. The asserted uniform exp(C'(1+ell)) transfer estimate also cannot be checked against an unspecified equation. Listing the qualitative propagation, nodal-patch, and shell hypotheses (a)-(c) does not define these underlying objects."
+      }
+    ]
+  }
+}

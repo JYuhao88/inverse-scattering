@@ -1,0 +1,80 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "0b71c15b2a093c638804de56253f385c103dd8587fbbfca60ed75dc708be6cee",
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "Make the statement self-contained by defining beta_1>beta_2>0, X(s,omega)=(sqrt(s^2+beta_1) omega_1,sqrt(s^2+beta_2) omega_2,s omega_3), and U(s,omega)=u(X(s,omega)) for s>0, with the precise smooth-extension domain and analytic face-germ assumptions. For the stated conclusion, the simplest repair is to end the proof after the formula (s_b^2+beta_1,s_b^2+beta_2,s_b^2) establishes the common confocal family; delete the additional argument excluding distinct members. If stronger obstacle equality is intended, supply a verifiable signed fact or precise external theorem, or a complete derivation of the angular spectral decomposition, uniform high-mode radial sign estimate, energy identity, radial propagation, and weak-convergence contradiction in a specified fixed angular space.",
+    "verification_report": {
+      "summary": "The signed-chart geometry, analytic propagation of bilateral matching, logarithmic-cutoff removability of the rim, and connected-complement argument are valid under the intended continuation and analyticity hypotheses. They establish the requested equality of focal disks and confocality. However, the statement leaves its signed-lift hypothesis dependent on definitions in the proof, and the proof then asserts a stronger uniqueness result using an unavailable reference and an incomplete spectral argument. The required whole-proof acceptance rule therefore gives verdict wrong; this does not identify a counterexample to the stated geometric conclusion.",
+      "critical_errors": [
+        {
+          "location": "What the measured far field identifies: citation to confocal-scattering-commutation.md#direct-shell-proof",
+          "issue": "The cited confocal Dirichlet energy argument cannot be verified: the linked file is absent from the supplied workspace, and no signed fact_id or identifiable external paper/theorem is supplied. The required arXiv theorem-search call was attempted but blocked by the tool approval policy; fallback web searches found no matching theorem. Thus the reference does not provide a verified justification for excluding distinct confocal ellipsoids. This is an unavailable or inadequately specified reference, not evidence that the asserted theorem is false."
+        }
+      ],
+      "gaps": [
+        {
+          "location": "Statement: smooth lift U in the signed coordinates described below",
+          "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The coordinate map, the definition of U as a pullback, and the domain across s=0 on which smoothness is required occur only in the proof or remain implicit. These define a substantive regularity assumption and should be included in the candidate statement."
+        },
+        {
+          "location": "What the measured far field identifies: high angular modes and the remaining finite-dimensional angular span",
+          "issue": "The proposed replacement for the missing reference does not define the separated angular basis, its completeness, the radial equation, or the spectral estimate making its potential strictly negative on the whole shell for all but finitely many modes. These are substantive ingredients for triaxial Helmholtz separation. Consequently the claimed finite-dimensional angular restriction is not established. If this additional argument is retained, it must also justify propagation of the vanished radial coefficients from the shell to every larger slice by radial-equation uniqueness."
+        },
+        {
+          "location": "What the measured far field identifies: weak convergence with nonvanishing norm on large confocal slices",
+          "issue": "The last sentence does not specify the common angular Hilbert space, slice pullback, or measure in which weak convergence and the norm assertion are made. An oscillatory-integral argument and the outgoing-field estimate in that same space are needed to obtain the contradiction with a fixed finite-dimensional span. Norms on expanding physical surfaces cannot be silently identified with norms in a fixed angular space. This concerns the extra assertion excluding distinct confocal members, beyond the requested confocality conclusion."
+        }
+      ]
+    },
+    "undefined_symbols": [
+      "K_1",
+      "K_2",
+      "O(1/|\\log\\epsilon|)",
+      "O(r)",
+      "V_0(R\\omega)",
+      "V_0(\\omega)",
+      "V_1(R\\omega)",
+      "V_1(\\omega)",
+      "X(s,\\omega)",
+      "alpha",
+      "beta",
+      "omega",
+      "s_b",
+      "theta",
+      "x_1",
+      "x_2",
+      "x_3"
+    ]
+  },
+  "verification_id": "0c57a61309068dc1",
+  "fact_stored": false,
+  "native_verdict": "wrong",
+  "verification_report": {
+    "summary": "The signed-chart geometry, analytic propagation of bilateral matching, logarithmic-cutoff removability of the rim, and connected-complement argument are valid under the intended continuation and analyticity hypotheses. They establish the requested equality of focal disks and confocality. However, the statement leaves its signed-lift hypothesis dependent on definitions in the proof, and the proof then asserts a stronger uniqueness result using an unavailable reference and an incomplete spectral argument. The required whole-proof acceptance rule therefore gives verdict wrong; this does not identify a counterexample to the stated geometric conclusion.",
+    "critical_errors": [
+      {
+        "location": "What the measured far field identifies: citation to confocal-scattering-commutation.md#direct-shell-proof",
+        "issue": "The cited confocal Dirichlet energy argument cannot be verified: the linked file is absent from the supplied workspace, and no signed fact_id or identifiable external paper/theorem is supplied. The required arXiv theorem-search call was attempted but blocked by the tool approval policy; fallback web searches found no matching theorem. Thus the reference does not provide a verified justification for excluding distinct confocal ellipsoids. This is an unavailable or inadequately specified reference, not evidence that the asserted theorem is false."
+      }
+    ],
+    "gaps": [
+      {
+        "location": "Statement: smooth lift U in the signed coordinates described below",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The coordinate map, the definition of U as a pullback, and the domain across s=0 on which smoothness is required occur only in the proof or remain implicit. These define a substantive regularity assumption and should be included in the candidate statement."
+      },
+      {
+        "location": "What the measured far field identifies: high angular modes and the remaining finite-dimensional angular span",
+        "issue": "The proposed replacement for the missing reference does not define the separated angular basis, its completeness, the radial equation, or the spectral estimate making its potential strictly negative on the whole shell for all but finitely many modes. These are substantive ingredients for triaxial Helmholtz separation. Consequently the claimed finite-dimensional angular restriction is not established. If this additional argument is retained, it must also justify propagation of the vanished radial coefficients from the shell to every larger slice by radial-equation uniqueness."
+      },
+      {
+        "location": "What the measured far field identifies: weak convergence with nonvanishing norm on large confocal slices",
+        "issue": "The last sentence does not specify the common angular Hilbert space, slice pullback, or measure in which weak convergence and the norm assertion are made. An oscillatory-integral argument and the outgoing-field estimate in that same space are needed to obtain the contradiction with a fixed finite-dimensional span. Norms on expanding physical surfaces cannot be silently identified with norms in a fixed angular space. This concerns the extra assertion excluding distinct confocal members, beyond the requested confocality conclusion."
+      }
+    ]
+  }
+}

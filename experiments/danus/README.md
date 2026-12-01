@@ -272,3 +272,23 @@ Four standalone submissions passed the direct Codex native gateway. The centered
 | [critical-contact-separator](critical-contact-separator/proposal.json) | `3f54a17b0b0b198b` | [correct](critical-contact-separator/verification.json) |
 | [smooth-exposed-crossing-angle](smooth-exposed-crossing-angle/proposal.json) | `60d55acb78c90189` | [correct](smooth-exposed-crossing-angle/verification.json) |
 | [translated-ellipsoid-angle](translated-ellipsoid-angle/proposal.json) | `a6a9f382c26c6cfa` | [correct](translated-ellipsoid-angle/verification.json) |
+
+## Triaxial references and strictly contained thin obstacles
+
+The complete triaxial-reference submission includes the angular separation derivation, the physical complex mode bounds, the moving meridian and the comparison with an unrestricted smooth body. Separate submissions address focal-disk identification, the exact-data criterion, and perturbations of the reference. The perforated-wall submission concerns approximation at one fixed wave. Each entry is a native Danus model review using direct Codex. The original and revised submissions are both retained for three drafts whose assumptions or supporting references were incomplete in the isolated reviewer workspace.
+
+| Submission | Verdict | Stored fact | Report |
+|---|---|---|---|
+| [confocal-data-recognition](confocal-data-recognition/proposal.json) | wrong | — | [review](confocal-data-recognition/verification.json) |
+| [confocal-data-recognition-revised](confocal-data-recognition-revised/proposal.json) | correct | d4f23747725c3dd0 | [review](confocal-data-recognition-revised/verification.json) |
+| [perforated-inner-physical-traces](perforated-inner-physical-traces/proposal.json) | correct | 013c41b2e29b8172 | [review](perforated-inner-physical-traces/verification.json) |
+| [triaxial-bilateral-focal-cut](triaxial-bilateral-focal-cut/proposal.json) | wrong | — | [review](triaxial-bilateral-focal-cut/verification.json) |
+| [triaxial-bilateral-focal-cut-revised](triaxial-bilateral-focal-cut-revised/proposal.json) | correct | 3c86f7ed78950089 | [review](triaxial-bilateral-focal-cut-revised/verification.json) |
+| [triaxial-complex-modes](triaxial-complex-modes/proposal.json) | correct | 8d02461e0af3eb78 | [review](triaxial-complex-modes/verification.json) |
+| [triaxial-moving-meridian](triaxial-moving-meridian/proposal.json) | correct | 186b9cc4c3b95b02 | [review](triaxial-moving-meridian/verification.json) |
+| [triaxial-nearby-boundary-reach](triaxial-nearby-boundary-reach/proposal.json) | wrong | — | [review](triaxial-nearby-boundary-reach/verification.json) |
+| [triaxial-nearby-boundary-reach-revised](triaxial-nearby-boundary-reach-revised/proposal.json) | correct | 029855f69fce4524 | [review](triaxial-nearby-boundary-reach-revised/verification.json) |
+| [triaxial-nearby-convex](triaxial-nearby-convex/proposal.json) | correct | 4c741de2b2abf8f8 | [review](triaxial-nearby-convex/verification.json) |
+| [triaxial-nearby-spectral](triaxial-nearby-spectral/proposal.json) | correct | 21e54c1c70c3f249 | [review](triaxial-nearby-spectral/verification.json) |
+| [triaxial-reference-uniqueness](triaxial-reference-uniqueness/proposal.json) | correct | ba561b8f503fea25 | [review](triaxial-reference-uniqueness/verification.json) |
+| [triaxial-signed-continuation](triaxial-signed-continuation/proposal.json) | correct | 6c9911d28de6d573 | [review](triaxial-signed-continuation/verification.json) |

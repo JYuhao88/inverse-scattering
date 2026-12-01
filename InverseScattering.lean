@@ -109,6 +109,7 @@ public import InverseScattering.FlatReferencePerturbation
 public import InverseScattering.FocalAngularConcentration
 public import InverseScattering.FocalDistancePolynomial
 public import InverseScattering.FocalKernelTail
+public import InverseScattering.FocalPatchEquality
 public import InverseScattering.FocalSupport
 public import InverseScattering.FoldCandidateBarrier
 public import InverseScattering.FoldChronology
@@ -326,6 +327,9 @@ public import InverseScattering.TransparentOrdinateContacts
 public import InverseScattering.TransverseModeMoments
 public import InverseScattering.TransverseOscillatoryIntegral
 public import InverseScattering.TransverseSupportGap
+public import InverseScattering.TriaxialAngularDeficit
+public import InverseScattering.TriaxialFocalDisk
+public import InverseScattering.TriaxialMovingMeridian
 public import InverseScattering.TrialFarField
 public import InverseScattering.TwoCuspCapacity
 public import InverseScattering.TwoWallResidual
