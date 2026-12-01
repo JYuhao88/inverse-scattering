@@ -1,0 +1,53 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "c492e5829cba2f1e17eb718d6765640869d656d3e5dba2c336bbeff9add17d34",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "439c7417814cc31e",
+    "undefined_symbols": [
+      "B(p_0,\\varepsilon_\\delta)",
+      "B(p₀,εδ)",
+      "B_4((a_{h_J},0)",
+      "B_4((p_0,0)",
+      "C_0",
+      "C_P",
+      "G(P)",
+      "G_1",
+      "G_j",
+      "G_{j+1}",
+      "J_+",
+      "Omega",
+      "Psi",
+      "V(x,z)",
+      "a_h",
+      "a_{h_{j+1}",
+      "alpha",
+      "d_P",
+      "d_P(p)",
+      "g_k",
+      "g_v",
+      "h_0",
+      "h_J",
+      "h_j",
+      "h_{j+1}",
+      "kC_P",
+      "m_j",
+      "m_{j+1}",
+      "p_0",
+      "p_0+(\\varepsilon_\\delta/8)",
+      "psi",
+      "u_O"
+    ]
+  },
+  "verification_id": "13fbf698dcba38b4",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The stated uniform positive L2 gap is proved. Sequential checking validates the fiber Poincare estimate, cutoff energy identities, exponential collar attenuation, and the trace-space distance inequality. Zero extension and compactness give a uniform interior mass bound for every volume-normalized resonant mode, including varying frequencies. The harmonic lift and three-ball iteration give the exponent p = log(3)/log(8/7); the unobstructed-window source estimate then yields sigma_delta >= c exp(-C epsilon_delta^(-p)). Condition delta epsilon_delta^(-p) -> 0 makes eta_delta/sigma_delta tend to zero. Boundary Cauchy uniqueness and continuity in frequency supply a finite collection of tests with uniformly positive pairings, completing the uniform gap argument. The estimates apply to all complex linear combinations of resonant modes and do not assume simple eigenvalues. The linked background notes are not premises needed for this theorem; the required quantitative estimates are derived in the supplied proof. No applicable hard-prohibition violation or mathematical gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

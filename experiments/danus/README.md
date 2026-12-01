@@ -292,3 +292,40 @@ The complete triaxial-reference submission includes the angular separation deriv
 | [triaxial-nearby-spectral](triaxial-nearby-spectral/proposal.json) | correct | 21e54c1c70c3f249 | [review](triaxial-nearby-spectral/verification.json) |
 | [triaxial-reference-uniqueness](triaxial-reference-uniqueness/proposal.json) | correct | ba561b8f503fea25 | [review](triaxial-reference-uniqueness/verification.json) |
 | [triaxial-signed-continuation](triaxial-signed-continuation/proposal.json) | correct | 6c9911d28de6d573 | [review](triaxial-signed-continuation/verification.json) |
+
+## Fixed-energy shell spectra and perforated collars
+
+These submissions used the pinned native Danus worker gateway with direct Codex and no LB profile. Each archived receipt is checked against the proposal hash and the native ledger. Accepted entries also match their stored statement and proof. The first capacity submission combined the spectral estimate with exterior continuation assertions that lacked connected-exterior hypotheses and standalone support. The repaired submission isolates the scalar and symmetry-sector capacity theorem.
+
+The original sphere-type appendix receipt concerns a shortened standalone extract. Its reviewer flagged the omitted affine transport setup and interpreted its inner tori as mutually nested across the sequence. The revised submission specifies the affine controls and requires strict containment separately for each inner–outer pair. It establishes the membrane and two-window spectral construction.
+
+The nonanalytic triaxial review assumes the stated one-sided confinement theorem. The square-meridian review establishes the exact spectral multiplicities and simultaneous shape adjustment. The screen review separately establishes exterior and far-field convergence in its stated aperture limits, including at interior resonance. These spectral and convergence verdicts concern distinct propositions.
+
+| Submission | Verdict | Stored fact | Native receipt |
+|---|---|---|---|
+| [capped-dtn-inertia](capped-dtn-inertia/proposal.json) | correct | 204f3d8a3b587f2e | [review](capped-dtn-inertia/verification.json) |
+| [icosahedral-exact-parities](icosahedral-exact-parities/proposal.json) | correct | 7a912f9866fbb2b7 | [review](icosahedral-exact-parities/verification.json) |
+| [interior-core-capacity](interior-core-capacity/proposal.json) | wrong | — | [review](interior-core-capacity/verification.json) |
+| [interior-core-capacity-revised](interior-core-capacity-revised/proposal.json) | correct | 6817d0557ded4e31 | [review](interior-core-capacity-revised/verification.json) |
+| [nonanalytic-triaxial-neighborhood](nonanalytic-triaxial-neighborhood/proposal.json) | correct | 68c258b184d7c415 | [review](nonanalytic-triaxial-neighborhood/verification.json) |
+| [perforated-collar-transmission](perforated-collar-transmission/proposal.json) | correct | 439c7417814cc31e | [review](perforated-collar-transmission/verification.json) |
+| [resonant-screen-window](resonant-screen-window/proposal.json) | correct | cdf46aba771d77e3 | [review](resonant-screen-window/verification.json) |
+| [square-meridian-spectral-pair](square-meridian-spectral-pair/proposal.json) | correct | c181d50c3d1f2e42 | [review](square-meridian-spectral-pair/verification.json) |
+| [square-meridian-sphere-type](square-meridian-sphere-type/proposal.json) | wrong | — | [review](square-meridian-sphere-type/verification.json) |
+| [square-meridian-sphere-type-revised](square-meridian-sphere-type-revised/proposal.json) | correct | 800fcd3a231fd2bf | [review](square-meridian-sphere-type-revised/verification.json) |
+
+
+## Simultaneous exact doublets and axial comparison theorems
+
+The first assembled proof included collateral quantitative bounds but omitted their supporting parts of the appendix. Its review flagged those omissions. The revised submission gives the fixed-window diagonal argument and covers analytic ball-type pairs, their full eigenspaces, physical Cauchy convergence and the quotient Dirichlet-to-Neumann divergence.
+
+The axial squeeze and limit reviews explicitly assume the fixed-reference escape/continuation inputs listed in their proposals. The initial axial squeeze review flagged extra manuscript references; the revision derives confinement using the stipulated escape property. The connected-limit review covers the necessity of a bounded cavity. The stronger result requiring a Dirichlet resonance in such a cavity is a separate written argument.
+
+| Submission | Verdict | Stored fact | Native receipt |
+|---|---|---|---|
+| [resonant-analytic-near-matching](resonant-analytic-near-matching/proposal.json) | wrong | — | [review](resonant-analytic-near-matching/verification.json) |
+| [resonant-analytic-near-matching-revised](resonant-analytic-near-matching-revised/proposal.json) | correct | 5ed714fc91b870a2 | [review](resonant-analytic-near-matching-revised/verification.json) |
+| [axial-near-spheroid-threshold](axial-near-spheroid-threshold/proposal.json) | wrong | — | [review](axial-near-spheroid-threshold/verification.json) |
+| [axial-near-spheroid-threshold-revised](axial-near-spheroid-threshold-revised/proposal.json) | correct | b3a3e77cfca74939 | [review](axial-near-spheroid-threshold-revised/verification.json) |
+| [axial-filled-slices-finite-band](axial-filled-slices-finite-band/proposal.json) | correct | fbbc3e5456205220 | [review](axial-filled-slices-finite-band/verification.json) |
+| [axial-connected-limit-cavity](axial-connected-limit-cavity/proposal.json) | correct | 45bdd36f1cd4d4e2 | [review](axial-connected-limit-cavity/verification.json) |

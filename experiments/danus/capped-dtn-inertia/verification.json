@@ -1,0 +1,48 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "aa587377a255aaff1ba5e9ffe50f015ebc5a0469e66c16fdf03cdfa23653c067",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "204f3d8a3b587f2e",
+    "undefined_symbols": [
+      "A_i",
+      "A_o",
+      "B_L",
+      "D_i",
+      "D_j",
+      "D_o",
+      "Delta",
+      "G_i",
+      "G_j",
+      "G_o",
+      "Lambda",
+      "N_i",
+      "N_o",
+      "N_o+N_s+m_s",
+      "N_s",
+      "Omega",
+      "Q_{G_o}(u_o^f,z)",
+      "V_o",
+      "V_s",
+      "e_i",
+      "e_j",
+      "m_s",
+      "u_i",
+      "u_j",
+      "u_o",
+      "w_f",
+      "y_j"
+    ]
+  },
+  "verification_id": "f92ae87a94f1bf70",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct under the stated smoothness, nesting, connected-exterior and capped nonresonance hypotheses. Sequential verification confirms the strict domain-monotonicity argument for choosing admissible radii; the boundedly invertible Q-orthogonal decomposition V = V_o + Z; and the defect identity identifying the DtN difference with the pullback of Q. The annihilator argument correctly proves H^1-density of the controlled defects in W: boundary unique continuation identifies their annihilator in Z with V_s, and invertibility of Q on Z justifies taking the double annihilator. Approximation of finite negative-definite Gram matrices therefore transfers the negative index. Taking the spectral complement of the shell kernel removes N_s negative directions; the explicitly constructed hyperbolic block contributes exactly m_s further negative directions, yielding N_i - N_o - N_s - m_s. The displayed Gram-matrix correction is consistent with the convention that Q is linear in its first argument. Equation (3), injectivity of the defect map, and the nullity bound follow as stated. The symmetry-sector argument is valid because the domains, cap, operators and traces preserve the specified sectors. For the physical consequences, the difference of fields with the same incident wave is radiating, so Rellich uniqueness applies; at saturation, positivity and form Cauchy-Schwarz give equation (4). These scattering uniqueness statements were confirmed through the web fallback after the arXiv theorem-search tool was unavailable; see Lemmas 2.7-2.8 and Corollary 2.9 in [Chandler-Wilde, Graham, Langdon and Spence](https://www.personal.rdg.ac.uk/~sms03snc/chandlerwilde120405X.pdf). The related interface-note hyperlink is ancillary: the index argument is supplied in full and does not depend on that note. No hard-prohibition violations, critical errors or mathematical gaps were found. Verification used text-only reasoning and literature retrieval, without computational testing.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

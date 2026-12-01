@@ -1,0 +1,38 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "8cca33d058d4a67d46486fab76a6b6b5c498e3fa715c6887fe94611cbc5b8ced",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "68c258b184d7c415",
+    "undefined_symbols": [
+      "B_1",
+      "D_i",
+      "D_o",
+      "Delta",
+      "P(d,Df(y_*)",
+      "W(rx,0)",
+      "W(rx,rt)",
+      "W(x,t)",
+      "e_z",
+      "omega",
+      "p_0",
+      "p_1",
+      "p_j",
+      "p_j(x')",
+      "p_{j+2}",
+      "x_n",
+      "y_1"
+    ]
+  },
+  "verification_id": "a278794d737c4d89",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct conditional on the one-sided confinement theorem explicitly assumed in the statement; this verification does not establish that confinement theorem independently. The proof and appended contact lemma were checked in textual order. Connectedness of D and its exterior gives connectedness of the outer boundary. If that entire boundary belongs to the competitor boundary, connectedness of the competitor exterior and regular openness force equality, including for disconnected competitors. Otherwise a partial contact has nearby gap points, and the inscribed-ball construction supplies an open cone of positive gap directions. The harmonic lift satisfies the hypotheses of Kenig–Zhao, Theorem 1.1, including a finite frequency at a sufficiently small positive radius. Its value and gradient remainder estimates are precisely those required here. [Kenig–Zhao, Theorem 1.1 and (1.1)–(1.3)](https://ems.press/content/serial-article-files/39111). The scaling identity makes the leading polynomial independent of the added variable. The integral difference quotient remains valid for arbitrarily small positive gaps and forces its transverse derivative to vanish on an open tangent cone. Polynomial identity and the displayed harmonic recurrence then contradict nontriviality. In the strict-containment case, the inner total field is analytic near every outer boundary point and vanishes there by Rellich and continuity. Its squared modulus has a nonzero analytic germ. The zero-set germ has dimension exactly two: it contains the smooth boundary germ and, being defined by a nonzero analytic germ in three dimensions, has dimension at most two. Thus Malgrange's theorem applies and makes every outer boundary point analytic. The theorem and its dimension hypothesis are confirmed in [Lebl, Section 2, citing Malgrange, Chapter VI, Proposition 3.11](https://arxiv.org/pdf/0710.3801). This contradicts the assumed nonanalytic point. The radial examples are valid with the small squeeze tolerance chosen below one; analytic continuation of the ellipsoid's defining quadratic proves that a nonzero supported perturbation cannot have an everywhere analytic boundary. No uniform reach or derivative bound enters the local argument; the frequency ceiling enters through the assumed confinement tolerance. The arXiv theorem-search calls were blocked by the session approval policy, so the external statements were checked using web retrieval of the cited mathematical literature. No applicable hard-prohibition violation, critical error, or substantive gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

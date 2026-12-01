@@ -1,0 +1,44 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "c41a9adc95ff526a65bc3a911d45a155c600c061857122fa3b286ea3e7fcc5a5",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "800fcd3a231fd2bf",
+    "undefined_symbols": [
+      "C_j",
+      "E_h",
+      "E_j",
+      "F_O",
+      "F_O(0)",
+      "F_h",
+      "F_h(p)",
+      "F_h(p_h)",
+      "J_p",
+      "Psi",
+      "R_O",
+      "R_h",
+      "R_h(p)",
+      "V_j",
+      "V_j(X)",
+      "X+",
+      "a_h(z)",
+      "f_h",
+      "p_h",
+      "p_h+q",
+      "p_j",
+      "x_1",
+      "x_2"
+    ]
+  },
+  "verification_id": "d879f121a5e18e09",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 constructs a smooth embedded spherical boundary: the squared-radius equation supplies smoothness at the new axis poles, and the unchanged and modified meridian arcs join without intersections. The permitted smooth Schoenflies theorem supplies the closed three-ball topology. Step 2 correctly realizes the transported Dirichlet problems by uniformly coercive holomorphic forms on fixed reference domains. In Step 3, compactness of zero-extended solutions, shrinking-slab support, and the smooth-boundary trace characterization identify the limit form domain with H^1_0(O). The varying-input argument establishes uniform operator-norm convergence, and holomorphic convergence yields convergence of the block derivatives. The isolated full-space projection has rank four, exhausted by the two axisymmetric parity subspaces. The contraction argument therefore gives exact eigenvalue 65, the required full multiplicity, and an invertible six-entry derivative on E. The induced control fields retain horizontality, compact support away from the axis, and both symmetries. Step 4 constructs a smooth toroidal collar obstacle whose two windows connect the shallow collar to the inner core. This establishes shell and exterior connectedness, strict containment, and vanishing obstacle volume. Compactly supported tests in E eventually avoid the obstacle, giving the analogous resolvent convergence and second retuning under common ambient transports tending to identity. All hypotheses needed by these arguments are supplied. No external-paper or fact_id citations require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

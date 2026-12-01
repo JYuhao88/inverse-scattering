@@ -1,0 +1,48 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "ae105dad2bf967181e99e833142034498758b7a866543e7a4b6868593533bc33",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "fbbc3e5456205220",
+    "undefined_symbols": [
+      "(c,t)",
+      "B_M",
+      "B_a",
+      "B_s",
+      "B_{(1+\\varepsilon)a}",
+      "B_{(1-\\varepsilon)a}",
+      "B_{2a}",
+      "C_j",
+      "D_j",
+      "Delta",
+      "F_j",
+      "U(R(z)",
+      "U(\\cdot,z_*)",
+      "U(\\cdot,z_n)",
+      "a_z",
+      "ik_jz",
+      "k_j",
+      "u_{C_j}",
+      "v_j",
+      "v_j(\\cdot,z)",
+      "v_j(\\cdot,z_j)",
+      "w_j",
+      "w_j+(1-\\eta)",
+      "xi",
+      "z_j",
+      "z_n",
+      "{z}"
+    ]
+  },
+  "verification_id": "71d00d5b184c6bc7",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "Correct under the explicitly stipulated fixed-reference hypotheses. Sequential verification confirms the positive lower bound on limiting frequency, preservation of filled disk slices under Hausdorff convergence, and the moving-height Sobolev estimate giving zero trace on every positive-radius limiting slice. The normalized-lift argument is valid: horizontal escape makes the complement connected, exterior agreement forces the homogeneous limit to vanish there, the slice constraint makes it vanish on the remaining volume, and the energy inequality contradicts normalization. The exterior spherical DtN sign used here is also supported by [Gräßle–Sauter, Theorem 3.4(iii)](https://arxiv.org/html/2503.18837v1#S3.Thmtheorem4), with their parameter s=-ik and outward radial normal. Continuity of the limiting radius, transverse Sobolev traces, and the assumed isolation of off-reference meridian zeros force any positive-radius interval to follow the reference boundary. Logarithmic cutoffs remove axial collapsed limits. The final normalized discrepancy modes consequently have both unit limiting L2 norm and zero limiting support, a contradiction. The prolate focal segment and the oblate focal disk cases are handled correctly; the latter explicitly uses both stipulated disk-trace and nonextension properties. Opposite incidence follows by axial reflection. Only one discrepancy eigenfunction is needed, so the stronger two-mode hypothesis is harmlessly redundant. The reference continuation, zero classifications, symmetry, and confinement are accepted as explicit hypotheses, not independently established by the linked notes. No hard-prohibition violation, mathematical error, or unresolved gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

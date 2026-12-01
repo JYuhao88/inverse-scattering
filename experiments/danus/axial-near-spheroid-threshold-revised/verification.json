@@ -1,0 +1,39 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "84b8050aca8e2e1d91f050fb44055a9946154dcbb937704507fc873125029fdd",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "b3a3e77cfca74939",
+    "undefined_symbols": [
+      "B_a",
+      "B_j",
+      "C_j",
+      "D_j",
+      "G_j",
+      "O(1/r)",
+      "O(|x|^{-1})",
+      "SO(2)",
+      "Xu_C",
+      "alpha",
+      "j_2",
+      "j_2(2\\pi)",
+      "j_2(3\\pi/2)",
+      "k_j",
+      "theta",
+      "u_C",
+      "x_1",
+      "x_2"
+    ]
+  },
+  "verification_id": "58941aaa7b5de7a3",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "The proof is correct under the two reference inputs explicitly granted in the statement. Sequential verification: (1) Rotational covariance and Rellich give Xu_C=0 near infinity; commutation and continuation extend this throughout the connected comparator exterior. A transverse wall patch would generate an open exterior zero set, so tangency and flow invariance establish comparator symmetry without requiring a connected wall. (2) The common scattered-field tail bounds all comparators. Compact convergence and the granted escape paths imply eventual membership in the common unbounded exterior for almost every point outside S. Together with the inner squeeze, this gives vanishing one-sided discrepancy volume. The physical reference field vanishes on the entire frontier of each discrepancy chamber: on the reference wall by its boundary condition, and elsewhere by continuity from the common exterior. For each real component v, truncations sign(v)(|v|-t)_+ have compact support in the chamber and converge in H^1, establishing H^1_0 membership even for irregular chambers. Continuation ensures a nonzero mode, and Faber-Krahn contradicts the vanishing volume uniformly for k <= K. (3) Once C is confined to D, the same trace argument applies on every nonempty component of D minus the closure of C. Any real linear dependence of the two field components would continue throughout the connected exterior of C and contradict the independent cosine and sine incident phases at infinity. Thus k squared has multiplicity at least two on the chamber. Connected rotations preserve the chamber, both modes, and its positive simple ground state; the ground-state eigenvalue is strictly smaller. Zero extension and axial min-max therefore give the claimed third-level bound. (4) Spherical Bessel separation gives the first three axial levels pi squared, alpha_1 squared, and alpha_2 squared, divided by a squared. The second radial level is at least 4 pi squared divided by a squared. Simplicity of radial zeros, positivity near zero, j_2(3 pi/2)>0 and j_2(2 pi)<0 imply 3 pi/2 < alpha_2 < 2 pi. Meanwhile pi < alpha_1 < 3 pi/2. Consequently the advertised K strictly improves the unrestricted third-level criterion. Homothetic spectral bounds preserve a strict improvement for sufficiently near spherical spheroids. The analytic nonconvex example and the negative axial incidence extension also check. The relative Markdown references were unavailable, and arXiv theorem retrieval was blocked by tool permissions; no result from those references is required beyond the expressly granted inputs and the arguments reconstructed above. No prohibited substantive citation of the problem statement, unproven residual narrowing, vague classical appeal, or missing statement hypothesis was found.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

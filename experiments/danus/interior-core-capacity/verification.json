@@ -1,0 +1,65 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "f7c6e0781442e64600a6eaff584aac1a60e071d47a4cd1c67b0970c4fff61dc3",
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "For a proof of the stated capacity theorem, retain the variational argument and its spectral consequences and remove the unneeded scattering and shrinking-window assertions. State explicitly that the sector version uses a compact group of Euclidean isometries preserving O and C, invariant observation domains U, and sector-specific eigenvalue counts. If retaining the physical applications, define the sound-soft scattering problem and trace conventions; assume connected exterior domains or restrict all continuation and independence claims to components connected to infinity. Supply the shell criterion and a proof of quadrature independence separately for each standing-field parity sector, or cite accessible signed facts establishing them. Define and prove the shrinking-window Cauchy-data approximation, with its convergence topology, or omit that claim. The explicit constant in (1) needs no correction.",
+    "verification_report": {
+      "summary": "The strict Dirichlet eigenvalue comparison, dimension count, cutoff form identity, Sobolev estimate, and quadratic threshold correctly establish (1) in the scalar Dirichlet setting. The sector argument also works for real symmetry sectors of a compact group of Euclidean isometries preserving O, C, and U. The exhaustion and thin-coating consequences follow from this argument. Nevertheless, the full submitted proof fails verification because its additional scattering assertions use missing hypotheses and unsupported local references. The cited background paper was checked through web retrieval after the arXiv theorem-search tool was blocked by the approval policy: [Abatangelo et al., arXiv:1611.06750](https://arxiv.org/abs/1611.06750) concerns spectral stability using relative condenser and eigenfunction-dependent capacities. It is relevant background, but is not a source of the explicit whole-space capacity bound, which is derived directly here. No numerical or symbolic computation was used.",
+      "critical_errors": [
+        {
+          "location": "Proof paragraph 2: independence on any open shell component; final paragraph: continuation from an arbitrary wall patch",
+          "issue": "Continuation to infinity is not justified under the stated geometric hypotheses. For example, O can be a ball of radius R and C the smooth connected solid annulus a < |x| < b, with 0 < a < b < R. Then G has the bounded component |x| < a, disconnected from infinity in the complement of C. The physical exterior scattering field is not defined on that component by the exterior scattering problem; if it is extended there by zero, its real and imaginary parts are dependent. Thus the asserted independence on every shell component is false as written. Similarly, connectedness of O does not imply connectedness of its complement, so the assertion about every patch of its full boundary needs a restriction to the boundary of the unbounded exterior component. Unique continuation cannot cross the intervening obstacle material. These defects do not invalidate the purely Dirichlet capacity argument."
+        }
+      ],
+      "gaps": [
+        {
+          "location": "Proof paragraph 2: physical shell criterion and independence in each parity sector; final sentence after (2)",
+          "issue": "The scattering setup, sound-soft boundary conditions, standing fields, and their relation to the shell trace space are not defined in the statement. The paragraph relies on shell-matching.md and uniqueness.md#axial-incidence-with-a-common-mirror-plane, neither supplied nor available in the verification workspace or an accessible cited fact graph. In particular, independence of the two quadratures of a traveling plane wave does not by itself prove independence separately in the two standing-field parity sectors: their incident terms are proportional to cos(kz) and sin(kz), each real up to a constant phase. A separate radiation/uniqueness argument excluding a constant-phase standing total field is needed. The corresponding strict positivity assertion for a deficient mirror sector after (2) inherits this gap. The Gram-matrix inequality itself is valid once the required quadrature independence is established."
+        },
+        {
+          "location": "Paragraph beginning 'For m=1': shrinking-window inner fields",
+          "issue": "The assertion that shrinking-window inner fields can approach both physical Cauchy data is supported only by the unavailable relative link perforated-inner-approximation.md. No family of scattering configurations, topology of convergence, or approximation argument is supplied. Small-capacity spectral exclusion alone does not establish simultaneous approximation of physical Dirichlet and Neumann data. This additional assertion is therefore unverified, although the preceding thin-coating spectral exclusion is justified."
+        }
+      ]
+    },
+    "undefined_symbols": [
+      "A_U",
+      "B(\\sqrt{D^2+g}+D)",
+      "N_G",
+      "N_O",
+      "S_3",
+      "T_G",
+      "c_h",
+      "g_o",
+      "u_O",
+      "{g}"
+    ]
+  },
+  "verification_id": "8b2c127e81806896",
+  "fact_stored": false,
+  "native_verdict": "wrong",
+  "verification_report": {
+    "summary": "The strict Dirichlet eigenvalue comparison, dimension count, cutoff form identity, Sobolev estimate, and quadratic threshold correctly establish (1) in the scalar Dirichlet setting. The sector argument also works for real symmetry sectors of a compact group of Euclidean isometries preserving O, C, and U. The exhaustion and thin-coating consequences follow from this argument. Nevertheless, the full submitted proof fails verification because its additional scattering assertions use missing hypotheses and unsupported local references. The cited background paper was checked through web retrieval after the arXiv theorem-search tool was blocked by the approval policy: [Abatangelo et al., arXiv:1611.06750](https://arxiv.org/abs/1611.06750) concerns spectral stability using relative condenser and eigenfunction-dependent capacities. It is relevant background, but is not a source of the explicit whole-space capacity bound, which is derived directly here. No numerical or symbolic computation was used.",
+    "critical_errors": [
+      {
+        "location": "Proof paragraph 2: independence on any open shell component; final paragraph: continuation from an arbitrary wall patch",
+        "issue": "Continuation to infinity is not justified under the stated geometric hypotheses. For example, O can be a ball of radius R and C the smooth connected solid annulus a < |x| < b, with 0 < a < b < R. Then G has the bounded component |x| < a, disconnected from infinity in the complement of C. The physical exterior scattering field is not defined on that component by the exterior scattering problem; if it is extended there by zero, its real and imaginary parts are dependent. Thus the asserted independence on every shell component is false as written. Similarly, connectedness of O does not imply connectedness of its complement, so the assertion about every patch of its full boundary needs a restriction to the boundary of the unbounded exterior component. Unique continuation cannot cross the intervening obstacle material. These defects do not invalidate the purely Dirichlet capacity argument."
+      }
+    ],
+    "gaps": [
+      {
+        "location": "Proof paragraph 2: physical shell criterion and independence in each parity sector; final sentence after (2)",
+        "issue": "The scattering setup, sound-soft boundary conditions, standing fields, and their relation to the shell trace space are not defined in the statement. The paragraph relies on shell-matching.md and uniqueness.md#axial-incidence-with-a-common-mirror-plane, neither supplied nor available in the verification workspace or an accessible cited fact graph. In particular, independence of the two quadratures of a traveling plane wave does not by itself prove independence separately in the two standing-field parity sectors: their incident terms are proportional to cos(kz) and sin(kz), each real up to a constant phase. A separate radiation/uniqueness argument excluding a constant-phase standing total field is needed. The corresponding strict positivity assertion for a deficient mirror sector after (2) inherits this gap. The Gram-matrix inequality itself is valid once the required quadrature independence is established."
+      },
+      {
+        "location": "Paragraph beginning 'For m=1': shrinking-window inner fields",
+        "issue": "The assertion that shrinking-window inner fields can approach both physical Cauchy data is supported only by the unavailable relative link perforated-inner-approximation.md. No family of scattering configurations, topology of convergence, or approximation argument is supplied. Small-capacity spectral exclusion alone does not establish simultaneous approximation of physical Dirichlet and Neumann data. This additional assertion is therefore unverified, although the preceding thin-coating spectral exclusion is justified."
+      }
+    ]
+  }
+}

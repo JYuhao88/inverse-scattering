@@ -1,0 +1,69 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "20639ec23034d33b04f6e3a4eeddb7f654650958a89110102e74e9f8ac447515",
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "Work directly with the torus and six controls in the hypotheses, removing the unsupported rounded-square provenance and missing formula references. Let W_j be the infinitesimal ambient controls and explicitly use Psi_p(X)=X+sum_j p_j W_j(X) for small parameters, checking its symmetry, support, diffeomorphism property, and preservation of the initial control Jacobian. This supplies holomorphic pulled-back coefficients despite mere spatial smoothness; alternatively give uniform real C1 resolvent estimates. Then apply the resulting C1 convergence and the invertible limiting Jacobian to the six-entry retuning equations for both the membrane domains and shells. Finally specify the intended nesting condition. If mutual nesting is required, replace the collar family by a genuinely nested construction and prove its spectral limit and nesting after retuning. If only inner-versus-outer strict containment is intended, revise the statement to say so explicitly.",
+    "verification_report": {
+      "summary": "The proof does not establish the complete statement as written. The membrane construction, its Cartesian form-space limit, and the two-window collar construction give a plausible route to the spectral conclusion, but the parameter regularity needed for derivative convergence is not established, the text depends on missing setup, and mutual nesting of the inner tori is not proved. The external results themselves are valid: holomorphic spectral projections are covered by [Kato, Chapter VII, Section 1, Theorem 1.7](https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kato1.pdf), and smooth Schoenflies is stated and proved in the smooth category in [Hatcher, Theorem 1.1](https://pi.math.cornell.edu/~hatcher/3M/3Mfds.pdf). The required arXiv searches were attempted but blocked by the tool approval policy; web retrieval supplied these checks. No mathematical computation was executed.",
+      "critical_errors": [],
+      "gaps": [
+        {
+          "location": "Riesz matrices through smoothing and transport: definition and complexification of Phi_p; subsequent Cartesian transport argument",
+          "issue": "The hypotheses supply smooth ambient transports, whereas the proof requires holomorphic dependence on their parameters on a common complex polydisc. Smoothness and bounded spatial derivatives do not imply that dependence. Analytic matrix inversion and taking a square root preserve holomorphic dependence only after it has been established for D Phi_p and J_p. No parameter-analytic transport family is defined. Consequently the Cauchy-estimate argument for convergence of the six control derivatives, which is needed to preserve the invertible Jacobian and retune the spectral blocks, is unsupported as written. This is repairable by choosing a parameter-analytic displacement family with the same infinitesimal controls, or by proving uniform real C1 convergence directly. Kato's theorem does not supply the missing analyticity hypothesis."
+        },
+        {
+          "location": "Riesz matrices through smoothing and transport and the opening paragraph of A sphere-type outer solid and a two-window inner torus",
+          "issue": "The submitted text refers to formula (1), a displayed formula for V_j, and an already tuned rounded-square torus, but these are not supplied. The statement assumes an arbitrary torus satisfying the listed properties; it does not assume that this torus comes from the rounded-square construction. The proof therefore needs to identify its six-parameter family directly from the assumed controls and formulate the resolvent argument on the assumed torus. The slice and spectral hypotheses can replace the missing rounded-square provenance, but that replacement and the transport definitions are not made in the supplied proof."
+        },
+        {
+          "location": "Two-window inner torus: (t-2 delta)^2 < delta^2 phi(p), and the final conclusion",
+          "issue": "Only strict containment of each obstacle inside the outer solid is shown, not the stated nesting of the inner tori as a sequence. At a boundary point with phi(p)>0, the occupied fiber is delta(2-sqrt(phi(p))) < t < delta(2+sqrt(phi(p))). Both endpoints move toward zero as delta decreases, so these fiber intervals are not nested. More strongly, every obstacle lies in delta < t < 3 delta; obstacles with 3 delta' < delta are disjoint. Thus no sequence from this construction with delta tending to zero is mutually nested before retuning, and no argument shows that the separate small retunings produce mutual nesting. If 'strictly nested' was intended only to mean that each inner torus is compactly contained in its corresponding outer solid, that weaker meaning must be stated explicitly; the stronger sequence-nesting conclusion is not established."
+        }
+      ]
+    },
+    "undefined_symbols": [
+      "Delta",
+      "E_h",
+      "I+",
+      "J_p",
+      "M_m",
+      "O(|p|+|\\epsilon|^2)",
+      "Q_m",
+      "R_m",
+      "R_m(p,\\epsilon)",
+      "R_m(z-R_m)",
+      "V_j",
+      "V_m",
+      "a_h(z)",
+      "f_m",
+      "x_1",
+      "x_2"
+    ]
+  },
+  "verification_id": "6ce0f508a00411dc",
+  "fact_stored": false,
+  "native_verdict": "wrong",
+  "verification_report": {
+    "summary": "The proof does not establish the complete statement as written. The membrane construction, its Cartesian form-space limit, and the two-window collar construction give a plausible route to the spectral conclusion, but the parameter regularity needed for derivative convergence is not established, the text depends on missing setup, and mutual nesting of the inner tori is not proved. The external results themselves are valid: holomorphic spectral projections are covered by [Kato, Chapter VII, Section 1, Theorem 1.7](https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kato1.pdf), and smooth Schoenflies is stated and proved in the smooth category in [Hatcher, Theorem 1.1](https://pi.math.cornell.edu/~hatcher/3M/3Mfds.pdf). The required arXiv searches were attempted but blocked by the tool approval policy; web retrieval supplied these checks. No mathematical computation was executed.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Riesz matrices through smoothing and transport: definition and complexification of Phi_p; subsequent Cartesian transport argument",
+        "issue": "The hypotheses supply smooth ambient transports, whereas the proof requires holomorphic dependence on their parameters on a common complex polydisc. Smoothness and bounded spatial derivatives do not imply that dependence. Analytic matrix inversion and taking a square root preserve holomorphic dependence only after it has been established for D Phi_p and J_p. No parameter-analytic transport family is defined. Consequently the Cauchy-estimate argument for convergence of the six control derivatives, which is needed to preserve the invertible Jacobian and retune the spectral blocks, is unsupported as written. This is repairable by choosing a parameter-analytic displacement family with the same infinitesimal controls, or by proving uniform real C1 convergence directly. Kato's theorem does not supply the missing analyticity hypothesis."
+      },
+      {
+        "location": "Riesz matrices through smoothing and transport and the opening paragraph of A sphere-type outer solid and a two-window inner torus",
+        "issue": "The submitted text refers to formula (1), a displayed formula for V_j, and an already tuned rounded-square torus, but these are not supplied. The statement assumes an arbitrary torus satisfying the listed properties; it does not assume that this torus comes from the rounded-square construction. The proof therefore needs to identify its six-parameter family directly from the assumed controls and formulate the resolvent argument on the assumed torus. The slice and spectral hypotheses can replace the missing rounded-square provenance, but that replacement and the transport definitions are not made in the supplied proof."
+      },
+      {
+        "location": "Two-window inner torus: (t-2 delta)^2 < delta^2 phi(p), and the final conclusion",
+        "issue": "Only strict containment of each obstacle inside the outer solid is shown, not the stated nesting of the inner tori as a sequence. At a boundary point with phi(p)>0, the occupied fiber is delta(2-sqrt(phi(p))) < t < delta(2+sqrt(phi(p))). Both endpoints move toward zero as delta decreases, so these fiber intervals are not nested. More strongly, every obstacle lies in delta < t < 3 delta; obstacles with 3 delta' < delta are disjoint. Thus no sequence from this construction with delta tending to zero is mutually nested before retuning, and no argument shows that the separate small retunings produce mutual nesting. If 'strictly nested' was intended only to mean that each inner torus is compactly contained in its corresponding outer solid, that weaker meaning must be stated explicitly; the stronger sequence-nesting conclusion is not established."
+      }
+    ]
+  }
+}

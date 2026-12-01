@@ -9,6 +9,7 @@ public import InverseScattering.AlternatingTraceFilter
 public import InverseScattering.AnalyticOrdinateRoot
 public import InverseScattering.AngularIntervalPoincare
 public import InverseScattering.AngularMeridianPolynomial
+public import InverseScattering.AnnularTraceLimit
 public import InverseScattering.AnnulusTuningJacobian
 public import InverseScattering.AtomicOpticalInjection
 public import InverseScattering.AtomicResidual
@@ -19,6 +20,7 @@ public import InverseScattering.AxialDerivativeNonproportional
 public import InverseScattering.AxialInteriorAnalyticBound
 public import InverseScattering.AxialLeakagePlane
 public import InverseScattering.AxialLogMode
+public import InverseScattering.AxialThresholdConcentration
 public import InverseScattering.AxialTipJets
 public import InverseScattering.AxialTransferPressure
 public import InverseScattering.AzimuthRootSeparation
@@ -43,6 +45,7 @@ public import InverseScattering.ChebyshevProjectionTail
 public import InverseScattering.ClearLineKernel
 public import InverseScattering.ClearLineShellTest
 public import InverseScattering.CollarAveragedGap
+public import InverseScattering.CollarModeTraceGap
 public import InverseScattering.ComplexCylindricalRadius
 public import InverseScattering.ComplexEscape
 public import InverseScattering.ComplexRaySpeed
@@ -150,6 +153,8 @@ public import InverseScattering.HolomorphicLayer
 public import InverseScattering.ImpedanceCavityIteration
 public import InverseScattering.ImpedanceTraceDistance
 public import InverseScattering.IncomingCoefficient
+public import InverseScattering.InteriorCapacitySpectralTest
+public import InverseScattering.InvariantTraceAverage
 public import InverseScattering.InterfaceJets
 public import InverseScattering.ImaginaryShadow
 public import InverseScattering.InterfaceSourceBound
@@ -307,6 +312,7 @@ public import InverseScattering.SphereEscape
 public import InverseScattering.SphericalHankelODE
 public import InverseScattering.SphericalOddRay
 public import InverseScattering.SphericalShell
+public import InverseScattering.SquareMeridianControls
 public import InverseScattering.StandingAtomicLimit
 public import InverseScattering.StandingPathPencil
 public import InverseScattering.StandingQuadratureFluxGap

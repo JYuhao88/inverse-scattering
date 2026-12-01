@@ -1,0 +1,41 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "76dd8516cbed23c380fa362ea400fb9edae8b06be7ce6cdd26f316dbfa8ac74f",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "cdf46aba771d77e3",
+    "undefined_symbols": [
+      "B_L",
+      "Delta",
+      "Lambda",
+      "T_L",
+      "V_S",
+      "c_0",
+      "d_j",
+      "e_f",
+      "f_j",
+      "g_O",
+      "g_O(k,d)",
+      "gamma",
+      "s_{\\widetilde C_\\delta}",
+      "u_O",
+      "u_O+z_f",
+      "v_f",
+      "v_f+e_f",
+      "v_{f_j}",
+      "z_f",
+      "z_{f_j}"
+    ]
+  },
+  "verification_id": "2b7bd91a552c9201",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "Verified sequentially under the stated geometric and variational assumptions. The logarithmic rim cutoff, bounded truncation and local zero-trace approximation establish the screen-domain density assertion. Coercivity after a mass shift, compactness and continuation through the nonempty window establish fixed-screen existence and uniqueness, including at interior Dirichlet eigenvalues. The compatibility conditions and the normalized interior Poisson operator correctly separate the resonant eigenspace. Compatibility eliminates its flux contribution in (1). Compactness for traces supported on sets of vanishing area, together with the interior trace estimate and the exterior DtN sign, proves (2) uniformly in window placement and yields (3). The resulting exterior field, exterior Cauchy-data and uniform far-field convergence follow from the stated trace and elliptic theory. For a fixed screen, the normal-fiber estimate and density argument establish the two required variational-domain limit properties. The normalized contradiction argument gives boundedness, and weak lower semicontinuity of the nonnegative boundary form gives strong H1 convergence. Smooth transport preserves these arguments; the transformed equation also justifies conormal and pulled-back normal-trace convergence. The diagonal tuning observation is explicitly conditional and does not assert existence of a tuning construction or exact far-field equality. The interior-field qualification is understood as the scope of the estimates, which do not control the resonant interior component uniformly as windows close. Uniformity in incident direction follows by the stated compactness argument. The two relative markdown references were unavailable and were not treated as independent premises. The wall argument is reproduced in the submitted proof. The spherical outgoing DtN sign was independently checked in Lemma 3.3 of [Melenk and Sauter, Convergence Analysis for Finite Element Discretizations of the Helmholtz Equation, Part I](https://www.tuwien.at/index.php?eID=dumpFile&f=190597&t=f&token=00f708268a4190e8ff20bc02ceebf9f99c6be785), with matching dimension, positive real wavenumber and outward-normal convention. The required arXiv theorem-search call was attempted but blocked by the tool approval policy; web retrieval supplied this matching primary source. No applicable hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

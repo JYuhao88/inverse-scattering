@@ -1,0 +1,33 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "8f4c047962460de127f3b1cfc04c8d8a778b2e017981a9324b48a7698f18ccef",
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "45bdd36f1cd4d4e2",
+    "undefined_symbols": [
+      "A(y;r,2r)",
+      "B_a",
+      "B_{2a}",
+      "B_{2r}(y)",
+      "C_j",
+      "D_j",
+      "K_j",
+      "O(r)",
+      "U(y)",
+      "V_j",
+      "k_j",
+      "v_j"
+    ]
+  },
+  "verification_id": "4f06ecf556d79ff2",
+  "fact_stored": true,
+  "native_verdict": "correct",
+  "verification_report": {
+    "summary": "Correct conditional on the fixed-reference inputs explicitly authorized in the statement. Sequential verification establishes the positive lower frequency bound, connected rotationally invariant Hausdorff limit, and annular estimate (1). Connectedness supplies a zero on almost every slicing circle; strong L2 convergence and the energy-measure bound then give vanishing almost everywhere on the limiting solid. The normalized incident-lift argument validly yields uniform H1 bounds when the limiting complement is connected: unique continuation annihilates the normalized limit outside the solid, the annular argument annihilates it inside, and the energy identity contradicts normalization. The spherical outgoing DtN sign was independently checked in [Gräßle–Sauter, Theorem 3.4(iii)](https://link.springer.com/article/10.1007/s42985-026-00394-x), with n=3 and s=-ik in their convention. The theorem-search tool was unavailable under the approval policy; web retrieval supplied the statement and its defining conventions. The H1 quotient argument and selection of a nonatom correctly force every off-axis meridian boundary point into the reference zero set. Discreteness of that set gives the ball-or-zero-volume dichotomy. In the zero-volume and singleton cases, H1 removability at the origin and outgoing uniqueness contradict the stipulated nonzero ball far field. In the ball case, compactness of normalized discrepancy modes and the same annular estimate contradict their unit L2 norm. Compactness of L makes any additional complementary component bounded; off-axis meridian access to infinity suffices for spatial complementary connectedness, since axis points of the open complement connect locally to off-axis points. The local-uniqueness consequence follows by a contradicting sequence and Hausdorff subsequence extraction. Only one discrepancy mode is needed; the additional mode and spheroidal hypotheses are redundant for this ball result. The local markdown links introduce no necessary premise beyond the supplied hypotheses and the arguments written here. No hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "danus_commit": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "proposal_sha256": "148817cc02890f462f98fc85c8317ee1343d298b72f7a43d4920a69505a6b75c",
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "Remove the optional finite-fiber sentence and retain the self-contained rotation-generator proof. Replace the common-zero classification paragraph and its meridian detour derivation with a direct application of the granted escape-path hypothesis: for almost every exterior point choose a compact zero-free path to the common far zone; compact convergence supplies eventual zero-freeness and the squeeze keeps the path outside D_j; first contact excludes C_j along the path. Paths in three dimensions suffice, so meridian discreteness and spheroidal nodal-slice classification are unnecessary. Retain the static positivity argument, dominated-convergence confinement, chamber truncation and three-function min–max argument. Alternatively, supply verifiable signed facts or precise external sources and complete applicability checks for each auxiliary assertion retained. The spectral calculation supporting K=3*pi/(2*a) needs no correction.",
+    "verification_report": {
+      "summary": "The principal argument is sound conditional on the two reference inputs expressly granted in the statement: local symmetry inheritance covers disconnected walls; escape paths, compactness and discrepancy-chamber Faber–Krahn estimates give confinement against unrestricted comparators; two independent real axial modes and the chamber ground state give the third axial eigenvalue obstruction. The ball eigenvalue ordering and K=3*pi/(2*a) improvement are also valid. However, the full submitted proof additionally asserts finite-fiber and stronger common-zero classification results through unavailable manuscript references. These assertions were not verified, so the strict whole-proof acceptance rule is not satisfied. This rejection identifies unsupported auxiliary assertions, not a counterexample to the conditional uniqueness theorem.",
+      "critical_errors": [
+        {
+          "location": "The measured symmetry forces wall symmetry — final sentence citing single-wave-finite-fiber.md",
+          "issue": "Reference verification failed for the asserted finiteness of the complete single-wave data fiber. The linked manuscript is not supplied in the workspace, no signed fact_id or identifiable external theorem is given, and web searches did not locate a matching statement. The required arXiv theorem-search attempt was blocked because the tool requires approval unavailable in this session. Consequently this alternative justification cannot be certified. The preceding local symmetry proof does not need it. Failure to locate the reference does not establish that the asserted theorem is false."
+        },
+        {
+          "location": "One-sided confinement from the exact reference exterior — paragraph beginning 'At positive k_*', ball common-zero claim",
+          "issue": "Reference verification failed for the claimed relative discreteness of the exact ball field's meridian common zeros and the classification involving its Schwarz conjugate. ball-nodal-rigidity.md is unavailable, and no signed fact or precise external theorem is supplied. The arXiv search attempt was blocked by its approval requirement, and fallback web searches found no matching theorem. The granted almost-everywhere escape-path property does not itself imply this stronger discreteness assertion."
+        },
+        {
+          "location": "One-sided confinement from the exact reference exterior — same paragraph, spheroidal projection and nodal-slice claims",
+          "issue": "Reference verification failed for the assertions that axial incidence is nonexceptional in a meridian projection theorem, that a nonisolated zero must extend to an entire confocal nodal ellipse, and that radial coercivity and an incident angular weak limit exclude a second nodal spheroidal slice. The linked spheroidal-escape-stability.md is unavailable; the relevant theorem, exceptional-set definition, coercivity argument and limiting argument are not provided. The arXiv search attempt was blocked by its approval requirement, and fallback web searches found no matching result. These stronger assertions are not among the expressly granted reference inputs."
+        }
+      ],
+      "gaps": []
+    },
+    "undefined_symbols": [
+      "B_a",
+      "B_j",
+      "C_j",
+      "D_j",
+      "G_j",
+      "O(1/r)",
+      "O(|x|^{-1})",
+      "SO(2)",
+      "Xu_C",
+      "alpha",
+      "j_2",
+      "j_2(2\\pi)",
+      "j_2(3\\pi/2)",
+      "k_j",
+      "theta",
+      "u_C",
+      "x_1",
+      "x_2"
+    ]
+  },
+  "verification_id": "aa11247c09e2cbca",
+  "fact_stored": false,
+  "native_verdict": "wrong",
+  "verification_report": {
+    "summary": "The principal argument is sound conditional on the two reference inputs expressly granted in the statement: local symmetry inheritance covers disconnected walls; escape paths, compactness and discrepancy-chamber Faber–Krahn estimates give confinement against unrestricted comparators; two independent real axial modes and the chamber ground state give the third axial eigenvalue obstruction. The ball eigenvalue ordering and K=3*pi/(2*a) improvement are also valid. However, the full submitted proof additionally asserts finite-fiber and stronger common-zero classification results through unavailable manuscript references. These assertions were not verified, so the strict whole-proof acceptance rule is not satisfied. This rejection identifies unsupported auxiliary assertions, not a counterexample to the conditional uniqueness theorem.",
+    "critical_errors": [
+      {
+        "location": "The measured symmetry forces wall symmetry — final sentence citing single-wave-finite-fiber.md",
+        "issue": "Reference verification failed for the asserted finiteness of the complete single-wave data fiber. The linked manuscript is not supplied in the workspace, no signed fact_id or identifiable external theorem is given, and web searches did not locate a matching statement. The required arXiv theorem-search attempt was blocked because the tool requires approval unavailable in this session. Consequently this alternative justification cannot be certified. The preceding local symmetry proof does not need it. Failure to locate the reference does not establish that the asserted theorem is false."
+      },
+      {
+        "location": "One-sided confinement from the exact reference exterior — paragraph beginning 'At positive k_*', ball common-zero claim",
+        "issue": "Reference verification failed for the claimed relative discreteness of the exact ball field's meridian common zeros and the classification involving its Schwarz conjugate. ball-nodal-rigidity.md is unavailable, and no signed fact or precise external theorem is supplied. The arXiv search attempt was blocked by its approval requirement, and fallback web searches found no matching theorem. The granted almost-everywhere escape-path property does not itself imply this stronger discreteness assertion."
+      },
+      {
+        "location": "One-sided confinement from the exact reference exterior — same paragraph, spheroidal projection and nodal-slice claims",
+        "issue": "Reference verification failed for the assertions that axial incidence is nonexceptional in a meridian projection theorem, that a nonisolated zero must extend to an entire confocal nodal ellipse, and that radial coercivity and an incident angular weak limit exclude a second nodal spheroidal slice. The linked spheroidal-escape-stability.md is unavailable; the relevant theorem, exceptional-set definition, coercivity argument and limiting argument are not provided. The arXiv search attempt was blocked by its approval requirement, and fallback web searches found no matching result. These stronger assertions are not among the expressly granted reference inputs."
+      }
+    ],
+    "gaps": []
+  }
+}
