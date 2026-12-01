@@ -161,4 +161,59 @@ theorem contactShellGlued_testEq_and_farField
     (isOpen_obstacleShell hOuter).measurableSet isClosed_closure.isOpen_compl.measurableSet
     (fun _ hx => hx.2) (compl_subset_compl.mpr (closure_mono hNested)) hWi hVi hW hV
 
+/-- A continuous exterior Helmholtz representative of the zero-extended
+glued field has the correct Dirichlet boundary values and far field.
+Boundary contact is allowed. The existence of this representative is the
+separate weak regularity input. -/
+theorem soundSoftPlaneWaveField_of_contactShell_continuous_rep
+    {k R : ℝ} {d : UnitSphere3} {inner outer : Set Space3}
+    {w u v sv : Space3 → ℂ} {a : UnitSphere3 → ℂ}
+    (hInner : IsOpen inner) (hNested : inner ⊆ outer)
+    (hR : 0 ≤ R) (hTail : {x : Space3 | R < ‖x‖} ⊆ (closure outer)ᶜ)
+    (hv : SoundSoftPlaneWaveField k d outer v sv a)
+    (hu : Continuous u)
+    (hrep : u =ᵐ[volume] (obstacleShell inner outer).indicator w + ((closure outer)ᶜ).indicator v)
+    (hPDE : SolvesHelmholtzOn k u (closure inner)ᶜ) :
+    SoundSoftPlaneWaveField k d inner u (u - planeWave k d) a := by
+  let Ω := obstacleShell inner outer
+  let O := (closure outer)ᶜ
+  let glued := Ω.indicator w + O.indicator v
+  have hIn : EqOn glued 0 inner := by
+    intro x hx
+    have hs : x ∉ Ω := fun h => h.2 (subset_closure hx)
+    have ho : x ∉ O := fun h => h (subset_closure (hNested hx))
+    simp [glued, hs, ho]
+  have hZero : EqOn u 0 inner := by
+    apply Measure.eqOn_open_of_ae_eq (μ := volume) _ hInner hu.continuousOn continuousOn_const
+    filter_upwards [ae_restrict_of_ae hrep, self_mem_ae_restrict hInner.measurableSet] with x he hx
+    exact he.trans (hIn hx)
+  have hWall : EqOn u 0 (frontier inner) :=
+    (hZero.closure hu continuous_const).mono frontier_subset_closure
+  have hOpenO : IsOpen O := isClosed_closure.isOpen_compl
+  have hOut : EqOn glued v O := by
+    intro x hx
+    have hs : x ∉ Ω := fun h => hx (subset_closure h.1)
+    simp [glued, hs, hx]
+  have hEq : EqOn u glued O := by
+    have heq : EqOn u v O := by
+      apply Measure.eqOn_open_of_ae_eq (μ := volume) _ hOpenO hu.continuousOn
+        (hv.continuousUpTo.mono (compl_subset_compl.mpr subset_closure))
+      filter_upwards [ae_restrict_of_ae hrep, self_mem_ae_restrict hOpenO.measurableSet]
+        with x he hx
+      exact he.trans (hOut hx)
+    exact heq.trans hOut.symm
+  have hFar := contactShellGlued_hasPhysicalFarField (inner := inner) (w := w) hR hTail hv
+  have hFarU : HasPhysicalFarField k (u - planeWave k d) a := by
+    apply (show HasFarField _ _ _ _ _ from hFar).congr_field
+    have hRad : ∀ᶠ p : ℝ × UnitSphere3 in atTop ×ˢ (⊤ : Filter UnitSphere3), R < p.1 :=
+      tendsto_fst.eventually (eventually_gt_atTop R)
+    filter_upwards [hRad] with p hp
+    have hx : p.1 • (p.2 : Space3) ∈ O := hTail (by
+      simpa only [mem_ofPred_eq, norm_radialPoint p.1 (hR.trans hp.le) p.2] using hp)
+    simp only [Pi.sub_apply, hEq hx]
+    rfl
+  exact ⟨hPDE, hu.continuousOn, hWall,
+    fun x _ => by simp only [Pi.add_apply, Pi.sub_apply, ← add_sub_assoc, add_sub_cancel_left],
+    hFarU⟩
+
 end InverseScattering
