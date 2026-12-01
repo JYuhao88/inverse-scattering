@@ -1,0 +1,14 @@
+python experiments/certify_triaxial_core_k6_count.py
+Round cutoff 44; Arb precision 128; physical outward normal.
+sector=000 count=79 inertia margin>0.2294 angle<=4.151e-09
+sector=001 count=74 inertia margin>0.4753 angle<=1.987e-08
+sector=010 count=72 inertia margin>0.03729 angle<=3.018e-08
+sector=011 count=67 inertia margin>0.0353 angle<=1.119e-08
+sector=100 count=66 inertia margin>0.3365 angle<=6.715e-08
+sector=101 count=62 inertia margin>3.209 angle<=9.83e-07
+sector=110 count=73 inertia margin>0.03641 angle<=2.253e-08
+sector=111 count=68 inertia margin>0.0353 angle<=3.67e-09
+Mixed modes counted, low modes retained: 561 416
+Core Dirichlet eigenvalues strictly below 36: 6
+Finite upper matrix entries: [-550.32981 +/- 6.54e-6] [-6.59656 +/- 7.43e-6] [-571.4196 +/- 3.69e-5]
+Physical upper eigenvalue bound: [-543.73323604024911875535309689642442317 +/- 7.78e-36]

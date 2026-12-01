@@ -4,6 +4,8 @@ Run `python experiments/certify_triaxial_core_sign.py` from the repository root 
 
 Run `python experiments/certify_triaxial_core_directions.py --grid 150` with the same environment for the [whole incidence sphere](../notes/triaxial-core-all-directions.md). The checker encloses the angular projection at calibration directions, verifies the modal approximation at 22,801 tensor-grid nodes and uses Bernstein bounds between nodes. The sharper body-diagonal certificate above uses the same physical normalization.
 
+At wavenumber six, `python experiments/certify_triaxial_core_k6_count.py` certifies the full [core eigenvalue count and measured defect](../notes/triaxial-core-k6-index.md). The separate `python experiments/certify_triaxial_core_k6_odd.py` verifies a [negative odd component](../notes/triaxial-core-k6-mirror.md) for an oblique incidence, excluding short-axis mirror-invariant comparators.
+
 [Curvature versus amplitude](certify_curvature_vs_amplitude.py) uses python-flint to certify a point on a physical sphere scattering ray where the scattered modulus equals one but the farthest-wall curvature condition fails. [Tail and interval estimates](../notes/curvature-vs-amplitude.md)
 
 The [fitted-inner certificate](../notes/refined-inner-maximality.md#reproduction-and-proof-scope) gives the replay commands for the accessible sphere and ray, the interior core, complex clearance and centered scalings. All use the first five coefficients of the fitted geometry.

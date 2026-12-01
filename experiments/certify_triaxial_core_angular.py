@@ -1,4 +1,4 @@
-"""Arb enclosures of the low joint angular modes for the (3,2,1), k=5 core."""
+"""Arb enclosures of the low joint angular modes for the (3,2,1) core."""
 
 import argparse
 import json
@@ -76,10 +76,10 @@ def square_add(target, mode, operation, left, right, factor):
 
 
 @cache
-def angular_column(mode):
+def angular_column(mode, k=5):
     """Columns of 4T and 4H in round complex harmonics."""
     n, _ = mode
-    t = {mode: arb(n * (n + 1) - 275)}
+    t = {mode: arb(n * (n + 1) - 11 * k * k)}
     h = {}
     for left in "+-":
         for right in "+-":
@@ -89,7 +89,7 @@ def angular_column(mode):
                 coordinate,
                 left,
                 right,
-                arb(fmpq(25 * (5 if left == right else 11), 4)),
+                arb(fmpq(k * k * (5 if left == right else 11), 4)),
             )
             square_add(
                 h,
@@ -99,7 +99,7 @@ def angular_column(mode):
                 right,
                 arb(fmpq(-5 if left == right else -11, 4)),
             )
-    square_add(h, mode, coordinate, "z", "z", arb(600))
+    square_add(h, mode, coordinate, "z", "z", arb(24 * k * k))
     return t, h
 
 
@@ -111,7 +111,7 @@ def components(mode, sin_sector):
     return ((mode, half), ((n, -m), (-1) ** (m + sin_sector) * half))
 
 
-def sector_operators(nmax, sin_sector, m_parity, z_parity):
+def sector_operators(nmax, sin_sector, m_parity, z_parity, *, k=5):
     modes = [
         (n, m)
         for n in range(nmax + 3)
@@ -126,7 +126,7 @@ def sector_operators(nmax, sin_sector, m_parity, z_parity):
     t, h = arb_mat(len(modes), count), arb_mat(len(modes), count)
     for col, mode in enumerate(modes[:count]):
         for member, col_scale in components(mode, sin_sector):
-            for matrix, angular in zip((t, h), angular_column(member)):
+            for matrix, angular in zip((t, h), angular_column(member, k)):
                 for output, value in angular.items():
                     if output in rows:
                         row, row_scale = rows[output]
@@ -195,13 +195,13 @@ def confirm_count(a, expected, cutoff, edge, penalty):
 
 
 @cache
-def incident_coefficient(n, m):
+def incident_coefficient(n, m, k=5):
     """Round complex coefficient 4π i^n j_n(k|Md|) conjugate(Y_nm(Md/|Md|))."""
     if m < 0:
-        positive = incident_coefficient(n, -m)
+        positive = incident_coefficient(n, -m, k)
         return (-1) ** m * (-1) ** n * positive.conjugate()
     pi = arb.pi()
-    frequency = 5 * root(14, 3)
+    frequency = k * root(14, 3)
     radial = (pi / (2 * frequency)).sqrt() * frequency.bessel_j(arb(n) + arb(1) / 2)
     z = 1 / root(14)
     phase = acb(arb(3) / root(13), -arb(2) / root(13)) ** m
@@ -213,7 +213,7 @@ def incident_coefficient(n, m):
     return 4 * pi * acb(0, 1) ** n * radial * normalization * phase * angular
 
 
-def incident_derivative(n, m):
+def incident_derivative(n, m, k=5):
     # Multiplication by w=(ω1/3+ω2/2+ω3)/sqrt(3) is selfadjoint.
     coord = {}
     for axis, factor in (
@@ -224,11 +224,11 @@ def incident_derivative(n, m):
         for mode, value in coordinate((n, m), axis).items():
             coord[mode] = coord.get(mode, acb(0)) + factor * value
     return (
-        acb(0, 5)
+        acb(0, k)
         / root(3)
         * sum(
             (
-                factor.conjugate() * incident_coefficient(*mode)
+                factor.conjugate() * incident_coefficient(*mode, k)
                 for mode, factor in coord.items()
             ),
             acb(0),
@@ -236,7 +236,7 @@ def incident_derivative(n, m):
     )
 
 
-def incident_vectors(modes, sin_sector):
+def incident_vectors(modes, sin_sector, *, k=5):
     values, derivatives = [], []
     for n, m in modes:
         member_list = components((n, m), sin_sector)
@@ -245,7 +245,7 @@ def incident_vectors(modes, sin_sector):
             phase
             * sum(
                 (
-                    scale * incident_coefficient(*member)
+                    scale * incident_coefficient(*member, k)
                     for member, scale in member_list
                 ),
                 acb(0),
@@ -254,21 +254,30 @@ def incident_vectors(modes, sin_sector):
         derivatives.append(
             phase
             * sum(
-                (scale * incident_derivative(*member) for member, scale in member_list),
+                (
+                    scale * incident_derivative(*member, k)
+                    for member, scale in member_list
+                ),
                 acb(0),
             )
         )
     return values, derivatives
 
 
-def run_sector(nmax, sin_sector, m_parity, z_parity, *, return_trials=False):
-    cutoff = arb(fmpq(135, 4))
+def run_sector(nmax, sin_sector, m_parity, z_parity, *, return_trials=False, k=5):
+    if k not in (5, 6):
+        raise ValueError("no mixed counting cutoff configured for this wavenumber")
+    cutoff = arb(fmpq(135, 4) if k == 5 else 50)
     mix = arb(fmpq(1, 20))
-    tail_floor = arb(fmpq(3 * (nmax + 1) * (nmax + 2), 20)) - arb(fmpq(245, 4))
+    # The kinetic part is at least (3/20)(-Delta). The potential
+    # k²(-49 + 34*x² + 9*y²)/20 has norm and half range as below.
+    potential_norm = arb(fmpq(49 * k * k, 20))
+    potential_half_range = arb(fmpq(17 * k * k, 20))
+    tail_floor = arb(fmpq(3 * (nmax + 1) * (nmax + 2), 20)) - potential_norm
     if not tail_floor > cutoff:
         raise ValueError("increase the spherical cutoff")
-    penalty = arb(fmpq(85, 4)) ** 2 / (tail_floor - cutoff)
-    modes, count, t, h = sector_operators(nmax, sin_sector, m_parity, z_parity)
+    penalty = potential_half_range**2 / (tail_floor - cutoff)
+    modes, count, t, h = sector_operators(nmax, sin_sector, m_parity, z_parity, k=k)
     l = t + mix * h
     a = top(l, count)
     centers, proposals = eigh(floated(a))
@@ -309,7 +318,7 @@ def run_sector(nmax, sin_sector, m_parity, z_parity, *, return_trials=False):
     if any(not left < right for left, right in pairwise(intervals)):
         raise ArithmeticError("low mode residual intervals overlap")
 
-    values, derivatives = incident_vectors(modes[:count], sin_sector)
+    values, derivatives = incident_vectors(modes[:count], sin_sector, k=k)
     records = []
     max_angle = arb(0)
     trial_errors = []
@@ -330,16 +339,16 @@ def run_sector(nmax, sin_sector, m_parity, z_parity, *, return_trials=False):
         overlap = (1 - angle**2).sqrt()
         if return_trials:
             # With K the kinetic part of L, K >= (3/20)(-Delta)
-            # on each round degree, and ||L-K|| <= 245/4.
+            # on each round degree, and ||L-K|| <= potential_norm.
             h2_error = distance + arb(fmpq(20, 3)) * (
-                2 * l_error[j] + (abs(value) + arb(fmpq(245, 4))) * distance
+                2 * l_error[j] + (abs(value) + potential_norm) * distance
             )
             sup_error = h2_error / (2 * arb.pi()).sqrt()
             trial_errors.append((distance, sup_error))
         incidence = sum((v[i, j] * values[i] for i in range(count)), acb(0))
         incidence_r = sum((v[i, j] * derivatives[i] for i in range(count)), acb(0))
         primal = distance * (4 * arb.pi()).sqrt()
-        derivative = 5 * primal
+        derivative = k * primal
         records.append(
             {
                 "parity": z_parity,
