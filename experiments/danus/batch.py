@@ -28,7 +28,9 @@ def parse_args():
                         help="maximum concurrent submissions (default: 2)")
     parser.add_argument("--problem-id",
                         help="override the problem ID derived from each proposal's path")
-    parser.add_argument("--codex-bin", default="codex", help="Codex CLI with an existing lb profile")
+    parser.add_argument("--codex-bin", default="codex", help="Codex CLI executable")
+    parser.add_argument("--codex-route", choices=("lb", "direct"), default="lb",
+                        help="use the lb profile or run codex exec without a profile")
     parser.add_argument("--model", default="gpt-5.6-sol")
     parser.add_argument("--effort", default="medium")
     parser.add_argument("--timeout", type=positive_int, default=240,
@@ -142,6 +144,7 @@ def run_one(args, batch_dir, index, proposal):
     result = {
         "proposal": str(proposal),
         "problem_id": problem_id,
+        "codex_route": args.codex_route,
         "project_dir": str(project),
         "stdout": str(stdout),
         "stderr": str(stderr),
@@ -167,8 +170,8 @@ def run_one(args, batch_dir, index, proposal):
         command = [
             sys.executable, str(Path(__file__).with_name("submit.py").resolve()), str(proposal),
             "--project-dir", str(project), "--problem-id", problem_id, "--keep-under", str(job_dir),
-            "--codex-bin", args.codex_bin, "--model", args.model, "--effort", args.effort,
-            "--timeout", str(args.timeout),
+            "--codex-bin", args.codex_bin, "--codex-route", args.codex_route,
+            "--model", args.model, "--effort", args.effort, "--timeout", str(args.timeout),
         ]
         try:
             returncode, deadline_hit = wait_for_submit(command, out, err, args.timeout)

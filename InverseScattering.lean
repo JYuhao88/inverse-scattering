@@ -1,7 +1,9 @@
 module
 
 public import InverseScattering.AdaptedPoleBasis
+public import InverseScattering.AlgebraicEndSampling
 public import InverseScattering.AlgebraicMeridianPole
+public import InverseScattering.AlgebraicSourcePole
 public import InverseScattering.AlternatingTraceFilter
 public import InverseScattering.AnalyticOrdinateRoot
 public import InverseScattering.AngularIntervalPoincare
@@ -120,6 +122,7 @@ public import InverseScattering.LobedMeridianClearance
 public import InverseScattering.LocalizedRows
 public import InverseScattering.LocalWallRoot
 public import InverseScattering.LocalizedOuterSpeed
+public import InverseScattering.MeridianChamberFlux
 public import InverseScattering.MeridianCharacteristicCrossing
 public import InverseScattering.MeridianContactOrder
 public import InverseScattering.MeridianContactStability

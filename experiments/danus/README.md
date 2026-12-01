@@ -1,6 +1,6 @@
 # Submit a Danus proof proposal
 
-This experiment uses a separate Python environment and the installed `codex -p lb` profile. It calls Danus's worker-role `fact_submit` over MCP, with a fresh loopback verifier for each invocation. Danus writes the accepted fact and verification trace into the supplied project.
+This experiment uses a separate Python environment and supports the installed `codex -p lb` profile or the direct OpenAI Codex provider. It calls Danus's worker-role `fact_submit` over MCP, with a fresh loopback verifier for each invocation. Danus writes the accepted fact and verification trace into the supplied project.
 
 Four fixed-wall proof reviews cover the [finite coupling and trace distance](parity-generator/verification.jsonl), the [mixed angular moment coefficient](equatorial-cross-flux/verification.jsonl), the [one-derivative kernel at a double](axial-double-leakage/verification.jsonl), and the [first-lobe wall test](cone-wall/verification.jsonl). The one-derivative review takes layer intertwining and two-column angular independence as hypotheses. These are model reviews; Lean verification is reported in the [formalization roadmap](../../notes/lean-roadmap.md).
 
@@ -33,6 +33,8 @@ cp -R experiments/danus/pilot "$trial_dir/graph"
   experiments/danus/meridian-rank-proposal.json --project-dir "$trial_dir/graph" \
   --problem-id single-ring-odd-response --timeout 240
 ```
+
+To repeat a failed LB review through the default Codex provider, use the same proposal and add `--codex-route direct` to the submission or batch invocation. This selects the OpenAI provider for `codex exec`. If the local `codex` command is a shell shim that injects `-p lb`, pass the path to the actual binary via `--codex-bin`. The direct route preserves the native Danus verifier contract, its workspace sandbox and fact-storage checks. The existing default is `--codex-route lb`.
 
 The supplied directory is an existing Danus project root, or an empty directory for a new graph. Use the same root and problem ID to resume. Status `0` means an accepted fact and its verification trace were found on disk. Status `1` means the verifier rejected the proof and the trace was recorded. Status `2` reports an input, verifier, or persistence error. Pass `--keep-under` with an existing scratch directory to retain per-run verifier logs.
 

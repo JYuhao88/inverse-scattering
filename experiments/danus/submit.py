@@ -54,8 +54,10 @@ def parse_args():
     parser.add_argument("--project-dir", required=True, type=Path,
                         help="existing Danus project root (the parent of fact_graph)")
     parser.add_argument("--problem-id", required=True, help="stable problem ID to store on facts")
-    parser.add_argument("--author", help="worker attribution (default: unique lb-submission name)")
-    parser.add_argument("--codex-bin", default="codex", help="Codex CLI with an existing lb profile")
+    parser.add_argument("--author", help="worker attribution (default: unique route-tagged name)")
+    parser.add_argument("--codex-bin", default="codex", help="Codex CLI executable")
+    parser.add_argument("--codex-route", choices=("lb", "direct"), default="lb",
+                        help="use the lb profile or run codex exec without a profile")
     parser.add_argument("--model", default="gpt-5.6-sol")
     parser.add_argument("--effort", default="medium")
     parser.add_argument("--timeout", type=int, default=240,
@@ -102,6 +104,7 @@ def local_verifier(work, args, codex):
         "PATH": f"{Path(sys.executable).parent}{os.pathsep}{os.environ.get('PATH', '')}",
         "DANUS_CODEX_BIN": str(Path(__file__).with_name("codex-lb-adapter").resolve()),
         "SCATTERING_CODEX_BIN": codex,
+        "SCATTERING_CODEX_ROUTE": args.codex_route,
         "DANUS_VERIFY_MODEL": args.model,
         "DANUS_VERIFY_EFFORT": args.effort,
         "CODEX_TIMEOUT_SECONDS": str(args.timeout),
@@ -166,7 +169,7 @@ def run(args, work, proposal):
     if not codex:
         raise RuntimeError("Codex CLI was not found")
     project = args.project_dir.resolve()
-    author = args.author or f"lb-submission-{uuid4().hex[:12]}"
+    author = args.author or f"{args.codex_route}-submission-{uuid4().hex[:12]}"
     memory = GlobalMemory(project)
     prior = {trace.get("id") for trace in memory.read("verification")}
     with local_verifier(work, args, os.path.abspath(codex)) as verify_url:
@@ -186,6 +189,7 @@ def run(args, work, proposal):
     ), None)
     output = {
         "gateway_result": result,
+        "codex_route": args.codex_route,
         "fact_stored": stored,
         "verification_id": verification.get("id") if verification else None,
     }
