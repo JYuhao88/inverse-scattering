@@ -1,0 +1,57 @@
+{
+  "danus_revision": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "project_id": "single-wave-uniqueness",
+  "model": "gpt-6-astra",
+  "effort": "high",
+  "exit_status": 0,
+  "proposal_sha256": "d96de546fdcdcce608cda23533cd7921cec1bd71b33988125cf21ae1f1646696",
+  "verification_sha256": "9aaa72a5ab0a0b9204b2332742971331b0aecde2ace364ad7d74c15d54ad658a",
+  "native_gateway": {
+    "gateway_result": {
+      "accepted": true,
+      "fact_id": "b9bc002afa202f99",
+      "undefined_symbols": [
+        "(t,b)",
+        "A_i(c,k,d)",
+        "A_o(c,k,d)",
+        "J_c",
+        "S_k",
+        "U_c",
+        "U_c(−Δ_{Ω_c}^D)",
+        "c_h",
+        "k_h",
+        "u_inc"
+      ]
+    },
+    "codex_route": "direct",
+    "fact_stored": true,
+    "verification_id": "4c1c10de15fd6b83",
+    "verifier_dir": "/private/tmp/danus-quartic-family.5lqL2U/danus-verifier-zpqg_dyp"
+  },
+  "verification_ledger": {
+    "id": "4c1c10de15fd6b83",
+    "timestamp_utc": "2026-12-01T17:10:12.385721+00:00",
+    "author": "direct-quartic-family-finiteness",
+    "kind": "verification",
+    "claim": "Fix a unit vector e in real R³. For c>0, each of D_o(c), D_i(c) is the bounded solid radial graph about the origin with radius, respectively, R_o(c,μ)=[1−μ+√((1−μ)²+4c)]/2 and R_i(c,μ)=[−1−μ+√((1+μ)²+4c)]/2, where μ=ω·e, ω∈S². Their walls are sound-soft and A_o(c,k,d), A_i(c,k,d) denote their full outgoing complex far fields at real k>0 for the same traveling plane wave exp(ik d·x), |d|=1, with outgoing normalization e^(ik|x|)/|x|.\n\nAssume the following smooth near-ball diagonal PDE input: there is an open C∞ neighborhood of the unit ball, taken among smooth positive radial graphs, in which every strictly nested smooth sound-soft pair with connected exteriors has different full far fields for every positive wavenumber and every common plane-wave direction. Then the set of all triples (c,k,d) in (0,∞)×(0,∞)×S² for which A_o(c,k,d)=A_i(c,k,d) as functions on S² is finite. In particular, except possibly for finitely many values of c, the two prescribed quartic domains are distinguished at every positive frequency and every direction.",
+    "evidence": "verdict: correct",
+    "verifiable": false,
+    "status": "open",
+    "fact_id": "b9bc002afa202f99",
+    "links": {
+      "source_id": null,
+      "predecessors": [
+        "4dd52463c3aa2581"
+      ]
+    },
+    "glossary": {},
+    "verdict": "correct",
+    "write_error": null,
+    "verification_report": {
+      "summary": "The proof is correct conditional on the explicitly stated smooth near-ball diagonal PDE input; it does not establish that input. The statement is self-contained. Sequential verification gives the following results. The positive radial roots give smooth strictly nested domains with connected exteriors and uniformly positive inner star-shapedness on compact parameter intervals. For precision, the radial parametrization has differential v -> Rv + (dR[v])omega; its projection onto the sphere tangent plane is multiplication by R, which justifies the immersion assertion. In Section 1, fact 4dd52463c3aa2581 was read from the project fact graph: its statement supplies exactly the half-space exclusion, including c=1/4, and contains no unproven conditional narrowing. The bound R_i <= sqrt(c) verifies its hypotheses. The nonaxial exclusion matches [Borges–Lai, Theorem 3.1](https://arxiv.org/pdf/2005.01541#page=6), and the conversion from far fields to exterior fields matches [Colton–Kress, Lemma 2.2](https://num.math.uni-goettingen.de/bibi/preprintserie/preprints/kress/colton-kress-2009.pdf#page=9). In Section 2, convergence after dilation correctly invokes the assumed near-ball input. The nonzero shell eigenfunction and zero extension to a containing cube give the positive frequency lower bound. The transverse support gap gives a uniformly nonstationary phase on a small outer patch. Twice integrating by parts yields the stated k^(-2) bound. The physical layer formula is [Colton–Kress, equation (2.20)](https://num.math.uni-goettingen.de/bibi/preprintserie/preprints/kress/colton-kress-2009.pdf#page=12). The uniform O(1+k) density bound follows from [Spence–Chandler-Wilde–Graham–Smyshlyaev, Theorem 1.1 and equation (1.18)](https://people.bath.ac.uk/eas25/papers/scom.pdf#page=5), with the stated normal, coupling function, and coercivity constant. Compact covering therefore gives the upper frequency cutoff. In Section 3, the radial diffeomorphisms and Jacobian-weighted pullbacks provide a common H^2 intersect H^1_0 domain, a selfadjoint holomorphic type-(A) family, and compact resolvent. [Kato, Chapter VII, Theorem 3.9, page 392](https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kato1.pdf#page=415) supplies the global analytic eigenvalue branches; the finite-rank Riesz projection argument correctly confines a convergent sequence to finitely many branches. In Section 4, the embedding and Dirichlet data satisfy [Dalla Riva–Luzzini–Musolino, Theorem 4.5](https://arxiv.org/pdf/2110.05393#page=12). Analyticity along a positive eigenvalue branch and the accumulating distinct c values force equality at c=1/4, contradicting the checked predecessor. Thus the exceptional triples, and consequently their c projection, are finite. The required arXiv theorem-search calls were blocked by the session approval policy; the cited external statements and their hypotheses were checked in the original sources through the web fallback. No critical errors, gaps, or hard-prohibition violations were found.",
+      "critical_errors": [],
+      "gaps": []
+    }
+  },
+  "fact_sha256": "a6c8104b7d7ac5bdc0ebb3cb05ff7f41fb7455387c7a8c59b2d7d54f0624ff9d"
+}

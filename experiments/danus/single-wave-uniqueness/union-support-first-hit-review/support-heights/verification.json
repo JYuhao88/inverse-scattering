@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The statement is self-contained. Fact bc4270826eed634a was read from the project fact graph: its accessible-tangency implication has precisely the required domain and physical scattering hypotheses, and its statement contains no unproven conditional premise. The proof correctly makes every common support point an accessible tangency, thereby excluding diagonal triples. Continuity and compactness then establish the positive uniform separation sigma. The supporting-maximization inequalities, the mixed-witness estimates, and the spherical identity yield the stated injective scalar projection with inverse Lipschitz constant at most sqrt(8/7). Linear interpolation across gaps preserves this bound, remains in the specified ball, and radial normalization produces a Lipschitz curve containing each projected patch. Relative interiors of the patches cover the compact triple set, so finitely many such curves cover Z. The Hausdorff-measure estimates and their contrapositives establish all stated fixed-wave exclusions, including positive-area agreement and coincident closed convex hulls. The physical hypotheses enter through the cited fact; no differentiability of support functions or polynomial growth assumption is used. No hard-prohibition violations or additional external-paper citations occur in the submitted proof.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

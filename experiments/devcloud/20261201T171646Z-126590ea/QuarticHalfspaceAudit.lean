@@ -1,0 +1,6 @@
+import InverseScattering.QuarticHalfspace
+
+#print axioms InverseScattering.quarticHalfspace_stem_height_lt
+#print axioms InverseScattering.quarticHalfspace_stem_source_clearance
+#print axioms InverseScattering.quarticHalfspace_sector_main_lower
+#print axioms InverseScattering.quarticHalfspace_sector_distance_lower

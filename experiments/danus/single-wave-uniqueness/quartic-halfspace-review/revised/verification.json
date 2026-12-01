@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Rellich uniqueness and unique continuation give the zero outer-wall trace, and the Green identities give the single-layer representation with an integrable, generally complex normal density. The local parameter at the south pole supplies a real wall arc and hence a zero holomorphic germ. On the real stem, every kernel characteristic lies strictly below z=-1/2, so the half-space hypothesis excludes all source singularities. The compact-path square-root construction justifies continuation and integration. On the complex arcs, the stated expansion and Re A >= 0 give the uniform bounds |Q_y| >= c_0 s and |Q_y| <= C_0 s^2, including sources on z=-1/2. Consequently the layer grows at most exponentially in s, whereas the chosen direction and angle make the incident wave grow exponentially in s^2, giving the required contradiction for every fixed k>0 and incident direction. The inner-radius bound and polynomial comparison establish the explicit pair's half-space condition and strict containment for 0<c<=1/4. The required arXiv theorem-search call was attempted but blocked by the tool approval policy; the fallback directly verified [Theorem 4.5 and its definitions](https://arxiv.org/html/2110.05393v2#S4.Thmthm3). Its admissible embeddings, boundary-data spaces, wavenumber range, and far-field normalization match this application. Joint continuity and compactness yield the stated positive uniform lower bound on a one-sided c-neighborhood of 1/4. The statement is self-contained, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

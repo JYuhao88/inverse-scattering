@@ -1,0 +1,59 @@
+{
+  "danus_revision": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "project_id": "single-wave-uniqueness",
+  "model": "gpt-6-astra",
+  "effort": "high",
+  "exit_status": 0,
+  "proposal_sha256": "e6b6ac0e12c0bae5eb4844c7159c0786f51887ca2dfb5989cc8c54a6f12028fc",
+  "verification_sha256": "0b4916a0107db1e821497217ebcf55e67f5196baa7af63d4e45e3c5883b71d3a",
+  "fact_sha256": "b7d777c0e3a7e08d9f2f808b7986841010786802ff9388b3c43d33a7c100abc0",
+  "native_gateway": {
+    "gateway_result": {
+      "accepted": true,
+      "fact_id": "03653d0a4cd6ab7c",
+      "undefined_symbols": [
+        "K_0",
+        "K_1",
+        "K_i",
+        "Z_0",
+        "h_1(m)",
+        "h_1(n)",
+        "h_2(m)",
+        "h_2(n)",
+        "n_0",
+        "p_n",
+        "q_m",
+        "q_n"
+      ]
+    },
+    "codex_route": "direct",
+    "fact_stored": true,
+    "verification_id": "d3945a25e266c17c",
+    "verifier_dir": "/private/tmp/danus-union-support-heights.wJ60C4/danus-verifier-syrc3_1z"
+  },
+  "verification_ledger": {
+    "id": "d3945a25e266c17c",
+    "timestamp_utc": "2026-12-01T17:29:29.647877+00:00",
+    "author": "direct-union-support-heights",
+    "kind": "verification",
+    "claim": "Let D_1,D_2 be distinct bounded connected smooth sound-soft domains in R³ with connected exteriors. For n∈S² let h_i(n)=max_{x∈closure(D_i)} n·x be their support heights and Z={n∈S²:h_1(n)=h_2(n)}. Suppose the two domains have identical complete complex far fields for even one fixed positive wavenumber k and real unit incident direction d, with the outgoing radiation condition and plane wave exp(ik d·x). Then Z is contained in a finite union of Lipschitz curve images in S², so its one-dimensional Hausdorff measure H¹ is finite and its spherical area is zero. In particular H¹(Z)=∞ suffices to distinguish this fixed pair at every single plane wave, with no polynomial growth hypothesis. This includes pairs whose support heights agree on a positive-area set, or whose closed convex hulls coincide.",
+    "evidence": "verdict: correct",
+    "verifiable": false,
+    "status": "open",
+    "fact_id": "03653d0a4cd6ab7c",
+    "links": {
+      "source_id": null,
+      "predecessors": [
+        "bc4270826eed634a"
+      ]
+    },
+    "glossary": {},
+    "verdict": "correct",
+    "write_error": null,
+    "verification_report": {
+      "summary": "The proof is correct. The statement is self-contained. Fact bc4270826eed634a was read from the project fact graph: its accessible-tangency implication has precisely the required domain and physical scattering hypotheses, and its statement contains no unproven conditional premise. The proof correctly makes every common support point an accessible tangency, thereby excluding diagonal triples. Continuity and compactness then establish the positive uniform separation sigma. The supporting-maximization inequalities, the mixed-witness estimates, and the spherical identity yield the stated injective scalar projection with inverse Lipschitz constant at most sqrt(8/7). Linear interpolation across gaps preserves this bound, remains in the specified ball, and radial normalization produces a Lipschitz curve containing each projected patch. Relative interiors of the patches cover the compact triple set, so finitely many such curves cover Z. The Hausdorff-measure estimates and their contrapositives establish all stated fixed-wave exclusions, including positive-area agreement and coincident closed convex hulls. The physical hypotheses enter through the cited fact; no differentiability of support functions or polynomial growth assumption is used. No hard-prohibition violations or additional external-paper citations occur in the submitted proof.",
+      "critical_errors": [],
+      "gaps": []
+    }
+  }
+}

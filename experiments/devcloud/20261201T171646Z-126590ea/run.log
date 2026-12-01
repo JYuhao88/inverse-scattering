@@ -1,0 +1,7 @@
+Source HEAD f4904c0b8a8178c3ad5b26bfe9123a4981c34517 plus the synchronized working tree
+VM-208-8-tencentos
+Tue Dec  1 17:16:50 UTC 2026
+lake build InverseScattering.QuarticHalfspace
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [1929/1929] Built InverseScattering.QuarticHalfspace (2.4s)
+Build completed successfully (1929 jobs).

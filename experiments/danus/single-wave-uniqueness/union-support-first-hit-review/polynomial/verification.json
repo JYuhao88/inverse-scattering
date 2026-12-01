@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The local copy of fact bc4270826eed634a states the exact accessible-tangency implication used here, records exterior identification, and has no unproven conditional premise in its statement. The supporting-plane first-hit construction produces an accessible wall patch separated from the other obstacle and a uniformly nonstationary phase for nearby incident directions. Integration by parts and the assumed polynomial L1 bound then give a uniform high-frequency cutoff through a finite cover of the sphere. The fixed bounded open set Omega is nonempty, its boundary carries zero field values, and the truncation argument correctly establishes H1_0 membership despite possible boundary irregularity. Compact Dirichlet resolvent yields finitely many possible frequencies below the cutoff; unique continuation and exponential averaging bound the number of matching directions at each frequency by the finite eigenspace dimension. The representation formula, outward-normal convention, and star-shaped coercivity application agree with equation (1.4), Lemma 4.1, Theorem 1.1, and equations (1.16)-(1.18) of [Spence et al.](https://people.bath.ac.uk/eas25/papers/scom.pdf). The required arXiv searches were attempted but blocked by tool approval policy; the cited paper was verified through the web fallback. The statement is self-contained, and no hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,7 @@
+Source HEAD f4904c0b8a8178c3ad5b26bfe9123a4981c34517 plus the synchronized working tree
+VM-208-8-tencentos
+Tue Dec  1 17:28:39 UTC 2026
+lake build InverseScattering.TransverseSupportGap
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [2554/2554] Built InverseScattering.TransverseSupportGap (2.7s)
+Build completed successfully (2554 jobs).

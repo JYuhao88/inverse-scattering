@@ -1,0 +1,5 @@
+import InverseScattering.PolarSpikeTip
+
+#print axioms InverseScattering.polarSpikeTip_quadratic_lower
+#print axioms InverseScattering.polarSpikeTip_profile_lower
+#print axioms InverseScattering.polarSpikeTip_cap_distance_sq

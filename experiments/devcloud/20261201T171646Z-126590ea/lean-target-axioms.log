@@ -1,0 +1,4 @@
+'InverseScattering.quarticHalfspace_stem_height_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.quarticHalfspace_stem_source_clearance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.quarticHalfspace_sector_main_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.quarticHalfspace_sector_distance_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

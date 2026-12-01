@@ -1,0 +1,3 @@
+import InverseScattering.TransverseSupportGap
+
+#print axioms InverseScattering.abs_inner_sub_le_of_common_support_increment

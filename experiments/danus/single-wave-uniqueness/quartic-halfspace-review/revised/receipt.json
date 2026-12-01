@@ -1,0 +1,57 @@
+{
+  "danus_revision": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "project_id": "single-wave-uniqueness",
+  "model": "gpt-6-astra",
+  "effort": "high",
+  "exit_status": 0,
+  "proposal_sha256": "c2ffa3a58829e9f0d2c5f935d72356b427c2f951eabd0b85f7cca6e0310ee754",
+  "verification_sha256": "2f638553413633c72079eb12da555e1b8c7a91abe19208917e265ff74063ef63",
+  "fact_sha256": "682e26484c91c90ac9957b3b2899b7d14763705131c0ed28394d549540bfb708",
+  "native_gateway": {
+    "gateway_result": {
+      "accepted": true,
+      "fact_id": "4dd52463c3aa2581",
+      "undefined_symbols": [
+        "A+",
+        "Q_y",
+        "c_1",
+        "d_h",
+        "d_z",
+        "d_z+i",
+        "g_{c,k,d}(ω)",
+        "omega",
+        "r_S",
+        "r_S+",
+        "y_h",
+        "y_z"
+      ]
+    },
+    "codex_route": "direct",
+    "fact_stored": true,
+    "verification_id": "3dd41ee27cdde0e5",
+    "verifier_dir": "/private/tmp/danus-quartic-halfspace-revised.ITPtEF/danus-verifier-ruv8g7qq"
+  },
+  "verification_ledger": {
+    "id": "3dd41ee27cdde0e5",
+    "timestamp_utc": "2026-12-01T17:05:47.975511+00:00",
+    "author": "direct-quartic-halfspace-revised",
+    "kind": "verification",
+    "claim": "Let c>0 and e be a real unit vector. On S^2 write mu=omega·e, and let D_o(c) be the bounded positive radial domain with radius R_o(c,mu)=(1-mu+sqrt((1-mu)^2+4c))/2. Its wall satisfies r^2+z-c=r, where z=e·x, r=|x|. Let C be a bounded smooth sound-soft domain with connected exterior, closure(C)⊂D_o(c), and closure(C)⊂{z≥-1/2}. Then for every k>0 and every unit real incident direction d, its outgoing far field differs from that of D_o(c) for the same incident wave exp(ik d·x). In particular the actual positive radial inner branch D_i(c), R_i(c,mu)=(-1-mu+sqrt((1+mu)^2+4c))/2, has different far field from D_o(c) for every 0<c≤1/4, all k>0 and all d. For each compact I⊂(0,∞), there exist ε>0 and m>0 such that the L²(S²) norm of the full complex far-field difference for this explicit pair is at least m for all c∈[1/4,1/4+ε], k∈I, d∈S².",
+    "evidence": "verdict: correct",
+    "verifiable": false,
+    "status": "open",
+    "fact_id": "4dd52463c3aa2581",
+    "links": {
+      "source_id": null,
+      "predecessors": []
+    },
+    "glossary": {},
+    "verdict": "correct",
+    "write_error": null,
+    "verification_report": {
+      "summary": "The proof passes sequential verification. Rellich uniqueness and unique continuation give the zero outer-wall trace, and the Green identities give the single-layer representation with an integrable, generally complex normal density. The local parameter at the south pole supplies a real wall arc and hence a zero holomorphic germ. On the real stem, every kernel characteristic lies strictly below z=-1/2, so the half-space hypothesis excludes all source singularities. The compact-path square-root construction justifies continuation and integration. On the complex arcs, the stated expansion and Re A >= 0 give the uniform bounds |Q_y| >= c_0 s and |Q_y| <= C_0 s^2, including sources on z=-1/2. Consequently the layer grows at most exponentially in s, whereas the chosen direction and angle make the incident wave grow exponentially in s^2, giving the required contradiction for every fixed k>0 and incident direction. The inner-radius bound and polynomial comparison establish the explicit pair's half-space condition and strict containment for 0<c<=1/4. The required arXiv theorem-search call was attempted but blocked by the tool approval policy; the fallback directly verified [Theorem 4.5 and its definitions](https://arxiv.org/html/2110.05393v2#S4.Thmthm3). Its admissible embeddings, boundary-data spaces, wavenumber range, and far-field normalization match this application. Joint continuity and compactness yield the stated positive uniform lower bound on a one-sided c-neighborhood of 1/4. The statement is self-contained, and no hard-prohibition violations were found.",
+      "critical_errors": [],
+      "gaps": []
+    }
+  }
+}

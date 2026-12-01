@@ -1,0 +1,57 @@
+{
+  "danus_revision": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "project_id": "single-wave-uniqueness",
+  "model": "gpt-6-astra",
+  "effort": "high",
+  "proposal_sha256": "1f743d6169f146a9f8288504cdae3108fb6eb9eaac4dfe6c729686cbfb33b89e",
+  "fact_sha256": "ece72df722dade675ff43ab39ecad9067e07b23dafdf3f2e92dfb5f3b2cf1b37",
+  "verification_sha256": "0c3871cad86085b1993df3a2d4bc48c9de640cc359ca35786cc6f9d9cfafd8d0",
+  "native_gateway": {
+    "gateway_result": {
+      "accepted": true,
+      "fact_id": "7fcde6e574f1cf11",
+      "undefined_symbols": [
+        "D+",
+        "D_n",
+        "P+",
+        "Q_y",
+        "Q_y(X(t)",
+        "Q_y(X)",
+        "R_n",
+        "R_n(omega)",
+        "U_C",
+        "U_C(X)",
+        "e_3",
+        "e_3+i",
+        "omega"
+      ]
+    },
+    "codex_route": "direct",
+    "fact_stored": true,
+    "verification_id": "0291b72f9890ab81",
+    "verifier_dir": "/private/tmp/danus-spike-tip-access.XjuOKJ/danus-verifier-jsyud62n"
+  },
+  "verification_ledger": {
+    "id": "0291b72f9890ab81",
+    "timestamp_utc": "2026-12-01T16:59:05.683079+00:00",
+    "author": "direct-spike-tip-access",
+    "kind": "verification",
+    "claim": "Let n>=4 be an integer and let the bounded smooth sound-soft reference D_n be the positive radial solid with radius R_n(omega)=1+exp(n(omega·e_3-1)), omega on S^2. Consider a single traveling incident plane wave exp(ik d·x), with k>0 and |d|=1, the usual outgoing radiation condition, and equality of full far-field patterns. Let C be any bounded smooth sound-soft solid with connected exterior and closure(C) subset D_n. If C has the same far field as D_n, then for every real unit h perpendicular to e_3 such that ((d·e_3),(d·h)) != (0,0), there exist t>0 and y in the actual wall of C such that (X(t)-y)·(X(t)-y)=0, with X(t)=R(t)(cosh(t)e_3+i sinh(t)h), R(t)=1+exp(n(cosh(t)-1)), and with complex bilinear dot product. Every such y lies in |y-2e_3|<6/n. In particular the inner wall meets this fixed tip ball in every putative strict equal-data comparison, regardless of symmetry or frequency.",
+    "evidence": "verdict: correct",
+    "verifiable": false,
+    "status": "open",
+    "fact_id": "7fcde6e574f1cf11",
+    "links": {
+      "source_id": null,
+      "predecessors": []
+    },
+    "glossary": {},
+    "verdict": "correct",
+    "write_error": null,
+    "verification_report": {
+      "summary": "The proof passes sequential verification. The statement specifies the required hypotheses. In paragraph 1, the single-layer formula is valid with q equal to the negative exterior normal derivative of the total field; it does not require excluding interior Dirichlet eigenfrequencies. Smoothness gives an integrable density. Strict nesting and compactness separate the source wall from the reference wall, and Rellich uniqueness identifies the fields in the connected reference exterior. The real meridian therefore supplies the zeros needed for the holomorphic identity theorem. The representation agrees with equation (1.5) of [Ivanyshyn, Kress and Serranho, Huygens' principle and iterative methods in inverse obstacle scattering](https://www.academia.edu/93933593/Huygens_principle_and_iterative_methods_in_inverse_obstacle_scattering). The exterior Green representation and the vanishing-far-field implication are also documented in Corollary 2.7 and the discussion following equation (23) of [Enciso, Poyato and Soler, arXiv:1605.06626](https://arxiv.org/pdf/1605.06626). The arXiv theorem-search tool was attempted first but blocked by the session approval policy; web retrieval supplied the reference checks. In paragraph 2, compactness supplies uniform local root branches and domination, so the zero germ continues along every finite noncharacteristic stem interval. In paragraph 3, the change to mu is locally invertible for t>0. The uniform estimate Q_y/R^2=1+O(s/|R|) permits continuation along the vertical segment and shifted tail. Every continued root has modulus comparable to |R|, regardless of sign, yielding the stated layer bound. The hypothesis (D,H) != (0,0) permits the fixed phase choice, and incident growth exp(c*k*s*|R|) contradicts that bound for fixed k>0. Thus a characteristic point with an actual wall source exists. In paragraph 4, the characteristic sphere gives z >= R*exp(-t) > 2*exp(-1/n). Radial inclusion then gives 2-r < 2/n and 1-z/r < 4/n^2, hence |y-2e_3|^2 < 4/n^2+32/n^2. This applies to every characteristic wall source. No prohibited unsupported reduction or vague classical argument is used: the opening representation is explicitly specified and its application is valid.",
+      "critical_errors": [],
+      "gaps": []
+    }
+  }
+}

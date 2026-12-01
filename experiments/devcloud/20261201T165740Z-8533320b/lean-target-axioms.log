@@ -1,0 +1,3 @@
+'InverseScattering.polarSpikeTip_quadratic_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.polarSpikeTip_profile_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.polarSpikeTip_cap_distance_sq' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -242,6 +242,7 @@ public import InverseScattering.PolarAxisDerivativeContact
 public import InverseScattering.PolarAxisShellTrace
 public import InverseScattering.PolarAxisZeroCount
 public import InverseScattering.PolarReceiverGap
+public import InverseScattering.PolarSpikeTip
 public import InverseScattering.PolynomialMeridianSupport
 public import InverseScattering.PolynomialMeridians
 public import InverseScattering.PolynomialRadiusNodal
@@ -252,6 +253,7 @@ public import InverseScattering.ProlateSeparation
 public import InverseScattering.PuncturedExterior
 public import InverseScattering.QuarticExterior
 public import InverseScattering.QuarticFarField
+public import InverseScattering.QuarticHalfspace
 public import InverseScattering.QuarticMeridianChart
 public import InverseScattering.QuarticMeridianLayer
 public import InverseScattering.QuarticShellTrace

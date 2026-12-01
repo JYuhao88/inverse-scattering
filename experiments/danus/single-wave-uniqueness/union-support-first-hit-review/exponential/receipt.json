@@ -1,0 +1,57 @@
+{
+  "danus_revision": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "project_id": "single-wave-uniqueness",
+  "model": "gpt-6-astra",
+  "effort": "high",
+  "exit_status": 0,
+  "proposal_sha256": "4c634deef88b2706c0b31935cb7c29de864ed61b616f85edc6c9a597f3c9e334",
+  "verification_sha256": "220e738fbafe2249c99beadbce62b2b0be25a3400e8f2fff0f022b71695cf4f2",
+  "fact_sha256": "bd975d8d79403561845dba67dba96948412a39ba340af25dd3923c0cc1c050dc",
+  "native_gateway": {
+    "gateway_result": {
+      "accepted": true,
+      "fact_id": "3901d37af72e40bf",
+      "undefined_symbols": [
+        "D_j",
+        "D_other",
+        "I_k(y,d)",
+        "S_k",
+        "b_V",
+        "dS_y",
+        "d_0",
+        "g_{j,k,d}",
+        "k_0"
+      ]
+    },
+    "codex_route": "direct",
+    "fact_stored": true,
+    "verification_id": "3f513378cbfdd199",
+    "verifier_dir": "/private/tmp/danus-union-support-exponential.VX2huz/danus-verifier-xdtedc6o"
+  },
+  "verification_ledger": {
+    "id": "3f513378cbfdd199",
+    "timestamp_utc": "2026-12-01T17:24:55.058846+00:00",
+    "author": "direct-union-support-exponential",
+    "kind": "verification",
+    "claim": "Let D_1,D_2 be distinct fixed bounded connected smooth sound-soft solids in R³ with connected walls and connected exteriors. For each k>0 and real unit incident d, let g_{j,k,d} be the physical total Neumann trace (outward from the solid) for the common plane-wave incidence exp(ik d·x), with outgoing scattered fields. A match means equality of the full complex far-field patterns for that k,d. There exist constants a,b>0 and k_0 depending only on the fixed pair such that every match with k≥k_0 satisfies max_j ||g_{j,k,d}||_{L¹(∂D_j)} ≥ a exp(bk)/k. In particular, if both wall norms have uniform subexponential growth in direction, in the sense limsup_{k→∞} k^{-1}log(1+sup_d||g_{j,k,d}||_1)=0 for j=1,2, then only finitely many (k,d) can match. The geometry of the solids need not be nested or analytic.",
+    "evidence": "verdict: correct",
+    "verifiable": false,
+    "status": "open",
+    "fact_id": "3901d37af72e40bf",
+    "links": {
+      "source_id": null,
+      "predecessors": [
+        "bc4270826eed634a",
+        "3d93cbfcccac0e29"
+      ]
+    },
+    "glossary": {},
+    "verdict": "correct",
+    "write_error": null,
+    "verification_report": {
+      "summary": "The proof passes sequential verification. The inspected records for bc4270826eed634a and 3d93cbfcccac0e29 support the exclusion of accessible tangencies, the uniformly nonstationary exposed patch, and bounded-frequency joint finiteness. The latter two parts of the predecessor's proof do not use its polynomial trace-growth hypothesis. Neither cited statement contains a prohibited unproven conditional premise. At a fixed match, vanishing Cauchy data on the separated patch would force the other total field to vanish in its connected exterior; hence a regular point exists and the analytic implicit function theorem supplies the required analytic subpatch. The single-layer identity, including its sign and normal convention, agrees with equation (1.4) of [Spence et al.](https://people.bath.ac.uk/eas25/papers/scom.pdf). The arXiv search tool was unavailable under the session approval policy; the reference was verified directly through the web fallback. The Gaussian integral has the stated lower bound. Positive separation and compactness give a common holomorphic distance branch and uniform derivative bound. The downward contour shift gives positive exponential decay rates on both the shifted segment and the vertical sides. The resulting density lower bound is uniform on each incidence neighborhood, and a finite sphere cover yields constants for the fixed pair. Uniform subexponential trace growth excludes unbounded matching frequencies; the predecessor's fixed discrepancy-domain spectral argument controls all remaining positive frequencies, including frequencies approaching zero, and gives finitely many directions at each. The statement is self-contained, and no logical errors, gaps, or hard-prohibition violations were found.",
+      "critical_errors": [],
+      "gaps": []
+    }
+  }
+}

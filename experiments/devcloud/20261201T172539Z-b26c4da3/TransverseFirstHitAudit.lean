@@ -1,0 +1,5 @@
+import InverseScattering.TransverseSupportGap
+
+#print axioms InverseScattering.transverseSourceRay_unit
+#print axioms InverseScattering.transverseSourceRay_inner_sub_le_of_ray_clearance
+#print axioms InverseScattering.transverseSourcePhase_deriv_le_of_ray_clearance

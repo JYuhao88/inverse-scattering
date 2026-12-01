@@ -1,0 +1,76 @@
+{
+  "danus_revision": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "project_id": "single-wave-uniqueness",
+  "model": "gpt-6-astra",
+  "effort": "high",
+  "exit_status": 0,
+  "proposal_sha256": "567553f7b03fd2e1069b11e166b2a7e5224f6b0f29850129954a61f8ca9d9062",
+  "verification_sha256": "8d68861e7b5c65011e5d487b660b48609188b44a9f9d258d20b438b68096c836",
+  "fact_sha256": "e74748aea0277b551a3675f88b9f4feea2bb727d4dd86936a696373d25455704",
+  "native_gateway": {
+    "gateway_result": {
+      "accepted": true,
+      "fact_id": "3d93cbfcccac0e29",
+      "undefined_symbols": [
+        "B_b(1+k)",
+        "C_N",
+        "D_b",
+        "D_j",
+        "D_{3−i}",
+        "I_k(y,d)",
+        "P_1",
+        "P_2",
+        "P_j",
+        "S_k",
+        "X_i",
+        "X_j",
+        "a_m",
+        "dS_y",
+        "d_0",
+        "d_1",
+        "d_M",
+        "d_m",
+        "g_{b,k,d}",
+        "g_{b,k,d}(X)",
+        "g_{b,k,d}(y)",
+        "g_{j,k,d}",
+        "s_{j,k,d}",
+        "t_0",
+        "u_{a,k,d}",
+        "u_{b,k,d}",
+        "u_{i,k,d_l}",
+        "u_{i,k,d}",
+        "u_{j,k,d}"
+      ]
+    },
+    "codex_route": "direct",
+    "fact_stored": true,
+    "verification_id": "777a39ed7f1d414d",
+    "verifier_dir": "/private/tmp/danus-union-support-first-hit.LvUSuu/danus-verifier-td8glz68"
+  },
+  "verification_ledger": {
+    "id": "777a39ed7f1d414d",
+    "timestamp_utc": "2026-12-01T17:22:37.519754+00:00",
+    "author": "direct-union-support-first-hit",
+    "kind": "verification",
+    "claim": "Let D_1,D_2 be distinct fixed bounded connected C-infinity sound-soft domains in R^3 with connected walls and connected exteriors X_j=R^3 minus closure(D_j). For k>0 and d in S^2 let u_{j,k,d}=exp(ik d·x)+u^s_{j,k,d} be the physical Dirichlet total field, where the scattered part is outgoing, and let g_{j,k,d}=∂_{ν_j}u_{j,k,d}|∂D_j for the outward solid normal. Assume for each j constants B_j,P_j≥0 such that ||g_{j,k,d}||_{L^1(∂D_j)}≤B_j(1+k)^{P_j} for all k≥1 and d in S^2. Then the set of pairs (k,d) with equal full complex far-field patterns for the same incident direction d is finite. The assumptions in particular hold when each D_j is strictly star-shaped about its own center, with a positive lower bound for (x−c_j)·ν_j(x) on its wall. The finite conclusion requires no nesting, common center, or curvature sign.",
+    "evidence": "verdict: correct",
+    "verifiable": false,
+    "status": "open",
+    "fact_id": "3d93cbfcccac0e29",
+    "links": {
+      "source_id": null,
+      "predecessors": [
+        "bc4270826eed634a"
+      ]
+    },
+    "glossary": {},
+    "verdict": "correct",
+    "write_error": null,
+    "verification_report": {
+      "summary": "The proof passes sequential verification. The local copy of fact bc4270826eed634a states the exact accessible-tangency implication used here, records exterior identification, and has no unproven conditional premise in its statement. The supporting-plane first-hit construction produces an accessible wall patch separated from the other obstacle and a uniformly nonstationary phase for nearby incident directions. Integration by parts and the assumed polynomial L1 bound then give a uniform high-frequency cutoff through a finite cover of the sphere. The fixed bounded open set Omega is nonempty, its boundary carries zero field values, and the truncation argument correctly establishes H1_0 membership despite possible boundary irregularity. Compact Dirichlet resolvent yields finitely many possible frequencies below the cutoff; unique continuation and exponential averaging bound the number of matching directions at each frequency by the finite eigenspace dimension. The representation formula, outward-normal convention, and star-shaped coercivity application agree with equation (1.4), Lemma 4.1, Theorem 1.1, and equations (1.16)-(1.18) of [Spence et al.](https://people.bath.ac.uk/eas25/papers/scom.pdf). The required arXiv searches were attempted but blocked by tool approval policy; the cited paper was verified through the web fallback. The statement is self-contained, and no hard-prohibition violation was found.",
+      "critical_errors": [],
+      "gaps": []
+    }
+  }
+}

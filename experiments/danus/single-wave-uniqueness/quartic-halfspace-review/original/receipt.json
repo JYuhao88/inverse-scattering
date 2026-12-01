@@ -1,0 +1,71 @@
+{
+  "danus_revision": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "project_id": "single-wave-uniqueness",
+  "model": "gpt-6-astra",
+  "effort": "high",
+  "exit_status": 1,
+  "proposal_sha256": "c5653e7a089c6b7635bceec259323ba9181e242c7eb5b26c4df0b2a07622a8c8",
+  "verification_sha256": "8edb4a615cf314859bd268e4573a3cb1d356a36264204eafc40fc16f3a840fa2",
+  "native_gateway": {
+    "gateway_result": {
+      "accepted": false,
+      "verdict": "wrong",
+      "repair_hints": "Replace the vague combined-field appeal with a specific signed fact_id or an explicit source and theorem identifier proving invertibility for the stated operator, coupling, smooth boundaries, and C(boundary) density space. Check the normal orientation and jump-term conventions when matching the source. Alternatively, replace the integral-equation continuity portion with an application of Dalla Riva, Luzzini, and Musolino, Multi-parameter analysis of the obstacle scattering problem, arXiv:2110.05393v2, Theorem 4.5, which establishes joint real-analytic dependence of the far field on a C^{1,alpha} boundary embedding, wavenumber, and pulled-back C^{1,alpha} Dirichlet data: [Theorem 4.5](https://arxiv.org/html/2110.05393v2#S4.Thmthm3). For this alternative, take the reference domain to be the unit ball, use phi_c(omega)=R_o(c,omega dot e)omega and phi_c(omega)=R_i(c,omega dot e)omega separately, and use boundary data -exp(ik d dot phi_c(omega)). Verify that these are admissible embeddings and that the embeddings and data vary continuously in the theorem's stated norms. Its C^2(S^2) output implies the required L^2(S^2) continuity, after which the existing positive-minimum and uniform-continuity argument applies.",
+      "verification_report": {
+        "summary": "The proof was checked sequentially. No mathematical error was found in the single-layer representation, the holomorphic germ at the south pole, continuation along the real stem, the uniform nonvanishing estimates on the complex arc, the incident-versus-layer growth contradiction, or the inner-domain containment argument. The kernel estimates and compactness argument in the last paragraph are also consistent, conditional on the asserted combined-field invertibility. However, the submitted justification for that invertibility violates the mandatory citation rule P5. Consequently the full proof cannot be accepted under the supplied verification contract. This rejection does not establish that the candidate statement is false. The required arXiv theorem-search call was attempted but blocked by the tool approval policy; web literature retrieval was used as the fallback.",
+        "critical_errors": [
+          {
+            "location": "Final proof paragraph, assertion of invertibility by the classical smooth Dirichlet combined-field theorem",
+            "issue": "Hard Prohibition P5: vague gesture at classical result without specific citation. The proof asserts that the exterior trace operator for the potential D_k - i S_k is invertible on continuous densities for every k>0, but supplies neither a signed fact_id nor a specific external source and theorem identifier. This assertion is essential to the subsequent use of continuity of inversion and hence to the compact-band conclusion. The supplied contract expressly requires this citation defect to be recorded as a critical error, even though combined-field invertibility is an established result. A related theorem found during verification cannot retroactively supply the missing citation in the submitted proof."
+          }
+        ],
+        "gaps": []
+      },
+      "undefined_symbols": [
+        "A+",
+        "Q_y",
+        "c_1",
+        "d_h",
+        "d_z",
+        "d_z+i",
+        "omega",
+        "r_S",
+        "r_S+",
+        "y_h",
+        "y_z"
+      ]
+    },
+    "codex_route": "direct",
+    "fact_stored": false,
+    "verification_id": "729b98d4daac78e0",
+    "verifier_dir": "/private/tmp/danus-quartic-halfspace.Ykko9D/danus-verifier-vm4_vkxs"
+  },
+  "verification_ledger": {
+    "id": "729b98d4daac78e0",
+    "timestamp_utc": "2026-12-01T17:03:46.980663+00:00",
+    "author": "direct-quartic-halfspace",
+    "kind": "verification",
+    "claim": "Let c>0 and e be a real unit vector. On S^2 write mu=omega·e, and let D_o(c) be the bounded positive radial domain with radius R_o(c,mu)=(1-mu+sqrt((1-mu)^2+4c))/2. Its wall satisfies r^2+z-c=r, where z=e·x, r=|x|. Let C be a bounded smooth sound-soft domain with connected exterior, closure(C)⊂D_o(c), and closure(C)⊂{z≥-1/2}. Then for every k>0 and every unit real incident direction d, its outgoing far field differs from that of D_o(c) for the same incident wave exp(ik d·x). In particular the actual positive radial inner branch D_i(c), R_i(c,mu)=(-1-mu+sqrt((1+mu)^2+4c))/2, has different far field from D_o(c) for every 0<c≤1/4, all k>0 and all d. For each compact I⊂(0,∞), there exist ε>0 and m>0 such that the L²(S²) norm of the full complex far-field difference for this explicit pair is at least m for all c∈[1/4,1/4+ε], k∈I, d∈S².",
+    "evidence": "Replace the vague combined-field appeal with a specific signed fact_id or an explicit source and theorem identifier proving invertibility for the stated operator, coupling, smooth boundaries, and C(boundary) density space. Check the normal orientation and jump-term conventions when matching the source. Alternatively, replace the integral-equation continuity portion with an application of Dalla Riva, Luzzini, and Musolino, Multi-parameter analysis of the obstacle scattering problem, arXiv:2110.05393v2, Theorem 4.5, which establishes joint real-analytic dependence of the far field on a C^{1,alpha} boundary embedding, wavenumber, and pulled-back C^{1,alpha} Dirichlet data: [Theorem 4.5](https://arxiv.org/html/2110.05393v2#S4.Thmthm3). For this alternative, take the reference domain to be the unit ball, use phi_c(omega)=R_o(c,omega dot e)omega and phi_c(omega)=R_i(c,omega dot e)omega separately, and use boundary data -exp(ik d dot phi_c(omega)). Verify that these are admissible embeddings and that the embeddings and data vary continuously in the theorem's stated norms. Its C^2(S^2) output implies the required L^2(S^2) continuity, after which the existing positive-minimum and uniform-continuity argument applies.",
+    "verifiable": false,
+    "status": "open",
+    "fact_id": null,
+    "links": {
+      "source_id": null,
+      "predecessors": []
+    },
+    "glossary": {},
+    "verdict": "wrong",
+    "write_error": null,
+    "verification_report": {
+      "summary": "The proof was checked sequentially. No mathematical error was found in the single-layer representation, the holomorphic germ at the south pole, continuation along the real stem, the uniform nonvanishing estimates on the complex arc, the incident-versus-layer growth contradiction, or the inner-domain containment argument. The kernel estimates and compactness argument in the last paragraph are also consistent, conditional on the asserted combined-field invertibility. However, the submitted justification for that invertibility violates the mandatory citation rule P5. Consequently the full proof cannot be accepted under the supplied verification contract. This rejection does not establish that the candidate statement is false. The required arXiv theorem-search call was attempted but blocked by the tool approval policy; web literature retrieval was used as the fallback.",
+      "critical_errors": [
+        {
+          "location": "Final proof paragraph, assertion of invertibility by the classical smooth Dirichlet combined-field theorem",
+          "issue": "Hard Prohibition P5: vague gesture at classical result without specific citation. The proof asserts that the exterior trace operator for the potential D_k - i S_k is invertible on continuous densities for every k>0, but supplies neither a signed fact_id nor a specific external source and theorem identifier. This assertion is essential to the subsequent use of continuity of inversion and hence to the compact-band conclusion. The supplied contract expressly requires this citation defect to be recorded as a critical error, even though combined-field invertibility is an established result. A related theorem found during verification cannot retroactively supply the missing citation in the submitted proof."
+        }
+      ],
+      "gaps": []
+    }
+  }
+}
