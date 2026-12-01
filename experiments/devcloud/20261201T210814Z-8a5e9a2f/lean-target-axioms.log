@@ -1,0 +1,11 @@
+'InverseScattering.quarticPoleZ_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.quarticPoleZ_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.quarticPoleZ_succ_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.quarticPoleZ_ne_zero_of_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.quarticPoleSum_pos_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.quarticPoleSum_neg_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.quarticPoleFactorialTail_succ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.quarticPoleFactorialTail_tsum_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.quarticPoleFactorialTail_tsum_lt_one_thousandth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -270,6 +270,7 @@ public import InverseScattering.QuarticFarField
 public import InverseScattering.QuarticHalfspace
 public import InverseScattering.QuarticMeridianChart
 public import InverseScattering.QuarticMeridianLayer
+public import InverseScattering.QuarticPoleRational
 public import InverseScattering.QuarticReturnAreaCeiling
 public import InverseScattering.QuarticShellTrace
 public import InverseScattering.QuarticVisibleCap

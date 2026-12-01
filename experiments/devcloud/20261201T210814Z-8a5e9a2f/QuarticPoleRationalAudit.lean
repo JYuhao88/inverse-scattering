@@ -1,0 +1,11 @@
+import InverseScattering.QuarticPoleRational
+
+#print axioms InverseScattering.quarticPoleZ_zero
+#print axioms InverseScattering.quarticPoleZ_one
+#print axioms InverseScattering.quarticPoleZ_succ_succ
+#print axioms InverseScattering.quarticPoleZ_ne_zero_of_lt
+#print axioms InverseScattering.quarticPoleSum_pos_bound
+#print axioms InverseScattering.quarticPoleSum_neg_bound
+#print axioms InverseScattering.quarticPoleFactorialTail_succ_le
+#print axioms InverseScattering.quarticPoleFactorialTail_tsum_lt
+#print axioms InverseScattering.quarticPoleFactorialTail_tsum_lt_one_thousandth

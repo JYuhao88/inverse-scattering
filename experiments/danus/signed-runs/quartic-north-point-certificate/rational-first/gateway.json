@@ -1,0 +1,41 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Insert a self-contained cone lemma, or cite a signed fact proving it under these exact hypotheses. One direct repair is to work in normalized coordinates with axial center b = -d e3 and support margin h >= 1/4. First show that every p with |p-b| < h is a star center: (q-p) dot nu(q) > 0 on the wall forces p to lie inside C and each ray from p to cross the wall only outward. Consequently d > 0, d < 9/8, and the nonnegative axis, including the origin, is exterior. If q = (q_perp,z) in closure(C) has z > 0 and |q_perp| < hz/d, then p = (-(d/z)q_perp,-d) lies in that ball of star centers, while the origin lies strictly between p and q. This contradicts axial avoidance. Therefore rho >= (h/d)z > (2/9)z for all such q, proving the required cone exclusion and supplying the missing input to the complex-disk argument. Include the ray-crossing justification and the interior-segment conclusion also for q on the wall.",
+  "verification_report": {
+    "summary": "The submission has one load-bearing gap, so it cannot be accepted as written. Fact 44da4a40bd3ba0e6 supplies axial inheritance and physical zero transfer without the spectral hypothesis, and its statement introduces no prohibited residual-narrowing premise. The two-sided multiplier estimate agrees with the cited [Morawetz–Ludwig identities](https://people.bath.ac.uk/eas25/papers/scom.pdf). The spherical-function identities agree with [DLMF](https://dlmf.nist.gov/10.49). The complex-root estimates, reciprocal continuation, rational derivative certificate, tail bound, interpolation constants, and final integration are consistent once the asserted source-free cone is established. However, that geometric implication is imported from an unsigned local note rather than proved or supplied by the cited fact. The c=1 discussion makes no exclusion claim. No mathematical code was executed or used as evidence.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Geometry and a trial on the true wall — paragraph asserting the common source-free cone",
+        "issue": "The inference from an axial star center with positive wall support and avoidance of the nonnegative axis to exclusion of the entire cone rho < (2/9)z, z > 0, is not justified in the submitted proof. The paragraph invokes the 'cone proof' in return-free-axial-cone.md, but that unsigned note is not an admissible predecessor, and fact 44da4a40bd3ba0e6 does not state this geometric lemma. Bounding the proposed slope beta alone does not establish that the cone misses closure(C). In particular, the proof needs the intermediate fact that the support margin gives a ball of star centers, followed by the segment argument using axial avoidance. This matters because the source-distance lower bound, the outer complex disk of holomorphy, and the interpolation envelope all depend on this cone exclusion."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "D_c",
+    "I_c",
+    "M_B",
+    "P_l(μ)",
+    "Q_y",
+    "S_+",
+    "U_C",
+    "U_C(ae_3)",
+    "U_C(e_3)",
+    "U_C(sqrt(c)",
+    "U_C(ze_3)",
+    "U_D",
+    "U_D(ze_3)",
+    "Z_0",
+    "Z_1",
+    "Z_{\\ell+1}",
+    "c_{\\ell,m-1}",
+    "c_{\\ell,m}",
+    "d_y",
+    "e_3",
+    "r_1",
+    "r_2",
+    "y_3",
+    "ze_3"
+  ]
+}

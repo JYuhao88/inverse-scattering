@@ -1,0 +1,33 @@
+{
+  "accepted": true,
+  "fact_id": "d47993303c019506",
+  "undefined_symbols": [
+    "D_c",
+    "I_c",
+    "M_B",
+    "P_l(μ)",
+    "Q_y",
+    "S_+",
+    "U_C",
+    "U_C(ae_3)",
+    "U_C(e_3)",
+    "U_C(sqrt(c)",
+    "U_C(ze_3)",
+    "U_D",
+    "U_D(ze_3)",
+    "Z_0",
+    "Z_1",
+    "Z_{\\ell+1}",
+    "b_C",
+    "c_{\\ell,m-1}",
+    "c_{\\ell,m}",
+    "d_C",
+    "d_y",
+    "e_3",
+    "nu_C(q)",
+    "r_1",
+    "r_2",
+    "y_3",
+    "ze_3"
+  ]
+}
