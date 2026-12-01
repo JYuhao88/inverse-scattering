@@ -1,5 +1,6 @@
 module
 
+public import InverseScattering.AbelAxisIntegral
 public import InverseScattering.AdaptedPoleBasis
 public import InverseScattering.AlgebraicEndSampling
 public import InverseScattering.AlgebraicMeridianPole
@@ -60,6 +61,7 @@ public import InverseScattering.EqualProbeEnergy
 public import InverseScattering.EquatorialCandidates
 public import InverseScattering.EquatorialChebyshev
 public import InverseScattering.EquatorialSectionEscape
+public import InverseScattering.EquatorialCrossDeterminant
 public import InverseScattering.EquatorialFlux
 public import InverseScattering.EscapeRay
 public import InverseScattering.EscapeStability
@@ -168,10 +170,14 @@ public import InverseScattering.OscillatoryBeltPairing
 public import InverseScattering.OuterSphereContinuation
 public import InverseScattering.ParityGeneratorMatch
 public import InverseScattering.ParityGeneratorPencil
+public import InverseScattering.PhysicalAxisGreen
 public import InverseScattering.PhysicalMeridianFlux
 public import InverseScattering.PointSourceTrialError
 public import InverseScattering.PoleAxialWeights
 public import InverseScattering.PolePhaseSeparation
+public import InverseScattering.PolarAxisAngularMoment
+public import InverseScattering.PolarAxisShellTrace
+public import InverseScattering.PolarAxisZeroCount
 public import InverseScattering.PolarReceiverGap
 public import InverseScattering.PolynomialMeridianSupport
 public import InverseScattering.PolynomialMeridians
@@ -250,6 +256,7 @@ public import InverseScattering.StandingWave
 public import InverseScattering.StripSampleBudget
 public import InverseScattering.SwitchingWallJet
 public import InverseScattering.TangentWallJet
+public import InverseScattering.ThinShellCurvaturePotential
 public import InverseScattering.TiltedSectionEscape
 public import InverseScattering.TraceODEWitness
 public import InverseScattering.TracePerturbation

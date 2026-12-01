@@ -172,3 +172,18 @@ The frequency cover and split spectral bound were independent native submissions
 ```
 
 The follow-up used the same batch runner with only `odd-nodal-shells.json`, the default Codex binary, model `gpt-5.6-sol`, low effort, one job and a 200-second deadline. All three native submissions timed out. [Recorded outcomes](robust-enclosure/outcomes.json)
+
+
+## Polar continuation and thin-shell reviews
+
+This round used the native Danus worker gateway and direct Codex CLI for every submission. Each JSON contains the submitted text, its SHA-256 and the persisted review. Accepted facts carry their fact-graph identifiers. These reviews evaluate written arguments; the Lean kernel checks the separate modules.
+
+| Claim | Accepted review | Earlier submissions |
+|---|---|---|
+| Physical polar fold and displaced or dilated copies | [fold](polar-axis-trace/fold.json) | |
+| Three-parameter returning-tail uniqueness under axial incidence | [rotated](polar-axis-trace/rotated-revised.json) | [An imported polynomial error bound exceeded the cutoff estimate](polar-axis-trace/rotated.json). The accepted proof uses the actual subexponential bound. |
+| Infinite-dimensional analytic perturbations, given the returning-tail PDE lemma | [analytic](polar-axis-trace/analytic-revised.json) | [The shell-trace corollary lacked the gluing implication](polar-axis-trace/analytic.json). |
+| Abel inversion and finite upper-axis contacts, given the measured fold | [Abel](polar-axis-trace/abel-revised.json) | [The first submission included unprovided lower-axis and local-tip prerequisites](polar-axis-trace/abel.json). |
+| Four equatorial cross moments and the boundary mismatch bound | [determinant](polar-axis-trace/det.json) | |
+| Cubic-scale variable thickness | [thin shell](polar-axis-trace/thin-final.json) | [Unrelated claims lacked supporting lemmas](polar-axis-trace/thin.json); [a full-collar formula used the nominal width for signed perturbations](polar-axis-trace/thin-revised.json). The corrected upper collar width is twice the nominal width. |
+| Dirichlet effective spectrum on a single maximum-width plateau | [plateau](polar-axis-trace/plateau-revised.json) | [The original statement omitted its precise fiber hypotheses](polar-axis-trace/plateau.json). |
