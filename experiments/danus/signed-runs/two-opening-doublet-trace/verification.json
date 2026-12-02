@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Reflection parity makes the two crossed normal derivatives vanish, and simple-character convergence to spherical dipoles makes both diagonal entries nonzero. The relevant convergence arguments in signed facts de9da727c8435d00 and bd23fa85c8ae783a apply also when the transverse axes coincide; neither cited statement contains an unproven residual-narrowing premise. Green's identity at exact tuning and the surface Lipschitz bounds give the claimed complex and real aperture inequalities, with a constant depending only on the fixed pocket. The supplied entire-extension argument is valid: symmetry of M makes the Herglotz transform vanish on the ellipsoid boundary, and injectivity makes the resulting finite-dimensional eigenspace endomorphism surjective. Its smooth densities give decay along every fixed ray. Consequently, zero total aperture mass for a real quadrature would, by unique continuation in the connected exterior, contradict its incident oscillation along the incident direction, since the scattered contribution decays there. The weighted-average argument then selects an occupied aperture, and the positive and negative mass identities give the stated fractions. The supplemental arguments supply the mathematical inputs behind the descriptive markdown links without requiring an unverified external-paper premise. No prohibited justification, critical error, or gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

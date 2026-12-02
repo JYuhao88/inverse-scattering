@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially and checked all four cited signed facts; no prohibited conditional premises were found in their statements. Reflection covariance supplies the averaged data from the single measured incidence. Phase independence, including normal incidence, and the enclosing-sphere energy estimate justify two orthonormal reflection-even limits. In case (a), Malgrange's smooth-submanifold theorem applies to the analytic zero-set germ and forces exterior vanishing; its statement was confirmed after arXiv theorem search by the cited [Baouendi–Rothschild paper, p. 82](https://mathweb.ucsd.edu/~lrothsch/Reprints/Images%20of%20real%20hypersurfaces%20%201992.pdf#page=8). In case (b), the punctured Mie argument also covers the purely imaginary phase of the standing cosine. The resulting two pocket eigenfunctions contradict the exact even-multiplicity hypothesis. The uniform static expansion and strict capacity separation establish the zero-frequency extensions. Finally, the directional energy fractions give slopes 12/5, 12/5, and 16/5 times the original dipole eigenvalue; rotational symmetry preserves the transverse doublet, reflection gives one even and one odd mode, and the verified ball cutoff excludes subsequent levels. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
