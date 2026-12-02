@@ -1,0 +1,7 @@
+Source HEAD c88e013c47e9f382d33764bab263778af1d9b757 plus the synchronized working tree
+VM-208-8-tencentos
+Wed Dec  2 00:16:06 UTC 2026
+lake build InverseScattering.TwoPhaseSpectralWindow
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [1548/1548] Built InverseScattering.TwoPhaseSpectralWindow (1.8s)
+Build completed successfully (1548 jobs).

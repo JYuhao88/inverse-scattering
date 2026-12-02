@@ -1,0 +1,20 @@
+{
+  "run_id": "20261202T004329Z_8f73af6e6be2",
+  "project_id": "single-wave-uniqueness",
+  "danus_revision": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "entry_point": "danus.gateway.server.fact_submit",
+  "predecessors": [
+    "286a81e2cb6123fb",
+    "591ef14fdc9db36f",
+    "816c26e730b01514"
+  ],
+  "exit_status": 0,
+  "fact_id": "f398edd6de215f86",
+  "verification_id": "7c8ac2a1630e07f2",
+  "verdict": "correct",
+  "verification_ledger_sha256": "056295e1cee2753c3eaf952fe75ee46f406c0d5c212efee7c57da79f846bf063",
+  "verification_sha256": "f4260c5b3d37c601312556cb51146a1d36b8ccd0a100ea395d9d6ad5ca6f2ce2",
+  "proposal_sha256": "c873f949c9c840783c530be36f08dab51623d8032b2bc9ab3e2c5d71fced6b02",
+  "native_gateway_sha256": "932548c97c0b02d1b8c48f8076594bf53d53d86863c70fc433ea523ff361fa26",
+  "fact_sha256": "9baa48dcadfd67028ee633d9fada802dec90f8861cd00f0081e31fea43838d05"
+}

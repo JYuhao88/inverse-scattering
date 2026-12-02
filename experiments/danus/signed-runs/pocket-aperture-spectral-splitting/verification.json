@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms the contradiction-sequence reduction, the geometry-independent bound for normalized real phases, Green's identity on the free pocket, both two-eigenvalue aperture estimates, and the distinct first-order dipole shifts. The cited signed facts 591ef14fdc9db36f, 516fa3b54dee846f, and 2ab7b2632238f930 were inspected: their proofs supply the specific intermediate results used here, and their statements introduce no prohibited conditional narrowing. The concentrated-aperture argument correctly uses the nonzero normal derivatives at y_t to control the common aperture functional. The spectral separations contradict the resulting o(t) proximity even when the frequency varies with the geometry. The uniform patch-area bound also justifies the h^3 sufficient condition. No additional external-paper reference requires verification, and no hard-prohibition violation, critical error, or gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,29 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Replace the unavailable inward-deformation link with signed fact d25916aaab82a66b, explicitly identifying its speed-splitting, static-gap, physical-phase compactness, and continuation arguments; cite 816c26e730b01514 where its enclosing-sphere estimates are used. Explain that these proof-level inputs require the stated confinement and vanishing cutoff cost, rather than assuming the earlier small-aperture theorem applies. Replace the intrusion link with signed fact 66174e70015ac2e2 and identify the cutoff calculation in its proof. Alternatively, include that calculation: obtain a uniform local L-infinity bound for normalized physical phases, test with chi squared times v to bound the weighted gradient energy by the cutoff cost, and use Cauchy-Schwarz with uniform C1 bounds on the cluster modes to obtain the O(gamma) defect. The new trace and spectral arguments need no identified mathematical correction.",
+  "verification_report": {
+    "summary": "The sequential mathematical check found no error in the capacitary Poincare estimate, the constrained coercive-lift argument yielding the linear trace bound, the subsequent spectral row argument, or the connected-obstacle construction. However, the submitted proof does not provide admissible citations for two essential imported arguments. Its Markdown link targets are unavailable, and arXiv-first searches followed by web searches did not identify them as external papers. Matching material was located in the signed fact graph, so this is a repairable dependency-citation gap, not a finding that the referenced mathematics does not exist. Under the required zero-gap rule, the submission is not accepted as written.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Opening setup and Applying the two phases on the inner face, first paragraph",
+        "issue": "The proof imports the residual family of splitting speeds, the uniform static capacity gap, the enclosing-sphere normalization and compactness of two physical phases, and the continuation obstruction from generic-pocket-splitting-all-bands.md. This link does not resolve to an available source, and no signed fact_id is cited. Matching material is present in signed fact d25916aaab82a66b, whose proof also identifies the enclosing-sphere input 816c26e730b01514. The contract requires a specific signed fact citation or a verified external-paper citation for these substantive imported steps. In particular, the aperture theorem's conclusion cannot simply be invoked here: the present capacity hypothesis permits the entire nominal surface to be free. The relevant proof-level compactness and continuation arguments must be identified explicitly as the imported inputs."
+      },
+      {
+        "location": "Applying the two phases on the inner face, derivation of equation (5)",
+        "issue": "The O(gamma) bound for the discarded volume terms is imported through the unresolved link pocket-aperture-inward-material.md#a-linear-capacity-error-for-arbitrary-inward-intrusion, without a signed fact_id or a verifiable external-paper citation. This rate is essential: an O(sqrt(gamma)) estimate would not suffice under rho+gamma=o(t). The matching written argument is in signed fact 66174e70015ac2e2, section A linear capacity error for arbitrary inward intrusion, with its general-pocket use also explained in d25916aaab82a66b. Cite that specific argument and identify its application to U_- and the uniformly smooth cluster modes, or reproduce the short cutoff-energy derivation."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "(w,w)",
+    "A_C(\\cdot;k,d)",
+    "B_{2\\rho}(y_i)",
+    "CM(\\|f_-\\|_2+\\|f_+\\|_2)",
+    "M_i(\\xi)",
+    "P_t",
+    "S_+",
+    "U_+"
+  ]
+}

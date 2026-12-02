@@ -1,0 +1,28 @@
+{
+  "accepted": true,
+  "fact_id": "bd23fa85c8ae783a",
+  "undefined_symbols": [
+    "A_{\\mathbf a}",
+    "B_s(0)",
+    "B_s(p)",
+    "B_{2s}(p)",
+    "B_{b+\\epsilon}(c)",
+    "B_{b-\\epsilon}(c)",
+    "B_{s+\\epsilon}(p)",
+    "O_s(\\rho)",
+    "O_s(\\rho/s+\\gamma)",
+    "P_a",
+    "P_{\\mathbf a_j}",
+    "P_{\\mathbf a}",
+    "a_3",
+    "a_i+a_j",
+    "a_surface",
+    "a_surface+",
+    "a_{\\rm surface}",
+    "c_s",
+    "j_1",
+    "m_i(\\xi)",
+    "q_{\\mathbf a}(u,v)",
+    "sA_{\\mathbf a}(1,1,1)"
+  ]
+}

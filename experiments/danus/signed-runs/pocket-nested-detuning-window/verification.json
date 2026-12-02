@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement is self-contained. Fact db7db16ea224c2c7 supplies the strict Robin inequality under precisely the stated physical near-match hypotheses. Fact 53d1b8c25cdfc1c6 applies to the whole actual truncated free domain: three nonpositive Dirichlet trials, including equality, contradict its uniform far-field gap on a compact nonresonant band with enclosing index four. Neither cited statement contains a prohibited unproven residual-narrowing premise. The cutoff identity, radial ground-state identity, and conversion B = beta - 1/R have the correct signs. The spherical-function bounds and recurrence agree with the [DLMF finite formulas](https://dlmf.nist.gov/10.49), [derivative recurrence](https://dlmf.nist.gov/10.51.E2), and [fixed-argument large-order asymptotics](https://dlmf.nist.gov/10.19.i), checked after arXiv theorem search. The model forms are closed, semibounded, and have compact resolvent. Completing the square proves strict positivity of the Dirichlet complement of the ground coordinate; the two radial trials and ground coordinate give three strictly negative Robin directions, uniformly over the stated radii and each bounded coefficient set for sufficiently large angular degree. The trace estimates and min-max bounds establish convergence of positions two through four for each fixed radius and coefficient. Finally, the annular lift has the asserted angular-weighted energy bound; gluing it to the first three Robin modes proves the required nonzero-trace ratio by contradiction with the larger-radius Dirichlet inequality. The model is correctly kept separate from obstacle realization. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

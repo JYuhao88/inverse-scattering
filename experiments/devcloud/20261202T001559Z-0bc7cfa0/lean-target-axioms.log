@@ -1,0 +1,3 @@
+'InverseScattering.exists_unit_phase_orthogonal_to_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.spectralWeight_sq_sum_ge_off_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.twoPhaseSpectralWindow_gap_le' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statements and relevant proofs of signed facts de9da727c8435d00, 816c26e730b01514, 591ef14fdc9db36f and 516fa3b54dee846f were checked; their cited inputs apply, and their statements contain no prohibited conditional narrowing. Vanishing cutoff cost permits passage to the interior Helmholtz equation, preserving the two orthonormal dipole limits. The Caccioppoli estimate with the squared cutoff gives the claimed linear capacity error, and the Green identity has the correct sign. The two-phase row arguments remain valid with this error, including the localized aperture estimate. The general deformation calculation gives the stated splitting matrix; distinct slopes and the nonorthogonality condition provide the necessary spectral separation and nonvanishing normal traces. Suzuki and Tsuchiya's arXiv:2309.00273, Theorem 1, was checked after theorem search using https://arxiv.org/html/2309.00273v2; its form-derivative characterization applies to the smooth Dirichlet deformation here. The logarithmic tube cutoff and connected shell-and-finger construction give the asserted aperture area and o(t) cost. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

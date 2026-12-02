@@ -38,6 +38,7 @@ public import InverseScattering.BoundaryDensityTransfer
 public import InverseScattering.BoundaryGeneratorSpace
 public import InverseScattering.CapDipoleAngle
 public import InverseScattering.CapacityCapGap
+public import InverseScattering.CapacityMeshBootstrap
 public import InverseScattering.CapacityVolume
 public import InverseScattering.CarrierSpectralTest
 public import InverseScattering.CassiniLevels
@@ -376,6 +377,7 @@ public import InverseScattering.TriaxialFocalDisk
 public import InverseScattering.TriaxialMovingMeridian
 public import InverseScattering.TrialFarField
 public import InverseScattering.TwoCuspCapacity
+public import InverseScattering.TwoPhaseSpectralWindow
 public import InverseScattering.TwoWallResidual
 public import InverseScattering.TwistingRimPeriod
 public import InverseScattering.UpstreamCollarGap

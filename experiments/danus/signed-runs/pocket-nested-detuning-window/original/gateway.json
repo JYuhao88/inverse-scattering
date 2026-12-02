@@ -1,0 +1,26 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Expand the physical part of the statement: specify b,s>0 and p,c in R3 with s<|c-p|; define k_*=kappa/s using the first positive zero of j_1; state the smooth bounded connected sound-soft solids and connected exteriors, epsilon_j tending to zero, the squeeze B_(b-epsilon_j)(c) subset D_j subset B_(b+epsilon_j)(c), closure(C_j) contained in the epsilon_j neighborhood of the pocket sphere, k_j tending to k_*, common unit incidence directions, and vanishing full complex L2(S2) far-field discrepancy. Define G_j(R)=B_R(p) minus closure(C_j), Dirichlet wall conditions, and the outer Dirichlet or Robin condition. Retain the signed citations as proof justifications. The checked mathematical arguments can otherwise be retained.",
+  "verification_report": {
+    "summary": "The sequential mathematical checks found no error in the spectral-window deduction, radial model, spectral convergence argument, or annular lifting argument, when the physical hypotheses of db7db16ea224c2c7 are supplied. Both cited fact statements were inspected and contain no prohibited residual-narrowing premise. The special-function references were checked after arXiv search against [DLMF finite formulas](https://dlmf.nist.gov/10.49), [derivative recurrence](https://dlmf.nist.gov/10.51.E2), and [large-order asymptotics](https://dlmf.nist.gov/10.19.i). However, the candidate statement fails the mandatory self-contained-hypotheses requirement P6, so the strict verdict is wrong.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement, opening physical near-match hypothesis",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The phrase 'a hypothetical physical off-center first-dipole near-match sequence ... of signed fact db7db16ea224c2c7' imports the experiment and convergence hypotheses instead of listing them. In particular, the statement omits the reference-ball squeeze, the smooth sound-soft obstacle and connected-exterior assumptions, the common unit plane-wave incidence, and convergence of the full complex far-field discrepancy in L2(S2). It also leaves the actual truncated domains and their wall boundary conditions implicit. These are substantive hypotheses of the two facts used to establish the physical spectral window, not merely notation. The explicit fact citation makes the intended interpretation recoverable but does not satisfy the required self-contained statement check."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "B+",
+    "B_R(p)",
+    "B_s(p)",
+    "B_{R_1}(p)",
+    "G_j(R)",
+    "G_j(R_1)",
+    "G_j(R_2)",
+    "k_j",
+    "y_{\\ell-1}(x)"
+  ]
+}

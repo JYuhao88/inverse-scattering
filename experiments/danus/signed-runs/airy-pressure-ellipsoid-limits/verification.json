@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Fact 1d7e8a903068d843 supplies the stated Airy inequality and matching-to-shell implication; its statement has no prohibited conditional premise. The arXiv theorem search returned no matching Taylor result, so the original paper was checked directly: [Taylor, Section 5, Eqs. (5.1)–(5.6)](https://mtaylor.web.unc.edu/wp-content/uploads/sites/16915/2018/04/diffscat.pdf#page=17). Its outgoing boundary-data normalization and uniform O(k^(2/3)) estimate agree with the proof and apply to each fixed ellipsoid. Negating that solution and adding the incident field gives the claimed illuminated-wall limit. The difference-of-squares estimate and Riemann–Lebesgue argument establish uniform real-phase pressure convergence; the complex limit is twice as large. The surface formulas, homogeneity factors, directional moments, and centroid formula are correct. The longest-axis bound gives a positive uniform slab margin, while the rotational flat-case estimates give Z/a3>1 for gamma>=7. These strict limiting bounds imply the asserted finite-frequency conclusions. The constant-vector Green identity forces zero signed force at matching, whereas the computed limiting axial force is strictly negative. This proves nonmatching and, with a sufficiently large fixed shift, failure of dilation positivity uniformly over phases. The perturbation claim follows from continuity and compactness. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

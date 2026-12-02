@@ -1,0 +1,33 @@
+{
+  "accepted": true,
+  "fact_id": "530ee42f334b6236",
+  "undefined_symbols": [
+    "B_{1/4}",
+    "B_{\\sqrt3}",
+    "S_{\\alpha,3-i}",
+    "S_{\\alpha,\\sigma_\\alpha}",
+    "S_{\\alpha,i}",
+    "S_{α,i}",
+    "S_{α,σ_α}",
+    "T+",
+    "V_t(x)",
+    "X_i",
+    "X_{3-i}",
+    "Y_{\\ell m}",
+    "c_+",
+    "e_3",
+    "h_B(n)",
+    "h_E(n)",
+    "h_empty",
+    "h_{K_A}(n)",
+    "h_{S_{\\alpha,i}",
+    "h_{S_{α,i}",
+    "q_+",
+    "u_1",
+    "u_2",
+    "u_{\\sigma_\\alpha}",
+    "x_+",
+    "x_1",
+    "x_2"
+  ]
+}

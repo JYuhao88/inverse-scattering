@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The sequential review found one external-reference hypothesis mismatch, requiring rejection under the stated strict verification rule. The signed facts support the compactness estimates used here, and no additional errors or gaps were found in the common-center phase argument, axial averaging, orbit counts, spectral threshold, or static extension. The identified defect is repairable by replacing the transcendence reference; it does not establish that the claimed theorem is false.",
+    "critical_errors": [
+      {
+        "location": "Pocket multiplicities and the endpoint — application of Hermite–Lindemann to exp(2ix)",
+        "issue": "The linked [Butler paper, Section 2](https://people.maths.bris.ac.uk/~malab/PDFs/HL.pdf) states and proves Hermite–Lindemann for nonzero real algebraic exponents. Here the required exponent is 2ix, which is nonreal for x>0. Thus the cited theorem's hypotheses do not cover this application. The stronger complex-exponent theorem is true, but the supplied reference does not justify this load-bearing step excluding shared positive zeros of distinct spherical Bessel orders. This is an external-reference applicability error under the verification contract."
+      }
+    ],
+    "gaps": []
+  },
+  "verdict": "wrong",
+  "repair_hints": "Replace the Butler citation with a precise reference stating the complex version, for example F. M. S. Lima, Some transcendence results from a harmless irrationality theorem, arXiv:1310.7289v3, Lemma 1 (Hermite–Lindemann), https://arxiv.org/html/1310.7289v3. That paper explicitly defines algebraic numbers as complex algebraic numbers. State that if the hypothetical common zero x is positive and algebraic, then 2ix is a nonzero complex algebraic number, so exp(2ix) is transcendental, contradicting the displayed algebraic quotient. The remainder of the multiplicity argument can then proceed unchanged."
+}

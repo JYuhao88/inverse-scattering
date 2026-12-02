@@ -1,0 +1,25 @@
+{
+  "accepted": true,
+  "fact_id": "d25916aaab82a66b",
+  "undefined_symbols": [
+    "A_C",
+    "A_C(\\cdot;k,d)",
+    "B_1(0)",
+    "B_2(0)",
+    "B_{1+\\epsilon}(0)",
+    "B_{1-\\delta}(0)",
+    "B_{1-\\epsilon}(0)",
+    "H_0+",
+    "K_0",
+    "M_i(\\xi)",
+    "P_t",
+    "a_j+",
+    "a_jh_j+",
+    "q_iq_j",
+    "q_{i,t}",
+    "q_{i,t}(y_t)",
+    "s_{\\max}(V)",
+    "s_{\\min}(V)",
+    "y_t"
+  ]
+}

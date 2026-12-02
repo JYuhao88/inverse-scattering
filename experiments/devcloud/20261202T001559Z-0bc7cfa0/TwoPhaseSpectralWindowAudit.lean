@@ -1,0 +1,5 @@
+import InverseScattering.TwoPhaseSpectralWindow
+
+#print axioms InverseScattering.exists_unit_phase_orthogonal_to_row
+#print axioms InverseScattering.spectralWeight_sq_sum_ge_off_one
+#print axioms InverseScattering.twoPhaseSpectralWindow_gap_le

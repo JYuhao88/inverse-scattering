@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The wall-pressure limit, phase and direction uniformity, normalized moments, longest-axis margin, oblate bound, force limit, and fixed-center shift calculation are valid. Predecessor 1d7e8a903068d843 supplies the stated Airy criterion and has no prohibited conditional premise. The wall input is supported by Taylor's section 5, in particular equations (5.4)-(5.6), after converting his outgoing boundary-data solution to the total field: [Taylor, Diffraction Effects in the Scattering of Waves](https://mtaylor.web.unc.edu/wp-content/uploads/sites/16915/2018/04/diffscat.pdf). However, the separate upstream nonvanishing assertion used in the proof was not verified. The full submitted proof therefore fails the strict acceptance rule, although its force argument provides a direct route to repairing the nonmatching conclusion.",
+    "critical_errors": [
+      {
+        "location": "Opening paragraph and Uniform margin, and a contrasting flat example: upstream escape used to prove nonmatching",
+        "issue": "The proof invokes a result asserting that, for every sufficiently large k, the inner total field is nonzero at every point of the entire open upstream ray. No signed fact_id or identifiable external theorem is supplied for this assertion; high-frequency-upstream.md is an unsigned relative reference. The required arXiv theorem search followed by web searches did not locate a matching theorem. The verified Taylor wall-density estimate concerns a boundary normal derivative and does not itself establish this pointwise exterior nonvanishing assertion. In particular, nonvanishing on an entire ray, including points approaching the Dirichlet wall, requires additional control beyond that boundary estimate. Naming this assertion a source input does not verify its applicability to the actual fields. This is an unverified external-reference dependency, not a demonstrated counterexample to the assertion. Conditional on the asserted escape property, the subsequent Rellich argument is valid."
+      }
+    ],
+    "gaps": []
+  },
+  "verdict": "wrong",
+  "repair_hints": "Remove the unsupported entire-ray escape assertion and the unused unspecified all-frequency distinctness alternative. Prove nonmatching directly from the force calculation already in the proof: matching would give the shell Dirichlet eigenfield v from fact 1d7e8a903068d843; Green's identity and [Delta, partial_3]=0 give F_k dot e_3=0 for its paired complex traces. The established strictly negative limit of k^(-2) F_k dot e_3 contradicts this for all sufficiently large k. Alternatively, supply a specific signed fact or a verifiable external theorem, with its hypotheses and remainder estimates, proving the upstream nonvanishing actually needed. Only the fixed outer upstream pole is needed for that alternative, rather than the entire ray."
+}

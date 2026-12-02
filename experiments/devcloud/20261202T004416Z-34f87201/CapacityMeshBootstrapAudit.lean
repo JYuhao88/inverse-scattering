@@ -1,0 +1,4 @@
+import InverseScattering.CapacityMeshBootstrap
+
+#print axioms InverseScattering.capacityMesh_energy_le
+#print axioms InverseScattering.capacityMesh_trace_le

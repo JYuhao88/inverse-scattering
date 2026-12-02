@@ -1,0 +1,27 @@
+{
+  "accepted": true,
+  "fact_id": "de9da727c8435d00",
+  "undefined_symbols": [
+    "A_C",
+    "A_J",
+    "B_s(0)",
+    "B_s(p)",
+    "B_{b+\\epsilon}(c)",
+    "B_{b-\\epsilon}(c)",
+    "M_t",
+    "P_t",
+    "a_jh_j",
+    "j_1",
+    "k_j",
+    "m_i",
+    "m_i(\\xi)",
+    "m_i(\\xi_0)",
+    "sM_t",
+    "v_{1j}",
+    "v_{2j}",
+    "xi_0",
+    "xi_1v_{1j}",
+    "xi_2v_{2j}",
+    "y_t"
+  ]
+}

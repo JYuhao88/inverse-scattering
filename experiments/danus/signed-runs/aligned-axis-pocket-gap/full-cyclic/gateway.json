@@ -1,0 +1,49 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Replace or supplement the Butler citation with a precise reference stating Hermite–Lindemann for every nonzero algebraic complex number alpha. State that version explicitly and apply it with alpha=2ix. The existing recurrence and algebraic-ratio argument then gives the required contradiction. No change to the averaging or compactness argument is indicated by this review.",
+  "verification_report": {
+    "summary": "The sequential review found one external-reference hypothesis mismatch, requiring rejection under the stated verification rules. The squeeze convergence, normalized real-phase compactness, covariance, and static estimates are supported by the inspected signed facts and the supplied details. The group-average argument establishes two singular real phases, including the even-order equatorial case, and the invariant-mode contradiction follows once noncoincidence of angular eigenlevels is justified. No other errors, gaps, or inherited conditional-premise violations were found. This verdict concerns the cited justification, not a counterexample to the claimed theorem.",
+    "critical_errors": [
+      {
+        "location": "Pocket multiplicities and the endpoint — application of Hermite–Lindemann to exp(2ix)",
+        "issue": "The cited [Butler note](https://people.maths.bris.ac.uk/~malab/PDFs/HL.pdf), Section 2, page 3, states its Hermite–Lindemann theorem for a nonzero real algebraic exponent. Here the exponent is 2ix with x>0 algebraic, hence is nonreal. The cited theorem therefore does not apply under its stated hypotheses. The general complex Hermite–Lindemann theorem would justify this step, but the supplied reference proves a restricted version. Under the required external-reference checking rule, this mismatch is a critical error. This step is needed to exclude coincident angular degrees and conclude that the invariant pocket eigenspace has dimension at most one."
+      }
+    ],
+    "gaps": []
+  },
+  "undefined_symbols": [
+    "A_C(\\cdot;k,d)",
+    "A_C(·;k,d)",
+    "A_E(\\omega;k,d)",
+    "A_{C_j}(Q^{-1}\\omega;k_j,d_j)",
+    "A_{ij,\\ell m}",
+    "B_1",
+    "B_M",
+    "B_M(c)",
+    "B_s",
+    "B_s(p)",
+    "B_{b+\\epsilon}(c)",
+    "B_{b+ε_j}(c)",
+    "B_{b+ε}(c)",
+    "B_{b-\\epsilon}(c)",
+    "B_{b−ε_j}(c)",
+    "B_{b−ε}(c)",
+    "B_{r+1}(t)",
+    "B_{r-1}(t)",
+    "C_2",
+    "C_N",
+    "Qd_j",
+    "a_{\\ell m}",
+    "a_{ℓm}",
+    "e_i",
+    "j_1",
+    "j_{\\ell+1}(x)",
+    "j_{\\ell+r}(x)",
+    "k_jr",
+    "u_{ij}",
+    "xi_i",
+    "xi_{ij}",
+    "{Q}"
+  ]
+}

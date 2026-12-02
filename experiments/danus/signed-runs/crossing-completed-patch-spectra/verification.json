@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Access identifies the continuation with the physical total near the wall; analytic continuation of its boundary trace gives the Dirichlet condition on the entire completion. Unique continuation and the traveling-wave asymptotic prove real linear independence of its two quadratures. Spectral scaling, band-restricted finiteness, and compactness then give the stated separation conclusions. Theorem 4.5 of Dalla Riva–Luzzini–Musolino was checked after arXiv theorem search via the original paper and supplies the required far-field continuity: [arXiv:2110.05393v2](https://arxiv.org/html/2110.05393v2). Signed facts 530ee42f334b6236 and 39284d52e7bff80d were inspected; their statements contain no prohibited unproven narrowing. The disjoint ambient deformations preserve the overlap, pockets, and wall allocations needed for the signed branch construction. That construction agrees with the common physical field throughout its overlap with G, so the transported collars supply access to both nonquadric completions despite the other solid's incursions. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
