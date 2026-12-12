@@ -1,0 +1,6 @@
+'InverseScattering.wall_common_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.wall_chamber_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.wall_chord_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.wall_pole_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.wall_shifted_pencil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.wall_fixed_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

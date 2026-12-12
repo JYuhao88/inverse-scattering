@@ -260,6 +260,7 @@ public import InverseScattering.ObstacleMembershipPacking
 public import InverseScattering.OddNodalShell
 public import InverseScattering.OneSmallObstacleBound
 public import InverseScattering.OneSmallObstacleUniqueness
+public import InverseScattering.OneWallRigidity
 public import InverseScattering.OpposedAtomicChannels
 public import InverseScattering.OppositePolynomialPhases
 public import InverseScattering.OrdinateReflectionSupport
@@ -451,6 +452,7 @@ public import InverseScattering.WallLoopRadiation
 public import InverseScattering.WallObservationPropagation
 public import InverseScattering.WallPointProbe
 public import InverseScattering.WallResidue
+public import InverseScattering.WallTransferKernel
 public import InverseScattering.WeakShellActualInner
 public import InverseScattering.WeakShellGluing
 public import InverseScattering.WeakShellInterfaceCancellation

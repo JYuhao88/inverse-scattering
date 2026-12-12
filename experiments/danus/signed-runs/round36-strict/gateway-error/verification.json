@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Fact 6d4d7f4eea3652a3 supplies the required unweighted propagation identities and Green-kernel representation under matching hypotheses; its statement contains no prohibited conditional narrowing. Boundary unique continuation excludes locally constant pressure phase, making the triangle inequality strict on every nonzero real-kernel row. The density and Green-function arguments then give pointwise strict domination and spectral radius greater than one. The surface-area normalization, spherical Hankel coefficient recurrence, tail estimates, and two-mode eigenvalue bound establish K1 <= sqrt(SB/3) < 1 uniformly for b >= 12. The domain-perturbation argument establishes persistence of the strict inequality. Sturm comparison supplies resonant shells whose eigenspace dimensions are at least 2l+1 and hence unbounded. The statement is self-contained; no gaps, critical errors, or hard-prohibition violations were found. No external-paper citations require checking.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

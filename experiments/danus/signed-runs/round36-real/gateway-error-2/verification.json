@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct under the stated hypotheses, including s₁>s₂>0. Sequential verification confirms the pressure and plane-wave transfer identities, the four singular-projection bounds, and the Gram-matrix estimate giving the mixed inequalities. The cited fact 6d4d7f4eea3652a3 supplies the required pressure identities and scalar tests with C=Id; its statement contains no prohibited conditional narrowing. The complex-direction extension correctly changes the plane-wave areas and normal averages while retaining the unweighted transfer norms. The independent maximization argument establishes implication by the two stronger singular-function tests. Finally, the real positive compact-operator example satisfies the listed weaker bounds for sufficiently concentrated top singular functions and violates the mixed inequality, establishing precisely the claimed algebraic non-implication. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

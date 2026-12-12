@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The cited fact 28aba18531ea6c12 contains the shell estimates, surface quasimode construction, and low-profile continuation argument used here; these inputs do not depend on its geometric exclusion hypothesis, and its statement contains no prohibited conditional premise. The normalization and flux argument establish the required far-field decay. The whole-line and segment tests, off-shell estimates at tangencies, and transverse norm formula establish both first-entry transitions, including when intermediate contacts are infinite. Geodesic invariance and the separate zero-speed analysis establish (ii), and the stated uniform exclusion follows. No external-paper citations require checking, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

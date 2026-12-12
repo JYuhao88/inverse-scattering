@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct and the statement is self-contained. Checked sequentially: beam constancy and Ad parallel to d give the asserted forms of A and C, and the formula for Kd is correct. Support points and an interior ball yield the uniform inequality for D0; the indefinite, zero, and rank-one cases of its symmetric part are correctly excluded unless D0=0. In the definite case, differentiation at a highest boundary point gives the stated matrix identity. Its right-hand side has real spectrum because the normal differential is positive definite, whereas D0^t J has nonreal spectrum, giving the required contradiction. After D0 vanishes, a tilted support normal supplies the open patch needed for the polynomial determinant identity. Both cases of that identity correctly yield the claimed scalar-plus-rotation-square form. The off-axis normal branch cannot persist: its vertical integral curve has a finite endpoint on the same branch and must extend, contradicting maximality. Tangency of the rotation field therefore implies invariance of the boundary and domain. The converse follows directly from tangency and V.d=0. Smoothness, boundedness, and nonempty interior provide all geometric properties used; connectedness is harmlessly stronger than needed. No external-paper or fact_id citations require checking, and no hard prohibition is violated.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

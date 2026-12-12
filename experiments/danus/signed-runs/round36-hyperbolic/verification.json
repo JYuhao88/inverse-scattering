@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement specifies its geometric and analytic hypotheses. The cited facts 28aba18531ea6c12 and 8e78f99a8264016b were read: their preliminary shell estimates apply without their subsequent geometric exclusion conditions, and neither cited statement contains an unproven residual-narrowing premise. Step 1 validly strengthens the incident-amplitude and transverse observation estimates to O(h), retaining kh in the normal-operator symbol. Step 2 transfers the observation to the secondary scale when necessary and propagates O(epsilon) control over fixed geodesic segments; compact energy localization preserves the O(epsilon^2) residual. In Step 3, negative curvature gives the stated positive commutator form. Its metric perturbation terms are absorbed into the transverse energy plus O(h^2), which is O(epsilon^2). The weighted equation and integration-by-parts identity then exclude mass on each exceptional curve. Step 4 exhausts the remaining energy alternatives, with the bounded alternative covered by the cited scalar equation and continuation argument. Step 5 verifies the torus hypothesis and its persistence under sufficiently small C^2 perturbations: the parallel frame and curvature identity supply the required transverse coefficient control, and the differential inequality proves uniqueness and periodicity of any entire avoiding orbit. The final chord calculation verifies the claimed returning-ray behavior. No external-paper citations require retrieval, and no hard-prohibition violations were found. Verification used written mathematical reasoning without computational testing.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

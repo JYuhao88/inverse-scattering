@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof in textual order. The hypotheses and operators are self-contained. Exterior uniqueness, continuation, and the separated-boundary Green representation justify the common total field, nonzero pressures, compactness, and infinite rank of T without an interior nonresonance assumption. Green's identity with U and its conjugate gives both weighted adjoint identities with the stated normal orientations. The outgoing differentiated field gives forward vector propagation, yielding the eigenvalue-one assertion and the common nonzero kernel vector r_O for all three self-adjoint operators. The singular-coordinate estimates give both scalar inequalities with the correct inequality directions and do not require completeness on nullspaces. For j=1, the coefficient Gram matrix is the displayed real matrix of trace one. Equality would confine the nonzero trace to planar normal patches; at a finite endpoint of a maximal planar segment, nearby open zero sets force every intrinsic derivative to vanish. Analyticity of the ambient Helmholtz solution along that segment then contradicts its nonzero starting value. Thus alpha_O is strictly below one, and a <= s_1 gives the stated exclusion when s_1 <= 1 and s_2 < 1. The cited fact 7800b581e06fa66b supports the uniqueness and differentiated-field construction used here, and its statement contains no prohibited conditional premise. No external-paper references or hard-prohibition violations were found. The argument imposes no restriction on shell eigenspace multiplicity and establishes necessary matching conditions, hence sufficient obstructions, as claimed.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

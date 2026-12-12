@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification under the stated hypotheses, including the explicit singular-value gap s₁>s₂>0. The cited fact 6d4d7f4eea3652a3 supplies the componentwise propagation and adjoint pressure identities with C=Id, and its statement contains no prohibited conditional narrowing. Nonzero pressure proves the a=0 exclusion. Applying the two singular-value estimates to the incident traces and the three pressure components gives the asserted X_D and Y_D bounds with the correct normalization and inequality directions. The four-column Gram argument bounds the normal block by v and the off-diagonal block by sqrt(uvβ_D), yielding the claimed inequality for every u,v≥0. Smoothness and boundedness justify β_D<1. The complex-direction extension correctly retains the unweighted transfer and pressure norms while replacing surface areas and normal averages by their incident-intensity-weighted versions. The separate singular-function bounds imply the mixed bound because their independent maximizers satisfy the same Gram estimate. Finally, the real positive diagonal compact-operator example satisfies the scalar area bound, both cited first-pair bounds for sufficiently concentrated e, and a=s₁, while violating the mixed bound. Its explicitly limited algebraic scope is correct. No external-paper citations require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

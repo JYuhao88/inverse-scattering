@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The cited fact 8e78f99a8264016b has matching hypotheses and supplies the required first-entry obstruction; its statement contains no prohibited conditional narrowing. The sufficiency, openness, branch selection, and finite-dimensional avoidance arguments otherwise pass verification. However, the fixed-endpoint calculation contains a false derivative identity. Under the strict zero-error rule, the proof as written is rejected. No external-paper references require checking.",
+    "critical_errors": [
+      {
+        "location": "Density argument, paragraph beginning 'The endpoint z(s) cannot be constant'",
+        "issue": "For a constant endpoint, differentiating z=y+t v gives 0=y'+t'v+t v'. Since v·y'=-a and |v|=1, one indeed obtains t'=a, but then v'=(-a v-y')/t, not (a v-y')/t as written. The displayed formula has v·v'=2a/t and thus contradicts |v|=1 whenever a>0, which is allowed when K>pi. Its asserted norm also does not follow from that formula. This is an algebraic error in the argument used to obtain distinct target points."
+      }
+    ],
+    "gaps": []
+  },
+  "verdict": "wrong",
+  "repair_hints": "Replace v'=(a v-y')/t with v'=(-a v-y')/t. Then |v'|=sqrt(1-a^2)/t>0. Together with y''=(kappa/sqrt(1-a^2))(v+a y'), where y''=kappa nu, the corrected identity still gives a closed linear system for v and y' in their initial two-plane. Thus the unit-circle-arc contradiction and the subsequent six-target avoidance argument remain available."
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct and was checked in textual order. Beam constancy, the eigenvector hypothesis on A, and the scalar gauge for C justify the initial reduction. The support-point estimate excludes indefinite, zero, and rank-one symmetric parts of D0 unless D0 vanishes. In the definite case, differentiation at a highest boundary point gives the stated matrix identity; invertibility forces positive curvature there, and the incompatible spectra give the required contradiction without assuming positive curvature beforehand. The tilted support patch legitimately yields a polynomial determinant identity, and both cases of that identity give the claimed tensor form. The vertical continuation argument excludes the normal branch away from the axis, so the rotational vector field is tangent to the entire boundary and its flow preserves D. The converse follows from tangency and V perpendicular to d. Connectedness is harmlessly redundant. No external-paper or fact-graph citations require checking, and no hard prohibition is triggered.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

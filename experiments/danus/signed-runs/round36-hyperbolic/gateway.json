@@ -1,0 +1,33 @@
+{
+  "accepted": true,
+  "fact_id": "14c802d40babe5d8",
+  "undefined_symbols": [
+    "A>=0",
+    "A_t+(i/epsilon)",
+    "B_e",
+    "E_1+sin(psi)",
+    "H_psi",
+    "JJ_s",
+    "J_ss",
+    "J_ss(0,theta)",
+    "J_theta",
+    "L_{delta+A delta^3}",
+    "L_{delta-A delta^3}",
+    "Op_epsilon(a)",
+    "Op_epsilon(a_t)",
+    "Op_h",
+    "Op_h(a)",
+    "Op_h(a/sigma_h)",
+    "Op_h(sigma_h)",
+    "U_s+chi",
+    "W+",
+    "a_t+",
+    "b_p",
+    "b_{p,h}",
+    "b_{q,h}",
+    "f_p+O_{H_h^{-2}",
+    "f_q",
+    "j_h",
+    "s_{theta theta}"
+  ]
+}

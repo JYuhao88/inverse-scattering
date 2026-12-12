@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification establishes that the outgoing-minus-incoming field has zero boundary values on the room, that the distance-cutoff argument places its restriction in H¹₀(L) without boundary regularity, and that continuation and radiation uniqueness make the kernel restriction injective. Boundedness of L ensures finite Dirichlet multiplicity. The boundary argument correctly transfers the matching totals' zero traces to every room boundary, and the same cutoff argument applies. The exponential-polynomial argument excludes every nonzero leading incident part from decaying at both ends of all real lines, giving 2r−s independent room vectors modulo the injected kernel and hence m_L ≥ h_L+2r−s. The real and complex plane-wave consequences and the local cone-continuation obstruction at multiplicity two follow. Both cited facts were read: 6d4d7f4eea3652a3 supplies the stated trace-operator convention, and d879a17a3bedb4fc supplies the comparison framework; its stronger geometric hypotheses are not imported into the present independently justified boundary argument. Neither cited statement contains a prohibited conditional premise. No external-paper citation or hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
