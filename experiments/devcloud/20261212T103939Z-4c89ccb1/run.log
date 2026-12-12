@@ -1,0 +1,27 @@
+Source HEAD a0b4ea888b0964b7b3ca6c74aae30167b69fe79d plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 10:39:49 UTC 2026
+lake env bash -c 'set -eu
+lake build InverseScattering.DyadicFluxCover
+tab=experiments/devcloud/20261212T103737Z-21df3529/cover.csv
+sha256sum InverseScattering/DyadicFluxCover.lean experiments/emit_flux_cover.py "$tab" | tee ../logs/source-sha256
+python3 experiments/emit_flux_cover.py "$tab" > ../logs/FluxTables.lean
+(cat <<EOF
+import InverseScattering.DyadicFluxCover
+#print axioms InverseScattering.FluxTree.leaf_gap
+#print axioms InverseScattering.FluxTree.sound
+EOF
+) | lean --stdin >../logs/lean-target-axioms.log
+lean ../logs/FluxTables.lean >>../logs/lean-target-axioms.log || { head -c 2000 ../logs/lean-target-axioms.log; exit 1; }
+cat ../logs/lean-target-axioms.log
+echo 0 > ../logs/lean-target-axioms-exit-code'
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [1929/1929] Built InverseScattering.DyadicFluxCover (2.2s)
+Build completed successfully (1929 jobs).
+aeb7d8a605b7673997f0a7efea6ff29b6828ca7de4427b544cfd1f79f5c2e71e  InverseScattering/DyadicFluxCover.lean
+d16eac559bcc537cc4376f8fcd829542ba0c08e8de94f34fe6af9f1740a69145  experiments/emit_flux_cover.py
+0e03c5484d4c83190504550b06db8073c335a3b255890b10ffd6a2e65f97d776  experiments/devcloud/20261212T103737Z-21df3529/cover.csv
+'InverseScattering.FluxTree.leaf_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.FluxTree.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'positiveFlux_ok' does not depend on any axioms
+'negativeFlux_ok' does not depend on any axioms

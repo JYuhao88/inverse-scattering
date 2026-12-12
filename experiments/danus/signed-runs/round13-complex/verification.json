@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and the proof passes sequential verification. Fact 26d621191657a29e applies to exclude limiting frequencies below 2. The extension of 59712326e55bf102 is justified: the complex incidents are uniformly smooth on fixed balls, their imaginary flux vanishes, and the fixed-sphere cross terms are O(N_j), forcing normalized scattered far fields to vanish. The signed-part spectral argument therefore retains its uniform bounds. Quadrature independence follows from oscillation along X_j, perpendicular to Y_j. The free-ray and first-contact arguments correctly establish competitor containment without assuming a global lower bound for the complex incident modulus. The split-spectrum and moving-trace arguments of bed66ea7a45331c0 then apply with the supplied modifications. The displayed flux identity has the correct sign and yields the claimed mass constraint; substituting F=-cP gives the scalar equation without division by P. The cited preparation argument, inspected in 5d28dc0dd88f7f18, applies to nonzero Helmholtz limits and shrinking smooth zero sheets. The ball-zero result of 63a027711898835a excludes c=0, while the independent-angle conclusion of 81bc1b509eb24d12 forces axial incidence. The meridional dimension argument includes the poles. The final diagonal compactness argument establishes the finite-m uniform assertion. The cited fact statements contain no prohibited residual-narrowing premises. No external-paper citations require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,32 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "In Step 3 replace Tx=W and TV=iW by Tx=conj(W)=E-i C v and TV=i conj(W)=C v+i E. Retain Tτ=C and Tv=i E/τ, which follow from these corrected formulas. Explicitly use the corrected identities in the moving-frame derivation; the displayed formulas in Steps 4–5 are compatible with this repair.",
+  "verification_report": {
+    "summary": "Checked all seven proof steps in order and read the three cited facts. The citations support their stated uses and contain no prohibited conditional premise in their statements. The proof has a conjugation error in Step 3; the subsequent moving-frame calculations are consistent with its correction. No additional gap was found. Under the strict zero-error rule, the proof as written is wrong.",
+    "critical_errors": [
+      {
+        "location": "Step 3, displayed identities for T acting on x and V",
+        "issue": "The assertions Tx=W and TV=iW are false for the specified W=E+i C v, XZ=W, YZ=iW, and T=X+iY. Because X and Y are real tangent fields, Xx=E, XV=C v, Yx=-C v, and YV=E. Consequently Tx=E-i C v=conj(W) and TV=C v+i E=i conj(W). The written assertion TV=iW would instead imply Tτ=v·TV=-C, contradicting the immediately stated Tτ=C; here C>0. This is a local sign error, rather than a demonstrated failure of the theorem: the later formulas Tτ=C, Tv=i E/τ, and the calculations in Steps 4–5 agree with the corrected identities."
+      }
+    ],
+    "gaps": []
+  },
+  "undefined_symbols": [
+    "A_i+i",
+    "A_i+iB_i",
+    "D_{b_i}",
+    "E+",
+    "X+",
+    "c_i",
+    "dy_i",
+    "e_i",
+    "e_i+A_i",
+    "e_i+B_i",
+    "e_i+i",
+    "l_i",
+    "l_i+i",
+    "w_i+i",
+    "y_i+c_i"
+  ]
+}

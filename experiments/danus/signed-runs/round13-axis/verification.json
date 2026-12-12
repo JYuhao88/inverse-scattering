@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The submitted proof does not establish the claimed global signs. The field normalization and alternating-product identities in Steps 1–2 are consistent, and the truncation and rounding estimates in Steps 3–4 provide a viable reduction to rational polynomial inequalities. The Abel identity and the local inverse-function argument in Step 6 are valid conditional on those inequalities. However, Step 5 reports the essential integer comparison results without a complete written derivation. No external-paper or fact_id citations require reference checking, and no hard-prohibition violation was identified.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Step 5, Exact integer certificate: all three partial-sum tables",
+        "issue": "The claimed lower bounds for every Abel partial sum of Dplus, Dminus, and T are asserted rather than established. The coefficient prescription and the integer recurrence correctly specify how these sums could be computed, but do not demonstrate the inequalities lo*d_m <= n_m < (hi+1)*d_m. Restating the table as these comparisons supplies no derivation of their truth. There is no complete written arithmetic argument or independent bound proving the required comparisons across the listed index ranges. The global positivity conclusion in Step 6 depends essentially on these unverified results. Under the mandated text-only verification rule, executing the prescribed computation cannot fill this gap."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "Replace the asserted partial-sum table with a complete written proof of the lower bounds needed for all three polynomials. For example, derive explicit bounds for initial partial sums and prove a rigorous bound on all subsequent cumulative coefficient contributions. Alternatively, reconstruct the integer comparisons as a complete written arithmetic certificate with justified bounds for every covered index. Only lower bounds are needed for the Abel argument; the reported maxima and exact minima need not be retained. Once these inequalities are established, the stated perturbation margins and local inverse-function argument complete the proposed route."
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The low-frequency exclusion and domain-monotonicity application give the required uniform spectral gap, exterior estimates, and competitor radius bound. The discrepancy-region construction supplies two independent Dirichlet modes; compactness of their traces on the moving spheres and the ball/annulus spectral comparison establish the lower limiting radius of two. The moving-domain resolvent argument justifies convergence of reference fields and boundary kernels. The quadrature estimates and nonzero far-field column bound the shrinking traces in L1, yielding the point-source limit and the stated flux identity. Duality and local boundary estimates give smooth convergence away from the opening without regularity estimates at its lip. Below pi, coercivity forces the limiting trace mass to vanish. The common-component argument at farthest points, together with ball-field rigidity, excludes zero mass and therefore forces k=pi. The fixed-radius angular exclusion forces d=plus or minus y. The fiber-dimension argument establishes the common curve and singular real Jacobian, including at the axial endpoints. All seven directly cited fact files were checked for applicability and prohibited conditional premises; none introduces such a defect. The cited common-component proof applies to the nonzero Helmholtz limit used here. No external-paper citations require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

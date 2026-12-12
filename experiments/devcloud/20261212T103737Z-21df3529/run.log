@@ -1,0 +1,9 @@
+Source HEAD a0b4ea888b0964b7b3ca6c74aae30167b69fe79d plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 10:37:49 UTC 2026
+python -c 'import hashlib,runpy,sys;from pathlib import Path;p=Path("experiments/check_window_dyadic.py");sys.argv=[str(p),"../logs/cover.csv"];Path("../logs/source-sha256").write_text(hashlib.sha256(p.read_bytes()).hexdigest()+"  "+str(p)+"\n");runpy.run_path(str(p),run_name="__main__")'
+far 1 floor 1e6 1801407
+bounded 1 floor 1e6 101194 boxes 340 area 7/8
+far -1 floor 1e6 1269190
+bounded -1 floor 1e6 101571 boxes 508 area 7/8
+PASS independent dyadic cover

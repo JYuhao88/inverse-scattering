@@ -1,0 +1,23 @@
+{
+  "accepted": true,
+  "fact_id": "4c1baa996724702b",
+  "undefined_symbols": [
+    "B_l+",
+    "C_{l+,j}",
+    "C_{lσ,j}",
+    "C_{l−,j}",
+    "D_u",
+    "D_w",
+    "H_I(n)",
+    "K_source",
+    "a_{l+}",
+    "a_{lσ,j}",
+    "a_{lσ,j}(x_j)",
+    "a_{l−}",
+    "c_{l,j}",
+    "ic_l",
+    "ik_j",
+    "q_j+t_j",
+    "z_j+h_j"
+  ]
+}

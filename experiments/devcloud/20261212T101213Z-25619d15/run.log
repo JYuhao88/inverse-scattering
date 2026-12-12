@@ -1,0 +1,23 @@
+Source HEAD a0b4ea888b0964b7b3ca6c74aae30167b69fe79d plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 10:12:22 UTC 2026
+lake env bash -c 'set -eu
+lake build InverseScattering.ResonantLatitude
+sha256sum InverseScattering/ResonantLatitude.lean | tee ../logs/source-sha256
+cat <<EOF | lean --stdin >../logs/lean-target-axioms.log
+import InverseScattering.ResonantLatitude
+#print axioms InverseScattering.resonantLatitude_det
+#print axioms InverseScattering.resonantLatitude_twoModes
+#print axioms InverseScattering.resonantLatitude_hankel
+#print axioms InverseScattering.pairedPhase_defect
+EOF
+cat ../logs/lean-target-axioms.log
+echo 0 > ../logs/lean-target-axioms-exit-code'
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [1929/1929] Built InverseScattering.ResonantLatitude (2.1s)
+Build completed successfully (1929 jobs).
+9ac77d9e9f8b182ed2ea18922c644375bc474f19698a7f4f38104e1690b1e7d6  InverseScattering/ResonantLatitude.lean
+'InverseScattering.resonantLatitude_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.resonantLatitude_twoModes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.resonantLatitude_hankel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.pairedPhase_defect' depends on axioms: [propext, Classical.choice, Quot.sound]

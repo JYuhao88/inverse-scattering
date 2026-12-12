@@ -1,0 +1,22 @@
+{
+  "verification_report": {
+    "summary": "The proof is incomplete under the required text-only verification standard. Sequential checking found no algebraic error in the spherical expansions, Hankel normalization, Wronskian formula, analytic tail majorants, phase removal, derivative formulas, or the conditional deductions concerning uniqueness and bypassing the root. However, the essential numerical inequalities are asserted as successful machine computations rather than reconstructed as a complete written certificate. Pseudocode, precision settings, and terminal-interval counts do not establish those inequalities. There are no external-paper or fact_id citations requiring reference checks, and no separate hard-prohibition violation was identified. The verdict rejects the supplied proof for gaps; it does not establish that the statement is false.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Small-x check on 0 <= x <= 1/16",
+        "issue": "The two strict inequalities used to establish positivity throughout the unbounded radial range are only said to pass. No certified bounds for lwr or for K0*lwr - |q0|*x*(|A|+E_P)/(4k) are supplied for either incidence. The analytic tail estimates and evaluation instructions do not themselves establish positivity of these expressions on the entire interval. Consequently the far-range sign conclusion still depends on an unreconstructed machine computation."
+      },
+      {
+        "location": "Finite check: Test calls and reported terminal-interval counts",
+        "issue": "The proof asserts that all recursive interval checks pass in 440-bit Arb/acb arithmetic, but supplies neither the successful interval cover with certified signed bounds nor a written derivation of those bounds. The counts (72,0,0) and (182,53,4) do not certify any sign. The pseudocode can fail at depth 40; its definition does not prove that failure is avoided. Thus the central continuum claims S>0, S<0, S_x<0, and W<0 remain unsupported under the instruction to treat unreconstructed machine-dependent validity as a gap. The subsequent uniqueness, nonvanishing of P, Jacobian, and bypass arguments are valid conditional on these missing inequalities."
+      },
+      {
+        "location": "Final 24 radius bisections and the stated rational root bracket",
+        "issue": "The claim that every bisection comparison is decided and produces the stated bracket is another unsupported computational assertion. In particular, no rigorous enclosure establishes S(77717113/41943040)<0 or S(621736907/335544320)>0 for sigma=-1. Even after the larger-interval sign and monotonicity claims are supplied, the precise strict rational bracket requires these additional endpoint sign bounds."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "Provide a complete written interval certificate, or analytic inequalities replacing the computations. For the small-x range, exhibit rigorously justified positive lower bounds for both tested expressions for each incidence, including all truncation and rounding errors. For the recursive checks, supply an exact rational interval cover of every requested range together with justified positive lower bounds for S in mode 0 and negative upper bounds for S in mode 1 and for both S_x and W in mode 2; include sufficient coefficient and transcendental enclosures and arithmetic justification to verify those bounds without running a program. Finally give rigorous opposite-sign enclosures at the two stated rational radius endpoints. Once monotonicity is established, those endpoint signs suffice for the bracket without reproducing the full bisection history."
+}

@@ -1,0 +1,40 @@
+Source HEAD a0b4ea888b0964b7b3ca6c74aae30167b69fe79d plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 10:33:52 UTC 2026
+python -c 'from pathlib import Path;import hashlib,runpy;ps=[Path("experiments/certify_window_"+n+".py") for n in ("axis","annulus")];Path("../logs/source-sha256").write_text("".join(hashlib.sha256(p.read_bytes()).hexdigest()+"  "+str(p)+"\n" for p in ps));[runpy.run_path(str(p),run_name="__main__") for p in ps]'
+tail bounds Poisson / plane [1.53210350e-20 +/- 9.22e-30] [5.69288610e-21 +/- 2.44e-30]
+kM = [3.0454548954210 +/- 2.80e-14]
+q -1 [-1.7475781017485 +/- 2.34e-14] + [6.6035363717392 +/- 7.34e-15]j
+q 1 [0.58435053308472 +/- 1.53e-15] + [-0.35377541636596 +/- 3.06e-15]j
+sample 1 1.15 S [0.037494256 +/- 2.60e-10] J [-0.036681793 +/- 3.40e-10]
+sample 1 1.75 S [0.28686337 +/- 1.19e-9] J [-7.2231092 +/- 2.37e-8]
+sample 1 1.9 S [0.36700149 +/- 1.70e-10] J [-11.320416 +/- 2.46e-8]
+sample 1 2 S [0.42119077 +/- 3.61e-9] J [-14.526443 +/- 3.63e-7]
+sample 1 4 S [1.2881204 +/- 3.11e-8] J [-139.26526 +/- 1.71e-6]
+sample 1 16 S [2.5013338 +/- 8.55e-9] J [-2705.1048 +/- 4.53e-6]
+PASS sigma 1 r >= 1.15; S>0, S<0, Sx<0 and W<0 interval counts [72, 0, 0]
+sample -1 1.15 S [-1.1748507 +/- 3.64e-9] J [1.1018166 +/- 3.62e-8]
+sample -1 1.75 S [-2.1429581 +/- 4.02e-8] J [81.743559 +/- 1.01e-7]
+sample -1 1.9 S [1.0730412 +/- 3.31e-8] J [70.189524 +/- 3.57e-7]
+sample -1 2 S [3.2228556 +/- 2.83e-8] J [60.395384 +/- 1.08e-7]
+sample -1 4 S [2.8398745 +/- 2.25e-9] J [348.55431 +/- 3.11e-6]
+sample -1 16 S [2.9694983 +/- 2.14e-8] J [6561.3291 +/- 1.47e-5]
+PASS sigma -1 r >= 1.15; S>0, S<0, Sx<0 and W<0 interval counts [182, 53, 4]
+PASS unique simple root in 77717113/41943040 621736907/335544320 [1.85292037 +/- 4.67e-9]
+tail P / B,q,T [2.44266600e-10 +/- 4.64e-19] [1.79082740e-14 +/- 3.19e-23]
+T [3.0454548954210 +/- 4.59e-14] q(-) [-1.7475781017485 +/- 4.13e-14] + [6.6035363717392 +/- 2.53e-14]j q(+) [0.5843505330847 +/- 3.94e-14] + [-0.3537754163660 +/- 6.10e-14]j
+far sigma 1 S >= [1.80140771583 +/- 4.99e-12]
+far sigma -1 S >= [1.26919033858 +/- 3.91e-12]
+blocks sigma 1 x-index, then eta-columns: [strict milligap, max depth, phase-free count, direct count]
+row 0 [1526, 3, 4, 0] [1538, 3, 4, 0] [1403, 3, 4, 0] [231, 3, 4, 0]
+row 1 [723, 3, 4, 0] [717, 3, 4, 0] [572, 3, 4, 0] [118, 5, 19, 0]
+row 2 [303, 4, 10, 0] [283, 4, 10, 0] [111, 4, 10, 0] [105, 7, 58, 6]
+row 3 [341, 4, 16, 0] [265, 4, 16, 0] [158, 5, 22, 0] [100, 8, 134, 209]
+bounded sigma 1 phase-free/direct leaves [323, 215] max depth 8
+blocks sigma -1 x-index, then eta-columns: [strict milligap, max depth, phase-free count, direct count]
+row 0 [175, 4, 10, 0] [161, 3, 4, 0] [294, 3, 4, 0] [173, 4, 7, 0]
+row 1 [247, 5, 31, 0] [863, 4, 16, 0] [1111, 4, 16, 0] [353, 4, 16, 0]
+row 2 [109, 7, 85, 0] [109, 5, 22, 0] [143, 4, 16, 0] [259, 6, 37, 0]
+row 3 [100, 8, 166, 87] [260, 5, 64, 0] [370, 5, 64, 0] [120, 6, 82, 18]
+bounded sigma -1 phase-free/direct leaves [640, 105] max depth 8
+PASS for both signs, all eta in [-1,1], r >= 2 : S > 1/10

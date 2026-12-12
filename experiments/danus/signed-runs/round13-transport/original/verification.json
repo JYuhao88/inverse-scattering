@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "Under the full expansion hypotheses of 9271cf1ae629fc0f, the sequential proof checks pass: the cited preliminary arguments do not require condition (ii), the balanced two-pair recentering resolves the remaining case, and the transport and graph-coordinate identities give the stated obstruction. Both cited facts were read; neither statement contains an unproven conditional narrowing, and no external-paper reference requires checking. Acceptance is nevertheless blocked by the mandatory self-contained-statement requirement.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement: opening expansion assumptions",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The phrases 'use exactly the expansion ... of 9271cf1ae629fc0f' and 'all the convergence, pairing and remainder assumptions as in that fact' leave essential hypotheses unstated. In particular, the statement omits the precise phase and amplitude convergence topologies, their uniform bounds in every smooth norm, and the scaled remainder estimates. These are used essentially for the quotient jets, holomorphic first correction, and transport extraction. The citation identifies those assumptions unambiguously, but does not list them in this candidate statement as required by P6."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "Make the statement self-contained by writing the finite expansion on a fixed closed exterior half collar of a smooth wall in R^3, with fixed N>=1. Explicitly require real unit-gradient phases converging in C^2, amplitudes converging in C^1, uniform C^m bounds for both for every fixed m, and sup h_j^{|alpha|}|partial^alpha E_j|=o(h_j) for every fixed derivative order, where h_j=1/k_j. State the exact equal phase traces, opposite amplitude traces, and paired wall gradients lambda_{l,j} +/- c_{l,j} nu with positive limiting speeds near q. Retain the listed separation and nonvanishing assumptions, without condition (ii) or weight inequalities. The proof may continue citing the two verified facts for their mathematical arguments."
+}

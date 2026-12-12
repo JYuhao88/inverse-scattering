@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Checked sequentially, the fixed-exterior Fredholm and boundary regularity estimates justify the Green-kernel bounds, outgoing compactness, and the mean-trace recovery argument. The optical identity forces normalized far fields to vanish; the two signed parts then yield disjoint Dirichlet trial functions contradicting the uniform second-eigenvalue gap. This establishes the boundary, exterior, and far-field bounds. The competitor radius argument is valid, and the small enlargement of W preserves the required spectral inequality uniformly. On the resulting bounded component, the locally Lipschitz field vanishing on the boundary supplies valid H1_0 trial functions even without boundary regularity of that component; their independence follows from unique continuation and the incident plane wave. The signed-part energy and compactness arguments establish both phase-normalized interior bounds without asserting a bound on the full interior field. Exterior compactness, far-field analyticity, and Rellich uniqueness prove the nonextension gap, and a finite subcover gives finitely many receivers. Nonextension of one fixed real quadrature suffices because a complex extension would extend that quadrature. The final annulus example correctly permits a negative first fluid direction at arbitrarily large fixed size. The statement is self-contained, no hard prohibition is triggered, and there are no external-paper or fact-ID citations requiring retrieval.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

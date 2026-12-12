@@ -4,7 +4,7 @@ import re
 
 from rebuild import HERE, LAST, PROJECT, REPO, ID, sha, proof_node, stable, structural_checks
 
-END = "2641763aa35b096a"
+END = "0b5c8f397ad58961"
 RUNS = REPO / "experiments/danus/signed-runs"
 
 
@@ -19,7 +19,7 @@ def main():
                     "round6-*/**/receipt.json", "round7-*/**/receipt.json",
                     "round8-*/**/receipt.json", "round9-*/**/receipt.json",
                     "round10-*/**/receipt.json", "round11-*/**/receipt.json",
-                    "round12-*/**/receipt.json"):
+                    "round12-*/**/receipt.json", "round13-*/**/receipt.json"):
         for receipt in RUNS.glob(pattern):
             detail = json.loads(receipt.read_text())
             if detail.get("verification_id") is None:
@@ -67,8 +67,12 @@ def main():
               "TwoWallDifferentialRank", "PressureRankLift", "AngularJetOrder", "AxialSourceBarrier",
               "InwardDiskJet", "QuarticGap", "TraceIdeal", "ChamberConductance", "ChamberThin",
               "ContactJetBarrier", "ShapeWitness", "ContactOrientation", "SpecularAccess",
-              "NineFifths", "RadialResponse", "ComplexDirectionGap")]
-    files += [REPO/"experiments"/name for name in ("check_nine_fifths.py", "check_radius_two.py")]
+              "NineFifths", "RadialResponse", "ComplexDirectionGap",
+              "WindowResponse", "ResonantLatitude", "ResponseCircleTest", "DyadicFluxCover")]
+    files += [REPO/"experiments"/name for name in (
+        "check_nine_fifths.py", "check_radius_two.py", "certify_window_axis.py",
+        "certify_window_axis_integer.py", "certify_window_poles_near.py", "near_axis_table.py",
+        "certify_window_annulus.py", "check_window_dyadic.py", "emit_flux_cover.py")]
     files += [REPO/"InverseScattering.lean", REPO/"notes"/"lean-roadmap.md", REPO/"README.md"]
     files += sorted(HERE.glob("*.md"))
     repo = []

@@ -1,0 +1,3 @@
+'InverseScattering.circleResidual_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.circleResidual_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.circleResidual_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. In A, accessible tangency excludes common union-support points, compactness gives positive separation, the supporting-face arguments establish the asserted axis choices, and the disjoint-box estimate gives the stated length bound and real seed block. In B, finite boundary vanishing order and the dimension argument provide four normals uniformly over all positive-frequency experiments; the five-probe localization at each normal, accessible continuation, and the fixed analytic collar then establish the finite support-gap tests without restrictions on competitors. In C, the common far zone bounds all matching competitors, and the sublevel estimate together with subharmonic zero extension supplies uniformly sized balls from a finite list and uniform real-line axis tolerance. All eight cited internal facts were checked for the ingredients actually used and for prohibited conditional premises. In particular, the collar estimate used from 3708fd494f007320 is established independently of the nesting hypothesis in its subsequent application. No critical errors, gaps, or applicable hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

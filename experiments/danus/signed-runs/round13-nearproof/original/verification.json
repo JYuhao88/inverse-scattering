@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The analytic reduction, coefficient recurrence, tail-bound construction, and response-circle implication are consistent. However, the decisive finite interval comparisons are asserted without a complete written certificate establishing them. The proof therefore does not pass the required text-only verification standard. No external-paper or fact-graph references require checking.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Finite certificate: full loop pseudocode and the paragraph beginning 'The enclosing comparisons are'",
+        "issue": "The proof supplies an interval-arithmetic algorithm and reports bounds for e0, e, T0, Q, and every Z, but supplies neither a complete written derivation of those comparisons nor an auditable arithmetic certificate establishing them. In particular, the claimed lower bounds Z>0.43 and Z>0.12 over all 100 subintervals for the respective signs are indispensable to the conclusion and are not implied merely by the validity of the recurrence and analytic remainder estimates. The statement that an Arb implementation was used, and the description of a possible rational implementation, do not reconstruct that computation as a complete written argument. The nonvanishing of q also relies on the reported, unestablished Q enclosures. Under the explicit resource-safety rule, these computations cannot be executed to fill the gap."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "Supply a complete written interval certificate: specify exact rational input enclosures and rounding rules, establish the reported global tail and Q,T0 bounds, and provide checkable arithmetic enclosures proving a positive lower bound for Z on every subinterval for both signs. Include enough intermediate bounds or explicit inequality derivations to justify the enclosures without running the pseudocode. Alternatively, replace the computational comparisons with analytic estimates proving q is nonzero and the normalized sign expression is strictly positive."
+}

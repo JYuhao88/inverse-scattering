@@ -1,0 +1,21 @@
+Source HEAD a0b4ea888b0964b7b3ca6c74aae30167b69fe79d plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 10:34:00 UTC 2026
+lake env bash -c 'set -eu
+lake build InverseScattering.ResponseCircleTest
+sha256sum InverseScattering/ResponseCircleTest.lean | tee ../logs/source-sha256
+cat <<EOF | lean --stdin >../logs/lean-target-axioms.log
+import InverseScattering.ResponseCircleTest
+#print axioms InverseScattering.circleResidual_vanish
+#print axioms InverseScattering.circleResidual_square
+#print axioms InverseScattering.circleResidual_uniform
+EOF
+cat ../logs/lean-target-axioms.log
+echo 0 > ../logs/lean-target-axioms-exit-code'
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [1927/1927] Built InverseScattering.ResponseCircleTest (2.0s)
+Build completed successfully (1927 jobs).
+df39f8b20a963303e457bb1b6b64d92ed50469fe1748dafd40aa348215e70474  InverseScattering/ResponseCircleTest.lean
+'InverseScattering.circleResidual_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.circleResidual_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.circleResidual_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

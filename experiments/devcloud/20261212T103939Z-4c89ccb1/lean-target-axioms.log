@@ -1,0 +1,4 @@
+'InverseScattering.FluxTree.leaf_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.FluxTree.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'positiveFlux_ok' does not depend on any axioms
+'negativeFlux_ok' does not depend on any axioms

@@ -1,0 +1,43 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "For the small-x region, give explicit outward bounds for B_*, P'_*, T, and |q| for each sign and show the resulting rational inequalities proving positivity and a lower bound above 1/10. For the bounded region, provide a complete written certificate identifying the accepted dyadic rectangles, establishing their coverage, and deriving outward bounds for each successful test, including strict rational margins above 1/10. Include the constant enclosures and rigorous bounds for any transcendental evaluations used. Alternatively, replace the computational steps with analytic estimates. A reproducible program and aggregate output table alone do not meet this verification contract.",
+  "verification_report": {
+    "summary": "The statement is self-contained. The cited fact f8049371e158f35f supplies the relevant Hankel identity and q,T normalizations and has no prohibited conditional premise. The series reduction, analytic tail majorants, Taylor enclosure, square completion, and final response-circle implication are consistent. However, the numerical inequalities essential to covering the exterior annulus are reported as computation results without a complete written verification. Under the required text-only verification contract, these gaps prevent acceptance; this verdict does not establish that the claimed inequality is false.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Small-x region: paragraph beginning 'For 0<x≤1/16'",
+        "issue": "The positivity of u and T u−|q|P'_* and the lower bounds 1.80140 and 1.26918 are asserted by direct substitution. The proof does not supply evaluated enclosures for B_* and P'_* or written interval inequalities establishing these conclusions. The unrounded q,T enclosures said to be used are also not supplied. Definitions of the finite sums and decimal output claims do not reconstruct the computation establishing this part of the uniform bound."
+      },
+      {
+        "location": "Finite arithmetic certificate for 1/16≤x≤1/2: block tables and claimed termination by depth 8",
+        "issue": "The subdivision procedure and enclosure formulas describe a possible verification algorithm, but the block table supplies only asserted minima, maximum depths, and aggregate leaf counts. It supplies neither the accepted leaf rectangles and their outward interval bounds nor a complete written derivation that every necessary leaf passes test I or II. The stated dyadic-area identity cannot be checked from maximum depths and aggregate counts alone, and even verified coverage would not establish the leaf inequalities. The implementation path, SHA256, and run identifier are provenance, not a reconstruction of the essential arithmetic. In particular, the strict lower bounds for blocks labeled m=100 remain unverified. The contract prohibits executing the computation to fill this gap."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "B+",
+    "C_{l+1}",
+    "F+",
+    "L+",
+    "L_{l+1}",
+    "L_{l−1}",
+    "N+",
+    "e_Y",
+    "e_Y+",
+    "e_f",
+    "e_p",
+    "n_I",
+    "n_II",
+    "q_{+}",
+    "q_{−}",
+    "xY_0(x0,·)",
+    "xY_0(x0,η0)",
+    "x_i",
+    "z_{l,l−j}",
+    "z_{l,m−1}",
+    "z_{ll}",
+    "z_{lm}"
+  ]
+}

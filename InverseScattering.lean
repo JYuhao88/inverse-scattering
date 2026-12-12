@@ -91,6 +91,7 @@ public import InverseScattering.DifferentialCore
 public import InverseScattering.DilatedNeumannDistance
 public import InverseScattering.DiskContactOrder
 public import InverseScattering.DiskTracePair
+public import InverseScattering.DyadicFluxCover
 public import InverseScattering.EffectiveOverlapCapacityBound
 public import InverseScattering.EllipsoidCircularCone
 public import InverseScattering.EllipsoidCrossingMoments
@@ -314,11 +315,13 @@ public import InverseScattering.RepeatedFoldPolynomial
 public import InverseScattering.RelativeFactorization
 public import InverseScattering.RelativeScattering
 public import InverseScattering.ResonantIncidences
+public import InverseScattering.ResonantLatitude
 public import InverseScattering.ResonantPhaseCoverage
 public import InverseScattering.ResonantScatteringChannel
 public import InverseScattering.ResonantShapeDirections
 public import InverseScattering.ResonantTraceOrders
 public import InverseScattering.ResonantWallProbe
+public import InverseScattering.ResponseCircleTest
 public import InverseScattering.ReturnBoundaryKernel
 public import InverseScattering.RingFrequencySplit
 public import InverseScattering.RingTraceObservation
@@ -421,6 +424,7 @@ public import InverseScattering.WeakShellActualInner
 public import InverseScattering.WeakShellGluing
 public import InverseScattering.WeakShellInterfaceCancellation
 public import InverseScattering.WeakShellZeroExtension
+public import InverseScattering.WindowResponse
 public import InverseScattering.WireCutoffEnergy
 public import InverseScattering.YukawaChebyshev
 public import InverseScattering.YukawaMassCertificate

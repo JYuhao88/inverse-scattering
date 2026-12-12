@@ -1,0 +1,35 @@
+Source HEAD a0b4ea888b0964b7b3ca6c74aae30167b69fe79d plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 10:25:08 UTC 2026
+python -c 'from pathlib import Path;import hashlib,runpy,sys;sys.path.insert(0,"experiments");p=Path("experiments/near_axis_table.py");Path("../logs/source-sha256").write_text(hashlib.sha256(p.read_bytes()).hexdigest()+"  "+str(p)+"\n");runpy.run_path(str(p),run_name="__main__")'
+D partial 5 36095
+D partial 10 41227
+D partial 15 41272
+D partial 21 41272
+checked row -1 [5844, -3538, -17476, 66035, 30455]
+checked row 0 [18264, 18106, 99506, -72105, -6492]
+checked row 1 [-4181, -1843, -10614, -5478, -6541]
+checked row 2 [249, 858, 479, 212, 1198]
+checked row 3 [-41, -276, -236, 300, -191]
+checked row 4 [0, 58, 45, -62, 42]
+checked row 5 [3, -12, -4, 13, -9]
+checked row 6 [-1, 2, 0, -3, 2]
+checked row 7 [0, 0, 0, 1, 0]
+checked row 8 [0, 0, 0, 0, 0]
+checked row 9 [0, 0, 0, 0, 0]
+checked row 10 [0, 0, 0, 0, 0]
+checked row 11 [0, 0, 0, 0, 0]
+checked row 12 [0, 0, 0, 0, 0]
+checked row 13 [0, 0, 0, 0, 0]
+checked row 14 [0, 0, 0, 0, 0]
+checked row 15 [0, 0, 0, 0, 0]
+checked row 16 [0, 0, 0, 0, 0]
+checked row 17 [0, 0, 0, 0, 0]
+checked row 18 [0, 0, 0, 0, 0]
+checked row 19 [0, 0, 0, 0, 0]
+checked row 20 [0, 0, 0, 0, 0]
+checked row 21 [0, 0, 0, 0, 0]
+checked row 22 [0, 0, 0, 0, 0]
+checked row 23 [0, 0, 0, 0, 0]
+checked row 24 [0, 0, 0, 0, 0]
+PASS exact interval table and Cauchy majorants

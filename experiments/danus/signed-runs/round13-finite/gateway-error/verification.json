@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct under the stated hypotheses. Checked sequentially, the Poisson pole estimate places every nonzero-parameter near-boundary component in the same component Y. If Y were bounded, the stated truncations justify the compactly supported H¹₀ test on O despite its potentially nonsmooth boundary; the resulting zero imaginary flux contradicts the outgoing Poisson flux kM>0. The uniform far-zone estimate confines every bounded L_c to a fixed finite-volume region. Fact ad2be7e0b9bbad98 supplies the positive lower volume bound, applicable to every nonzero circle parameter through the realizations in 7e6a920f3a4256bf with C'=c/q. The scalar S has the correct substitution identity, is real analytic, and is nontrivial by its limit kM at infinity. Its measure-zero zero set permits the compact-set and finite-ball construction. The polygonal paths can be chosen with nonzero vertex values, so their analytic restrictions have only finitely many zeros; absence of common zeros in Y assigns at most one obstructing parameter to each. Every parameter outside the resulting finite set therefore has an escape path. The cited escape criterion gives eventual unrestricted one-wave uniqueness, and the realization fact gives vanishing-volume sequences. Compactness of T proves the uniform assertion by the stated subsequence contradiction. Both directly cited fact statements were checked for applicability and inherited conditional-premise defects; none were found. The statement is self-contained, no hard prohibition is violated, and no external-paper citation requires checking.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
