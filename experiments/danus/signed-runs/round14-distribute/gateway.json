@@ -1,0 +1,23 @@
+{
+  "accepted": true,
+  "fact_id": "62c5b085ad10ee40",
+  "undefined_symbols": [
+    "(z,d)",
+    "A_{D_j}(ω,d)",
+    "H_{μ_n}",
+    "M_{μ_n}",
+    "Pf_d",
+    "U_{D_j}(·,d)",
+    "W_i",
+    "W_i(h,α)",
+    "dS_z",
+    "h_+",
+    "h_new",
+    "kM_{μ_n}",
+    "o_{L¹}(1)",
+    "p_i",
+    "q_{μ_n}",
+    "q_{μ_n}(d)",
+    "s_D"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "accepted": true,
+  "fact_id": "5713f1cbcad51f2d",
+  "undefined_symbols": [
+    "(k,j)",
+    "(l,j)",
+    "(m,j)",
+    "(t,j)",
+    "K_lower",
+    "K_upper",
+    "U_{D_j}(X_j,d_j)",
+    "Y_i",
+    "Y_{l−2j}",
+    "a_{lj}",
+    "b_{lm}",
+    "h_{l+1}",
+    "h_{l−1}",
+    "m_l(d)",
+    "m_l(v)",
+    "m_l(ω)"
+  ]
+}

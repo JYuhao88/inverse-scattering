@@ -1,0 +1,19 @@
+Source HEAD 4a2a155b090692d03a344c39be082a91a01f7afb plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 11:13:44 UTC 2026
+lake env bash -c 'set -eu
+lake build InverseScattering.SheetBarrier
+sha256sum InverseScattering/SheetBarrier.lean | tee ../logs/source-sha256
+cat <<EOF | lean --stdin >../logs/lean-target-axioms.log
+import InverseScattering.SheetBarrier
+#print axioms InverseScattering.sheetBarrier_disk
+#print axioms InverseScattering.sheetBarrier_contact
+EOF
+cat ../logs/lean-target-axioms.log
+echo 0 > ../logs/lean-target-axioms-exit-code'
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [2848/2848] Built InverseScattering.SheetBarrier (2.4s)
+Build completed successfully (2848 jobs).
+0f4e4b1ec3df6283a162752d43e1ffaf88aaa197e34b2d31007ced51497efeba  InverseScattering/SheetBarrier.lean
+'InverseScattering.sheetBarrier_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.sheetBarrier_contact' depends on axioms: [propext, Classical.choice, Quot.sound]

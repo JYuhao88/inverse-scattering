@@ -1,0 +1,4 @@
+'InverseScattering.outgoingPencil_wedge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.outgoingPencil_sylvester' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.outgoingPencil_skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.outgoingPencil_meridian' depends on axioms: [propext, Classical.choice, Quot.sound]

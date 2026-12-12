@@ -1,0 +1,23 @@
+Source HEAD 4a2a155b090692d03a344c39be082a91a01f7afb plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 11:08:17 UTC 2026
+lake env bash -c 'set -eu
+lake build InverseScattering.OutgoingPencil
+sha256sum InverseScattering/OutgoingPencil.lean | tee ../logs/source-sha256
+cat <<EOF | lean --stdin >../logs/lean-target-axioms.log
+import InverseScattering.OutgoingPencil
+#print axioms InverseScattering.outgoingPencil_wedge
+#print axioms InverseScattering.outgoingPencil_sylvester
+#print axioms InverseScattering.outgoingPencil_skew
+#print axioms InverseScattering.outgoingPencil_meridian
+EOF
+cat ../logs/lean-target-axioms.log
+echo 0 > ../logs/lean-target-axioms-exit-code'
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [2172/2172] Built InverseScattering.OutgoingPencil (2.9s)
+Build completed successfully (2172 jobs).
+b2106f73ffd7fa619a68c6b9b47200d1d0e69d35300a5ea2aa1a9c9fe74357a8  InverseScattering/OutgoingPencil.lean
+'InverseScattering.outgoingPencil_wedge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.outgoingPencil_sylvester' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.outgoingPencil_skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.outgoingPencil_meridian' depends on axioms: [propext, Classical.choice, Quot.sound]

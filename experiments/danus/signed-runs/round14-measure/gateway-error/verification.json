@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement specifies its hypotheses and coefficient recipe. The radial-graph argument gives the asserted necessary differential condition. The nonnegative trigonometric kernel, absence of discrete Fourier aliasing, and reflection merging establish the 49-column convex representation of all required moments. Fact f8049371e158f35f supplies the cited Hankel identity and normal-derivative normalization; its statement has no unproven conditional premise. Orthogonal projection gives the stated lower bound for T without rotational symmetry of the measure. The outgoing expansions, demodulation signs, and angular and radial derivatives agree with the recipe. The coefficient recursion and geometric tail bounds fit within the prescribed rectangular errors, and assigning each actual averaged tail uniformly across its row realizes the exact contractions. Substitution into the circle identity gives S=0 without division. The weighted arithmetic-geometric mean inequality proves the far-branch inequality when 1-|B|>0; when 1-|B|<=0, K is negative semidefinite directly from its formula. The differential condition gives W=hV and hence the required near-branch signs. These conclusions exclude a real Gram matrix plus an entrywise strictly positive matrix. No prohibited justification or external-paper citation requiring retrieval occurs.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

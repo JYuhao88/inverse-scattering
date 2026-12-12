@@ -1,0 +1,19 @@
+{
+  "accepted": true,
+  "fact_id": "641098c764e630f7",
+  "undefined_symbols": [
+    "(i,j)",
+    "(l,j)",
+    "(m,j)",
+    "(m,t)",
+    "(t,j)",
+    "C_6",
+    "Y_i",
+    "Y_{l−2j}",
+    "b_{lm}",
+    "z_{l,m−1}",
+    "z_{l,m−1}(u−iv)",
+    "z_{ll}",
+    "z_{lm}"
+  ]
+}

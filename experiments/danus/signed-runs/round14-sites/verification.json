@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Step 1 establishes full real spanning of the Helmholtz-compatible second jets: boundary Cauchy uniqueness annihilates the real part of the differentiated Green function, outgoing uniqueness then annihilates the entire function, and its successive quadrupole, dipole, and monopole singularities force the functional to vanish. Continuity and compactness provide finitely many sites spanning on a neighborhood of K, independently of the probability measure. In Step 2, multiplication by any nonzero complex amplitude preserves this spanning, so weight variations give the required submersions. Singular zeros have real codimension eight. The regular-sheet necessary condition has codimension seven, including three independent tangential Hessian constraints within the Helmholtz jet space. The corresponding incidence spaces, with all directions and nonzero amplitudes included, have dimension N-1 after the stated rational-plane restrictions; their weight projections are null. Every real surface patch meets one of those planes. Step 3 correctly uses a real component with nonzero gradient to obtain a smooth irreducible holomorphic hypersurface germ; any common hypersurface germ forces both real components to vanish on its real surface patch, which Step 2 excludes. Normalization is absorbed by the unrestricted nonzero amplitude, and every region of positive weights with arbitrarily small total weight contains admissible weights. No external-paper or fact-graph citations require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

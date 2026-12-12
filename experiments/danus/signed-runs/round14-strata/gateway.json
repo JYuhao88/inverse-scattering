@@ -1,0 +1,29 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Make the cited version and its relevant definition/theorem pages accessible to the verifier and restore the prescribed literature-search tools, then repeat the external-reference check. Confirm specifically that Theorem 1.2.3 gives compatible cylindrical decompositions using real analytic globally subanalytic graph functions with the stated projection properties. No mathematical revision to the remaining argument is indicated by this review.",
+  "verification_report": {
+    "summary": "The proof was checked sequentially. Fact 3a8c71df0598479f supplies the cited scattering inputs and has no prohibited conditional premise in its statement. Conditional on the stated analytic cell decomposition theorem, no internal mathematical error was identified in the common-germ test, exceptional-stratum arguments, geometric bounds, direction selection, or physical implication. Acceptance is withheld solely because the mandatory external-source verification could not be completed.",
+    "critical_errors": [
+      {
+        "location": "External geometry input: Valette, arXiv:2507.23622v1, Definitions 1.1.6 and 1.2.1, Theorem 1.2.3, and associated properties; used in Steps 2–4",
+        "issue": "The substantive external input remains independently unverified. Neither search_arxiv_theorems nor built-in web search is available in this session. Direct arXiv retrieval failed because network access was unavailable, and browser retrieval also failed because its host was unavailable. Consequently, the cited version's theorem text, analytic-cell definition, and contextual hypotheses could not be compared with the proof's assertions as required. This records a failure to satisfy the mandatory reference-verification requirement, not evidence that the theorem is false or the citation nonexistent."
+      }
+    ],
+    "gaps": []
+  },
+  "undefined_symbols": [
+    "E_{θ,h}",
+    "F_d",
+    "F_d(x)",
+    "F_d(y)",
+    "F_d+cP_{ν_{θ,h}",
+    "H_{λ_j}",
+    "H_{λ_j}(−d)",
+    "H_{ν_{θ,h}",
+    "P_{λ_j}",
+    "SO(3)",
+    "q_{λ_j}(d)",
+    "q_{ν_{θ,h}"
+  ]
+}

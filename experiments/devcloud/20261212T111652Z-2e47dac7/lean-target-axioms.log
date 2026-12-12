@@ -1,0 +1,4 @@
+'InverseScattering.contactDiscriminant_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contactDiscriminant_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contactDiscriminant_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contactDiscriminant_transport' depends on axioms: [propext, Classical.choice, Quot.sound]

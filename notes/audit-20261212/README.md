@@ -1,6 +1,8 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[第十三轮报告](round-thirteen.md)给出[近球外包面只有一处小开口时的唯一性](round-thirteen-envelope.md)。允许参考体极薄，竞争体任意。在 \(0<kR\le\pi+\varepsilon\) 的存在性频带内，极轴步骤用到了[全角区间证书](round-thirteen-annulus.md)。仍未解决一般光滑双壁。另有[任意光滑外包面的整圆极限](round-thirteen-window.md)、[有限例外](round-thirteen-shield.md)及[横交体的横向检测](round-thirteen-cross.md)。
+**后续进展**　[第十四轮报告](round-fourteen.md)把任意不同匹配对归入[非脐接触图或球面接触](round-fourteen-kelvin.md)。[紧性与容量](round-fourteen-screen.md)去掉了整片壁重合条件。[分布实现](round-fourteen-distribute.md)允许任意正概率，[解析消元](round-fourteen-pencils.md)和[方向管估计](round-fourteen-strata.md)给出统一有限例外表，[实权扰动](round-fourteen-sites.md)得到一般光滑外包面上的物理排除。原问题未判定。
+
+[第十三轮报告](round-thirteen.md)给出[近球外包面只有一处小开口时的唯一性](round-thirteen-envelope.md)。允许参考体极薄，竞争体任意。在 \(0<kR\le\pi+\varepsilon\) 的存在性频带内，极轴步骤用到了[全角区间证书](round-thirteen-annulus.md)。仍未解决一般光滑双壁。另有[任意光滑外包面的整圆极限](round-thirteen-window.md)、[有限例外](round-thirteen-shield.md)及[横交体的横向检测](round-thirteen-cross.md)。
 
 [第十二轮报告](round-twelve.md)将仅一方有尺寸限制时的唯一性提高到 [\(kR\le2\)](round-twelve-double.md)，对手的尺寸和位置任意。该尺寸条件下，双模态单稳定线分支的[四维二次型有显式正下界](round-twelve-gap.md)。另给出纯远场充分判据、[实折叠至复接触的连续弧](round-twelve-arc.md)、[边界比值的秩](round-twelve-inner.md)和[双壁同时移动的局部结果](round-twelve-edge.md)。一般唯一性仍开放。
 

@@ -1,0 +1,33 @@
+{
+  "accepted": true,
+  "fact_id": "66b2392ed12ba3e8",
+  "undefined_symbols": [
+    "(p,w)",
+    "(z,u)",
+    "(z,w)",
+    "A_j+i",
+    "D_{b_j}",
+    "E+",
+    "E_w",
+    "H_I(n(v)",
+    "H_I(n(w)",
+    "H_I(n)",
+    "J_{bar z}",
+    "P+",
+    "W_{bar z}",
+    "dy_j",
+    "e_j+A_j",
+    "e_j+B_j",
+    "e_j+i",
+    "f_{bar z}",
+    "f_{u_j}",
+    "iB_j",
+    "iL_j",
+    "s_seed",
+    "u_p",
+    "u_p+i",
+    "w_j+i",
+    "z_p",
+    "z_p+t(ζ−1)"
+  ]
+}

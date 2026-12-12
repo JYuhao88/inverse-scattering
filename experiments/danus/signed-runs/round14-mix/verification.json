@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The radial normalization and spherical mean give a uniform amplitude bound and compact annulus; fact 641098c764e630f7 yields strict positivity of S_sigma and excludes both the uniform probability and zero-amplitude exceptions. Holomorphic convergence, fixed-degree Weierstrass preparation, and finite-fiber projection justify closedness of the common-hypersurface condition. Fact 5f4c839467c8982b applies to the independent Poisson columns. The additional preparation argument bounds exceptional mixture parameters by the degree of a polynomial that is nonzero at h=0; a finite cover and compactness establish a uniform absolute bound. Fact 3d7457ad22573981 supplies almost-everywhere finite positive perturbations, and closedness gives openness and density. For part (c), fact 64378a62d0e49324 supplies the limiting exceptional field; far-field convergence, the fixed spherical mean, and injectivity from 62c5b085ad10ee40 identify its probability with the prescribed limit, giving the required contradiction uniformly on compact sets. Compactness of the trace map establishes a(D_j) tending to zero for the cited shell realizations, whose uniform directional convergence proves the final assertion, including zero tuning. All five cited internal facts were checked for applicability and prohibited conditional premises. No external-paper citations require verification, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

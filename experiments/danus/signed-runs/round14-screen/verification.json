@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially and checked all six directly cited fact files, including their statements for inherited unproven conditional premises. The low-frequency exclusion and second-eigenvalue gap justify the uniform exterior estimates and rotated-component bounds; the cited proofs explicitly support the extension to convergent complex incident directions without a coincidence patch. The free-ray argument bounds competitor radii, and the trace condition a(D_j) tending to zero supplies the missing interface condition in the split-spectrum argument, giving the lower radius bound. The spherical mean controls the positive trace masses, yielding a constant-phase positive measure limit. Smooth Poisson-kernel convergence and the flux identity give the asserted exterior limit and scalar relation. The preparation-resultant argument applies to general nonzero Helmholtz limits, and the cited ball common-zero theorem excludes a zero measure coefficient. The cutoff energy identity then forces diverging norms, k=pi, and strong H1 convergence after phase adjustment to the normalized first ball eigenfunction. Its positivity on each smaller closed ball and the continuous capacity-test construction establish capacity decay; the subsequence argument gives decay for the full sequence and the final uniform exclusion. No external-paper references require retrieval. No hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

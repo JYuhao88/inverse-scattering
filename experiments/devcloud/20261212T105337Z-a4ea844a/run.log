@@ -1,0 +1,8 @@
+Source HEAD 4a2a155b090692d03a344c39be082a91a01f7afb plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 10:53:48 UTC 2026
+python -c 'import sys,hashlib,runpy;from pathlib import Path;sys.path.insert(0,"experiments");paths=[Path("experiments/"+x+".py") for x in ("check_window_dyadic","check_window_triangle")];Path("../logs/source-sha256").write_text("".join(hashlib.sha256(p.read_bytes()).hexdigest()+"  "+str(p)+"\n" for p in paths));runpy.run_path(str(paths[1]),run_name="__main__")'
+latitude -4/5 S lower,upper in units 1e-6 -199343 -199342
+latitude -1 S lower,upper in units 1e-6 5439026 5439027
+latitude 0 S lower,upper in units 1e-6 1092592 1092593
+PASS two distinct latitudes by continuity

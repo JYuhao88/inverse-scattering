@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The Hankel-square identity is present in the proof of cited fact f8049371e158f35f, whose statement has no prohibited conditional premise; the identity applies independently of that fact's axial restriction. The Hankel normalization, incident-wave phase, partial-wave coefficients, and Legendre bounds are consistent. The positive-weight comparison establishes the uniform tail bound, and the coefficient enclosures and explicit rational Bernstein certificate supply the finite-part bounds. The Bernstein convex-hull argument and the two trigonometric comparisons give |a-B_*| >= 19/100 on rectangles covering every required radius and angle. Combining this with |B-B_*| < 13/1000 yields |F| > 177/1000 > 17/100. Finally, 1/(pi r) <= 101/(200 pi) < 17/100, and r >= 199/100 is included. No external-paper citations require checking, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,18 @@
+{
+  "verification_report": {
+    "summary": "The sequential mathematical check found no independent logical error, conditional on the two stated subanalytic-geometry inputs. Fact 3a8c71df0598479f supplies the required closedness, common witness bounds, finite h fibers, and compact-uniform physical implication; its statement has no prohibited conditional narrowing. Fact 62c5b085ad10ee40 also confirms the physical realizations for arbitrary probability distributions and fixed response-circle tuning. The fixed-template analyticity argument, bounded quantified criterion for a common hypersurface germ, dimension arguments, monotone-arc length and neighborhood estimates, graph-type subdivision, and incidence argument for 4m+1 or 3m+1 directions are consistent. However, the required external-source verification of the complement and analytic cylindrical cell decomposition theorems could not be completed. Neither search_arxiv_theorems nor built-in web search is available in this session; attempted alternative literature retrieval also failed. These are unresolved verification gaps, not evidence that the named theorems are false or nonexistent. The strict zero-gap acceptance rule therefore requires verdict wrong.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Opening paragraph and Step 2: Gabrielov complement theorem and closure under bounded first-order formulas",
+        "issue": "The proof names the complement theorem and states the required closure properties, but gives no precise paper and theorem citation whose statement and context can be checked. The required external-reference search could not be performed because both specified search tools are unavailable, and alternative retrieval failed. Consequently the source verification for the Boolean-complement and projection operations used in the alternating-quantifier germ criterion remains incomplete. This finding does not assert that these closure properties are mathematically false."
+      },
+      {
+        "location": "Opening paragraph and Steps 3–4: real analytic cylindrical cell decomposition",
+        "issue": "No precise source is supplied for the version asserting a compatible finite cylindrical decomposition in any prescribed coordinate order with real analytic globally subanalytic graph functions. The proof needs this analytic version, including parameter-first decompositions, rather than merely a continuous or finitely differentiable cell decomposition. Its exact external statement and hypotheses could not be checked with the unavailable literature-search tools. The subsequent fiber, uniformity, and dimension arguments are valid conditional on this input, but its required reference verification remains unresolved."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "Provide precise bibliographic and theorem identifiers, together with the relevant theorem texts and definitions, for Gabrielov's complement theorem and the real analytic cylindrical cell decomposition theorem for globally subanalytic sets. In particular, document closure under the bounded Boolean/projection operations used here and analytic cell decomposition in a prescribed coordinate order. Alternatively cite signed fact-graph facts proving these exact properties. Complete the required source comparison in a session with the prescribed literature-search tools available. No separate repair to the conditional germ, geometric-uniformity, direction-selection, or physical-implication arguments was identified."
+}

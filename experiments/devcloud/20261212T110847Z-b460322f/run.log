@@ -1,0 +1,38 @@
+Source HEAD 4a2a155b090692d03a344c39be082a91a01f7afb plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 11:08:57 UTC 2026
+python -c 'import sys,hashlib,runpy;from pathlib import Path;sys.path.insert(0,"experiments");paths=[Path("experiments/"+x+".py") for x in ("search_window_lift",)];Path("../logs/source-sha256").write_text("".join(hashlib.sha256(p.read_bytes()).hexdigest()+"  "+str(p)+"\n" for p in paths));sys.argv.extend(["--full","--broad"]);runpy.run_path(str(paths[0]),run_name="__main__")'
+angles (0.6, 0.7, 0.8, 0.875, 0.925, 0.95, 0.975, 0.99, 0.995, 0.999, 1)
+dimensions (15, 5, 32, 12) 119
+r 2 iterations or zero [8, 12, 14, 14, 17, 15, 16, 16, 14, 13, 10]
+r 2.05 iterations or zero [7, 16, 8, 16, 12, 18, 12, 12, 12, 12, 17]
+r 2.125 iterations or zero [7, 7, 8, 14, 18, 15, 17, 14, 15, 15, 12]
+r 2.25 iterations or zero [7, 6, 7, 8, 8, 8, 12, 18, 16, 15, 16]
+seconds 4.723941655829549 passed 44 min observed gap 0.004001337171456511
+dimensions (15, 5, 38, 16) 180
+r 2 iterations or zero [7, 8, 8, 11, 16, 14, 14, 13, 14, 15, 12]
+r 2.05 iterations or zero [7, 6, 11, 13, 10, 12, 16, 15, 18, 18, 12]
+r 2.125 iterations or zero [7, 6, 7, 8, 9, 8, 12, 15, 15, 14, 8]
+r 2.25 iterations or zero [7, 7, 7, 7, 7, 7, 7, 12, 13, 11, 7]
+seconds 4.2646181881427765 passed 44 min observed gap 0.0040020050231711485
+dimensions (22, 9, 56, 24) 377
+r 2 iterations or zero [7, 8, 10, 12, 8, 8, 10, 17, 15, 15, 8]
+r 2.05 iterations or zero [7, 7, 8, 10, 8, 8, 9, 11, 14, 12, 8]
+r 2.125 iterations or zero [7, 7, 7, 7, 7, 7, 8, 10, 13, 11, 7]
+r 2.25 iterations or zero [7, 8, 7, 7, 7, 7, 8, 7, 8, 7, 6]
+seconds 13.269900323823094 passed 44 min observed gap 0.00403753952595215
+broad 2 x++++++++++++++++++++++++++++++++++++++++
+broad 2.125 x++++++++++++++++++++++++++++++++++++++++
+broad 2.25 x++++++++++++++++++++++++++++++++++++++++
+broad 2.375 +++++++++++++++++++++++++++++++++++++++++
+broad 2.5 +++++++++++++++++++++++++++++++++++++++++
+broad 2.75 +++++++++++++++++++++++++++++++++++++++++
+broad 3 +++++++++++++++++++++++++++++++++++++++++
+broad 3.125 +++++++++++++++++++++++++++++++++++++++++
+broad 3.25 +++++++++++++++++++++++++++++++++++++++++
+broad 3.5 +++++++++++++++++++++++++++++++++++++++++
+broad 4 +++++++++++++++++++++++++++++++++++++++++
+broad 4.5 +++++++++++++++++++++++++++++++++++++++++
+broad 5 +++++++++++++++++++++++++++++++++++++++++
+broad 6 +++++++++++++++++++++++++++++++++++++++++
+broad seconds 8.271347425878048 passed 571 min observed gap 0.004001337171456855

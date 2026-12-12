@@ -1,0 +1,14 @@
+{
+  "accepted": true,
+  "fact_id": "3d7457ad22573981",
+  "undefined_symbols": [
+    "F_d",
+    "F_d+c",
+    "F_d+cP",
+    "L_x",
+    "N+",
+    "P_y",
+    "P_y(x)",
+    "P_{y_i}"
+  ]
+}

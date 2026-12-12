@@ -1,0 +1,16 @@
+{
+  "accepted": true,
+  "fact_id": "5f4c839467c8982b",
+  "undefined_symbols": [
+    "A_v+(t−1)",
+    "B_u",
+    "B_u+O(1/r)",
+    "F+",
+    "S_{u*}",
+    "S_{u*}(p)",
+    "W_i",
+    "W_{u*}",
+    "cW_u",
+    "dW_u"
+  ]
+}

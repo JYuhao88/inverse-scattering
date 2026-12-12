@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms the radial-maximum condition, the 49-column convex moment lift, the spherical expansion and projection bound for arbitrary probability measures, and the stated truncation-error allowances. The cited fact f8049371e158f35f supplies the Hankel identity and coefficient formulas used here; its statement has no prohibited conditional premise. The response-circle identity and differential condition yield the required matrix inequality without division, including degenerate cases. In the far branch with 1−|B|≤0, K is negative semidefinite directly from its formula, so the Gram-plus-strictly-positive exclusion also holds in that alternative. No errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

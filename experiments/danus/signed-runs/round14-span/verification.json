@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification establishes nonvanishing of the reference far field, the affine-line restriction on exceptional centers, and independence of the two far-field patterns. The optical identity, with the stated normalization and as derived in fact 59712326e55bf102, gives a uniform coefficient bound; outgoing decay and the farthest-point argument then bound every realizing obstacle. The small outer enlargement and last-contact path construction produce an accessible smooth zero patch meeting a fixed compact subset of the reference exterior. After translation and division by the incident phase, all hypotheses of fact b50976c72554910f hold, including the nonzonal far-field condition. Its finite family of connected analytic surfaces therefore applies. Two distinct coefficient pairs cannot vanish on the same listed surface: subtraction would force both radius and incident-direction coordinate to be constant, contradicting its dimension. Finiteness for each positive protrusion threshold, countability, and the stated b=0 specialization follow. Both cited facts were checked for applicability and prohibited conditional premises. No hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

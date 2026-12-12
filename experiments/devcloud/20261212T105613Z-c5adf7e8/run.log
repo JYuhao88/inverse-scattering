@@ -1,0 +1,7 @@
+Source HEAD 4a2a155b090692d03a344c39be082a91a01f7afb plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 10:56:26 UTC 2026
+python -c 'from pathlib import Path;import hashlib,runpy,sys;sys.path.insert(0,"experiments");ps=[Path("experiments/"+n+".py") for n in ["check_ball_199","check_window_dyadic"]];Path("../logs/source-sha256").write_text("".join(hashlib.sha256(p.read_bytes()).hexdigest()+"  "+str(p)+"\n" for p in ps));sys.argv=[str(ps[0]),"../logs/cover.csv"];runpy.run_path(str(ps[0]),run_name="__main__")'
+far floor 1e6 761722
+bounded floor 1e6 921 boxes 100 phase 16 depth 7 area 1401/1592
+PASS strict all-angle lower bound

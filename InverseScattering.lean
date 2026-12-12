@@ -68,6 +68,7 @@ public import InverseScattering.ConeTiltEnvelope
 public import InverseScattering.ConfocalCoreIndex
 public import InverseScattering.ConjugateMeridianLayer
 public import InverseScattering.ContactHeightSeparation
+public import InverseScattering.ContactDiscriminant
 public import InverseScattering.ContactJetBarrier
 public import InverseScattering.ContactOrientation
 public import InverseScattering.ContactOverlapBall
@@ -248,6 +249,7 @@ public import InverseScattering.OrdinateReflectionSupport
 public import InverseScattering.OrdinateRootPassage
 public import InverseScattering.OscillatoryBeltPairing
 public import InverseScattering.OuterSphereContinuation
+public import InverseScattering.OutgoingPencil
 public import InverseScattering.ParabolicFocalChart
 public import InverseScattering.ParityGeneratorMatch
 public import InverseScattering.ParityGeneratorPencil
@@ -343,6 +345,7 @@ public import InverseScattering.ShapeJetRank
 public import InverseScattering.ShapeMoment
 public import InverseScattering.ShapePathAvoidance
 public import InverseScattering.ShapeWitness
+public import InverseScattering.SheetBarrier
 public import InverseScattering.ShellAngularPacking
 public import InverseScattering.ShellGluing
 public import InverseScattering.ShellParity
