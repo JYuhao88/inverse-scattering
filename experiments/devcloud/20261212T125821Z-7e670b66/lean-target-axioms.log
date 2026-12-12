@@ -1,0 +1,4 @@
+'InverseScattering.contactHyperbola_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contactChord_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contactProduct_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contactProduct_noTurn' depends on axioms: [propext, Classical.choice, Quot.sound]

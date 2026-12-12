@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The cited facts 41762b49a7456d40, 942e1124b70a988a, 99caa36f6541f510, and fe4a74294a7ce37f support the lift, reduced divisor, intrinsic sign cover, collar obstruction, and odd-parity endpoint implication in the stated setting; their statements introduce no prohibited conditional narrowing. Exterior continuation and the simple divisor sheet at the exposed outer wall justify the parity comparison, including different support normals. The nested-shell connectivity and crossing-domain boundary arguments establish the required connected domains and zero boundary values without assumptions on bounded exterior pockets. The support construction supplies good supports in the claimed caps and hidden patch. The amplitude cutoff arguments establish positive winding generators, uniformity of the weighted phase measure, and valid Dirichlet trial spaces even for irregular component boundaries. Compactness and min-max give finiteness and the ordinary bounds; unique continuation bounds the ordinary projection kernel by two and makes the deck-odd kernel zero on the connected cover, yielding the asserted strict inequalities. The final alternatives and topological consequences follow. No external-paper citations require retrieval, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,5 +1,7 @@
 # Lean 4 formalization plan
 
+[Round seventeen](audit-20261212/round-seventeen.md) adds [ContactPolynomial](../InverseScattering/ContactPolynomial.lean). The [four checks](../experiments/devcloud/20261212T125821Z-7e670b66/lean-target-axioms.log) prove polynomial rigidity for XY = 1, bound normalized directions by relative distance and exclude full phase coverage under a small relative product bound. Analytic elimination, uniform estimates and actual crossings remain paper inputs.
+
 [Round sixteen](audit-20261212/round-sixteen.md) adds [EscapingPhase](../InverseScattering/EscapingPhase.lean). The [five axiom checks](../experiments/devcloud/20261212T122258Z-7eca9af8/lean-target-axioms.log) cover integer balance and a connected-set obstruction to cancellation of a fast quadratic phase. The complex analytic continuation, growth estimates, existence of the connected crossing, and divisor counts are paper arguments.
 
 [Round fifteen](audit-20261212/round-fifteen.md) adds [SeamConic](../InverseScattering/SeamConic.lean). Six lemmas check the two cleared resonance equations, the cubic interaction, the mean-mode constraint and the repeated-gap elimination. The hypotheses come from a [Taylor and Fourier argument](audit-20261212/round-fifteen-conic.md) that remains on paper. The full build and [axiom check](../experiments/devcloud/20261212T114838Z-f6feb8d5/lean-target-axioms.log) passed.

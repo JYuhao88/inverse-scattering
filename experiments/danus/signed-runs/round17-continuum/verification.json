@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The statement specifies its hypotheses and lifted contact set. The cited facts db48aa72cf40cb03 and 0753aa74a90eccf7 supply the applicable uniform radial exclusions and conjugation symmetry; the small-radius argument uses the nonzero normal derivative and does not require a no-contact assumption. Neither cited statement contains an unproven residual-narrowing premise. Sequentially, the compact chain-class argument correctly produces the signed rim partition if both connected-set alternatives fail. Equivariant extension and approximation give H, and the chain neighborhoods isolate the chosen component's odd axis contribution from other axis roots and unwanted boundary zeros. In the safe interior, reduced divisor equations define a conjugation-equivariant line bundle; the invariant connection and convex contraction provide the required smooth equivariant defining function without assuming a global holomorphic equation. The perturbations preserve axial parity, achieve regularity first on the fixed axis and then off it, and keep the zero set compact inside the isolating neighborhood. The resulting compact one-manifold cannot have an odd number of isolated involution-fixed points, proving the alternative. Connectedness and oddness then establish the assertion for every permitted function on the same E. The functions H_v have the stated opposite nonzero face values, so their zeros have Re r>0; choosing v=d gives unit modulus for the incident factor and its inverse. No external-paper citations or hard-prohibition violations occur.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

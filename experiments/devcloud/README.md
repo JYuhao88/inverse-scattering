@@ -2,6 +2,8 @@
 
 ## 12 December 2026
 
+The [seventeenth-round build](20261212T130009Z-f89698bd/run.log) completed 4,092 jobs with the existing TwistingRimPeriod import warning. The [source checksums](20261212T130009Z-f89698bd/source-sha256) match the module and umbrella. All [four ContactPolynomial checks](20261212T125821Z-7e670b66/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. Targeted run 20261212T125750Z-9636925b encountered an ambiguous normalize identifier. The corrected run explicitly uses NormedSpace.normalize.
+
 The [sixteenth-round build](20261212T122352Z-c81c0abe/run.log) completed 4,091 jobs with the existing TwistingRimPeriod import warning. [Source hashes](20261212T122352Z-c81c0abe/source-sha256) cover the new module and the import list. The [five EscapingPhase checks](20261212T122258Z-7eca9af8/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. Targeted run 20261212T122212Z-25b37954 failed on a redundant dsimp step. The corrected run removed it.
 
 The [fifteenth-round build](20261212T114915Z-37d91844/run.log) completed 4,090 jobs with the existing TwistingRimPeriod import warning. The [six SeamConic checks](20261212T114838Z-f6feb8d5/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. The first targeted run 20261212T114809Z-a4bcf377 failed on the orientation of a real equality. The corrected run replaced the deprecated import in the new module. The distributed-response estimates use [outer regions](20261212T114637Z-1c3bf533/run.log), [two marginals](20261212T115153Z-a7b0518f/run.log) and [additional bands](20261212T115250Z-290c0e22/run.log). See the [model and certified ranges](../../notes/audit-20261212/round-fifteen-measure.md).

@@ -1,0 +1,18 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Expand the statement's opening setup: specify I and its regularity and connectedness assumptions; define U by the exterior Helmholtz equation, zero Dirichlet boundary data, incident exp(ik d·x), and outgoing scattered correction; and identify the principal lifted common reduced divisor and its closure. Retain the explicit support, normal derivative and odd-multiplicity hypotheses already present. Keep the fact citations as justification for the imported results. No separate defect was found in the connectedness or equivariant parity argument under that expanded setup.",
+  "verification_report": {
+    "summary": "The argument passes the mathematical checks when the full physical setup of the cited facts is imported. Sequentially, the radial bounds and symmetry support the compact parameter space; the chain-class construction gives the required sign separation and invariant isolating subset; strict disk clearance permits the equivariant smooth defining function; and the equivariant perturbation produces the claimed contradiction between odd axial parity and the even fixed-point count on compact circles. The final odd-function and incident-phase consequences follow. Facts 0753aa74a90eccf7 and db48aa72cf40cb03 support their cited uses and do not contain the prohibited residual-narrowing premise in their statements. There are no external-paper citations to check. Nevertheless, the candidate statement does not list the substantive physical hypotheses it imports, violating the mandatory self-containedness requirement. The strict verdict is therefore wrong.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement, opening setup: 'Use the physical problem, principal lift, reduced divisor D and hypotheses at p,n of 0753aa74a90eccf7'",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The subsequent list specifies the incident wave, support conditions and odd intersection sum, but does not specify the obstacle or the boundary-value problem defining U. In particular, the cited setup requires a nonempty bounded connected open obstacle I in R^3 with smooth boundary and connected exterior, and U to be its sound-soft total field with zero Dirichlet boundary data and an outgoing scattered correction. These are substantive hypotheses for the cited compactness and small-radius results, rather than merely notation. The principal lift and actual reduced common divisor are also left to the referenced setup. Reading the cited facts resolves the intended meaning, but does not satisfy the separate requirement that the candidate statement itself state its hypotheses."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "H_v"
+  ]
+}

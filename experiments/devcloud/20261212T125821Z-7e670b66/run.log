@@ -1,0 +1,23 @@
+Source HEAD 5ca52cb579d6390bfa0f40ac27f8d93955b47f67 plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 12:58:33 UTC 2026
+lake env bash -c 'set -eu
+lake build InverseScattering.ContactPolynomial
+sha256sum InverseScattering/ContactPolynomial.lean | tee ../logs/source-sha256
+cat <<EOF | lean --stdin >../logs/lean-target-axioms.log
+import InverseScattering.ContactPolynomial
+#print axioms InverseScattering.contactHyperbola_constant
+#print axioms InverseScattering.contactChord_relative
+#print axioms InverseScattering.contactProduct_phase
+#print axioms InverseScattering.contactProduct_noTurn
+EOF
+cat ../logs/lean-target-axioms.log
+echo 0 > ../logs/lean-target-axioms-exit-code'
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [1938/1938] Built InverseScattering.ContactPolynomial (2.1s)
+Build completed successfully (1938 jobs).
+6fb97563d2e0c9d23a1021e3769f306c5fc20a8fdebeaf350599f5582d876e03  InverseScattering/ContactPolynomial.lean
+'InverseScattering.contactHyperbola_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contactChord_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contactProduct_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contactProduct_noTurn' depends on axioms: [propext, Classical.choice, Quot.sound]

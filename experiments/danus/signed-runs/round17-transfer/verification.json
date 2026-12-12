@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 correctly selects the conjugation-invariant connected component containing the real seed. The monodromy and removable-coefficient argument establishes local analyticity of its relative closure, and the identity principle and resultant argument establish the asserted polynomial ideal. In strict nesting, the analyticity conclusion of 11869d7475e9851c and the connected-boundary result used there justify propagation to the entire outer wall. Step 2 checks the properties needed to adapt the contact and barrier constructions of b1a74279eaff3f32 and b6dd978386af2c45 to this selected component; 2e4c5ed757261f58 supplies the corresponding exposed-seed setting for crossings. Step 3 validly applies 9b1ef2b1477dc4be and feb5f985bb43058c. The derivative-minor argument, boundary uniqueness on transverse complex slices, and finite-dimensional kernel argument produce one nonzero polynomial on an interior open graph, which propagates throughout the same connected component and back to the seed. The rational case transfers its irreducible equation to a nonumbilic real open inner-wall patch. Step 4 gives the bidegree bound (2e,e); the null-cone argument ensures that the relation is nontrivial. Closed evaluation-rank conditions and the countable Baire argument establish both residual conclusions, including the quantification over every angular subinterval. All six directly cited fact statements and their relevant proofs were inspected; their hypotheses fit the uses made here, and no prohibited conditional premise was found in their statements. No external-paper citation requires separate retrieval in this candidate proof. No mathematical computation was used, and no critical error, gap, or hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

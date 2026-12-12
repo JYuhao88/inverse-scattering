@@ -1,0 +1,16 @@
+{
+  "accepted": false,
+  "verdict": "error",
+  "error": "HTTP Error 500: Internal Server Error",
+  "undefined_symbols": [
+    "F_{n^0}",
+    "F_{n^k}",
+    "F_{n^m}",
+    "G_D",
+    "G_{n^k}",
+    "G_{n^m}",
+    "N+",
+    "U_O",
+    "c_j+i"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified all six proof sections in textual order. The harmonic-potential construction gives the required analytic, strictly convex rotational geometry and the source-to-boundary identity. The boundary-operator perturbation supplies the actual physical density with uniform estimates, and the scaled near-wall and far-region arguments establish exterior nonvanishing and the nonzero wall derivative. The rim integrations by parts justify the differentiated comparison and its continuous limits without assuming absolute integrability of higher kernel derivatives. The endpoint asymptotics and Vandermonde degree argument produce exact vanishing through order N using positive weights in a single experiment. Rotational symmetry extends these conditions to the full circle and gives the stated cylinder restriction jets and noncharacteristic proportional gradients. The nonreal normalized derivative at order N+1 contradicts formal divisibility, including the closed finite-jet identities required at limits of common sheets. Finally, convex separation and the positive Helmholtz comparison function establish uniqueness among the stated comparison obstacles. Checked facts e38a1edd5993db6d, 41762b49a7456d40, and 942e1124b70a988a against their uses for disk moments, principal lifts, derivative limits, and common-sheet closure; no inherited unproven conditional premise was found. There are no external-paper citations requiring retrieval and no hard-prohibition violations. No critical errors or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

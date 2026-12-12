@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The supporting-plane clearance ensures safety in the interior and the prescribed principal limits on the rim. The derivative continuity in 41762b49a7456d40 justifies the uniform small-radius expansion, and db48aa72cf40cb03 supplies the large-radius exclusion, establishing compactness. Real analyticity of the axis curve gives finitely many roots with well-defined reduced orders. The real local equations in 99caa36f6541f510 justify sign changes and the common parity of straight rays; transverse physical wall crossings give simple reduced roots. The finite-chain construction correctly isolates any component avoiding the rim by an invariant clopen neighborhood. The reduced local divisor equations supported by 942e1124b70a988a define the required line bundle, and invariant parallel transport over the convex parameter solid supplies an equivariant smooth frame without assuming a globally trivial sign cover. The axis perturbations preserve parity and establish regularity at fixed zeros. The off-axis parameter perturbations satisfy the submersion hypotheses for Sard's theorem while preserving compactness and boundary nonvanishing. The resulting compact one-manifold cannot have an odd finite number of involution-fixed points, proving the component assertion and its stated consequences. All four cited facts were checked for applicability and prohibited conditional premises; no such defects or other hard-prohibition violations were found. No external-paper citations or computational claims require additional verification.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

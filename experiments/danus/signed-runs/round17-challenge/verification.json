@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 constructs the physical single-wave density and establishes real exterior nonvanishing and a nonzero support normal derivative. Steps 2–3 correctly identify the principal branch, squared-distance formula, exact angular integral, and its asymptotics. Step 4 regularizes the potentially nonintegrable differentiated kernel by subtracting the constant-density model; the remaining singularities are integrable, and the errors are negligible on the tuning scale. Conjugate reflection and axial symmetry give simultaneous zeros, while the nonreal leading derivative ratio proves complex gradient rank two. Step 5 supplies exact zeros by nonzero degree and extends each zero to every azimuth with the same parameters; the resulting scales permit the stated subsequence. Step 6 establishes obstacle uniqueness using convex separation, real nonvanishing, and the positive Helmholtz multiplier on the small spheroid. The three cited facts were read: their branch, derivative-continuity, disk-moment, and common-sheet conclusions apply, and their statements contain no prohibited unproven narrowing premise. The tilted disks require only the moment identities, not support-plane independence. No external-paper citation requires retrieval. No critical error, gap, or hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
