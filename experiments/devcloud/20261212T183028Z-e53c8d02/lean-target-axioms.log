@@ -1,0 +1,3 @@
+'InverseScattering.polar_optical_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.polar_even_truncation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.polar_odd_truncation' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,23 @@
+{
+  "accepted": false,
+  "verdict": "error",
+  "error": "HTTP Error 500: Internal Server Error",
+  "undefined_symbols": [
+    "B_U+b",
+    "B_{P(T)W}",
+    "B_{W\u2080}",
+    "B_{bar U}",
+    "B_{bar s}",
+    "B_{bar s}(\u03c9)",
+    "B_{v_+}",
+    "B_{v_-}",
+    "C_+F",
+    "C_+W",
+    "C_+v",
+    "J+",
+    "U+",
+    "b_F",
+    "v_+",
+    "v_++v"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms that azimuthal projection and Rellich uniqueness identify the three exterior modes, and the axial first-order Taylor data depend only on those modes. Real analyticity continues these data along each exterior axial ray; continuity and the nonzero monopole force positive first-contact radii, and the Dirichlet condition gives both radii equal to |C| and K d3 in pi Z. The flux calculation at the end of Step 5 of fact 01df25841d4c2bac was checked: it uses only the inner sound-soft obstacle, has the stated sign for the true outgoing scattered field, and excludes axial incidence. The cited statement contains no prohibited unproven conditional premise. The derivative formulas (2), the real-normal constraint leading to (3), and the positive real part yielding inequality (1) are valid. Reflection and the uniformly convergent entire power series give the stated conjugate-mode and composition exclusions. The hypotheses are self-contained; neither obstacle symmetry nor boundary analyticity nor a second obstacle is required. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially and checked the cited fact texts and the portions of their proofs used here. The statement is self-contained. The sphere relation and zero constant traces make the operator well-defined, and fixed basis changes preserve the claimed exponential envelopes. In Step 1, the incoming and outgoing representations in d5caf61756e49900 provide separate degree-dependent factorial estimates, including degree zero; the multiplication estimate and min-max dimensions give the lower half of (A). In Step 2, the high-degree projection, factorial approximation tails, and absorption are uniform for t greater than sqrt(N); the preliminary estimate covers the remaining degrees. The resulting trial-space dimensions give the upper half of (A), and cancellation of factorials yields the determinant bound. In Step 3, the local analytic boundary argument in bf3ab66644517b6c applies without its unrelated global geometric hypotheses. Conversely, the projected Dirichlet estimate, interior control of the full eigenspace, and Sobolev embedding give factorial derivative bounds and analytic extensions across the walls. The smooth nodal hypersurface argument recorded in d25916aaab82a66b then applies. In Step 4, the nonradiating representation supplies an entire nonzero mode, analytic walls, and trial spaces of sufficient dimension for both matching upper bounds; the two point-evaluation constraints and the factorial index shift are correctly accounted for. Step 5 correctly derives the probability density |x| on [-1,1] and the condition-number asymptotic. The cited statements contain no prohibited residual-narrowing premises, and no hard-prohibition violations or mathematical gaps were found. No existence of a matched pair is inferred.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

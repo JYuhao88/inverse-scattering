@@ -1,0 +1,24 @@
+{
+  "run_id": "20261212T181120Z_bde628ef1ab6",
+  "project_id": "single-wave-uniqueness",
+  "fact_id": "f6ee343bd67a08b6",
+  "verification_id": "cf376f242b8ed5c8",
+  "verdict": "correct",
+  "danus_revision": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "entry_point": "danus.gateway.server.fact_submit",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "effort": "high",
+  "predecessors": [
+    "8aa7ee5edd537d51",
+    "d6794240e69bd69e",
+    "1c4f9d5e02d60583",
+    "122e710940b776ef"
+  ],
+  "exit_status": 0,
+  "verification_ledger_sha256": "af3da1df45d67ffb73162a44a015a6805b13a470f7214fb893a2f370088d4fe4",
+  "verification_sha256": "18c4280e7bbec307d19996f847e6d955619fec5172da8bb40e8210ab1142e2f1",
+  "proposal_sha256": "a6f70dd3ae4e1bb688e684aa53cdd1c7f7ad809cbdad5c999ef882702e901854",
+  "native_gateway_sha256": "ebff5bc58466bc8c144093b257b1892048bb067b39f1013852b0e449c1aadfd9",
+  "fact_sha256": "34db41c2db607eb37f8389a9cec7586df647b78bd257e4320d70cc323af4835a"
+}

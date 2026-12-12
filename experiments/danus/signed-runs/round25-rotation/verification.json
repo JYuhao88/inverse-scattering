@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms the passage from far-field invariance to R_b F=0, the holomorphic submersion construction at every real nonzero point, and equation (1). The real-axis argument in fact 96b060bb526eec52 uses no shell-multiplicity assumption and applies to both walls here; its cited statement introduces no prohibited residual-narrowing premise. For independent real and imaginary parts of b, the stationary-point and maximum-principle argument excludes d outside their span. When d lies in their span, the wall identity extends holomorphically, D is nonzero locally, and the displayed derivative formulas yield equation (2). Clearing powers of F gives the claimed global differentiated identity without requiring a global logarithm. The outgoing expansion makes the quotient meromorphic along a suitable ray, whose derivative cannot have the nonzero residue of F_t/F. Thus M vanishes, forcing f_rz=0, constant far-field amplitude, and a radial outgoing field incompatible with the wall trace. These steps also cover b·b=0. The statement is self-contained, no external-paper references require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

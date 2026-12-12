@@ -1,6 +1,8 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[第二十四轮报告](round-twenty-four.md)给出[两壁混合微分迹](round-twenty-four-gap.md)的[三中心排除检验](round-twenty-four-origins.md)、[最大公开壁距下界](round-twenty-four-exit.md)、[公开及遮蔽总面积](round-twenty-four-area.md)、[遮蔽深度指数矩](round-twenty-four-depth.md)和[仅需一个非解析点的候选数上界](round-twenty-four-log.md)。另见[盘缘分支](round-twenty-four-rim.md)、[四次参考体的单射线计数](round-twenty-four-count.md)和[双锚导数界](round-twenty-four-actual.md)。一般唯一性尚未解决。
+**后续进展**　[第二十五轮报告](round-twenty-five.md)证明[单体一阶复欧氏运动刚性](round-twenty-five-motion.md)，得到[一、二、三中心秩排除及任意重数的完整迹检验](round-twenty-five-rank.md)和[两壁奇异值估计](round-twenty-five-mixed.md)。[出射反模型](round-twenty-five-model.md)的最简例被[两极法向检验](round-twenty-five-poles.md)排除。另见[同焦复交点与真实横交](round-twenty-five-branch.md)及[公开壁逐尺度弯曲能](round-twenty-five-cross.md)。一般唯一性仍未解决。
+
+[第二十四轮报告](round-twenty-four.md)给出[两壁混合微分迹](round-twenty-four-gap.md)的[三中心排除检验](round-twenty-four-origins.md)、[最大公开壁距下界](round-twenty-four-exit.md)、[公开及遮蔽总面积](round-twenty-four-area.md)、[遮蔽深度指数矩](round-twenty-four-depth.md)和[仅需一个非解析点的候选数上界](round-twenty-four-log.md)。另见[盘缘分支](round-twenty-four-rim.md)、[四次参考体的单射线计数](round-twenty-four-count.md)和[双锚导数界](round-twenty-four-actual.md)。一般唯一性尚未解决。
 
 [第二十三轮报告](round-twenty-three.md)给出[横截图延拓](round-twenty-three-double.md)、[三轴四次壁的精确焦盘与稳定核重数](round-twenty-three-disk.md)、适用任意光滑差室的[弯曲能与内切球限制](round-twenty-three-bend.md)、[公开宽度及割点区域](round-twenty-three-carrier.md)、[空环缺陷](round-twenty-three-nonlinear.md)和[六轴扰动排除](round-twenty-three-angular.md)。一般唯一性未解决。
 

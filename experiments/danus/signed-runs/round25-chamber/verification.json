@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The chamber construction, boundary vanishing, truncation argument for H¹₀(C), and independence of the physical real and imaginary parts establish the required plane without boundary regularity for C. Zero extension proves injectivity of the full weak Cauchy data. Rank-nullity then gives both inequalities using the bounded-derivative eigenspace. Separation of incident, outgoing, and incoming frequencies establishes the single-field kernel decomposition, and continuation makes its dimension independent of chamber and comparison order. The cited facts c5bc103da3220b44, a5d4149601c5a323, 94bfb4872830d520, and 96b060bb526eec52 support the specific steps used. In particular, the symbol and amplitude arguments invoked from the nested multiplicity-two results do not require those restrictions after the present proof independently establishes its Cauchy kernel formula. The single-obstacle statements in 6c77869bf7961e37 and 63bb1c478263b96b apply separately to both obstacles. The resulting kernel bounds, common exceptional sets, and exact common-axis counts give all stated ranks for every N≥0. The statement is self-contained; no prohibited justification or inherited unproven conditional premise was found. No external-paper citation requires retrieval.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

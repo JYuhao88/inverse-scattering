@@ -1,0 +1,21 @@
+{
+  "accepted": true,
+  "fact_id": "977bd8cbecc2dcbd",
+  "undefined_symbols": [
+    "B_U",
+    "B_{W₀}",
+    "B_{bar U}",
+    "D_N+D_t",
+    "D_t+D_N",
+    "D_{t−1}",
+    "N+",
+    "U+",
+    "m_{D_N}",
+    "s_{2D_N+1−H(t)}",
+    "s_{2D_N+1−j}",
+    "s_{2D_N}",
+    "s_{D_N+D_t}",
+    "s_{H(t)}",
+    "s_{H(t+1)+1}"
+  ]
+}

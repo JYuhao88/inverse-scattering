@@ -1,0 +1,19 @@
+Source HEAD 2ce5c3d4455dfb2d93cf3afef96c4741f6bf456d plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 18:17:06 UTC 2026
+lake env bash -c 'set -eu
+lake build InverseScattering.AngularWallCorrection
+sha256sum InverseScattering/AngularWallCorrection.lean | tee ../logs/source-sha256
+cat <<EOF | lean --stdin >../logs/lean-target-axioms.log
+import InverseScattering.AngularWallCorrection
+#print axioms InverseScattering.angular_wall_trace_correction
+#print axioms InverseScattering.angular_forward_obstruction
+EOF
+cat ../logs/lean-target-axioms.log
+echo 0 > ../logs/lean-target-axioms-exit-code'
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [2146/2146] Built InverseScattering.AngularWallCorrection (2.2s)
+Build completed successfully (2146 jobs).
+361d4b24da9d73e00fe47213396e95e9406c8c1c67ccccd55530b8c4e6cf1613  InverseScattering/AngularWallCorrection.lean
+'InverseScattering.angular_wall_trace_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.angular_forward_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

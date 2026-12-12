@@ -1,0 +1,30 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Expand the statement to specify smooth nonempty bounded connected domains I and O in R^3 with connected exteriors and closure(I) contained in O; k>0 and a real unit incident direction d; U=exp(ik d·x)+s with s satisfying the exterior Helmholtz equation and Sommerfeld radiation condition; and U=0 on both boundaries. Define A as the far field of s in coordinates about the chosen real center, allowing the corresponding constant incident phase. Then state the angular eigenrelation and conclusion explicitly. No shell multiplicity hypothesis is needed. The referenced setup may remain as a citation after these hypotheses are written out.",
+  "verification_report": {
+    "summary": "Checked the proof sequentially and read both cited facts. Under the physical hypotheses in 3a0b00ebdc2e7029, no substantive mathematical error was found in the eigenvalue normalization, local coordinates and wall patch, differential-field transcendence argument, conjugate wall identity, or far-field contradiction. The final flux calculation establishes the required forward nonvanishing. The real-axis argument in the proof of 96b060bb526eec52 does not depend on that fact's shell multiplicity assumption. Neither cited statement contains an unproven residual-narrowing premise. No external-paper references require verification. Nevertheless, the candidate statement fails the mandatory self-containedness requirement P6, so the strict verdict is wrong.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement: 'In exactly the physical strict nested setup of 3a0b00ebdc2e7029'",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The statement imports its physical setup from a fact identifier instead of listing the domain assumptions, wave parameters, boundary conditions, outgoing condition, and continued zero-wall hypothesis. These assumptions are essential to the proof and must be explicit in the candidate statement."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "(r,z)",
+    "B+",
+    "J_V",
+    "L+",
+    "M+",
+    "N+",
+    "P+",
+    "R_{bar b}",
+    "V+",
+    "f_r",
+    "f_z",
+    "p_T",
+    "p_T(y_*)"
+  ]
+}

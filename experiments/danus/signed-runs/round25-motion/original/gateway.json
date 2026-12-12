@@ -1,0 +1,26 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Complete Step 3 with a uniform estimate on the actual side phase. For example, write the smooth wall locally as s=h(u), with h(0)=0 and Dh(0)=0, and use a cylinder of tangential radius delta and normal height epsilon*delta. Choose epsilon sufficiently small relative to a bound for the normal derivative of G, then choose delta sufficiently small so the bottom lies wholly on the zero side and the tangential differential stays close to the identity. For central top points, explicitly prove that Re sum_j(G_j(u,s')-G_j(v,s))^2 is bounded below by a positive constant times delta^2 on every contributing side point. This supplies the exponential side-flux decay and allows the stated Gaussian limit to establish boundary uniqueness; then carry that conclusion through Steps 4 and 5.",
+  "verification_report": {
+    "summary": "The proof is not complete as written. The cited flux calculation in 01df25841d4c2bac applies to the single obstacle, and the subsequent algebraic and asymptotic arguments are consistent conditional on Step 3. However, Step 3 does not justify the side-flux estimate needed for boundary uniqueness. Consequently, the restriction of K to the wall, the polynomial argument in Step 4, and the extension of the scalar identity in Step 5 remain unsupported.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Step 3, boundary uniqueness argument: 'The side flux is exponentially small in lambda>0.'",
+        "issue": "The displayed positivity estimate compares G(u,s) and G(v,s) at the same normal level. On a vertical side of the integration cylinder, the exponent instead involves G(u,s')-G(v,s), with s' varying between the bottom and top. No positive lower bound for the real part of this squared difference is established. Closeness of the tangential differential to the identity does not supply such a bound: for the model G(u,s)=(u_1-i L s,u_2), that differential is exactly the identity, but the real part of the squared difference is |u-v|^2-L^2(s'-s)^2, which can be negative. Shrinking a cylinder with equal tangential radius and normal height does not resolve this issue. Thus the asserted exponential side decay, and hence the inference that the top integral forces J to vanish, require an additional argument. This is essential because the later steps use boundary injectivity for arbitrary nonzero elements of K."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "B+",
+    "L+",
+    "M+",
+    "N+",
+    "R_b+q",
+    "R_{bar b}",
+    "T+",
+    "f_z",
+    "p_T(y)"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "accepted": true,
+  "fact_id": "3a0b00ebdc2e7029",
+  "undefined_symbols": [
+    "(r,z)",
+    "G_rr",
+    "G_rw",
+    "G_ww",
+    "f_r+2z",
+    "f_rr+2",
+    "f_rz",
+    "f_rz+r(b·b)",
+    "f_zz+r",
+    "h_z",
+    "l_r",
+    "l_rr",
+    "l_rz",
+    "l_zz"
+  ]
+}

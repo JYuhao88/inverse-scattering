@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The initial transfer of the amplitude relation to the outgoing field is valid. Step 1 eliminates pitch in both the nonisotropic and isotropic cases and correctly obtains the permitted scalar weights. Step 2 handles tangent generators using the real volume barycenter and excludes a transverse generator parallel to the incident direction. Step 3 supplies a valid boundary uniqueness argument for invariant expressions: the zero extension satisfies the transport equation distributionally, the side flux decays exponentially, and the nonzero Gaussian limit forces local vanishing. This establishes the boundary injectivity needed for the coefficient field without assuming an analytic boundary. Step 4 validly uses minimal polynomial relations, tangential differentiation, generic meromorphic specialization, and Laurent–Puiseux residues to exclude every polynomial relation in the orbit coordinate, including the zero-weight and isotropic cases. Step 5 correctly reconstructs the conjugate logarithmic derivative only on the boundary, transfers the resulting rational scalar identity to the exterior, and obtains the incompatible first derivative at the forward direction. The tangency conclusion and converse establish precisely the stated classification. The cited fact 01df25841d4c2bac was read: its flux calculation requires only the single inner obstacle and proves the required forward nonvanishing; its conjugate-field calculation supports the identity used here. Its statement contains no prohibited conditional premise. There are no external-paper citations requiring retrieval and no hard-prohibition violations.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

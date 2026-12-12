@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement specifies the hypotheses and the permitted amplitude form. Fact 6c77869bf7961e37 applies to the null rotation vector in the p=0 case. For C=0, azimuthal projection, Rellich uniqueness, and axial analytic continuation give the stated derivative identity; its nonzero pole contradicts smoothness at the exterior origin. For C nonzero, fact db88ad62dbc0980d excludes the indicated cases, and its axial meeting and boundary normal arguments remain applicable to the higher-degree first mode used here. The formulas for A_+ and A_- and equation (2) are consistent. The nonzero rational equation forces K to be algebraic, and axial phase quantization together with the transcendence of pi forces d_3=0. The optical identity, moment estimate, and Cauchy-Schwarz bound correctly give (2K)^2<15/2. The coefficient conversion to E_n and both parity sign arguments are valid; in particular, the cubic lower-bound factor is decreasing and has value 121/896 at 15/2. The cited fact statements contain no prohibited conditional narrowing, and the optical-identity derivation in their cited predecessor uses only the single obstacle. No external-paper citations require lookup, and no hard-prohibition violations, critical errors, or gaps were found. Verification used text-only reasoning without mathematical computation tools.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

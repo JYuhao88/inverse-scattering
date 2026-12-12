@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified Steps 1–5 in textual order. The shell projection estimate, layer-potential identities, uniform angular estimates, factorial bounds in (i) and (ii), and the representation and singular-value classification in (iii) are justified under the stated hypotheses. The maximal mixed-rank argument correctly excludes a nonzero field with vanishing Herglotz density. The cited fact a5d4149601c5a323 was checked against its statement and proof: its hypotheses match, its two-mode reduction and symbol conventions support the uses made here, and its statement contains no prohibited unproven conditional premise. No external-paper citations require checking. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

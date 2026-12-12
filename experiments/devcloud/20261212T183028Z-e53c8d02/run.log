@@ -1,0 +1,21 @@
+Source HEAD 2ce5c3d4455dfb2d93cf3afef96c4741f6bf456d plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 18:30:40 UTC 2026
+lake env bash -c 'set -eu
+lake build InverseScattering.PolarOpticalBound
+sha256sum InverseScattering/PolarOpticalBound.lean | tee ../logs/source-sha256
+cat <<EOF | lean --stdin >../logs/lean-target-axioms.log
+import InverseScattering.PolarOpticalBound
+#print axioms InverseScattering.polar_optical_window
+#print axioms InverseScattering.polar_even_truncation
+#print axioms InverseScattering.polar_odd_truncation
+EOF
+cat ../logs/lean-target-axioms.log
+echo 0 > ../logs/lean-target-axioms-exit-code'
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [1024/1024] Built InverseScattering.PolarOpticalBound (2.5s)
+Build completed successfully (1024 jobs).
+af975a42492b53434050707fc7f16242baebe23e421ff9b6431ea6a3c5a5989c  InverseScattering/PolarOpticalBound.lean
+'InverseScattering.polar_optical_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.polar_even_truncation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.polar_odd_truncation' depends on axioms: [propext, Classical.choice, Quot.sound]

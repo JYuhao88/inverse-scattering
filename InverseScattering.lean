@@ -11,6 +11,7 @@ public import InverseScattering.AnalyticOrdinateRoot
 public import InverseScattering.AngularIntervalPoincare
 public import InverseScattering.AngularJetOrder
 public import InverseScattering.AngularMeridianPolynomial
+public import InverseScattering.AngularWallCorrection
 public import InverseScattering.AnnularModeCutoff
 public import InverseScattering.AnnularTraceLimit
 public import InverseScattering.AnnulusTuningJacobian
@@ -283,6 +284,7 @@ public import InverseScattering.PolarAxisAngularMoment
 public import InverseScattering.PolarAxisDerivativeContact
 public import InverseScattering.PolarAxisShellTrace
 public import InverseScattering.PolarAxisZeroCount
+public import InverseScattering.PolarOpticalBound
 public import InverseScattering.PolarReceiverGap
 public import InverseScattering.PolarSpikeReflection
 public import InverseScattering.PolarSpikeTip
