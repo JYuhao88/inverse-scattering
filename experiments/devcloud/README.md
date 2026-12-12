@@ -1,5 +1,9 @@
 # DevCloud validation receipts
 
+## 13 December 2026 (Shanghai)
+
+The [round twenty-two build](20261212T161718Z-62af5931/run.log) passed 4,101 jobs with the existing TwistingRimPeriod import warning. [Hashes](20261212T161718Z-62af5931/source-sha256) cover both new modules and the umbrella. The previous 4,100-job build 20261212T161010Z-b92eeeb5 preceded the addition of [ContactWidth](20261212T161652Z-d20b0871/run.log) with [three checks](20261212T161652Z-d20b0871/lean-target-axioms.log). [ContactFiber](20261212T160935Z-86c23da9/run.log) has [four axiom checks](20261212T160935Z-86c23da9/lean-target-axioms.log) using only propext, Classical.choice and Quot.sound. Targeted job 20261212T160904Z-73c4bd5b first failed to synthesize a nonzero numeral instance. The successful source uses an explicit proof and the current complex number import.
+
 ## 12 December 2026
 
 The [round twenty-one build](20261212T153942Z-132d9b0f/run.log) completed 4,099 jobs with the existing TwistingRimPeriod import warning. [Source hashes](20261212T153942Z-132d9b0f/source-sha256) cover the two modules and the umbrella. The [three WallJetBudget checks](20261212T153729Z-e3b89171/lean-target-axioms.log) and [four ContactPencil checks](20261212T153913Z-dd714339/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. Targeted run 20261212T153657Z-20111053 failed when unrestricted simp changed the scalar field before inner product expansion. The rerun restricted simp to the needed identities.

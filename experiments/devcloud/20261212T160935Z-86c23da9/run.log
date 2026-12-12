@@ -1,0 +1,23 @@
+Source HEAD 35fbb9d5f4900620c48577efb1a4d898abcff844 plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 16:09:46 UTC 2026
+lake env bash -c 'set -eu
+lake build InverseScattering.ContactFiber
+sha256sum InverseScattering/ContactFiber.lean | tee ../logs/source-sha256
+cat <<EOF | lean --stdin >../logs/lean-target-axioms.log
+import InverseScattering.ContactFiber
+#print axioms InverseScattering.contact_fiber_transfer
+#print axioms InverseScattering.contact_fiber_propagation
+#print axioms InverseScattering.contact_root_equation
+#print axioms InverseScattering.contact_root_positive
+EOF
+cat ../logs/lean-target-axioms.log
+echo 0 > ../logs/lean-target-axioms-exit-code'
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [1184/1184] Built InverseScattering.ContactFiber (1.7s)
+Build completed successfully (1184 jobs).
+fc453563e95816159788a4d63912595115d60ded47f02c84ec3c4cf9753f93f8  InverseScattering/ContactFiber.lean
+'InverseScattering.contact_fiber_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contact_fiber_propagation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contact_root_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contact_root_positive' depends on axioms: [propext, Classical.choice, Quot.sound]

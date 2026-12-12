@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The cutoff construction has the correct fundamental-solution sign and decomposes any exterior solution into an entire real-space Helmholtz solution and an outgoing compact-source convolution without imposing growth at infinity. Green representation on arbitrarily large spheres supplies the entire term's complex extension, and the support-plane estimate supplies the claimed holomorphic tube. All five cited fact files were read, including their statements and relevant proofs; none contains a prohibited residual-narrowing premise. The maximum argument in fa4ac26eeccafffa supplies a nonempty open support patch, and the access argument in 0304ed826c9faa83 applies using the established tube holomorphy and real zero patch. The geometric projection argument in section 7 of 3a52348473d223d6 applies independently of field boundary bounds. The local arguments in cbd0e9745b02d6f0 and 81cd4cba6bdabd31 establish removal for the possible simple and double contacts and propagation back to the real wall; their uses here do not require a minimal carrier or plane-wave growth. The area-zero exceptional set and boundary unique continuation yield an extension point with nonzero normal derivative, giving the forbidden analytic wall patch. The single-layer gluing uses the correct interior-minus-exterior normal-derivative jump. Finite dimensionality, stabilization, and a common eigenvector of the commuting derivatives then prove the zero differential core. The physical matching consequence follows by Rellich and continuation. No external-paper citations require retrieval, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

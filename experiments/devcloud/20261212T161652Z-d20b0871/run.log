@@ -1,0 +1,21 @@
+Source HEAD 35fbb9d5f4900620c48577efb1a4d898abcff844 plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 16:17:02 UTC 2026
+lake env bash -c 'set -eu
+lake build InverseScattering.ContactWidth
+sha256sum InverseScattering/ContactWidth.lean | tee ../logs/source-sha256
+cat <<EOF | lean --stdin >../logs/lean-target-axioms.log
+import InverseScattering.ContactWidth
+#print axioms InverseScattering.contact_width_bound
+#print axioms InverseScattering.contact_width_margin
+#print axioms InverseScattering.contact_width_core
+EOF
+cat ../logs/lean-target-axioms.log
+echo 0 > ../logs/lean-target-axioms-exit-code'
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [1548/1548] Built InverseScattering.ContactWidth (2.6s)
+Build completed successfully (1548 jobs).
+bb745b8fcaec9668febed5f295b5daca58b0a061bcaf08c9956acfeaf51b1c38  InverseScattering/ContactWidth.lean
+'InverseScattering.contact_width_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contact_width_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contact_width_core' depends on axioms: [propext, Classical.choice, Quot.sound]

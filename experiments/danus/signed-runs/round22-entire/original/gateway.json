@@ -1,0 +1,18 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Define m=dim_C V and r=dim_C E_infinity, where E_infinity is the eventual stable subspace, if these are the intended meanings. Then r=0 follows from the proof and excludes m=2, r=1. Delete the undefined four-dimensional-defect comparison, or define the defect and cite the precise fact giving its connection to that setting. Alternatively, remove the entire informal clause and retain the explicitly defined intersection and zero-core conclusions.",
+  "verification_report": {
+    "summary": "The substantive argument passes the sequential check: the cutoff and Green representation establish the required holomorphic tube extension without a growth assumption; the cited access, geometric projection, local removability, and full-circle arguments apply through their stated local proofs; the single-layer jump signs and the finite-dimensional differential-core argument are consistent. The five directly cited facts were inspected, and their statements contain no prohibited residual-narrowing premise. No external-paper citation requires verification. However, the additional conclusion involving m=2, r=1 and a four-dimensional defect is not self-contained, so the complete submitted statement fails the strict acceptance rule.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement: 'm=2,r=1 is impossible ... a positive four-dimensional defect'",
+        "issue": "Hard Prohibition P6: statement is not self-contained; m, r, and the four-dimensional defect are not defined. Neither the submitted proof nor the directly cited facts identifies these symbols with the dimensions of V and the stable differential subspace or specifies the referenced defect. The proof establishes the explicitly defined intersection and stable-subspace conclusions, but the additional clause cannot be checked as a precise mathematical assertion without supplying its definitions."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "E_{j+1}"
+  ]
+}

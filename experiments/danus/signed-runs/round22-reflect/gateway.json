@@ -1,0 +1,30 @@
+{
+  "accepted": true,
+  "fact_id": "3a52348473d223d6",
+  "undefined_symbols": [
+    "C_0+3",
+    "C_6",
+    "H_B+H_s",
+    "N+",
+    "T_{j-1}(l+\\eta)",
+    "T_{j-i}(l+\\eta)",
+    "X+",
+    "Z_0+",
+    "Z_3",
+    "Z_3+iZ_1",
+    "c_0L",
+    "c_{\\bar\\zeta}",
+    "dh_{m-1}",
+    "h_{m-1}",
+    "iC_1(x_1^2+x_2^2)",
+    "iZ_1",
+    "nu_I(p)",
+    "p_{\\bar\\zeta}",
+    "p_{\\zeta}",
+    "u_{yy}",
+    "z_1+D",
+    "z_1+z_3",
+    "z_2+N",
+    "z_3"
+  ]
+}

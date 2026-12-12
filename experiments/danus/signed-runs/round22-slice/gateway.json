@@ -1,0 +1,21 @@
+{
+  "accepted": true,
+  "fact_id": "fa5f7594f99ecec4",
+  "undefined_symbols": [
+    "B_{H+\\delta}(O)",
+    "B_{H+\\epsilon}(O)",
+    "L_{\\Phi+\\psi,q_j}",
+    "L_{\\Phi,b_j}",
+    "L_{\\Theta,Q}",
+    "U_{0,1}",
+    "U_{0,2}",
+    "U_{0,j}(x+iHT,H)",
+    "a_{l-j}",
+    "b_1v_1+b_2v_2",
+    "e_2",
+    "e_z+i",
+    "e_z+iT",
+    "v_j+g_j",
+    "{i}"
+  ]
+}

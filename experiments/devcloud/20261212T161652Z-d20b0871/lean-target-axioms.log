@@ -1,0 +1,3 @@
+'InverseScattering.contact_width_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contact_width_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contact_width_core' depends on axioms: [propext, Classical.choice, Quot.sound]

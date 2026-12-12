@@ -1,0 +1,4 @@
+'InverseScattering.contact_fiber_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contact_fiber_propagation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contact_root_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contact_root_positive' depends on axioms: [propext, Classical.choice, Quot.sound]

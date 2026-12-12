@@ -1,6 +1,8 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[第二十一轮报告](round-twenty-one.md)将[仅一方受尺寸限制的唯一性](round-twenty-one-double.md)提高到 \(kR\le5/2\)，并得到同尺度下[双模四维二次型的正下界](round-twenty-one-gap.md)。[双触延拓](round-twenty-one-pencil.md)迫使一类特殊四次曲面，另有[严格包围几何对照](round-twenty-one-lorentz.md)、[单参数延拓](round-twenty-one-strip.md)及[局部旋转壁排除](round-twenty-one-rotate.md)。原题仍未解决。
+**后续进展**　[第二十二轮报告](round-twenty-two.md)给出[特定几何下任意重数的微分稳定核为零](round-twenty-two-entire.md)、[四次壁全方位接触及实际排除](round-twenty-two-access.md)、[有限阶掠切延拓](round-twenty-two-reflect.md)、[最小凸载体](round-twenty-two-carrier.md)及其[特征点与谱宽限制](round-twenty-two-width.md)。[平壁一阶变分的双相消元](round-twenty-two-slice.md)仍是局部结论。一般唯一性尚未解决。
+
+[第二十一轮报告](round-twenty-one.md)将[仅一方受尺寸限制的唯一性](round-twenty-one-double.md)提高到 \(kR\le5/2\)，并得到同尺度下[双模四维二次型的正下界](round-twenty-one-gap.md)。[双触延拓](round-twenty-one-pencil.md)迫使一类特殊四次曲面，另有[严格包围几何对照](round-twenty-one-lorentz.md)、[单参数延拓](round-twenty-one-strip.md)及[局部旋转壁排除](round-twenty-one-rotate.md)。原题仍未解决。
 
 [第二十轮报告](round-twenty.md)给出[普通三维接触片法导比值失配](round-twenty-phase.md)、[非解析柱面片的四阶排除和局部反例](round-twenty-obstruction.md)、[指定方向零盘与截面谱界](round-twenty-double.md)、[反向触壁](round-twenty-wind.md)及[支撑线掠射方向的超越性](round-twenty-ray.md)。一般唯一性仍未决。
 

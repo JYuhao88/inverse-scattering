@@ -69,7 +69,9 @@ public import InverseScattering.ConfocalCoreIndex
 public import InverseScattering.ConjugateMeridianLayer
 public import InverseScattering.ContactHeightSeparation
 public import InverseScattering.ContactDiscriminant
+public import InverseScattering.ContactFiber
 public import InverseScattering.ContactPencil
+public import InverseScattering.ContactWidth
 public import InverseScattering.ContactJetBarrier
 public import InverseScattering.ContactOrientation
 public import InverseScattering.ContactOverlapBall
