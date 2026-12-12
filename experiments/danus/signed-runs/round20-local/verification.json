@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and the proof passes sequential verification. In Section 1, the lacunary series has smooth holomorphic boundary jets, while its derivative growth at a dense set of boundary coordinates precludes holomorphic continuation across every lower-edge point. Local inversion and Schwarz reflection correctly transfer the obstruction to f and to analyticity of the physical lower wall. Section 2 constructs nested smooth obstacles with connected exteriors and establishes the Helmholtz equation, conjugate complexifications, nonzero wall normal derivatives, and independent real quadratures. In Section 3, the identity f0(J(zeta)) = -f0(zeta) gives the common zero sheet; the gradient calculations, projected-segment clearance, and signed-distance derivatives establish simple noncharacteristic zeros and single ordinary transverse first contacts. Section 4 correctly verifies the null-derivative phase lock, the two-dimensional contact section, complex tangent spanning, and varying circle planes. Inverting the high-side graph map proves nonextension of the sheet, and the field identities prove nonextension of both fields at every endpoint. The projected-disk argument also justifies the asserted local physical safe-side domain. Section 5 correctly excludes agreement with a physical radiating total field by analytic continuation, translation covariance, and radiation decay. No external-paper or fact_id citations require reference checks, and no hard-prohibition violations were found. The result concerns only the stated local properties and does not supply a scattering-uniqueness counterexample.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

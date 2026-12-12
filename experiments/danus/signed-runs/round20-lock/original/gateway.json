@@ -1,0 +1,23 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Replace the false identity by ∂_L=2∂_B. At the low root, use F_A=q(ν₃+iν₁)/2 and G_A=conjugate(q)(ν₃+iν₁)/2; the normal factor is nonzero. Determinant vanishing therefore gives conjugate(q)F_A−qG_A=0 at the high root. Differentiate each high-root zero to obtain dot K H_A+βH_B=0 there. Taking the same weighted combination and using β≠0 yields conjugate(q)F_B−qG_B=0, which proves the stated L-direction identity and its scalar multiples.",
+  "verification_report": {
+    "summary": "The sequential checks support the analyticity implication, including the ordered-integral estimates, contraction argument, and reflection step. However, the physical specialization contains an incorrect coordinate identity, so the complete proof fails strict verification. No external-paper references or fact_id citations require checking.",
+    "critical_errors": [
+      {
+        "location": "Step 4, physical specialization",
+        "issue": "The assertion that ∂_L=2∂_A for L=(-i,0,1) is false with A=Z₃−iZ₁ and B=Z₃+iZ₁. The chain rule gives ∂_A=(i∂_{Z₁}+∂_{Z₃})/2 and ∂_B=(-i∂_{Z₁}+∂_{Z₃})/2, hence ∂_L=2∂_B. The determinant argument directly establishes conjugate(q)F_A=qG_A at the high root, and the claimed L-direction identity does not follow by the coordinate identification used in the proof. An additional use of the differentiated high-root zeros is needed."
+      }
+    ],
+    "gaps": []
+  },
+  "undefined_symbols": [
+    "(a,s)",
+    "(t,s)",
+    "u_H(K(t)",
+    "u_H(a,t,s)",
+    "u_H(t,t,s)",
+    "u_H(t,t,s₀)"
+  ]
+}

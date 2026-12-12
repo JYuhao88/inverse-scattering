@@ -1,6 +1,8 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[第十九轮报告](round-nineteen.md)证明任意不同匹配对都须有[固定相位的光滑接触片](round-nineteen-exit.md)。另见[返回真实壁面的解析判据](round-nineteen-extension.md)、[高频四维下界与严格星形对照](round-nineteen-double.md)、[一般实延拓载体](round-nineteen-density.md)和[截面不变时的正交横交](round-nineteen-planar.md)。一般唯一性仍未决。
+**后续进展**　[第二十轮报告](round-twenty.md)给出[普通三维接触片法导比值失配](round-twenty-phase.md)、[非解析柱面片的四阶排除和局部反例](round-twenty-obstruction.md)、[指定方向零盘与截面谱界](round-twenty-double.md)、[反向触壁](round-twenty-wind.md)及[支撑线掠射方向的超越性](round-twenty-ray.md)。一般唯一性仍未决。
+
+[第十九轮报告](round-nineteen.md)证明任意不同匹配对都须有[固定相位的光滑接触片](round-nineteen-exit.md)。另见[返回真实壁面的解析判据](round-nineteen-extension.md)、[高频四维下界与严格星形对照](round-nineteen-double.md)、[一般实延拓载体](round-nineteen-density.md)和[截面不变时的正交横交](round-nineteen-planar.md)。一般唯一性仍未决。
 
 [第十八轮报告](round-eighteen.md)给出[从实壁到非实接触的固定相位路径](round-eighteen-slice.md)，覆盖任意不同匹配对，包括横交。另见[全阶光滑扩张](round-eighteen-whitney.md)、[奇交数下的解析计数](round-eighteen-rim.md)和[局部三触对照](round-eighteen-geometry.md)。一般唯一性仍然未决。
 

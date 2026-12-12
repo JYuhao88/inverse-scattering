@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct under the stated hypotheses. Sequential checking validates the quotient and Hessian identities, their passage to the edge using the holomorphic Whitney jets, and the complex-tangential differentiation rules. The negative Levi trace and g·L_j≠0 give bracket generation; failure of rank two on an open set would force constant phase, which boundary uniqueness, noncharacteristic Helmholtz uniqueness, and the incident-wave asymptotics exclude. The regular-level arguments establish the asserted exceptional surfaces and dense open simultaneous nonvanishing. The determinant conclusion follows from g·L_j≠0 and |R|≠1. For quotient removability, the same-side hypothesis at two touches makes the restricted contact forms positive multiples, so one holomorphic transport field enters every active safe face. The flow formula has the correct integrating factor and extends F holomorphically; multiplication extends G. Conversely, extension of both fields preserves the simple zero graph, and holomorphic division extends their quotient. This argument does not require prior holomorphic continuation of the common sheet. The statements and relevant proofs of internal facts 95171e06217dca2b, b6dd978386af2c45, and b1a74279eaff3f32 were checked against their uses, including the nesting guarantee; no inherited prohibited conditional premise was found. The candidate statement is self-contained, and no hard-prohibition violation or unsupported external-paper citation was identified.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

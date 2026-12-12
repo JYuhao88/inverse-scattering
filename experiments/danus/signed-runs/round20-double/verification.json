@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct under its stated hypotheses. Sequential verification confirms that the cited lift regularity, reduced-divisor structure and uniform escape exclusion give a compact invariant parameter zero set with finitely many axis roots. The chain-class isolation, equivariant trivialization and regular-value perturbation establish the boundary-sign obstruction for each component with odd reduced axis parity. Omitting an azimuth and its reflection then forces a compact connected subset of the upper face meeting both marked rim semicircles. Connectedness supplies an interior disk containing p, and the specified lift is safe and belongs to D. The boundary single-layer representation, integrable curvature majorant and monotonicity of sqrt(rho) exp(k|d·n|rho) establish the asserted radius bound, including rim points. The cited disk identities and strict independence apply with P=1 on the singleton support plane. The circular-mean argument, analytic continuation on the punctured plane and bounded harmonic uniqueness exclude the nonnegative equality case, proving both data tests and their certificate consequences. Finally, exterior uniqueness and independence of the two physical phases justify the dimension-two eigenspace assertion. All five directly cited fact statements were checked for applicability and prohibited conditional premises; none was found. There are no external-paper citations requiring retrieval and no hard-prohibition violations.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

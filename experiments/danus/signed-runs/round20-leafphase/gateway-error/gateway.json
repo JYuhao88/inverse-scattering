@@ -1,0 +1,12 @@
+{
+  "accepted": false,
+  "verdict": "error",
+  "error": "HTTP Error 500: Internal Server Error",
+  "undefined_symbols": [
+    "F+",
+    "Q_w(Z,T)",
+    "Q_w(Z,\u00e2)",
+    "X+",
+    "e_j+i"
+  ]
+}

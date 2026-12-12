@@ -1,0 +1,19 @@
+{
+  "accepted": true,
+  "fact_id": "0193365d6d1cfe49",
+  "undefined_symbols": [
+    "(a,s)",
+    "(t,s)",
+    "F_AB",
+    "F_B+a_B",
+    "G_AB",
+    "X+",
+    "a_A",
+    "a_B",
+    "a_B+(2F_B(low)",
+    "a_B+a_A",
+    "a_s+a_A",
+    "u_aa",
+    "u_aa(a,t,s₀)"
+  ]
+}

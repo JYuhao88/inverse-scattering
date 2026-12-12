@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and all five proof sections pass sequential verification. Section 1 constructs a conjugation-symmetric conformal distortion smooth to its lower boundary with holomorphic jets. The derivative growth at dense dyadic imaginary H-coordinates contradicts holomorphic Cauchy estimates, excluding continuation at every boundary point. Local inversion transfers this obstruction to f, and Schwarz reflection excludes any real analytic lower-wall subarc. Section 2 produces nested smooth deformed balls with connected exteriors; the displayed fields are the correct complexifications of U and its conjugate, satisfy Helmholtz, and have the claimed wall traces, nonzero normal derivatives, and independent quadratures. Section 3 verifies the common zero sheet, nonvanishing bilinear gradient squares, parameter ranks, and circle projection formula. The strict graph-separation estimates imply avoidance before contact, a unique terminal contact, a strictly quadratic angular minimum, and a negative arriving distance derivative. Section 4 correctly computes the null direction and phase ratio, establishes the rank-two section of wall tangent data and varying circle planes, and proves nonextension at every endpoint by local holomorphic inversion. The projected-disk argument also places nearby physically safe directions within the required domain. Section 5 validly uses analytic continuation, the translation equation, and outgoing decay to exclude agreement with a physical Dirichlet total for either obstacle. Thus the construction establishes the stated local obstruction without providing a scattering-uniqueness counterexample. No external-paper or fact-graph citations require checking, and no hard prohibition is triggered.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

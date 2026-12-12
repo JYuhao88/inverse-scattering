@@ -1,0 +1,3 @@
+'InverseScattering.phase_lock_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.phase_lock_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.phase_lock_longitudinal' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,21 @@
+Source HEAD 02b5e52d7f15a8ade72a6ed70673859f7524ba96 plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 15:15:00 UTC 2026
+lake env bash -c 'set -eu
+lake build InverseScattering.PhaseLockJet
+sha256sum InverseScattering/PhaseLockJet.lean | tee ../logs/source-sha256
+cat <<EOF | lean --stdin >../logs/lean-target-axioms.log
+import InverseScattering.PhaseLockJet
+#print axioms InverseScattering.phase_lock_endpoint
+#print axioms InverseScattering.phase_lock_coefficient
+#print axioms InverseScattering.phase_lock_longitudinal
+EOF
+cat ../logs/lean-target-axioms.log
+echo 0 > ../logs/lean-target-axioms-exit-code'
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [1927/1927] Built InverseScattering.PhaseLockJet (2.1s)
+Build completed successfully (1927 jobs).
+3af090fae29a85493f695ad2cc05a0a4a14a79ca8655f25e88635b1985043587  InverseScattering/PhaseLockJet.lean
+'InverseScattering.phase_lock_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.phase_lock_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.phase_lock_longitudinal' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified all five proof steps sequentially by text-only reasoning. The statement specifies its hypotheses. The cited facts 0193365d6d1cfe49, 431997e1111ee26a, and 16f8beda658416eb were read: their hypotheses match, they supply the phase nonconstancy, safe-side geometry, and transverse jet compatibility used here, and their statements contain no prohibited unproven narrowing premise. Step 1 correctly transfers the required finite jets and longitudinal derivatives without asserting convergence at the low edge. Step 2 correctly derives the transformed Helmholtz identity, the conjugation relations, and the reflection obstruction; a one-sided holomorphic representative of |B'| squared would force an analytic boundary arc. Step 3 correctly computes the low expansions and obtains W1=0. Step 4 correctly accounts for the quadratic contribution of M and eliminates the derivative of N using the vanishing lower bracket coefficients; its simplification yields lambda_ss+k^2 lambda=0. Step 5 transfers this identity to q, establishes zero Cauchy data for (partial_2^2+k^2)U, and obtains a contradiction by unique continuation and outgoing decay in both incident-direction cases. The far-field consequence is limited to the stated configuration and asserts no general reduction to it. No external-paper citations require retrieval, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

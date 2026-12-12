@@ -263,6 +263,8 @@ public import InverseScattering.PeriodicPhaseSelection
 public import InverseScattering.PeriodicRimWronskian
 public import InverseScattering.PeriodicSlabChambers
 public import InverseScattering.PhaseSlice
+public import InverseScattering.PhaseCubic
+public import InverseScattering.PhaseLockJet
 public import InverseScattering.PhysicalAxisGreen
 public import InverseScattering.PhysicalCurrentTrapping
 public import InverseScattering.PhysicalMeridianFlux

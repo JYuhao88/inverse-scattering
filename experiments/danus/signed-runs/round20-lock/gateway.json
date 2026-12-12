@@ -1,0 +1,12 @@
+{
+  "accepted": true,
+  "fact_id": "7a812380ccc634e7",
+  "undefined_symbols": [
+    "(a,s)",
+    "(t,s)",
+    "u_H(K(t)",
+    "u_H(a,t,s)",
+    "u_H(t,t,s)",
+    "u_H(t,t,s₀)"
+  ]
+}

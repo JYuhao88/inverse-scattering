@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The four proof steps were verified in textual order. Step 1 correctly encodes phase-level umbilicity by an analytic matrix identity. Connectedness propagates that identity to infinity, where the plane-wave asymptotics force planar phase levels and then the incident field alone, contradicting the sound-soft boundary condition. Step 2 correctly establishes the coprimality of the restricted quadratic symbols, the resulting full rank for third derivatives, and analytic continuation of the solution jets wherever the selected minor is invertible. This also proves the stated pointwise sufficient condition without assuming an analytic wall. Step 3 supplies a valid countable curve cover of the exceptional zero strata. At the remaining divisor points, continuation on the complex half product supplies holomorphic tangential Cauchy data; the displayed operator estimates give a continuation radius independent of the data's magnitude, allowing extension across the divisor. Agreement with the original exterior field follows on the specified cone and then by analytic continuation. Step 4 correctly excludes multiple real hypersurface factors of a nonzero Helmholtz solution and applies the analytic implicit function theorem at regular zeros. The residual exceptions are covered by countably many analytic curves, giving the claimed relatively open dense continuation and wall-analyticity conclusions. No external-paper or fact-graph citations require checking, and no hard-prohibition violations were found. The connectedness assumption on the obstacle interior is redundant for this argument; connectedness of the exterior is used.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
