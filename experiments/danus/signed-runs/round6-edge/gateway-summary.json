@@ -1,0 +1,24 @@
+{
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "ca0fab4b1afd114f",
+    "undefined_symbols": [
+      "B_{C r}",
+      "B_{C r}(0)",
+      "N+",
+      "N_v(R)",
+      "N_v(r)",
+      "S_K",
+      "W_i",
+      "X_i",
+      "dS_{Γ_i}",
+      "dS_{∂K}",
+      "q_K+W_i",
+      "w_L"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": true,
+  "verification_id": "35e67b0542b98e22",
+  "verifier_dir": "/private/tmp/round6-edge.hXqeHO/danus-verifier-ir7rcpe4"
+}

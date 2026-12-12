@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified all five proof sections in textual order under the explicitly stated geometric assumptions and the H² restriction on chamber modes. The wall-component labeling proves graph connectedness. The four-dimensional harmonic lift, conformal convexification, and justified Green and Rellich identities give a monotone frequency and a uniform finite-dimensional nonflatness exponent. Polynomial uniqueness and this estimate establish propagation of zero along any chosen spanning tree and the claimed restriction injectivity. The distributional wall identities have consistent normal signs and establish injectivity and the exact scattering equivalence for either original wall, including the subspace with smooth matching jets, without requiring equality in sealed pockets. The complex-exponential obstruction, constant-modulus characterization, generic sample counts, and angular-kernel dimension bound follow from the supplied arguments. Read and checked cited facts c595d892f496fc9c, f487807b16567fc2, and 3f477745d1a3504d; their relevant statements support the uses made here and contain no prohibited conditional premises. No external-paper citations require retrieval. No critical errors, gaps, or hard-prohibition violations were found. Verification used text-only mathematical reasoning.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

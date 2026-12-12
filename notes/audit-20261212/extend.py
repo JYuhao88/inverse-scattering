@@ -4,7 +4,7 @@ import re
 
 from rebuild import HERE, LAST, PROJECT, REPO, ID, sha, proof_node, stable, structural_checks
 
-END = "a1c5b4f5473c917b"
+END = "06960d2c3344359f"
 RUNS = REPO / "experiments/danus/signed-runs"
 
 
@@ -15,13 +15,15 @@ def main():
     rows = ledger[keys.index(LAST)+1:keys.index(END)+1]
     stored, errors = {}, []
     for pattern in ("pivot-*/**/receipt.json", "round1-*/**/receipt.json", "round2-*/**/receipt.json",
-                    "round3-*/**/receipt.json", "round4-*/**/receipt.json", "round5-*/**/receipt.json"):
+                    "round3-*/**/receipt.json", "round4-*/**/receipt.json", "round5-*/**/receipt.json",
+                    "round6-*/**/receipt.json"):
         for receipt in RUNS.glob(pattern):
             detail = json.loads(receipt.read_text())
             if detail.get("verification_id") is None:
                 assert detail["verdict"] == "error" and detail.get("fact_id") is None
                 path = receipt.parent
-                assert json.loads((path/"gateway.json").read_text())["accepted"] is False
+                gateway = json.loads((path/"gateway.json").read_text())
+                assert gateway.get("gateway_result", gateway)["accepted"] is False
                 proposal = json.loads((path/"proposal.json").read_text())
                 assert detail["predecessors"] == proposal["predecessors"]
                 errors.append(dict(id=detail["run_id"], claim=proposal["statement"],
@@ -59,7 +61,7 @@ def main():
              ("WallAccess", "DifferentialCore", "StationaryFactor",
               "TwoModeFirstStep", "TwoModeFluxSign", "TwoModeStrictDual", "TwoModeThreeSite",
               "TwoWallFluxTransfer", "TwoWallFluxVariance", "TwoWallQuadraticGap",
-              "TwoWallDifferentialRank", "PressureRankLift", "AngularJetOrder")]
+              "TwoWallDifferentialRank", "PressureRankLift", "AngularJetOrder", "AxialSourceBarrier")]
     files += [REPO/"InverseScattering.lean", REPO/"notes"/"lean-roadmap.md", REPO/"README.md"]
     files += sorted(HERE.glob("*.md"))
     repo = []

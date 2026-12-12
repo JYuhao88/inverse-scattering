@@ -23,6 +23,7 @@ public import InverseScattering.AxialDerivativeNonproportional
 public import InverseScattering.AxialInteriorAnalyticBound
 public import InverseScattering.AxialLeakagePlane
 public import InverseScattering.AxialLogMode
+public import InverseScattering.AxialSourceBarrier
 public import InverseScattering.AxialThresholdConcentration
 public import InverseScattering.AxialTipJets
 public import InverseScattering.AxialTransferPressure

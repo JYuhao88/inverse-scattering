@@ -1,0 +1,10 @@
+import InverseScattering.AxialSourceBarrier
+#print axioms InverseScattering.axialSource_identity
+#print axioms InverseScattering.axialSource_no_gain
+#print axioms InverseScattering.axialSource_cutoff
+#print axioms InverseScattering.axialSource_barrier
+#print axioms InverseScattering.axialSource_threshold
+#print axioms InverseScattering.axialSource_monotone
+#print axioms InverseScattering.axialSource_exclusion
+#print axioms InverseScattering.axialSource_imaginary_lower
+#print axioms InverseScattering.axialSource_gap_lower

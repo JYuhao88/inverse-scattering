@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The multiplier identity has the stated signs, its interface fluxes cancel, weak star-shapedness makes the obstacle contribution nonpositive, and the outgoing expansion makes the flux at infinity vanish. The forcing is supported inside r<R₀, yielding the asserted local bounds with constants depending only on L. The mollified cutoff gives a smooth outgoing extension and a compactly supported source measure of total variation O_L(k²), with connected support carrier K of uniformly bounded diameter. The statement and proof of fact 844fb7309cb90b48 were checked: its representation hypotheses hold here, and its statement contains no prohibited unproven conditional premise. The exact projection-distance identity transfers its exclusion conclusion to the required neighborhood of π cl I, with the additional 1/k absorbed into the asserted rate. For the tangent-ball refinement, the enlarged ball contains K, the axial-coordinate estimates and square-root identity imply the displayed quadratic-exponent barrier, and a sufficiently large constant depending only on L and R excludes cutoff roots. The cited proof's boundedness, properness, finite-fiber, preparation/resultant, and real-analytic propagation arguments remain valid on the connected unbounded half-plane. The last-point argument consequently gives the improved support bound. All constants have the stated dependencies, and the argument uses only the single illumination at the given k. No external-paper citation requires retrieval, and no hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

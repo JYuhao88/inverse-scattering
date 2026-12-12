@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The bilinear dispersion relation gives X perpendicular to Y and |X|²=1+|Y|². The Green representation and strict containment justify the initial geometric setup. For the complex incident wave, the larger of the two continued incident moduli is exactly the expression stated in the proof; bounding its transverse factor gives the claimed integral inequality. Under failure of the proposed bound, this excludes projected outer-wall points at distance R and places the entire outer projection strictly inside that distance. The cutoff loss, compactness, finite-fiber argument and local analytic projection construction in fact 844fb7309cb90b48 remain applicable with the displayed modified constant. The supporting half-plane and ray then give the required contradiction. Monotonicity yields the bound using H. For the application, the hypotheses and definitions match fact c63da9488f6a20d4. Normalizing the stable exponential at x₀ and using the single-layer normal-derivative jump correctly constructs the two-wall total field and the stated m. The calibrated density, nonzero determinant and integral, compatibility of T, nonsingularity of M, and quadratic gap estimate agree with that fact. Substitution of |Y|≥b proves the final estimate and exclusion of real matches when b>0. Both cited fact statements were checked for applicability and prohibited conditional premises; none were found. No external-paper references or machine computations require verification. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Section I establishes the required nonvanishing equatorial normal trace throughout the compact illumination band. Sections II–III construct the short fold and justify the analytic continuation, Fourier summation, and uniform derivative estimates. Section IV excludes strictly contained comparisons, using the fold for the design band and the Dirichlet eigenvalue bound for lower frequencies. Section V establishes eventual containment for references converging smoothly to the ball, proves the stated analytic-wall contact result, and combines these conclusions to exclude every distinct smooth comparison with connected exterior. The statement of fact 63a027711898835a was checked: its isolated-common-zero assertion supplies precisely the property used in the confinement argument and contains no prohibited conditional premise. No external-paper citations require checking. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
