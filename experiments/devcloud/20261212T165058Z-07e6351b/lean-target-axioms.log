@@ -1,0 +1,5 @@
+'InverseScattering.focal_contact_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.focal_axis_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.focal_pencil_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.focal_oval_identifiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.focal_pencil_order' depends on axioms: [propext, Classical.choice, Quot.sound]

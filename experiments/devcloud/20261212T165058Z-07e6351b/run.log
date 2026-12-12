@@ -1,0 +1,25 @@
+Source HEAD e95df22d496a9ce590bc93474e0befc426062e42 plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 16:51:11 UTC 2026
+lake env bash -c 'set -eu
+lake build InverseScattering.FocalPencil
+sha256sum InverseScattering/FocalPencil.lean | tee ../logs/source-sha256
+cat <<EOF | lean --stdin >../logs/lean-target-axioms.log
+import InverseScattering.FocalPencil
+#print axioms InverseScattering.focal_contact_reciprocal
+#print axioms InverseScattering.focal_axis_zero
+#print axioms InverseScattering.focal_pencil_identity
+#print axioms InverseScattering.focal_oval_identifiable
+#print axioms InverseScattering.focal_pencil_order
+EOF
+cat ../logs/lean-target-axioms.log
+echo 0 > ../logs/lean-target-axioms-exit-code'
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [1031/1031] Built InverseScattering.FocalPencil (1.0s)
+Build completed successfully (1031 jobs).
+c39f2236d406b3f9317e0eb3ea6f2764b9cf9046f371655c5f1abaabded837bc  InverseScattering/FocalPencil.lean
+'InverseScattering.focal_contact_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.focal_axis_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.focal_pencil_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.focal_oval_identifiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.focal_pencil_order' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Equal full complex far fields and the fixed illumination determine the common exterior germ and least nonempty convex carrier. Analytic Dirichlet continuation across each regular polynomial wall places that carrier strictly inside every obstacle. The full-circle argument in the proof of 81cd4cba6bdabd31 supplies one direction t obstructing extension at every p+c(n+it), Re c>0, independently of the wall. For each qualifying wall, positive definiteness of its Hessian supplies the required ray monotonicity. The all-angle access argument of 0304ed826c9faa83, in the supporting-tube formulation explicitly proved in cbd0e9745b02d6f0, applies at this already fixed t. The reciprocal-root bound gives a finite nonzero limiting contact with positive real offset and approaching zero germs. The local continuation argument in cbd0e9745b02d6f0 forces its normal g to be null. If g dot L were nonzero, all hypotheses of the graph lemma 1b06cbcd51268b3f would hold and give the forbidden extension; hence g dot L=0 and g is proportional to L. The restricted quadratic and its derivative give h=(v dot L)/delta. Differentiating the translated polynomial gives the displayed gradient identity, so M+vv^T/delta has L as an eigenvector. This matrix is real symmetric positive definite; its eigenvalue is real and positive, and separating real and imaginary parts yields the common eigenplane spanned by n and t. The four cited fact statements and the relevant proof-level strengthenings were checked. No prohibited conditional premise, reference mismatch, missing hypothesis, or algebraic gap was found. No external-paper citation requires retrieval.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

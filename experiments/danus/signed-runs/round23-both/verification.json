@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The statement is self-contained. Internal fact 73bf192f5653cb07 was inspected: its hypotheses match, it supplies the nonzero H1_0 restriction, collar confinement, energy identity and exterior-reach bound, and its statement contains no prohibited unproven conditional premise. The interior nearest-point argument gives 0<L<infinity and the required upper curvature bound. The strict potential comparison with (t+L)(a-t), reflection, and the cited approximation argument establish the first strict inequality. The two-endpoint weighted Cauchy-Schwarz estimate, the extensions and changes of variables bounding A and B, and minimization in c establish the simultaneous inequality. Finally, the logarithmic estimates yield both stated exponential bounds, including their multiplicative 1+o(1) factors; the infinite exterior-reach case is excluded when ka tends to zero. No external-paper citations require checking, and no hard-prohibition violations, critical errors or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

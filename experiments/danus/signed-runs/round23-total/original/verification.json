@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and cited fact 73bf192f5653cb07 supports the collar geometry, zero boundary values, weighted comparison, and logarithmic estimate without an inherited conditional-premise defect. Steps 1 and 2 are valid. The Faber–Krahn estimate in Step 3 and the volume-to-curvature argument and limiting constants in Step 4 are valid conditional on the preceding bounds. However, Step 3 falsely asserts that its smooth convex truncations satisfy the Helmholtz subsolution inequality. Consequently, the submitted proof does not establish the spherical-average bound as written and fails the strict verification rule.",
+    "critical_errors": [
+      {
+        "location": "Step 3, convex truncation and spherical-average argument",
+        "issue": "For a real Helmholtz solution v, the chain rule gives (Delta+k^2)g_epsilon(v) = g_epsilon''(v)|grad v|^2 + k^2[g_epsilon(v)-v g_epsilon'(v)]. The stated convexity inequality v g_epsilon'(v) >= g_epsilon(v) makes the bracket nonpositive, not nonnegative. For the proposed smoothing of a shifted positive part, above its transition region g_epsilon(s)=s-c_epsilon with c_epsilon>0. At points with v in that region, g_epsilon''(v)=0 and (Delta+k^2)g_epsilon(v)=-k^2 c_epsilon<0. Such points exist for sufficiently small epsilon because the chosen positive part is nonzero. Thus the claimed inequality for the smooth zero extensions, and hence the asserted nonnegative forcing in their spherical-average ODE, is false. The desired distributional inequality for the limiting positive part can be repaired, but it does not follow by the argument asserted here. This leaves the first term in M unjustified in the submitted proof."
+      }
+    ],
+    "gaps": []
+  },
+  "verdict": "wrong",
+  "repair_hints": "Replace the false exact inequality for the convex truncations with a controlled-error argument. Choose the shifted smoothings so that 0 <= s g_epsilon'(s)-g_epsilon(s) <= C epsilon; their compactly supported zero extensions then satisfy (Delta+k^2)g_epsilon(v) >= -k^2 C epsilon on C and vanish outside C. Pass to the limit against nonnegative compactly supported test functions to obtain (Delta+k^2)w >= 0 distributionally on all space. Next convolve the zero extension of w with a nonnegative smooth approximate identity, which preserves this distributional inequality. Apply the spherical-average ODE and Jensen argument to these convolutions, using their actual L2 norms, then pass to the limit in L2 and uniformly. This establishes the claimed pointwise bound and completes the remaining curvature estimates."
+}

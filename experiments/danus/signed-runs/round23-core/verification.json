@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The stable derivative core supplies an exponential, and the single-layer jump relation constructs the required common total field. The cited carrier and disk arguments extend to complex exponential incidence for the reasons supplied: the incident term is entire and nowhere zero, the correction is outgoing and nonzero, and the access and local continuation arguments require no real-incidence or growth hypothesis. The common disk therefore supplies the shared reflection symmetries. Their exponential orbit gives r >= 2^s; each parity projection has two independent real quadratures, giving m >= 2^(s+1). Since z·z=1 forces s >= 1, the stated exclusions follow. The cited internal facts were checked for applicability and unproven conditional premises. No hard-prohibition violation or external-paper reference requiring retrieval was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The real Hessian and boundary-value bounds give a nonempty bounded strictly convex obstacle with regular analytic boundary under sufficiently small C² perturbations. The quartic coefficient is uniformly separated from zero, giving a common finite root-free circle. On the imaginary seam, the displayed imaginary-part quotient is correct for every signed coordinate axis; its only possible zero under the cone condition occurs at p=s=0, where D₀ is strictly negative. Consequently the combined seam bound has a positive compact minimum, including the shrinking-obstacle limit. Both tests persist under small changes of the normal and small perturbations on the stated complex ball, which contains all test points and integration segments. The quadratic maximization constructs an open patch of strictly elliptic unique global supports satisfying the cone and normal conditions, and convexity supplies the required real exits. These establish the hypotheses of ff22ff312f4943e7 uniformly in the inner obstacle and frequency. The single-layer jump and gluing argument from bc2673f9df49b3ea applies using the exclusion just proved; finite dimensionality and commuting derivatives then give the zero differential core. For physical scattering, strict containment is handled by Rellich and continuation, while the analytic-collar argument from fa4ac26eeccafffa applies to the constructed analytic convex outer wall and handles all other relative positions. The three cited fact files were checked: their relevant arguments fit these uses, and their statements contain no prohibited residual-narrowing premises. The candidate statement is self-contained, and no external-paper citation requires verification. No critical errors or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

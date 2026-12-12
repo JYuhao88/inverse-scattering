@@ -2,6 +2,8 @@
 
 ## 13 December 2026 (Shanghai)
 
+The [round twenty-three build](20261212T165138Z-cea83307/run.log) passed 4,102 jobs with the existing TwistingRimPeriod import warning. The [source hashes](20261212T165138Z-cea83307/source-sha256) cover FocalPencil and the umbrella. The [five targeted axiom checks](20261212T165058Z-07e6351b/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound.
+
 The [round twenty-two build](20261212T161718Z-62af5931/run.log) passed 4,101 jobs with the existing TwistingRimPeriod import warning. [Hashes](20261212T161718Z-62af5931/source-sha256) cover both new modules and the umbrella. The previous 4,100-job build 20261212T161010Z-b92eeeb5 preceded the addition of [ContactWidth](20261212T161652Z-d20b0871/run.log) with [three checks](20261212T161652Z-d20b0871/lean-target-axioms.log). [ContactFiber](20261212T160935Z-86c23da9/run.log) has [four axiom checks](20261212T160935Z-86c23da9/lean-target-axioms.log) using only propext, Classical.choice and Quot.sound. Targeted job 20261212T160904Z-73c4bd5b first failed to synthesize a nonzero numeral instance. The successful source uses an explicit proof and the current complex number import.
 
 ## 12 December 2026

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Step 1 establishes a nonempty bounded region Q, the zero boundary values and H¹₀(Q) membership of the nonzero physical total field, and its energy identity without identifying fields in bounded common exterior components. Step 2 correctly derives the full normal collar from exterior reach and uses connectedness of the exterior to confine Q to 0<t<a when a<R, also establishing a>0. Step 3 gives the strict potential comparison and passes it to H¹₀(Q) by approximation and Fatou's lemma. Step 4 correctly evaluates H, proves the weighted lower bound, and establishes the Bessel eigenvalue formula at infinite reach. Step 5 correctly derives the logarithmic reach bound, including exclusion of infinite reach. The cited fact 2b2e41747798adf4(C) has matching hypotheses and covers the entire stated analytic family; compactness gives a<r. Its statement contains no prohibited unproven conditional premise. No external-paper citations require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

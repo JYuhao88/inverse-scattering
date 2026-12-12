@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified all four proof steps and the concluding asymptotics in textual order. The hypotheses match the cited facts. On each chamber, the boundary argument and value truncations justify the Dirichlet energy identity; the constant-phase contradiction establishes strict loss when retaining only normal energy. Fubini yields a positive-measure set of bases with a strictly negative interval contribution. Removing Sard critical values preserves positive measure and gives transverse visible endpoints with the asserted orientations. The Liouville comparisons exclude both same-sign curvature cases, forcing a saddle at the selected base. The shifted positive weight satisfies all three stated lower bounds, and the strict interval quotient makes each resulting inequality strict. The cited logarithmic estimates apply to the shifted parameters and give both exponential bounds, including the consequences for b and a-c. Read and checked facts 73bf192f5653cb07 and b6dcb7c55eeaaab7: their relevant arguments apply, and neither statement contains an unproven residual-narrowing premise. No external-paper citations require checking. The candidate statement is self-contained, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

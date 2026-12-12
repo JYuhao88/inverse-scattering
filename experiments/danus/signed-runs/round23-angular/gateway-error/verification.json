@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 constructs the support-tube continuation without an assumption at infinity. Step 2 establishes the needed fiber-surjectivity and countable curve coverings, including repeated factors and singular limits. Step 3 uses the finite seam and arc tests to continue the seeded zero component to a finite-order endpoint for every tangent direction; the geometric projection argument gives a single countable curve exception covering singular and characteristic endpoints. Step 4 correctly extends the cited finite-order scaling argument using interior normalization: field bounds may depend on the fixed scale without affecting the convergence-radius argument. The cited propagation and spherical-mean construction then give analytic continuation through the wall and an analytic wall patch. Step 5 verifies the polynomial and cosine examples, constructs strictly elliptic unique support patches, and correctly derives the shell intersection, differential-core, and physical far-field consequences. All five directly cited fact files were checked for the statements and proof sections used; their applications are consistent, and none introduces a prohibited conditional narrowing. No external-paper citation requiring lookup or hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

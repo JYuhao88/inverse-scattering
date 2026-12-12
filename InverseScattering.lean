@@ -141,6 +141,7 @@ public import InverseScattering.FocalAngularConcentration
 public import InverseScattering.FocalDistancePolynomial
 public import InverseScattering.FocalKernelTail
 public import InverseScattering.FocalPatchEquality
+public import InverseScattering.FocalPencil
 public import InverseScattering.FocalSupport
 public import InverseScattering.FocalTracePeak
 public import InverseScattering.FoldCandidateBarrier
