@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms the positive radial test and its kernel identity, the comparison with arbitrary covering Newton potentials (including infinite point values), and the resulting inequality B <= (a+2mB)J_L. The cited facts de684c86a092d0e0 and b1e80c858163e52b supply the stated layer-potential, filled-complement, and positive-part arguments under matching hypotheses; neither cited statement contains an unproven conditional narrowing. The spherical mean bound gives p >= sin(L)/L, and the pointwise estimate P >= F/2 on that sphere yields B >= 2sin(L)/(L+sin(L)), producing exactly the claimed threshold. The numerical slack at L=pi/2 and the measure rescaling establish the full frequency-band assertion. The nearest-center estimate bounds the truncated potential for the finite ball collection, while strict slack permits increased atomic masses and arbitrarily small segment charges. Their divergent Newton potentials and lower semicontinuity provide the asserted neighborhood. The statement is self-contained, no hard prohibition is violated, and no external-paper reference requires checking.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

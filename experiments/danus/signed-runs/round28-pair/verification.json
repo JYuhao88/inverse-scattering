@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes verification in its stated order. Step 1 has the correct single-layer sign and normalization, establishes the half-space representation by the axial identity and analytic continuation, and justifies the lower-side intersection by gluing to an entire outgoing field. Step 2 supplies a wall point at every required height with the prescribed tangential direction and exterior access, so the normalized sampling equation is valid. Step 3 correctly bounds the hemisphere Gram kernel, including its diagonal and variation constants, and the evanescent Gram matrix; the finite-grid estimates give (1), its finite maximal solution, and the stated optimized threshold. Step 4 constructs a nonempty bounded difference component for distinct realizations, obtains a nonzero zero-trace Helmholtz quadrature there, and applies the slab Poincare inequality with strictly positive transverse energy, including at slab width pi/k and for crossing competitors. Step 5 correctly uses antipodal conjugacy to eliminate the real-density far field, obtains the common entire real field with density norm squared sigma, and derives both sampling bounds in (2) and the diameter estimate. The statement is self-contained, the hypotheses suffice for the arguments, and no hard-prohibition violations were found. There are no external-paper or internal fact-ID citations requiring retrieval; the named uniqueness, continuation, and Poincare results are applied in their appropriate settings.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,19 @@
+{
+  "accepted": false,
+  "verdict": "error",
+  "error": "HTTP Error 500: Internal Server Error",
+  "undefined_symbols": [
+    "(x,y)",
+    "B_{L+1}",
+    "B_{L\u22124}",
+    "C_{N,a}",
+    "L+",
+    "M+",
+    "O_{N,a}(1/R)",
+    "O_{N,a}(e^{ap}/R)",
+    "Q+",
+    "S_{ka}",
+    "y_j+a",
+    "y_l+a(\u03c9\u2212\u03b7)"
+  ]
+}

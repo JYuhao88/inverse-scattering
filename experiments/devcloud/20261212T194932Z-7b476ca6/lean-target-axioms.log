@@ -1,0 +1,6 @@
+'InverseScattering.balanced_triangle_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.balanced_parity_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.balanced_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.balanced_plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.balanced_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.balanced_capacity_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]

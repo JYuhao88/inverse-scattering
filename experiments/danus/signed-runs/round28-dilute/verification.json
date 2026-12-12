@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification establishes the half-space reconstruction and support estimate, confinement of every realization to the stated cylinder, and uniqueness by the slab Dirichlet bound. The separated-ball construction supplies the uniform energy bounds, large negative forward real amplitude, capacity, and diameter. The thin-neck compactness argument, including the zero-frequency endpoint and removal of the axial segments, justifies convergence to the disconnected union. The fixed transverse cutoff then controls analytic continuation and preserves both energy tests uniformly when the balls are connected. Scaling gives the stated result for arbitrary K. No external-paper or fact_id citations require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

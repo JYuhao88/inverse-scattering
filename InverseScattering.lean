@@ -35,6 +35,7 @@ public import InverseScattering.AzimuthRootSeparation
 public import InverseScattering.AzimuthalEnergyCutoff
 public import InverseScattering.AzimuthalTraceGrowth
 public import InverseScattering.BaireFrequencyTail
+public import InverseScattering.BalancedCapacity
 public import InverseScattering.BallDirichletGap
 public import InverseScattering.BallNodalProjection
 public import InverseScattering.BarrierEnclosure

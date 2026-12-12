@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained and the proof passes sequential verification. The kernel identities have the correct constants and signs; the positive-potential representatives support the stated minimum principles, including singular measures. The global surface-source representation and screened comparison yield |Y| <= B V, |psi| <= B M, and B <= 1/(1-b). Rellich uniqueness and unique continuation apply in the unbounded common exterior, giving the zero total-field trace on the filled complement's boundary and hence the asserted containment when b < 1. For distinct obstacles, at least one bounded open difference region is nonempty. Its physical total field has zero boundary values and is nontrivial by connectedness of the physical exterior and unique continuation. The positive-part construction gives a continuous compactly supported distributional Helmholtz subsolution without requiring regularity of the difference region's boundary. The spherical-average argument gives the Newton-potential bound, and nonconstancy near an interior maximum makes that bound strict. Consequently a > 2c(1-b-a) when 1-b-a > 0; the remaining cases also give b+a+a/(2c) > 1, since the boundary hypothesis forces a > 0. The final uniform estimates a <= 4/9, b <= a, and c >= 2 establish the stated hereditary consequence. No external-paper or fact_id citations require retrieval, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

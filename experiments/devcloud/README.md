@@ -2,6 +2,8 @@
 
 ## 13 December 2026 (Shanghai)
 
+The [round twenty-eight build](20261212T194932Z-7b476ca6/run.log) passed 4,133 jobs with the existing TwistingRimPeriod import warning. [Source hashes](20261212T194932Z-7b476ca6/source-sha256) cover BalancedCapacity and the umbrella. The [six axiom checks](20261212T194932Z-7b476ca6/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound.
+
 The [round twenty-seven build](20261212T191718Z-d415f466/run.log) passed 4,132 jobs with the existing TwistingRimPeriod import warning. [Source hashes](20261212T191718Z-d415f466/source-sha256) cover AngularFilter and the umbrella. The [six axiom checks](20261212T191718Z-d415f466/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound.
 
 The [round twenty-six build](20261212T185436Z-86d91e8e/run.log) passed 4,131 jobs with the existing TwistingRimPeriod import warning. [Source hashes](20261212T185436Z-86d91e8e/source-sha256) cover both modules and the umbrella. [Four AngularTraceJets checks](20261212T185130Z-3278a0dd/lean-target-axioms.log) and [two CircularConeResidue checks](20261212T185436Z-86d91e8e/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound. The [exact interpolation and 5:4 harmonic check](20261212T185251Z-e2e5cfbc/run.log) uses the standard library and rational arithmetic. Its [source hash](20261212T185251Z-e2e5cfbc/source-sha256) is taken from the log.
