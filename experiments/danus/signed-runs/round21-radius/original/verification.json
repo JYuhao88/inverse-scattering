@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The proof is not established under the required text-only verification standard. The spherical energy estimate, joint-functional reduction, tail majorants, and geometric comparison are consistent, and the two cited facts support the formulas used without an inherited conditional-premise defect. However, the decisive interval computation is specified as an algorithm with asserted output counts, rather than reconstructed as a complete written argument proving its successful termination and inequalities. Consequently the differential exclusion and the uniqueness conclusion remain unproved.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Step 5: finite verification by integer intervals, especially certify and the subdivision-count table",
+        "issue": "The proof gives interval-arithmetic rules and a recursive procedure, but does not establish that every branch satisfies a stopping inequality by depth 11. The assertion depth<11 is a condition an execution must verify, not a proof of termination. The aggregate leaf counts provide neither the locations of the certified rectangles nor rational endpoint bounds proving upper(R)<0 or the required lower bounds for p0, p1, p2 and p0*p2-p1^2 on them. Even a consistent count and total covered area do not establish those inequalities. Likewise, the reported numerical bound for 4*E*S(b) and the auxiliary sign checks are asserted outputs without their arithmetic derivations. Thus the essential computational result has not been reconstructed as a complete written argument. The verification contract prohibits executing the procedure to fill this gap. Steps 3 and 6 depend on these unestablished numerical conclusions."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "Supply a complete written certificate for Step 5: identify a finite rational rectangle covering, provide outward rational bounds establishing a specified stopping inequality on every rectangle, and justify those bounds from the stated recurrences and remainder estimates. A compact analytic grouping of rectangles is also acceptable if its estimates are proved uniformly. Include written arithmetic bounds for 4*E*S(b)<144 and the auxiliary signs used for coefficient positivity and the ball eigenvalue. Prove coverage and successful stopping from this evidence; pseudocode and aggregate execution counts alone do not supply the missing inequalities."
+}

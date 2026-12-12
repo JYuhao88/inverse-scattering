@@ -1,0 +1,21 @@
+Source HEAD f460f8ea5c572076eb0d1dd5cb4686d2e42c3058 plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 15:37:41 UTC 2026
+lake env bash -c 'set -eu
+lake build InverseScattering.WallJetBudget
+sha256sum InverseScattering/WallJetBudget.lean | tee ../logs/source-sha256
+cat <<EOF | lean --stdin >../logs/lean-target-axioms.log
+import InverseScattering.WallJetBudget
+#print axioms InverseScattering.wall_jet_budget
+#print axioms InverseScattering.wall_jet_positive
+#print axioms InverseScattering.wall_jet_exclusion
+EOF
+cat ../logs/lean-target-axioms.log
+echo 0 > ../logs/lean-target-axioms-exit-code'
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [2215/2215] Built InverseScattering.WallJetBudget (2.5s)
+Build completed successfully (2215 jobs).
+c4344f140245cb3b2131f37d2d48ab4e8077917d84c7c7d737fac01930beaaa4  InverseScattering/WallJetBudget.lean
+'InverseScattering.wall_jet_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.wall_jet_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.wall_jet_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]

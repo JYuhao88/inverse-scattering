@@ -1,0 +1,27 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Supply the missing continuation of the proof. First justify the corridor construction on the prescribed lift, proving preservation of the anchor and square-root branch under any path replacement, or retain the original path throughout. Next prove the uniform angular holomorphy and variable-coefficient one-sided compatibility results needed for equation (1), including the relevant coefficient derivatives. Finally derive the actual exclusion for a rotational patch, treating potentially null high gradients and replacing the cylindrical proof's use of a second real seed. Explicitly connect the nowhere-analytic hypothesis and the physical single-wave conditions to the final contradiction.",
+  "verification_report": {
+    "summary": "The submitted proof is incomplete and does not establish the exclusion. Its coordinate identities and scaled Helmholtz equation are consistent, and the first three cited facts support the continuation, limiting jets, and ordinary contact geometry. However, the proof ends during the corridor construction, before the promised topology argument or any contradiction. All seven directly cited fact statements were checked; none contains the prohibited residual-narrowing premise, and there are no direct external-paper citations to check. The cylindrical results do not supply the missing rotational argument under the stated hypotheses.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Section 1, final paragraph: attachment to a smaller initial radius",
+        "issue": "The proof proposes replacing an initial part of the prescribed path and discarding loops, but does not justify that this preserves the continued anchor and the selected local safe-side lift. It raises and then declines to rely on a zero-winding assertion, ending with 'we give the precise argument below'; no such argument is supplied. The earlier existence of a thin tube around the original simple path does not by itself justify replacing that path while preserving its lift. The same issue must be addressed for the continued square-root scaling when comparing the modified corridor with the low physical data."
+      },
+      {
+        "location": "Section 1, opening methodological citations and equation (1)",
+        "issue": "The announced adaptation of the one-sided transverse argument is absent. Fact 7a812380ccc634e7 requires explicit bounded holomorphic strips in the transverse variable and a constant-coefficient mixed equation; 431997e1111ee26a establishes those properties for a translation cylinder. Here s is azimuthal and the scaled equation has coefficients m(a,B) and V0(a,B) varying with both planar variables. Commutation with angular differentiation and smooth limiting jets alone do not establish the required uniform complex-s estimates, low-to-high product construction, or the corresponding variable-coefficient phase and jet compatibility statements. None of these replacements is proved in the supplied text."
+      },
+      {
+        "location": "End of the submitted proof: missing exclusion argument",
+        "issue": "The proof never derives a contradiction from the assumed common zero graph. In particular, it does not use the absence of analytic meridian subarcs to force any compatibility identity or deduce an impossible condition on the physical single-wave field. Fact 16f8beda658416eb concerns a cylindrical patch and assumes bilinearly non-null high gradients. The exclusion in 4781f812914c0a51 additionally assumes continuation of the high sheet to a real seed outside the closed convex hull. Those hypotheses are not established here, and the candidate explicitly claims to dispense with the second seed. Nonzero derivatives in L alone do not imply bilinearly non-null gradients. A new argument covering the stated rotational setting and the omitted hypotheses is therefore necessary; the geometric setup is not a proof of the main conclusion or its stated application."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "J_AB",
+    "X+"
+  ]
+}

@@ -1,0 +1,74 @@
+Source HEAD f460f8ea5c572076eb0d1dd5cb4686d2e42c3058 plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 15:39:46 UTC 2026
+python -c 'import subprocess, sys, hashlib
+from pathlib import Path
+files = sorted(Path("experiments").glob("round21_radius*.py"))
+assert len(files) == 3
+Path("../logs/source-sha256").write_text("".join(hashlib.sha256(p.read_bytes()).hexdigest()+"  "+str(p)+"\n" for p in files))
+print(sys.version)
+import flint
+print("python-flint", flint.__version__)
+for name,args in [("",[]),("_integer",[]),("_ledger",["--output","../logs/radius.csv"]),("_ledger",["--verify","../logs/radius.csv"])]:
+    print("Running", name, args, flush=True)
+    subprocess.run([sys.executable, "-u", "experiments/round21_radius"+name+".py", *args], check=True)
+print("SHA256 CSV",hashlib.sha256(Path("../logs/radius.csv").read_bytes()).hexdigest())'
+3.12.13+ (main, Nov  6 2026, 09:46:23) [GCC 12.3.1 20230912 (OpenCloudOS 12.3.1.8-9)]
+python-flint 0.9.0
+Running  []
+degrees 0.. 47 tail bound [1.319284848e-13 +/- 3.37e-23]
+E [7.20813364 +/- 2.56e-9] S(b) [4.75435799 +/- 3.58e-9] 4 E S(b) [137.080191 +/- 2.09e-7]
+(5, 'tangent') 245
+(5, 'value') 88
+(6, 'linear') 2
+(6, 'tangent') 1184
+(6, 'value') 1357
+(7, 'linear') 64
+(7, 'quadratic') 36
+(7, 'tangent') 385
+(7, 'value') 176
+(8, 'linear') 30
+(8, 'quadratic') 284
+(8, 'tangent') 240
+(9, 'linear') 413
+(9, 'quadratic') 747
+(9, 'tangent') 70
+(10, 'linear') 422
+(11, 'linear') 264
+All 6007 boxes certified.
+Running _integer []
+all tails < 1e-9
+scaled ceil(4 E S(b)*10^6) 137080192
+4 0 51 0 0
+5 39 638 0 0
+6 93 303 24 0
+7 50 242 65 93
+8 0 104 0 330
+9 0 0 386 328
+10 0 0 252 0
+11 0 0 240 0
+certified 3238 boxes
+Running _ledger ['--output', '../logs/radius.csv']
+all tails < 1e-9
+4 0 51 0 0
+5 39 638 0 0
+6 93 303 24 0
+7 50 242 65 93
+8 0 104 0 330
+9 0 0 386 328
+10 0 0 252 0
+11 0 0 240 0
+verified 1 far row and 3238 closed cells; exact area fraction 1
+Running _ledger ['--verify', '../logs/radius.csv']
+all tails < 1e-9
+4 0 51 0 0
+5 39 638 0 0
+6 93 303 24 0
+7 50 242 65 93
+8 0 104 0 330
+9 0 0 386 328
+10 0 0 252 0
+11 0 0 240 0
+verified 1 far row and 3238 closed cells; exact area fraction 1
+all entries replayed exactly
+SHA256 CSV bff7ef7c009c4bd67f62d7c86de67b61a52b5c34ebff92234f9103c9bf96ea96

@@ -1,0 +1,23 @@
+Source HEAD f460f8ea5c572076eb0d1dd5cb4686d2e42c3058 plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 15:39:24 UTC 2026
+lake env bash -c 'set -eu
+lake build InverseScattering.ContactPencil
+sha256sum InverseScattering/ContactPencil.lean | tee ../logs/source-sha256
+cat <<EOF | lean --stdin >../logs/lean-target-axioms.log
+import InverseScattering.ContactPencil
+#print axioms InverseScattering.contact_pencil_discriminant
+#print axioms InverseScattering.contact_pencil_common_multiple
+#print axioms InverseScattering.contact_pencil_constant
+#print axioms InverseScattering.contact_pencil_quartic
+EOF
+cat ../logs/lean-target-axioms.log
+echo 0 > ../logs/lean-target-axioms-exit-code'
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [1546/1546] Built InverseScattering.ContactPencil (2.2s)
+Build completed successfully (1546 jobs).
+9f64c319f7380db9a3d580d3550a1f65804d92d197e99db058f51c3e20d0fedb  InverseScattering/ContactPencil.lean
+'InverseScattering.contact_pencil_discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contact_pencil_common_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contact_pencil_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contact_pencil_quartic' depends on axioms: [propext, Classical.choice, Quot.sound]

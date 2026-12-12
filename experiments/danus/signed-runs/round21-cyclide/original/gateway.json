@@ -1,0 +1,23 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Replace the affine-integration assertion by K=H+j(Q_y−Z·Z)+ℓ(Z), where ℓ is a fixed real affine polynomial; equivalently, retain K₀ but write K₀(Z)=−j(Z·Z)+ℓ(Z). Define D=B−HQ_y−(j/2)Q_y²+j(Z·Z)Q_y−ℓ(Z)Q_y. Differentiation at fixed Z then gives dD=0. To verify the required degree structure explicitly, write R_y=Q_y−Z·Z, which is affine in Z, and use j(Z·Z)Q_y−(j/2)Q_y²=(j/2)(Z·Z)²−(j/2)R_y². If ℓ(Z)=ℓ₀+ℓ₁·Z, the quartic and cubic terms are (j/2)(Z·Z)²−(ℓ₁·Z)(Z·Z); every remaining term has degree at most two. The vanishing, positivity, and subsequent differential and analytic arguments then retain their stated form.",
+  "verification_report": {
+    "summary": "The opening differential argument and Section 1's ideal and divisibility arguments are valid. Section 2 correctly obtains a constant j, but incorrectly claims that the resulting integration constant K₀(Z) is affine. This invalidates that integration conclusion as written. The gradient, Hessian, analyticity, and conditional holomorphic-extension arguments otherwise check out after the indicated correction. No external-paper references, fact_id citations, or hard-prohibition violations occur. The strict verification rule therefore requires rejection of the submitted proof, although the identified error has a direct repair.",
+    "critical_errors": [
+      {
+        "location": "Section 2, integration of dK−e=j dQ: ‘Then K=H+jQ+K₀(Z), K₀ fixed affine.’",
+        "issue": "Integration shows that K₀=K−H−jQ is independent of y, but does not show that it is affine in the fixed ambient variable Z. Since K is affine and Q_y(Z)=Z·Z−2y·Z+y·y, the homogeneous quadratic part of K₀ is −j(Z·Z). Thus K₀ is affine only if j=0, whereas the proof establishes only that j is constant. For a potentially nonzero j, the asserted equality with an affine K₀ is impossible by comparison of quadratic terms. The subsequent construction and degree justification use this incorrect integration conclusion. This is an error in the proof, not a counterexample to the statement."
+      }
+    ],
+    "gaps": []
+  },
+  "undefined_symbols": [
+    "(y,y)",
+    "D_Xv",
+    "P_y",
+    "P_y(Z)",
+    "Q+",
+    "Z_hom"
+  ]
+}

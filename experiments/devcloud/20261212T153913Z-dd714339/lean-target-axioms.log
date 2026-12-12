@@ -1,0 +1,4 @@
+'InverseScattering.contact_pencil_discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contact_pencil_common_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contact_pencil_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contact_pencil_quartic' depends on axioms: [propext, Classical.choice, Quot.sound]

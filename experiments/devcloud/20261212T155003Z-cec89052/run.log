@@ -1,0 +1,24 @@
+Source HEAD f460f8ea5c572076eb0d1dd5cb4686d2e42c3058 plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 15:50:18 UTC 2026
+python -c 'from pathlib import Path
+import hashlib, subprocess, sys
+paths = [Path("experiments/round21_radius_integer.py"),Path("experiments/round21_gap.py")]
+Path("../logs/source-sha256").write_text("".join(hashlib.sha256(p.read_bytes()).hexdigest()+"  "+str(p)+"\n" for p in paths))
+subprocess.run([sys.executable,"-u",str(paths[1]),"--output","../logs/gap.csv"],check=True)'
+all tails < 1e-9
+angular moment upper <= 2103 /100
+direction bound 1/100000
+4 0 50 0 0
+5 41 638 0 0
+6 101 303 24 0
+7 50 241 66 92
+8 0 104 0 330
+9 0 0 381 343
+10 0 0 272 0
+11 0 0 256 0
+linear minimum relevant strict bound >=  70328355058 / 10^12
+quadratic minimum relevant strict bound >=  178963142274265 / 10^12
+tangent minimum relevant strict bound >=  3095187417 / 10^12
+value minimum relevant strict bound >=  24369202217 / 10^12
+certified 3292 cells

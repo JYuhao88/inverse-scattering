@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct as a conditional soundness theorem; it does not establish that the specified finite test succeeds. Checked Steps 1–6 in textual order. Step 1 correctly obtains the weighted coefficient ellipsoid from the empty-ball energy comparison, with positivity and convergence justified. Step 2 correctly projects the radial functionals off the value and angular rows and derives the necessary quadratic inequality for real eta >= 0. Step 3 correctly uses the positive radial identities and the uncentered coefficient bound to reduce possible zeros to b <= r <= 12, conditional on the far-bound check. Step 4 supplies uniform majorants for all omitted sums; the displayed geometric ratios and auxiliary rational checks suffice for the claimed tail enclosures. Step 5 uses valid outward interval operations, Taylor enclosures, midpoint inflation and closed-rectangle subdivision. Each terminal certificate excludes the necessary conditions throughout its rectangle, and the depth limit ensures finiteness. Step 6 correctly transfers matching far fields to boundary jets at a farthest point, derives the nonnegative curvature parameter, and then uses two independent real Dirichlet phases on a discrepancy component to contradict the ball's second eigenvalue. Connected exteriors justify the required continuation, and amplitude truncation justifies zero extension without discrepancy-boundary regularity. The cited facts ce1b469bf5017144 and 1870ae462ccc03ce were read: their normalization and polynomial identities match the uses here, and neither statement contains a prohibited conditional narrowing. No external-paper citation requires retrieval, and no hard-prohibition violation was found. No arithmetic test was executed, consistently with the claim's explicitly conditional scope.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

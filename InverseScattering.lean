@@ -69,6 +69,7 @@ public import InverseScattering.ConfocalCoreIndex
 public import InverseScattering.ConjugateMeridianLayer
 public import InverseScattering.ContactHeightSeparation
 public import InverseScattering.ContactDiscriminant
+public import InverseScattering.ContactPencil
 public import InverseScattering.ContactJetBarrier
 public import InverseScattering.ContactOrientation
 public import InverseScattering.ContactOverlapBall
@@ -307,6 +308,7 @@ public import InverseScattering.RadialIntervalTrace
 public import InverseScattering.RadialPressureKernel
 public import InverseScattering.RadialPressurePhase
 public import InverseScattering.RadialResponse
+public import InverseScattering.WallJetBudget
 public import InverseScattering.RadiusFreeCapacityChecks
 public import InverseScattering.RationalLineWitness
 public import InverseScattering.RadiatingComponent

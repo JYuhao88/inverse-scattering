@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The opening argument correctly uses the two-dimensional complex derivative span and exclusion of L to obtain the determinant relation. In Step 1, invertibility and nonscalarity of the real symmetric M give distinct nonzero eigenvalues; the displayed quartic numerator has four simple roots, establishing the required nonsquare property. The division argument therefore identifies the homogeneous vanishing ideal as (P,Q). The free-module argument and the independent tangent linear forms then yield the unique common linear multiplier and the real, smooth identity (1). In Step 2, differentiation at Z=y correctly proves closedness of v·dy and permits the positive integrating factor. The subsequent exterior identities imply de=0 and constant j. Retaining the quadratic term in K₀ produces a polynomial D independent of y, with precisely the permitted quartic and cubic terms, vanishing on the family and satisfying D(y)=w²>0. In Step 3, differentiating the positive square root gives both asserted derivative formulas. Invertibility of M and C≠0 make the normal eigenvalue of Hess f simple, so its eigenvector extends analytically; the graph equations and analytic ODE dependence establish analyticity of Y. Under the stated smooth boundary and limiting-tangent assumptions, the final projection and extension-by-zero argument validly prove the holomorphic hypersurface conclusion. All substantive hypotheses are accounted for. There are no external-paper or fact_id citations requiring retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

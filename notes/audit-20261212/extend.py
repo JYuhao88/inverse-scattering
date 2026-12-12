@@ -4,7 +4,7 @@ import re
 
 from rebuild import HERE, LAST, PROJECT, REPO, ID, sha, proof_node, stable, structural_checks
 
-END = "9102d15455b8dc95"
+END = "51c8e7bda651c5de"
 RUNS = REPO / "experiments/danus/signed-runs"
 
 
@@ -23,7 +23,7 @@ def main():
                     "round14-*/**/receipt.json", "round15-*/**/receipt.json",
                     "round16-*/**/receipt.json", "round17-*/**/receipt.json",
                     "round18-*/**/receipt.json", "round19-*/**/receipt.json",
-                    "round20-*/**/receipt.json"):
+                    "round20-*/**/receipt.json", "round21-*/**/receipt.json"):
         for receipt in RUNS.glob(pattern):
             detail = json.loads(receipt.read_text())
             if detail.get("verification_id") is None:
@@ -75,13 +75,14 @@ def main():
               "WindowResponse", "ResonantLatitude", "ResponseCircleTest", "DyadicFluxCover",
               "OutgoingPencil", "SheetBarrier", "ContactDiscriminant", "SeamConic", "EscapingPhase",
               "ContactPolynomial", "ContactCutoff", "PhaseSlice", "ContactExit",
-              "PhaseCubic", "PhaseLockJet")]
+              "PhaseCubic", "PhaseLockJet", "ContactPencil", "WallJetBudget")]
     files += [REPO/"experiments"/name for name in (
         "check_nine_fifths.py", "check_radius_two.py", "certify_window_axis.py",
         "certify_window_axis_integer.py", "certify_window_poles_near.py", "near_axis_table.py",
         "certify_window_annulus.py", "check_window_dyadic.py", "emit_flux_cover.py",
         "check_ball_199.py", "check_ball_bernstein.py", "check_ball_design.py",
         "check_window_triangle.py", "certify_window_measure.py", "search_window_lift.py",
+        "round21_gap.py", "round21_radius.py", "round21_radius_integer.py", "round21_radius_ledger.py",
         "certify_measure_screen.py", "certify_measure_cells.py", "certify_measure_forward.py")]
     files += [REPO/"InverseScattering.lean", REPO/"notes"/"lean-roadmap.md", REPO/"README.md"]
     files += sorted(HERE.glob("*.md"))
