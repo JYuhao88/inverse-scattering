@@ -1,0 +1,16 @@
+{
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "65d6c55dc288a427",
+    "undefined_symbols": [
+      "I+",
+      "L+",
+      "o_{L→∞}(1)",
+      "p_d+s"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": true,
+  "verification_id": "55f8e6d09a00651c",
+  "verifier_dir": "/private/tmp/round3-pressure.HBvJU2uI/danus-verifier-ymdhe_z7"
+}

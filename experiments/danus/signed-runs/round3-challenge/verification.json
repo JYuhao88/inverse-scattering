@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified sections 1–6 in textual order. The three cited facts apply under the stated strict-nesting, full-double, and stable-line hypotheses; their statements contain no prohibited unproven narrowing premises. The interface construction, coercivity on the kernel complement, far-field factorization and normalization, and inner-wall shape derivative justify the two-dimensional negative compression with strictly positive form M. The spherical-harmonic estimates give both factorial approximation bounds and the required real or complex column growth. The variational comparisons establish exactly two negative eigenvalues and the stated limits, including their constants. The trace-deficit argument and cutoff comparison establish convergence of the negative spectral projection in the real case. The statement is self-contained, no external-paper references require checking, and no hard-prohibition violations, critical errors, or gaps were found. The conclusions remain conditional and do not establish existence of an equal-data pair.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

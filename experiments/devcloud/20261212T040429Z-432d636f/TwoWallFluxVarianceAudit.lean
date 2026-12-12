@@ -1,0 +1,7 @@
+import InverseScattering.TwoWallFluxVariance
+
+open InverseScattering
+
+#print axioms twoWall_flux_variance_identity
+#print axioms twoWall_flux_variance_lower_and_eq_iff
+#print axioms twoWall_correct_constraint_preserve_coefficient

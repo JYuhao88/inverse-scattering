@@ -1,0 +1,21 @@
+{
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "0a775bfea9e633c8",
+    "undefined_symbols": [
+      "D_{n_+}",
+      "D_{n_-}",
+      "E_{n+1}",
+      "F_O",
+      "F_{I_ε}",
+      "S_O",
+      "h_lm",
+      "h_{l−1}",
+      "n_+"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": true,
+  "verification_id": "d96b943c7aeac43d",
+  "verifier_dir": "/private/tmp/audit-challenge-20261212.0c7bIi/danus-verifier-am5n6bds"
+}

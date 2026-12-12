@@ -1,0 +1,16 @@
+import InverseScattering.TwoWallQuadraticGap
+
+open InverseScattering
+
+#print axioms twoWallQuadraticProjection
+#print axioms twoWall_projection_orthogonal
+#print axioms twoWall_projection_trace
+#print axioms twoWall_projection_pairing
+#print axioms twoWall_quadratic_gap_le
+#print axioms twoWall_quadratic_gap_attained
+#print axioms twoWall_quadratic_gap_iff
+#print axioms twoWall_projection_gram
+#print axioms twoWall_projection_lower
+#print axioms twoWall_quadratic_gap_lower_of_observation
+#print axioms twoWall_matrix_singular_exclusion
+#print axioms twoWall_matrix_quadratic_gap_iff

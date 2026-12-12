@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The hypotheses suffice for the outgoing extension, nonvanishing far field, representative-independent real differential operators, and compatible separate lifts using the full shell eigenspace. Green symmetry gives the stated cross-wall flux identity with the correct orientation. The dimension and trace estimates leave a subspace of order N squared after all compatibility, evaluation, and low-harmonic constraints. The written compactness-and-uniqueness argument establishes the fixed-domain exterior trace estimate, and the Taylor remainder in the far-field representation gives the factorial tail bound and the claimed simultaneous growth of both boundary traces. In the full-double case, the cited variance identity applies in the ordered basis Re w, Im w with determinant one. Its bounded variance term and positive rank-one evaluation term imply the asserted outlier count and growth rate. The polynomial compression argument proves the limiting spectral law; finite codimension and finite-rank perturbations preserve that probability limit, and positive limiting mass near the maximum proves the stated extreme-eigenvalue limits. All three cited fact statements and the relevant proof passages were checked, with no prohibited conditional premises or mismatched applications found. No external-paper citations require verification. No critical errors or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

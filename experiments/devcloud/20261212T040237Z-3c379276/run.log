@@ -1,0 +1,7 @@
+Source HEAD ff57bd9273f80187de70fe729a064aa05ff13520 plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 04:02:48 UTC 2026
+lake build InverseScattering.TwoWallFluxTransfer
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [2109/2109] Built InverseScattering.TwoWallFluxTransfer (4.5s)
+Build completed successfully (2109 jobs).

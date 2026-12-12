@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification of all five steps. The statement is self-contained. The cited facts 9d21a18a89e8794c, 50bc125498311e4f, and 6ed82e79c568ec42 were read and support the distributional kernel injection, fixed-boundary frequency differentiation, and time-reversal construction under the stated hypotheses; their statements contain no prohibited unproven conditional premises. Step 1 establishes the required angular regularity and reciprocal orientation. Step 2 correctly uses the shell multiplicity to identify the full distributional annihilator, giving both closure results, the sharp Sobolev threshold, and the restrictions to proper closed receiver sets. Step 3 has consistent boundary orientations and normalization: Y(V) is the bilinear shell mass times c, whereas Z(V) is the strictly positive Hermitian shell mass times c. The mutually singular annihilating measures give the claimed exact uniform distances. Step 4 proves the factorial harmonic-tail estimate with the required H^{-r} input control. Step 5 combines that estimate with the truncated evaluation bounds to obtain both logarithmic growth rates, and proves approximation by smooth densities supported in any prescribed nonempty open incidence patch. No external-paper citations require retrieval, and no hard-prohibition violations, critical errors, or gaps were found. Verification used text-only mathematical reasoning.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

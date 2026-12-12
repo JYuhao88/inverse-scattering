@@ -4,7 +4,7 @@ import re
 
 from rebuild import HERE, LAST, PROJECT, REPO, ID, sha, proof_node, stable, structural_checks
 
-END = "016963dd959ec8e3"
+END = "a01e2162b812b0ce"
 RUNS = REPO / "experiments/danus/signed-runs"
 
 
@@ -14,7 +14,8 @@ def main():
     keys = [r["id"] for r in ledger]
     rows = ledger[keys.index(LAST)+1:keys.index(END)+1]
     stored = {}
-    for pattern in ("pivot-*/**/receipt.json", "round1-*/**/receipt.json", "round2-*/**/receipt.json"):
+    for pattern in ("pivot-*/**/receipt.json", "round1-*/**/receipt.json", "round2-*/**/receipt.json",
+                    "round3-*/**/receipt.json"):
         for receipt in RUNS.glob(pattern):
             detail = json.loads(receipt.read_text())
             stored[detail["verification_id"]] = (receipt.parent, detail)
@@ -44,7 +45,8 @@ def main():
     assert not stats["laterParent"] and not stats["hashMismatch"]
     files = [REPO/"InverseScattering"/(stem+".lean") for stem in
              ("WallAccess", "DifferentialCore", "StationaryFactor",
-              "TwoModeFirstStep", "TwoModeFluxSign", "TwoModeStrictDual", "TwoModeThreeSite")]
+              "TwoModeFirstStep", "TwoModeFluxSign", "TwoModeStrictDual", "TwoModeThreeSite",
+              "TwoWallFluxTransfer", "TwoWallFluxVariance", "TwoWallQuadraticGap")]
     files += [REPO/"InverseScattering.lean", REPO/"notes"/"lean-roadmap.md", REPO/"README.md"]
     files += sorted(HERE.glob("*.md"))
     repo = []

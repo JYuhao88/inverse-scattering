@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The sequential checks support the transfer identity, dimension estimate, factorial-tail argument conditional on the exterior solution bound, and spectral conclusions. The cited facts supply the required gluing and variance identities and contain no prohibited residual-narrowing premises. However, the essential exterior solution bound is justified by an uncited appeal to standard well-posedness, violating the mandatory P5 citation rule. Acceptance therefore fails under the supplied verification contract; no mathematical counterexample is asserted.",
+    "critical_errors": [
+      {
+        "location": "Proof paragraph 3: exterior Dirichlet solution bound used to establish the far-field tail estimate",
+        "issue": "Hard Prohibition P5: vague gesture at classical result without specific citation. The proof invokes 'by standard exterior well-posedness' to obtain boundedness from H^{1/2}(boundary D) to H^1 on a bounded exterior region. This is an essential substantive premise for both asserted boundary-norm lower bounds, but no signed fact_id or specific external theorem is supplied for it. Neither cited fact supplies this estimate. The alternative closed-graph sentence still presupposes existence of the outgoing solution operator on all the stated boundary data and does not supply a self-contained proof of that premise. The subsequent Taylor-remainder calculation does not establish this missing PDE input."
+      }
+    ],
+    "gaps": []
+  },
+  "verdict": "wrong",
+  "repair_hints": "Replace the appeal to standard exterior well-posedness with a signed fact_id or a precisely identified external theorem establishing existence, uniqueness, and the H^{1/2}-to-local-H^1 estimate for the outgoing exterior Helmholtz Dirichlet problem at the stated real k>0 for smooth bounded obstacles with connected exteriors. State its hypotheses and verify them separately for I and O; identify the regularity estimate that controls the Cauchy data on the surrounding sphere. Alternatively provide a complete written derivation of these PDE inputs. The remaining dimension and spectral arguments can be retained."
+}

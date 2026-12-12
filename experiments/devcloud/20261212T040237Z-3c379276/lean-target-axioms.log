@@ -1,0 +1,7 @@
+'InverseScattering.twoWall_flux_cancel_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.twoWall_positive_cross_and_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.twoWall_transfer_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.twoWall_finrank_le_twice_transfer_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.twoWall_flux_norm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.twoWall_rank_of_operator_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.twoWall_low_rank_error_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,14 @@
+'InverseScattering.twoWallQuadraticProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.twoWall_projection_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.twoWall_projection_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.twoWall_projection_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.twoWall_quadratic_gap_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.twoWall_quadratic_gap_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.twoWall_quadratic_gap_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.twoWall_projection_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.twoWall_projection_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.twoWall_quadratic_gap_lower_of_observation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InverseScattering.twoWall_matrix_singular_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.twoWall_matrix_quadratic_gap_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

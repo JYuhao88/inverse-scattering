@@ -1,0 +1,7 @@
+Source HEAD ff57bd9273f80187de70fe729a064aa05ff13520 plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 04:10:07 UTC 2026
+lake build InverseScattering.TwoWallQuadraticGap
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [2080/2080] Built InverseScattering.TwoWallQuadraticGap (3.4s)
+Build completed successfully (2080 jobs).

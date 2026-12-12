@@ -1,0 +1,11 @@
+import InverseScattering.TwoWallFluxTransfer
+
+open InverseScattering
+
+#print axioms twoWall_flux_cancel_self
+#print axioms twoWall_positive_cross_and_injective
+#print axioms twoWall_transfer_injective
+#print axioms twoWall_finrank_le_twice_transfer_rank
+#print axioms twoWall_flux_norm_bound
+#print axioms twoWall_rank_of_operator_approximation
+#print axioms twoWall_low_rank_error_lower_bound

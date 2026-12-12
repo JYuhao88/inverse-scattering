@@ -384,6 +384,9 @@ public import InverseScattering.TwoModeFluxSign
 public import InverseScattering.TwoModeStrictDual
 public import InverseScattering.TwoModeThreeSite
 public import InverseScattering.TwoPhaseSpectralWindow
+public import InverseScattering.TwoWallFluxTransfer
+public import InverseScattering.TwoWallFluxVariance
+public import InverseScattering.TwoWallQuadraticGap
 public import InverseScattering.TwoWallResidual
 public import InverseScattering.TwistingRimPeriod
 public import InverseScattering.UpstreamCollarGap
