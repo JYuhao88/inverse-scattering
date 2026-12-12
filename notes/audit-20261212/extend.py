@@ -4,7 +4,7 @@ import re
 
 from rebuild import HERE, LAST, PROJECT, REPO, ID, sha, proof_node, stable, structural_checks
 
-END = "7a09af47eac933bf"
+END = "a1c5b4f5473c917b"
 RUNS = REPO / "experiments/danus/signed-runs"
 
 
@@ -15,7 +15,7 @@ def main():
     rows = ledger[keys.index(LAST)+1:keys.index(END)+1]
     stored, errors = {}, []
     for pattern in ("pivot-*/**/receipt.json", "round1-*/**/receipt.json", "round2-*/**/receipt.json",
-                    "round3-*/**/receipt.json", "round4-*/**/receipt.json"):
+                    "round3-*/**/receipt.json", "round4-*/**/receipt.json", "round5-*/**/receipt.json"):
         for receipt in RUNS.glob(pattern):
             detail = json.loads(receipt.read_text())
             if detail.get("verification_id") is None:
@@ -59,7 +59,7 @@ def main():
              ("WallAccess", "DifferentialCore", "StationaryFactor",
               "TwoModeFirstStep", "TwoModeFluxSign", "TwoModeStrictDual", "TwoModeThreeSite",
               "TwoWallFluxTransfer", "TwoWallFluxVariance", "TwoWallQuadraticGap",
-              "TwoWallDifferentialRank")]
+              "TwoWallDifferentialRank", "PressureRankLift", "AngularJetOrder")]
     files += [REPO/"InverseScattering.lean", REPO/"notes"/"lean-roadmap.md", REPO/"README.md"]
     files += sorted(HERE.glob("*.md"))
     repo = []

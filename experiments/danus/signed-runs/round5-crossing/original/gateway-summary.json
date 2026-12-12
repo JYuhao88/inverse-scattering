@@ -1,0 +1,32 @@
+{
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "In Step 5, replace the displayed differentiation identity by D(f ζ^n)/ζ^n = f′ + n u f ζ + n v f ζ² + O(ζ³). The displayed forcing formulas and the resulting real differential equation already use the correct factors and need no corresponding change.",
+    "verification_report": {
+      "summary": "Checked the six proof steps in order and read all three cited fact-graph entries; their statements contain no prohibited conditional premises. The regular-singular continuation, residue and finite-part integration arguments, fifth-order reduction, zero-twist differential equation, and torus examples otherwise check out. However, Step 5 contains an incorrect displayed differentiation identity. Under the required zero-error rule, the proof as written is rejected; this finding requires only a local correction and does not establish that the claimed theorem is false.",
+      "critical_errors": [
+        {
+          "location": "Proof Step 5, the identity beginning D(f ζ^n)/ζ^n",
+          "issue": "The asserted identity D(f ζ^n)/ζ^n = f′ + n u ζ + n v ζ² + ... is false for a general amplitude f. When τ is identically zero, b = u ζ² + v ζ³ + O(ζ⁴), so the product rule gives D(f ζ^n)/ζ^n = f′ + n u f ζ + n v f ζ² + O(ζ³). Both displayed transverse terms are missing a factor of f. The amplitude is not assumed to equal one and cannot generally be normalized to a constant. The subsequent displayed formulas for H̃_+ and H̃_- do contain the required factors and agree with the corrected identity, so the error is confined to this intermediate assertion."
+        }
+      ],
+      "gaps": []
+    },
+    "undefined_symbols": [
+      "D+",
+      "U_{n+1}",
+      "U_{n+2}",
+      "U_{n+3}",
+      "c_{j+1}",
+      "h_{±2}",
+      "h_{−1}",
+      "h_{−2}",
+      "m_{n,j}"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": false,
+  "verification_id": "c647271cbf2123a8",
+  "verifier_dir": "/private/tmp/audit-cross5-20261212.zzMvsd/danus-verifier-17hf7ni_"
+}

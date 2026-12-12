@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified all seven proof sections in textual order. The statement supplies the required geometric, spectral, and scattering hypotheses. The cited fact 14d2e73fb69f63cf applies to the physical match and gives the rank obstruction; its statement and its cited predecessor contain no prohibited conditional narrowing. The analytic spectral construction and independent boundary moments provide the exact fixed-frequency double-eigenvalue chart with controls supported in the prescribed patch. The reduced boundary operator, its symmetry, and its outer-wall smoothing estimate justify the first and second shape derivatives. At a stationary defect contraction, the modified auxiliary solution cancels the acceleration terms. The half-space scaling argument yields the stated nonzero localized Hessian pairing of order epsilon cubed, whereas the control corrections and outer-wall terms are of order epsilon to the fourth. The section bounds therefore rule out finite rank. Finally, the maximal-rank arguments for the linear and quadratic defect blocks yield an analytic arc with determinant order a+2(3-j-a), at most 2(3-j). Spectral isolation preserves full multiplicity two, and determinant nonvanishing gives the claimed exclusion and relative openness and density. No external-paper citations require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

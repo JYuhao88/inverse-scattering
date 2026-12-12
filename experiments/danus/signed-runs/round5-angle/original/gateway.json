@@ -1,0 +1,25 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Make the cited paper and its exact Lemma 1.1 accessible for the required reference check, including the surrounding definitions of semianalytic sets and analytic arcs. Verify that it supplies an arc analytic at the closure point, lying in the strict-inequality set for positive parameter, while allowing zero initial velocity. Alternatively replace this external dependency with an applicable signed fact from the fact graph or a complete self-contained proof. Then rerun verification; no other repair is identified by this review.",
+  "verification_report": {
+    "summary": "The proof was checked sequentially. No independent mathematical error was identified in Steps 1–5: the arbitrary-chamber argument, coefficient independence, angular-order counting, shape-derivative separation, and applications to the nested arcs are coherent, conditional on the stated endpoint-analytic curve-selection lemma. Both cited internal facts were read and support the constructions invoked; their statements contain no prohibited conditional narrowing. Strict acceptance is blocked by an unverified external reference, not by a demonstrated counterexample or demonstrated mathematical error.",
+    "critical_errors": [
+      {
+        "location": "Opening paragraph and Step 3: external curve-selection lemma",
+        "issue": "The required verification of Lemma 1.1 at https://www.numdam.org/item/10.1051/ro%3A2006022.pdf could not be completed. Neither search_arxiv_theorems nor built-in web search is available in this session; direct retrieval failed because network access was unavailable, and browser retrieval also failed because the browser host was unavailable. Consequently the cited lemma's exact statement and contextual hypotheses, especially analyticity at the endpoint with possibly zero initial velocity, were not independently checked. Step 3 needs precisely this version to obtain a finite leading arc order l and vanishing Taylor coefficients through order Nl. This is an unresolved reference-validation failure under the mandated strict rule; it is not evidence that the cited lemma is nonexistent or false."
+      }
+    ],
+    "gaps": []
+  },
+  "undefined_symbols": [
+    "F_{t_n}(d_n)",
+    "K_h",
+    "K_h(d₀)",
+    "N_i",
+    "N_i+1",
+    "c_{d₀}",
+    "d_i+s",
+    "tK_h(d)"
+  ]
+}

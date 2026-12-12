@@ -1,0 +1,8 @@
+import InverseScattering.PressureRankLift
+
+open InverseScattering
+
+#print axioms pressure_minor_injective_iff
+#print axioms pressure_selected_columns_injective
+#print axioms pressure_rank_lift
+#print axioms pressure_entry_eq_of_rank_le

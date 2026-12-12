@@ -1,0 +1,14 @@
+{
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "cb051f3a18c01aa3",
+    "undefined_symbols": [
+      "H_++(n+3)",
+      "L+"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": true,
+  "verification_id": "37e60463a51decd3",
+  "verifier_dir": "/private/tmp/audit-cross5-flat-20261212.HlxTrP/danus-verifier-28yqrfd7"
+}

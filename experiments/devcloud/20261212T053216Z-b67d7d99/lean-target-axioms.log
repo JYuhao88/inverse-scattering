@@ -1,0 +1,7 @@
+'InverseScattering.angularJet_polynomial_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.angularJet_polynomial_not_littleO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.angularJet_linear_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.angularJet_no_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.angularJet_no_projected_kernel_approximation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

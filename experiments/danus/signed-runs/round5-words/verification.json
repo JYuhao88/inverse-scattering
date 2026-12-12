@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 correctly establishes the layer gluing, independence of the real and imaginary coefficient columns, symmetry of the matrices, and both flux identities, including their complex-direction evaluations. Step 2 constructs two independent real projection values at every finite vanishing order, with the asserted word lengths. Step 3 proves the rank-one case, identifies its two-dimensional matrix space, and establishes nonvanishing at the backward direction. Step 4 correctly produces a third independent matrix when W is positive definite; its polynomial multipliers belong to the stated moment space and satisfy the required degree bounds. Step 5 bounds the vanishing order using the derivative norm, the least positive Gram eigenvalue, and the maximum modulus theorem, yielding the stated finite cutoff. Both cited fact statements and their relevant proof arguments were checked; the present proof rederives the mechanisms it needs without importing their stronger eigenspace or invariant-line hypotheses. Neither citation has the prohibited conditional-premise defect. No external-paper references require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

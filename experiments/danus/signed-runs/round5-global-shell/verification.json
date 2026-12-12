@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 correctly identifies the unique positive shell parameter, the degree-zero second and degree-three first radial levels, and the exclusion of all other levels, giving full multiplicity eight. Step 2 has consistent determinant formulas and inner-normal signs; the positive reduced radial inverse gives the stated uniform bounds on the Dirichlet-to-Neumann eigenvalues. Step 3 correctly identifies the first-order kernel as degrees 1, 5, and all degrees at least 7. The harmonic-product weights and their angular-energy identity establish the claimed coercivity on every allowed degree, including the exceptional low degrees. Step 4 justifies the analytic cluster matrix for unrestricted small inner-wall heights and correctly derives its contracted second variation on the first-order kernel. Step 5 controls the finite-dimensional correction, bounds the Taylor remainder, and uses the stated Sobolev interpolation to absorb the cubic term and obtain the quantitative estimate. The final parity argument, together with pressure-matrix symmetry, gives a subspace of dimension at most seven. Both cited fact files were checked: the relevant constructions and symmetry argument apply, and neither cited statement contains an unproven residual-narrowing premise. No external-paper citations require verification, and no hard-prohibition violations were found. Verification used text-only mathematical reasoning.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

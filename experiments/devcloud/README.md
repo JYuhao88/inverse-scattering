@@ -2,6 +2,10 @@
 
 ## 12 December 2026
 
+The [integrated fifth-round build](20261212T053216Z-89416219/run.log) completed 4,067 jobs. Use the [latest source manifest](20261212T053216Z-89416219/source-sha256) for the umbrella and AngularJetOrder. The [focused build](20261212T053216Z-b67d7d99/run.log) completed 2,418 jobs. Its [five axiom checks](20261212T053216Z-b67d7d99/lean-target-axioms.log) use only standard axioms. [Angular order proof](../../notes/audit-20261212/round-five-angle.md)
+
+The [earlier fifth-round build](20261212T045726Z-cb44bc01/run.log) completed 4,066 jobs with the existing deprecated import warning. Its [source manifest](20261212T045726Z-cb44bc01/source-sha256) covers PressureRankLift and the umbrella. The [targeted build](20261212T045726Z-10c473fe/run.log) completed 1,679 jobs. The [four axiom checks](20261212T045726Z-10c473fe/lean-target-axioms.log) use only standard axioms. [Mathematical scope](../../notes/audit-20261212/round-five-pressure.md)
+
 The [fourth-round build](20261212T043022Z-0ee27722/run.log) completed 4,065 jobs including TwoWallDifferentialRank. The [source manifest](20261212T043022Z-0ee27722/source-sha256) covers the module and umbrella. The [targeted build](20261212T043022Z-0f681c0f/run.log) and [seven axiom checks](20261212T043022Z-0f681c0f/lean-target-axioms.log) passed with only standard axioms. The pre-existing deprecation warning remains. [Mathematical scope](../../notes/audit-20261212/round-four-jets.md)
 
 The [third-round integrated build](20261212T040956Z-5e66c2ad/run.log) completed 4,064 jobs. The [final source manifest](20261212T040956Z-5e66c2ad/source-sha256) covers all three new modules and their umbrella. The focused logs for [transfer](20261212T040237Z-3c379276/lean-target-axioms.log), [variance](20261212T040429Z-432d636f/lean-target-axioms.log) and [the constrained quadratic maximum](20261212T040956Z-135860fd/lean-target-axioms.log) contain 22 axiom checks with only standard axioms. The old deprecated import warning remains. [Results and scope](../../notes/audit-20261212/round-three.md)

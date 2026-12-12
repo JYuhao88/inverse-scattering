@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 correctly establishes the single-layer representations, bounded transfer maps, matching shell traces, and independence of q_D and its conjugate modulo L2 Herglotz traces. The full multiplicity-two hypothesis then identifies the entire trace spaces and implies injectivity of the far-field difference; reciprocity gives dense range. Step 2 has consistent radiation constants and signs: the imaginary DtN correction produces the same nonzero almost-everywhere analytic Herglotz density on both walls. Polynomial density and the flux identity establish the claimed graph closures. Step 3 correctly uses the antilinear time-reversal involutions to prove density of the graph sum, while the Herglotz representation of the transfer-map difference gives exactly the stated shell-trace intersection. Step 4 supplies valid factorial bounds: nullity of the complex differentiation direction eliminates lower Taylor degrees, and Cauchy estimates control the error fields. The consecutive-parity argument is uniform on the unit sphere of T_I, and the chosen derivative orders yield the asserted lower bounds for both densities with a diverging multiplicative margin. All four cited fact files were checked against their uses and for inherited conditional-premise defects; none were found. No external-paper citations require retrieval. The statement is self-contained, and no hard-prohibition violations, mathematical errors, or proof gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

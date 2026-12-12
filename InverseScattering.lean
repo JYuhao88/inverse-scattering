@@ -9,6 +9,7 @@ public import InverseScattering.AlgebraicSourcePole
 public import InverseScattering.AlternatingTraceFilter
 public import InverseScattering.AnalyticOrdinateRoot
 public import InverseScattering.AngularIntervalPoincare
+public import InverseScattering.AngularJetOrder
 public import InverseScattering.AngularMeridianPolynomial
 public import InverseScattering.AnnularModeCutoff
 public import InverseScattering.AnnularTraceLimit
@@ -267,6 +268,7 @@ public import InverseScattering.PolynomialMeridianSupport
 public import InverseScattering.PolynomialMeridians
 public import InverseScattering.PolynomialRadiusNodal
 public import InverseScattering.PositiveOrbitPolynomial
+public import InverseScattering.PressureRankLift
 public import InverseScattering.ProbePhase
 public import InverseScattering.ProjectedDiskTrace
 public import InverseScattering.ProlateSeparation

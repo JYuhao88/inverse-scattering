@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Checked sequentially: Step 1 constructs the isolated degree-zero/degree-three spectral crossing with full multiplicity eight, establishes the inner Neumann-product relation, and proves the outer pressure-matrix parity obstruction. Step 2 correctly constructs the reduced boundary solution operator and analytic cluster matrix; Green's identities and the straight normal boundary motion give the stated contracted second variation on the first-order kernel. Step 3 establishes the large-degree normal-derivative asymptotic with the required remainder. Step 4 uses the harmonic-product weights to obtain high-degree positivity and absorbs the finitely many low degrees by restricting support to a sufficiently small cap. Step 5 correctly projects onto the first-order kernel, controls the Taylor errors, and uses Sobolev interpolation to exclude nonzero sufficiently small H^{19} perturbations at fixed frequency and multiplicity. This also proves isolation in the smooth topology and the claimed failure of unconditional local density. The cited facts 0cef0d56ca383c57 and 5220e87a5b7dba30 were checked for the seed, pressure-matrix definition, scope, and conditional-premise chain defects. No external-paper citations require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

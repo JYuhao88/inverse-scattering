@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 establishes zero boundary values and H¹₀ membership on arbitrary bounded discrepancy components using value truncation, without requiring Lipschitz boundaries. Step 2 proves joint real independence of the kernel-generated chamber fields through unique continuation and distinct oscillatory frequencies, giving finiteness of Z and the summed nullity bound. Step 3 correctly converts finite nullity into the quantitative angular estimate by projecting onto powers of one coordinate; this also establishes the linear estimate and injective angular derivative when m is 2 or 3. Step 4 justifies the uniform first shape derivative, its injectivity on real velocities, the exceptional-space dimension bound, and the uniform linear estimate by compactness and Taylor expansion. Both cited facts, 9d71444d41fcc25a and 80a771e1a8611494, were read and match the nested applications; their statements contain no prohibited unproven conditional premises. In Step 5 the tuned tangent space remains infinite-dimensional, permitting avoidance of the finite exceptional spaces while preserving a nonzero determinant coefficient. For the split arcs, Green's identity forces any exceptional velocity to annihilate a physical coefficient vector, contradicting the selected limiting-plane property. Step 6 obtains an analytic exposed boundary patch from a matching field with nonzero normal derivative and uses analytic continuation of the other obstacle's field to exclude every nonzero compactly supported exceptional velocity. No external-paper citations require verification, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+import InverseScattering.AngularJetOrder
+
+open InverseScattering
+
+#print axioms angularJet_polynomial_eq_zero
+#print axioms angularJet_polynomial_not_littleO
+#print axioms angularJet_linear_polynomial
+#print axioms angularJet_no_approximation
+#print axioms angularJet_no_projected_kernel_approximation

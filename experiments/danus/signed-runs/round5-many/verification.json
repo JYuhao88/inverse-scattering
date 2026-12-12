@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified all seven proof steps in textual order. Step 1 establishes real symmetry and the common complex-line obstruction, with the flux sign consistent with the stated definition of M_l. Step 2 justifies the finite-dimensional slices preserving the entire multiplicity-m eigenspace; product independence supplies the required controls and persists locally. Steps 3–4 correctly derive the constrained second variation and show that its remaining terms have smooth kernels. Step 5 justifies cancellation of lower Taylor terms before applying the scaled boundary-operator limit; the resulting polynomial obstruction forces diagonal flatness, and the derivative-frame argument then proves identity (1). Step 6 proves that every nonzero prescribed operator combination induces a nonzero outer boundary differential operator. Step 7 contradicts constant deficient rank through the infinite-dimensional space of compatible outer data and injectivity from boundary Cauchy uniqueness. Continuity supplies openness, and exclusion of an open deficient-rank set supplies the asserted local density. The m=2 automatic patch condition is supported by the cited fact. Checked facts 2b841f2bb4883df0, 14d2e73fb69f63cf, and 9d71444d41fcc25a against their actual statements and proofs; the uses and explicitly justified extensions are appropriate, with no inherited prohibited conditional premise. No external-paper citations require retrieval. No hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

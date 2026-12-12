@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The three cited fact statements and the relevant supporting arguments were checked; no inherited unproven conditional premise was found. Step 1 validly extends the chart and finite jet identities across twist zeros. Step 2 uses nonflat formal jets to obtain simple-pole logarithmic derivatives, and smooth continuation gives the integer orders, parity, principal-value condition, and two distinct admissible transverse degrees. Step 3 correctly handles signed continuation and finite-part boundary terms: interior constant terms cancel, while nonintegral endpoint powers have no constant term. Step 4's angular equation, weighted integration by parts, and polynomial identity give both independent tests, including the subarc and local-residue versions. Step 5 yields the stated zero-twist differential equation; its energy identity and first-order specialization prove the exclusions and integral conditions. Step 6 satisfies the preliminary order and principal-value tests, verifies the required residues by parity, and violates the finite-part test through the positive bump. The local wall germs admit the described smooth solid-torus realization with an exposed common wedge. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
