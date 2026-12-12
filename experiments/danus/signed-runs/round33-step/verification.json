@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes verification in its stated order. The statement specifies its geometric, scattering, multiplicity, and alternative matching-distribution hypotheses. Step 1 correctly applies facts 8a5f708be33764ae and e5ed33f332f147fb: the matching-jet bound yields injectivity modulo the shell trace space, the trace form is coercive off that space, and its analytic expansion gives equation (1) with the stated sign and normalization. The cited statements contain no prohibited unproven conditional premises. Step 2 correctly normalizes the shrinking-cap inputs, controls the Taylor remainder by their bounded L1 norm, derives the scaled moment bounds, and constructs trial inputs using the finite monomial Gram matrix. Step 3 correctly computes the disk moment extremum using radial averaging and shifted Legendre evaluation norms. Step 4 chooses a Taylor order with remainder o(sqrt(t)) and proves matching upper and lower bounds, including the odd-integer intermediate cases. Step 5 correctly retains the critical-order penalty, minimizes over lower-order coefficients, and reduces the variational problem to E; the subsequence and moment-prescription arguments also establish uniformity for b in compact positive intervals. Step 6 correctly identifies the total and zero-eigenvalue spectral weights as 1/n^2 and 1/(n+1)^2. The rank-one secular equation proves real analyticity, strict decrease, and both endpoint limits. Its rational transform uniquely determines precisely the spectral measure of H at u, with zero weights omitted. No external-paper citations require lookup, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

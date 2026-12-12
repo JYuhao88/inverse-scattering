@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The outgoing-field reduction yields the stated angular equation, and the uniform complex-disk estimates exclude minimal polynomial degree greater than two. The latitude argument correctly keeps zero as the simple lowest periodic eigenvalue. The pole expansions, fourth-order identity, complex-meridian coercivity argument, and equatorial trial function correctly eliminate the mixed axial term. In the remaining case, continuation in the latitude radius and the fourth-order identity give the explicit positive kernel and its first-order virtual-axis relation. The pure plane incident wave permits transfer of this relation to the total field; boundary Cauchy uniqueness and compactness eliminate the imaginary translation and establish rotation invariance. The converse and the matching-solid and shell-side consequences follow as stated. The asserted independence of real phases is unnecessary for the basis criterion, which follows because both phases belong to the full real shell eigenspace. The cited fact 6c77869bf7961e37 has compatible hypotheses and no prohibited conditional narrowing; the proof also supplies the needed special-case argument directly. No external-paper references require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Fact e5ed33f332f147fb supplies the physical form expansion, coercivity off the shell trace space, and full-range density under the stated conventions. Analyticity in direction transfers density to every nonempty cap and preserves the negative index m. Injectivity and Cauchy-data gluing identify matching jets with T intersect U_j. The distributional time-reversal identity in fact 38a289491f02e7c9 applies to these jets; disjoint antipodal singular supports give 2 n_j <= m. At m=2, the nonzero smooth correction excludes every other point-supported matching input. The Taylor remainder, finite-dimensional angle estimate, and min-max argument establish the upper orders, including uniform bounds on compact sets without matching jets. Moment reproduction through a sufficiently high finite order yields an error o(sqrt(t)) for every fixed a>0 and supplies the corresponding lower orders. Together these prove the stated ladder and superalgebraic tails. The normalized constant cap input and the upper form estimate give the leading scalar with the stated 1/(4 pi) normalization. Both cited fact statements were checked for applicability and inherited conditional-premise defects; none were found. No external-paper citations or hard-prohibition violations occur in the submitted proof.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

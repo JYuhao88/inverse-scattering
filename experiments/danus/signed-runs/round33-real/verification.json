@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The outgoing subtraction produces the stated angular equation, and the complex-sphere growth and Cauchy estimates exclude reduced symbol degree greater than two. The real-coefficient symmetry, monodromy continuation, and pole expansions justify the quadratic normal form and equation (1). Both exclusions for b>0 are valid; the displayed sixth-order recursion and grouped contributions give the claimed nonzero mean -b^2/162. For b=0, the ground-eigenvalue argument forces the stated potential and first-order angular relation. Rellich uniqueness and boundary Cauchy uniqueness then establish tangency to the shifted real rotation field. The polynomial identification, commutator calculation, converse, and uniqueness of the perpendicular offset are consistent. Equality of far fields transfers the same axis to a matching solid. Under the stated shell multiplicity and matching hypotheses, the total field and its conjugate span the complexified shell eigenspace; the absence of a nonconstant relation with a=0 and the quotient dimension give exactly the two asserted ranks. The cited fact 6c77869bf7961e37 supports the first-order tangency conclusion and has no prohibited conditional premise in its statement. No external-paper citations require checking, and no hard-prohibition violations, critical errors, or gaps were found. Verification used written mathematical reasoning without computational testing.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Fact 902e6ecd2a0d4c4d supplies the matching-dependent Lipschitz face geometry, zero chamber traces, and normal orientations under the stated hypotheses. The displayed flux identity is correct. Each nonzero positive semidefinite affine symmetric part controls a directional derivative; zero extension and directional Poincare therefore give chamber mass coercivity, and the assumed face signs yield P >= cM. The exterior multiplier construction retains directional coercivity near K and full coercivity in the distant transitions. Its positive zero-order error tends uniformly to zero on the fixed integration region and is absorbed using the stated cutoff Poincare estimate. The forcing is uniformly O(k) in the incident direction. The outgoing sphere flux is nonpositive, consistently with step 2 of 3a149f01970ae68f, giving D+M = O(k^2). Local testing on the smooth physical exteriors and the compactly supported normal multiplier then yield squared normal-trace norms O(k^4). Fact 2b323311752f47e9 applies uniformly near a limiting incident direction and excludes unbounded matching frequencies. A fixed nonempty chamber and compactness of its Dirichlet resolvent reduce the remaining bounded frequencies to a finite set. The equal-field and small-scaling assertions also follow from the stated signs and compactness of the walls. All three cited fact statements were checked for applicability and prohibited conditional premises; none was found. There are no external-paper citations to check and no hard-prohibition violations.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

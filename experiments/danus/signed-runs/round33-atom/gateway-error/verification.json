@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The outgoing-field reduction yields the stated angular equation, and the complex-sphere growth and Cauchy-estimate iteration exclude minimal polynomial degree greater than two. The latitude ground-state argument, pole expansions, fourth-order identities, and complex-parameter coercivity argument correctly eliminate the mixed quadratic case. The remaining potential gives the stated first-order relation; boundary Cauchy uniqueness and compactness eliminate its imaginary translation and establish axial invariance. The converse and the extensions to a matching second solid, either nested shell-side jet, and a common relation on a real shell eigenbasis follow. The cited fact 6c77869bf7961e37 has compatible hypotheses and no prohibited conditional premise; the relevant special case is also proved directly. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

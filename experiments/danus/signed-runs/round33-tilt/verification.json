@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially and checked all four cited internal facts, including their hypotheses, conventions, and statements for inherited conditional premises. The statement is self-contained. Cap restriction preserves dense range, so the boundary-form expansion gives exactly m negative eigenvalues and the stated normalized estimates. Uniqueness of physical incident measures makes their coefficients linear and uniformly bounded on the finite-dimensional shell eigenspace. Moment matching and low-degree recovery supply uniform upper and lower cap costs; the filtration and min-max argument then yield every claimed exponent, including zero and the maximal exponent. Time reversal supplies the second independent mode with a nonzero analytic tail in the multiplicity-two case. The sharp cap bounds yield the asserted aligned-cap constant, while the opposite cap gives two maximal exponents. No external-paper citations require checking, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

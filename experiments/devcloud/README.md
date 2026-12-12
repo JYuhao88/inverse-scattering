@@ -2,6 +2,8 @@
 
 ## 13 December 2026 (Shanghai)
 
+The [round thirty-three build](20261212T215538Z-ac4497e7/run.log) passed 4,138 jobs with the existing TwistingRimPeriod import warning. [Source hashes](20261212T215538Z-ac4497e7/source-sha256) cover ApertureJetScale and the umbrella. The [six axiom checks](20261212T215538Z-ac4497e7/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound. The final targeted run 20261212T215243Z-5d28e3bb passed. The first full upload for that revision (20261212T215305Z-107ddbd0) lost a moved receipt during rsync and did not start compilation. The linked build used a fresh snapshot.
+
 The [round thirty-two build](20261212T211815Z-6069eb47/run.log) passed 4,137 jobs with the existing TwistingRimPeriod import warning. [Source hashes](20261212T211815Z-6069eb47/source-sha256) cover RelativeSpectralFloor and the umbrella. The [six axiom checks](20261212T211815Z-6069eb47/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound.
 
 The [round thirty-one build](20261212T205103Z-20d6aa4b/run.log) passed 4,136 jobs with the existing TwistingRimPeriod import warning. [Source hashes](20261212T205103Z-20d6aa4b/source-sha256) cover SpecularPhase and the umbrella. The [six axiom checks](20261212T205103Z-20d6aa4b/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound. The targeted run 20261212T205021Z-e82c0aef passed before the full build.

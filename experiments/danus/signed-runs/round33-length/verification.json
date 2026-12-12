@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The combined-layer construction supplies local holomorphy, and the induction on Taylor-functional order correctly removes the extra radial factors from frequency differentiation before applying Rellich uniqueness. The boundary argument and distance-to-boundary cutoff establish H¹₀(L) membership without regularity of the chamber boundary. The nonzero evaluation mode and the self-adjoint Dirichlet compatibility identity exclude every frequency derivative in the annihilator. Continuation and independence of finite exponential polynomials give injectivity into the chamber eigenspace; adjoining conjugates gives the doubled bound when the centers contain no antipodal pair. Stabilization of the truncated duals and the explicit matrix inversion establish finite length, maximal-ideal nilpotence, s∈I_e, and independence of the observation patch. Finite observation generators and L² pairings yield the stated sensitivity estimates. For m=2 or 3, the doubled single-center bound forces length one and hence full rank. The cited fact 8a5f708be33764ae has compatible matching-jet terminology and no prohibited conditional premise; the present proof supplies its own chamber argument rather than importing the cited fact's nesting hypothesis. No external-paper references or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

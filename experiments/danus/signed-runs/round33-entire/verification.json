@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and the proof passes sequential verification. The cited facts 9e5350f8169002e8 and bf18d72ed720ebdc were read; their proofs supply the invoked kernel, category, nonanalyticity, and ordered-wall contact arguments, and their statements contain no prohibited unproven residual narrowing. In Step 1, reflection symmetry removes the sine contributions for poles in the chosen half-plane. Both the first nonvanishing moment argument and the individual nonzero cosine-mode argument yield independent shape rows. The latter correctly uses noncanceling sources on distinct circles, angular analyticity, and exclusion of cylindrical subarcs to obtain the required nonzero logarithmic coefficient. Step 2 correctly counts the finite nuisance dimensions and uses countable local exclusions to establish simultaneous rank and exclude meridian zero curves. Step 3 proves finiteness of the odd-reflection planes and classifies zero surfaces, including their continuation through the axis. Step 4 excludes protruding comparison bodies by a fixed-angle exit path, touching nested bodies by the cited ordered-wall argument, and strictly nested bodies by the nonanalytic moving band. The final example classes admit the stated countable finite-dimensional parametrizations. No external-paper citations require a separate literature check, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
