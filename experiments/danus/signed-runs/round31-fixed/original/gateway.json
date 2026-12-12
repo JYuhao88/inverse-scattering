@@ -1,0 +1,26 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Complete the external-reference check with access to arXiv:2110.05393. Compare Theorems 4.1 and 4.3 and their definitions against the precise input used here: admissible connected obstacle and exterior, C^{1,alpha} Dirichlet data, continuity in the closed upper half-plane near each positive real wavenumber, interior solution continuity, and C^{0,alpha} normal-trace continuity. Make the primary theorem text available and rerun the prescribed theorem-search and web-search workflow. If those statements have the scope reproduced in fact 3e8c0a335791c6ba, this review identifies no further mathematical repair needed.",
+  "verification_report": {
+    "summary": "Reviewed the statement and proof sequentially using text-only reasoning. The statement is self-contained. The geometry, sector eigenvalue bounds, weighted decay estimate, cutoff residual, and spectral concentration argument are consistent. Conditional on the cited boundary-limit regularity input, the spectral-density normalization and averaging yield the claimed exponentially large plane-wave response. The normal-trace and flux estimates, treatment of conjugate fields, all-orders multiplier identities, and construction and normalization of the orthogonal Herglotz quadratures are consistent. Both cited fact files were inspected; neither statement contains a prohibited conditional-narrowing premise, and no other hard-prohibition violation was found. However, the mandatory independent external-reference check could not be completed. The strict verdict is therefore wrong because of this unresolved verification gap, not because a mathematical contradiction or an incorrect external theorem was established.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Step 2: boundary-limit regularity attributed to Dalla Riva, Luzzini and Musolino, arXiv:2110.05393, Theorems 4.1 and 4.3",
+        "issue": "The proof relies on continuity of outgoing exterior Dirichlet solutions and their normal traces as the complex wavenumber approaches a positive real value from the closed upper half-plane. Step 1 of fact 3e8c0a335791c6ba reproduces a compatible description of this input, and the obstacle satisfies the hypotheses described there. Nevertheless, the required comparison with the actual external theorem statements and their contextual definitions remains unverified: neither search_arxiv_theorems nor built-in web search is available in this session; direct retrieval failed because the configured proxy was unavailable and direct DNS resolution failed; browser access was also unavailable. The predecessor's account does not complete the separately required external-paper check. This is a reference-verification limitation, not evidence that the citation is nonexistent or mathematically incorrect."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "U_{k,d}",
+    "U_{k,d}(x)",
+    "U_{k,−ξ}",
+    "U_{k_m,d_m}",
+    "U_{k_m,d}",
+    "U_{p h}",
+    "W+",
+    "dS_d",
+    "ik_m"
+  ]
+}

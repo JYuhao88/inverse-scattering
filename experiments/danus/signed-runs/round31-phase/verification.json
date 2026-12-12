@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. In Step 1, fact bc4270826eed634a applies to the stated smooth, connected obstacles with connected exteriors and a matched real plane wave; it supplies accessible transversality. The resulting local boundary descriptions justify the chamber Green identities and their normal signs, giving P_k = 2 k^2 M_k, the corresponding complex-square identity, origin independence, and positive definiteness of G_k. The zero extension from G yields the required single-layer moment throughout int K without identifying fields in hidden pockets. In Step 2, multiplication by 1/r is an isometry onto H^1_0, and the point-removal density argument justifies both the singular probe space and weak extension of the eigenfunction equation through the pole. The compact self-adjoint operator, trivial kernel, and normalization establish the stated complete basis. Step 3 constructs the bounded harmonic extension; the curve-potential comparison establishes uniqueness despite the boundary jump. The functional estimate is valid, and strictness follows from Step 4's nonzero measured moment. In Step 4, the edge and pole cutoff errors vanish with the stated volume and field estimates, so the measured coefficients are identified without normal traces of arbitrary eigenfunctions. Parseval gives the factor 4 B_z, and the finite-dimensional projection inequalities give the claimed pressure bound, refinement, and equality for frequency blocks of dimension two. Both cited fact statements were checked and contain no prohibited conditional narrowing; 4c3e4b461e67086b is used only as the nonsingular comparison, with the singular extension proved here. The statement is self-contained, and no hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

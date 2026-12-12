@@ -382,6 +382,7 @@ public import InverseScattering.SpectralModeLocalization
 public import InverseScattering.SpectralObstruction
 public import InverseScattering.SpectralWeights
 public import InverseScattering.SpecularAccess
+public import InverseScattering.SpecularPhase
 public import InverseScattering.SpecularSupportInvariant
 public import InverseScattering.SeamConic
 public import InverseScattering.SphericalPhaseFactor

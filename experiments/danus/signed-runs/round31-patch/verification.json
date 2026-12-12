@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The statement specifies its hypotheses, and the markdown was checked sequentially. Fact b11911f331b51bd3 supplies the persistent specular geometry; equation (1) in the proof of 2b323311752f47e9 supplies the two beam readings. The compact analytic subpatch and uniform transversality justify uniform constants as the beam center varies. The change of angular variable gives the stated k^(3/2)/pi normalization, and the small representative makes the errors exponentially small. The kernel argument is valid: cap directions stay separated from normalized surface chords, Gaussian amplitude derivatives have the asserted L1 bounds, and integration by parts followed by Schur's bound yields the C/k operator estimate. Integrating the beam lower bounds and using conjugate-antipodal symmetry proves the inequality for every complex coefficient pair without a curvature assumption. Taylor approximation, the spherical addition theorem, and the physical flux identity give the uniform far-field upper bound and hence the positive transport moment. A finite directional cover makes all constants uniform. In strict nesting, the finite-frequency comparison in f48a5fbdf1c77df3 gives the all-order twelve-test estimate on either wall; its phase-independence assertion also covers the entire real eigenspace at multiplicity two. The cited statements contain no prohibited conditional narrowing, and no external-paper references require checking. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

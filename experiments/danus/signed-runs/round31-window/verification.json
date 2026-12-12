@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 uses the geometry and zero-extension representation established in fact 902e6ecd2a0d4c4d; the multiplier and Caccioppoli argument supplies the required trace estimate also for K. Step 2 correctly applies fact 2b323311752f47e9 through a finite direction cover. In the large-source-cost branch, normalization, the flux identity, and spherical averaging provide the two signed layer representations for one real direction on each set. Step 3 obtains these representations uniformly for every normalized real phase in the small-source-cost branch; the small common-exterior mass preserves both dimensions upon restriction to the discrepancy chamber, where the restrictions are exact Dirichlet eigenfunctions. Step 4 correctly extends the localization argument in fact 7dd24a3cf63a3793 to finite surface densities on K. For the smaller chamber neighborhoods, smallness on G combines with localization on the chamber to control the cutoff transition. Cutting the original solutions avoids interface residuals. The spectral theorem then gives the claimed projection errors and ranks uniformly over the artificial boundaries after decreasing the exponent. The cited facts have matching hypotheses and no prohibited conditional premises in their statements. No external-paper citation requires checking, and no hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

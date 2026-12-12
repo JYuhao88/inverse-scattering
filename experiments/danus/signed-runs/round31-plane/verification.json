@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The four cited fact files were checked: their hypotheses fit the uses made here, and their statements contain no prohibited unproven conditional premises. The plane specialization correctly establishes the modulated eigenbasis, measured coefficient identity, matched-frequency bound, and drift resolvent identity. The seam estimates justify integrable gradients and the cutoff limits without assuming finite energy for the discontinuous harmonic boundary data. The endpoint barrier and the cited Stieltjes argument give the spectral asymptotic. Counting the two chamber copies gives exactly two transitions for each component of a regular line in int K meeting both solids, including components containing filled pockets; hidden contacts retain their wall multiplicities. The projection bound and convex specializations follow with the stated conventions. The uniform finite-window bound justifies angular integration of the limsup, and both integrated constants are correct. No external-paper citations require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

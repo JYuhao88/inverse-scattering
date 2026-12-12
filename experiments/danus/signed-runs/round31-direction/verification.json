@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 correctly imports exponential amplification at frequencies comparable to m and the uniform polynomial far-field estimates from fact 1cc3efa01013b6d9; translation preserves the required norms. Both cited fact statements were checked and contain no prohibited conditional premises. In Step 2, the compact-forcing representation, strip interpolation, Cauchy estimate, and logarithmic Poisson inequality give a uniform positive lower bound for the area of amplified directions. The resulting limsup retains positive area. In Step 3, rotational covariance makes the unshifted Gram matrix independent of azimuth, and translation supplies the stated azimuth-dependent phase. The exceptional-area bounds are summable because k_m is comparable to m. Borel-Cantelli and countability therefore give fixed directions and a common subsequence for all prescribed phases. The exponentially short phase intervals yield a Hausdorff-dimension-zero exceptional set, disjoint from the prescribed phases, and the final exponents imply both claimed estimates with one uniform positive c and uniformly over all differential polynomials. The statement is self-contained and no hard-prohibition violation was found. Reference-check limitation: search_arxiv_theorems and built-in web search are unavailable in this session; Burq's Theorem 1, equation (1.3), was instead checked directly in the supplied paper text, whose smooth exterior Dirichlet setting and exponential cutoff-resolvent bound match this application.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

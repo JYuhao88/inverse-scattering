@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The layer representation, nonvanishing far field, and independence of the two real phases follow under the stated matching and connectivity assumptions. The scattering isometry gives both incident-removal identities and the all-order bound. Reciprocity makes the far-field inner products for real boundary data real, justifying the exact splitting of complex operators into real tests. The three mixed symbols yield the stated 4b norm-square difference and hence the (2/3)b lower bound; the twelve tests and cross-wall constants follow. Step 1 of fact c60379cf6e6bc180 supplies the exponential normal-trace estimate used in the harmonic propagation and spherical-harmonic tail argument. Those arguments establish the far-field lower bound and relative angular supremum bound; the optical theorem and cap estimate then give the uniform upper bound and b >= c/k^2. The normalized Legendre kernel proves recovery by degree ceil(Ck), including the real-operator factor and the stated 8sqrt(2) comparison. Assertion (1) of fact 722bcdbb4b87de1e with n=1 and coefficient one supplies the exponential shell-norm growth, yielding one normalized real mode with simultaneous exponential smallness on both walls and the claimed exclusion criterion. Both cited facts were checked for applicability and prohibited conditional premises; neither introduces such a defect. The statement is self-contained, and no critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

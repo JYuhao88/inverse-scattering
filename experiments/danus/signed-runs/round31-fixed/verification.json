@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and the proof passes sequential verification. The defining level gives a fixed compact analytic wall with connected solid and exterior. Step 1 correctly constructs real azimuthal quasimodes: the centrifugal barrier, weighted energy identity, cutoff residual, and spectral concentration estimates have compatible constants and exponential rates. Step 2 justifies the outgoing resolvent boundary limit by spherical truncation and obtains the scalar spectral density with the stated normalization. Averaging then supplies frequencies tending to infinity and genuine real incident directions with exponentially large local total-field mass. Step 3 correctly combines the local normal-trace estimate with the scattered flux identity to obtain square-root control of the far field. The outgoing and incoming radiation identities give the asserted polynomial-symbol bounds uniformly over every finite differential order, including complex coefficients. Step 4 correctly realizes the large real component as a smooth-density Herglotz total, constructs its orthogonal equal-norm sine partner, verifies nonzero scattering, and proves the estimate for their entire normalized real span. A common positive exponential constant follows by decreasing it and discarding finitely many frequencies. The relevant portions and statements of facts 8aa7ee5edd537d51 and d2e27799adbadb1b were checked; their uses are applicable and introduce no prohibited conditional premise. No external-paper citations require verification, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

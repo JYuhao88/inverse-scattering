@@ -1,0 +1,17 @@
+{
+  "accepted": true,
+  "fact_id": "0de7d8b83105dd1d",
+  "undefined_symbols": [
+    "G_{D'}",
+    "L+",
+    "R_Y",
+    "R_{D,∞}",
+    "T_{D'}(∂_j/k,w)",
+    "T_{D'}(∂_j∂_l/k²,w)",
+    "b_transport",
+    "dS_Y",
+    "h_Y",
+    "h_Y(ω)",
+    "h_{Z'}"
+  ]
+}

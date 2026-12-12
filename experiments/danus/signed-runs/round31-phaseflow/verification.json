@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes verification in textual order. Step 1 obtains the required accessible-seam geometry from fact 902e6ecd2a0d4c4d and establishes integrability of the radial derivative by summable dyadic estimates, with separate control at an interior pole. Step 2 cancels the boundary jumps using common cutoffs, proves convergence in the weighted energy space through the resolvent, and correctly derives the spectral identity and strict drift bound. The cited frequency-block estimate gives the stated constants in the mass and pressure inequalities. Step 3 supplies valid comparison barriers for both positive lower endpoints and intervals starting at the pole. Dominated convergence yields the endpoint transition count, and the first-exit argument proves 4π≤L_z≤V_z. The positive-measure argument in fact 1a9faa09a08e1da3 applies to the resulting transform and yields the asserted spectral cutoff limit and matching-frequency bound. Step 4 correctly uses dilation comparison and Newton-potential barriers at the exceptional curves to prove radial monotonicity and V_z=L_z=4π for star-shaped pairs. Both cited facts were read and checked for applicability and prohibited conditional premises; neither citation introduces such a defect. No external-paper citations require checking, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

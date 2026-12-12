@@ -1,0 +1,6 @@
+'InverseScattering.specular_power_secant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.specular_second_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.specular_phase_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.specular_phase_lock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.radiation_two_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.radiation_direct_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

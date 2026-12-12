@@ -1,6 +1,8 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[第三十轮报告](round-thirty.md)给出[双向波束及两实相下界](round-thirty-beam.md)、[任意外域截断的谱窗排除](round-thirty-window.md)、[两壁辅助出射解](round-thirty-slice.md)、[全夹层谱求和](round-thirty-phase.md)与[差异室散射能量矩阵](round-thirty-audit.md)。一般唯一性仍未解决。
+**后续进展**　[第三十一轮报告](round-thirty-one.md)给出[一般反射线与公共源](round-thirty-one-ray.md)、[无横向间隔的截断谱窗](round-thirty-one-window.md)、[十二项辐射检验](round-thirty-one-radiation.md)、[双差室谱恒等式](round-thirty-one-phase.md)及[双壁](round-thirty-one-attack.md)、[固定单壁](round-thirty-one-fixed.md)两类反驳。一般唯一性仍未解决。
+
+[第三十轮报告](round-thirty.md)给出[双向波束及两实相下界](round-thirty-beam.md)、[任意外域截断的谱窗排除](round-thirty-window.md)、[两壁辅助出射解](round-thirty-slice.md)、[全夹层谱求和](round-thirty-phase.md)与[差异室散射能量矩阵](round-thirty-audit.md)。一般唯一性仍未解决。
 
 [第二十九轮报告](round-twenty-nine.md)给出[真实交集及任意空腔的容量界](round-twenty-nine-glue.md)、[第三 Dirichlet 特征值体积界](round-twenty-nine-nodal.md)、[移心涡线环流](round-twenty-nine-defect.md)、[真实双壁对照](round-twenty-nine-model.md)及[单束横截面检验](round-twenty-nine-slice.md)。一般唯一性仍未解决。
 

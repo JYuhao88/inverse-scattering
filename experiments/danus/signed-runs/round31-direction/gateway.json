@@ -1,0 +1,13 @@
+{
+  "accepted": true,
+  "fact_id": "2306f6cd3e7470d2",
+  "undefined_symbols": [
+    "P_d",
+    "P_d+2",
+    "U_{k,d}",
+    "U_{k,d}(x+e₁)",
+    "U_{k_m,d}",
+    "ak_m",
+    "ik_m"
+  ]
+}
