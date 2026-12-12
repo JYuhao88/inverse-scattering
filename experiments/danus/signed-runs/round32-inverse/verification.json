@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms both implications for every finite shell multiplicity and every s >= 0. The cited facts e5ed33f332f147fb, aa7b4c8da7301a39, and 38a289491f02e7c9 supply the required form expansion, angular estimates, and distributional trace matching with compatible hypotheses and normalizations; their statements contain no prohibited conditional premises. The extension of the angular estimates to polynomially growing coefficients is justified by the cited Bessel estimates. The converse constructs a unique linear distributional lift with the required growth and proves exact trace equality. For finite measures, dominated convergence of the normalized projection kernels gives the atomic Gram form, and the two variational comparisons establish the stated limits with the correct ordering and constants, including zero eigenvalues. No external-paper citations require checking, and no critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1: the discrepancy-chamber construction in fact 902e6ecd2a0d4c4d applies to the stated domains. The fixed chamber's discrete Dirichlet spectrum and linear independence of restrictions from distinct incident directions give finitely many matching parameter pairs on a compact positive band. Real analyticity and the scalar Łojasiewicz distance inequality justify approximation relative to the norm of D by the finite Taylor-coefficient space, including degenerate zeros. Step 2: the fixed-domain variational argument and local W²,p bounds justify uniform C¹ convergence under C²-small smooth graphs. The separate outward and inward boundary comparisons, together with Green's identity, give the stated first variation with a remainder uniform relative to the L¹ norm, without a lower bound on support area or height. Step 3: boundary Cauchy uniqueness and injectivity of the Dirichlet-data far-field map establish the open dense set of suitable centers. Localization and the one-sign condition prevent cancellation in the projected average; the contradiction argument permits simultaneous variation of frequency and incidence. Step 4: strict nesting satisfies the disjoint-wall case of fact 11e17c61cc22700a, and strict star-shapedness supplies its hidden-wall sign hypothesis. Its uniform upper cutoff and the enclosing-ball lower cutoff reduce the all-frequency assertion to the proved band result for either moving wall. Both cited fact statements were checked for inherited unproven conditional premises; none were found. The statement is self-contained, and no applicable hard-prohibition violation, critical error, or gap was identified.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

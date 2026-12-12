@@ -2,6 +2,8 @@
 
 ## 13 December 2026 (Shanghai)
 
+The [round thirty-two build](20261212T211815Z-6069eb47/run.log) passed 4,137 jobs with the existing TwistingRimPeriod import warning. [Source hashes](20261212T211815Z-6069eb47/source-sha256) cover RelativeSpectralFloor and the umbrella. The [six axiom checks](20261212T211815Z-6069eb47/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound.
+
 The [round thirty-one build](20261212T205103Z-20d6aa4b/run.log) passed 4,136 jobs with the existing TwistingRimPeriod import warning. [Source hashes](20261212T205103Z-20d6aa4b/source-sha256) cover SpecularPhase and the umbrella. The [six axiom checks](20261212T205103Z-20d6aa4b/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound. The targeted run 20261212T205021Z-e82c0aef passed before the full build.
 
 The [round thirty build](20261212T202845Z-dd11b107/run.log) passed 4,135 jobs. [Source hashes](20261212T202845Z-dd11b107/source-sha256) cover AperturePolarization and the umbrella. The [six axiom checks](20261212T202845Z-dd11b107/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. Targeted run 20261212T202811Z-bb19c6b3 caught an incorrect factorization in the scalar monotonicity proof. The full build contains the corrected identity.

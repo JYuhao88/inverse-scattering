@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. In textual order, holomorphic continuation of the plane-wave and addition formulas gives the evaluation norms and the cross term at argument -1. The alternating cross sum and fixed L2 perturbation are negligible relative to D_L squared, uniformly in beta, and the Legendre integral gives the claimed growth of D_L. The Bessel power-series estimates, interior trace estimates, and bounded outgoing exterior Dirichlet-to-Neumann map establish the upper approximation bound. Extending the zero-Dirichlet total field by zero gives the stated outgoing single-layer representation, including for complex incidence; separation from the boundary bounds the incident difference on an interior ball. Angular orthogonality and the radial Bessel lower bounds then establish the low-degree inverse estimate and conclusion (ii). The two cutoffs differ from N by o(N), yielding the stated real-direction cost equivalent and nonreal-direction logarithmic asymptotic uniformly for unit beta. The geometric and frequency assumptions suffice, no second wall is needed, and no hard prohibition is triggered. There are no external-paper or fact_id citations to check.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

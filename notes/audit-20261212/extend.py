@@ -4,7 +4,7 @@ import re
 
 from rebuild import HERE, LAST, PROJECT, REPO, ID, sha, proof_node, stable, structural_checks
 
-END = "70f6721906ced5d6"
+END = "d952e57bd7ccb3ea"
 RUNS = REPO / "experiments/danus/signed-runs"
 
 
@@ -28,7 +28,8 @@ def main():
                     "round24-*/**/receipt.json", "round25-*/**/receipt.json",
                     "round26-*/**/receipt.json", "round27-*/**/receipt.json",
                     "round28-*/**/receipt.json", "round29-*/**/receipt.json",
-                    "round30-*/**/receipt.json", "round31-*/**/receipt.json"):
+                    "round30-*/**/receipt.json", "round31-*/**/receipt.json",
+                    "round32-*/**/receipt.json"):
         for receipt in RUNS.glob(pattern):
             detail = json.loads(receipt.read_text())
             if detail.get("verification_id") is None:
@@ -83,7 +84,7 @@ def main():
               "PhaseCubic", "PhaseLockJet", "ContactPencil", "WallJetBudget", "ContactFiber", "ContactWidth", "FocalPencil",
               "RayJensen", "ThreeOriginShear", "AngularWallCorrection", "PolarOpticalBound",
               "AngularTraceJets", "CircularConeResidue", "AngularFilter", "BalancedCapacity", "PocketNodalCost",
-              "AperturePolarization", "SpecularPhase")]
+              "AperturePolarization", "SpecularPhase", "RelativeSpectralFloor")]
     files += [REPO/"experiments"/name for name in (
         "check_nine_fifths.py", "check_radius_two.py", "certify_window_axis.py",
         "certify_window_axis_integer.py", "certify_window_poles_near.py", "near_axis_table.py",

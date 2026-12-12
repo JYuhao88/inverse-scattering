@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 constructs the escape fields in the special case and preserves the chamber geometry, coercivity, and strict normal margins under sufficiently small C² perturbations. The identities in steps 1 and 2 of fact 3a149f01970ae68f give the asserted uniform pressure and physical normal-trace bounds after retaining the positive boundary remainders. Step 2 correctly constructs an exposed supporting patch with a uniformly nonstationary phase. Splitting the first integration-by-parts amplitude into its smooth reference value and an O(ε) remainder permits the second integration by parts using only second derivatives of the perturbed parametrization. This gives the stated contradiction uniformly over a finite cover of incident directions. The chamber eigenvalue condition from fact 902e6ecd2a0d4c4d and comparison with a fixed containing ball give the uniform bound on matching frequencies. Step 3 preserves K and Ω₂, while each nonzero one-sided displacement strictly enlarges or shrinks the selected connected chamber. The written min-max and unique-continuation argument establishes strict monotonicity for every ordered eigenvalue, including multiplicities. Uniform spectral continuity and the finite comparison list then exclude all remaining frequencies without any assumption about matching or resonance of the reference pair. Both cited facts were checked for applicability and prohibited conditional premises; neither introduces such a defect. No external-paper references or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

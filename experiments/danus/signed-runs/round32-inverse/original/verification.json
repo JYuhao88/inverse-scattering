@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The sequential argument is supported by the three cited facts: the polynomial-growth truncation and recovery estimates justify both implications, and the finite-measure kernel limit and variational comparisons give the stated ordered spectral limits. No mathematical error or inherited unproven conditional premise was found in those applications. However, the candidate statement fails the mandatory self-contained-statement requirement P6, so it cannot be accepted as submitted.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement, opening: 'Use the physical hypotheses, notation and incoming pencil of e5ed33f332f147fb, a fixed σ as there'",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The statement imports rather than lists the smoothness, boundedness, sound-soft boundary conditions, connected-exterior and strict-nesting assumptions on the obstacles, the positive shell Dirichlet eigenvalue and its full multiplicity, and the sufficiently-large fixed-σ condition. It also leaves the physical pencil and trace map Q to the cited fact. The explicit fact_id makes these assumptions recoverable but does not satisfy the required standalone statement check."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "Restate the physical setup explicitly in the candidate statement: nonempty bounded smooth sound-soft domains I and O in R³ with connected exteriors and closure(I) contained in O; λ=k² and λ0>0 a Dirichlet eigenvalue on O minus closure(I) with full complex multiplicity m; sphere area normalization and the stated far-field convention; S_o=Id+ikF_o/(2π), B=S_o* (F_i-F_o), and Cσ=Re B+σ Im B with Hermitian parts and fixed sufficiently large σ>0. Define Q as the outer-obstacle physical total-field Neumann trace map and p_v as the outer normal derivative of the shell mode. Retain the signed citations as support for the proof rather than as substitutes for these statement hypotheses. The checked proof does not otherwise require a mathematical repair."
+}

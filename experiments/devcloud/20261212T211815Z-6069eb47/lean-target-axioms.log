@@ -1,0 +1,6 @@
+'InverseScattering.relative_trace_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.relative_projector_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.relative_two_recoveries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.relative_residual_absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.relative_floor_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.relative_angular_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]

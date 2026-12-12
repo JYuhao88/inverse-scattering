@@ -1,0 +1,22 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Replace the imported-hypotheses clause by an explicit assumption that there exist c∈R³ and λ>0 and, for every nonempty Ω_i, a real C³ vector field V_i defined on a neighborhood of cl Ω_i with (DV_i+DV_i^T)/2 ≥ λ Id on Ω_i. Retain the stated strict normal inequalities on the closed faces and the empty-face convention. Keep 3a149f01970ae68f as the proof citation for the multiplier identities. No further defect was found in the supplied argument under these expanded hypotheses.",
+  "verification_report": {
+    "summary": "Checked the proof sequentially and read both cited facts. With the escape-field assumptions imported from 3a149f01970ae68f, the strict pressure estimate, uniform C² oscillatory estimate, spectral counting, and one-sided hidden-patch argument are justified. Neither cited statement has the prohibited unproven conditional premise, and no external-paper references require checking. The submission nevertheless fails the required self-contained statement check because essential escape-field hypotheses are supplied only by reference.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement, first paragraph: 'Assume the hypotheses on c,λ,V_i of 3a149f01970ae68f'",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The cited fact supplies essential conditions not listed here: c belongs to R³, λ>0, and for each nonempty Ω_i there is a real C³ vector field V_i on a neighborhood of its closure satisfying (DV_i+DV_i^T)/2 ≥ λ Id on Ω_i. These regularity, domain, and coercivity conditions are needed for the uniform interior estimate and its Δ div V_i term. The explicit strict normal inequalities do not supply them. The precise fact citation makes the intended hypotheses recoverable, but does not meet the mandated self-contained statement requirement."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "D_{3−i}",
+    "Q_I",
+    "Q_I(y)",
+    "S_{I'}",
+    "V_{3−i}"
+  ]
+}

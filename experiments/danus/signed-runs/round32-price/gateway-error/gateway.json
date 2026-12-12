@@ -1,0 +1,11 @@
+{
+  "accepted": false,
+  "verdict": "error",
+  "error": "HTTP Error 500: Internal Server Error",
+  "undefined_symbols": [
+    "L+",
+    "P_{L+}",
+    "P_{L\u2212}(g\u2212a(\u03b2)",
+    "Q_{\u2212bar z}"
+  ]
+}

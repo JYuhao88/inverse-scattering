@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement specifies its hypotheses and geometric objects. Fact 902e6ecd2a0d4c4d supplies the required matched geometry, regularity, chamber boundary data, and single-frequency strict mass bound under the stated assumptions, including separate copies of bounded common-exterior pockets. The variable-vector-field identity has the correct correction term and boundary orientations; the two normal-sign hypotheses imply P >= bM. The outgoing multiplier has nonnegative exterior divergence and vanishing flux at infinity, giving the stated upper bound with constant (2R+1/k)^2. Substitution of the cited signed pressure identity gives exactly the claimed strict lower bound. For fixed geometric choices, the estimates are uniform in incident direction and yield M = O(1), local energy O(k^2), and physical normal-trace L1 norms O(k). Fact 2b323311752f47e9 provides the incompatible exponential lower bound uniformly near each limiting incident direction, excluding unbounded matching frequencies. Nonvanishing of the physical field in a fixed nonempty chamber and compactness of its Dirichlet resolvent then imply finiteness. The hidden-face special case follows with V_i = x-c and lambda = 1. Both directly cited fact statements match their uses and contain no prohibited conditional narrowing. No hard-prohibition violation, critical error, or gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Step 1 constructs fixed admissible geometries and observation points with independent drive phases for every prescribed direction; analytic dependence on direction supplies the compact sets E_n with summable exceptional areas. Step 2 justifies the scaled trace spaces, operator-norm limits, and exact cavity projection equations, including their signs and treatment of eigenvalue multiplicities. Step 3 correctly eliminates the interface traces and proves positivity of the coupling constant. Step 4 tunes the exact real self-interaction eigenvalue: the remaining interaction is O(tau^2), smaller than the chosen tau^(3/2) detuning. The resulting coefficient asymptotics establish growth of both real singular values uniformly on E_n, while the exterior far fields remain bounded at each fixed n. Step 5 supplies a valid variational convergence argument for smoothing by removal of solid, preserving the cavity mass bounds, far-field bounds, and stated geometric constraints. Step 6 applies the exact radiation identities correctly for complex differential polynomials and every real phase. Choosing the passage radii and rounding scales then gives both requested inequalities, the frequency constraints, and eventual validity on a full-measure set containing the prescribed directions. Enlarging the normalization region only increases the mass denominator. The statement is self-contained. The cited fact 1cc3efa01013b6d9 was read: its Steps 2 and 3 support the specific resolvent and radiation arguments used here, and its statement contains no prohibited conditional premise. No external-paper citations require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

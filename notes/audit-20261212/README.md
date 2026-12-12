@@ -1,6 +1,8 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[第三十一轮报告](round-thirty-one.md)给出[一般反射线与公共源](round-thirty-one-ray.md)、[无横向间隔的截断谱窗](round-thirty-one-window.md)、[十二项辐射检验](round-thirty-one-radiation.md)、[双差室谱恒等式](round-thirty-one-phase.md)及[双壁](round-thirty-one-attack.md)、[固定单壁](round-thirty-one-fixed.md)两类反驳。一般唯一性仍未解决。
+**后续进展**　[第三十二轮报告](round-thirty-two.md)给出[任意候选对的小片同号分离](round-thirty-two-push.md)、[双侧陷获时的高频分离](round-thirty-two-drift.md)、[双壁谱支和全模态反向延拓](round-thirty-two-spectrum.md)、[内球恢复](round-thirty-two-local.md)、[两壁响应奇异值](round-thirty-two-joint.md)和[固定单壁的最弱相位反驳](round-thirty-two-weak.md)。一般唯一性仍未解决。
+
+[第三十一轮报告](round-thirty-one.md)给出[一般反射线与公共源](round-thirty-one-ray.md)、[无横向间隔的截断谱窗](round-thirty-one-window.md)、[十二项辐射检验](round-thirty-one-radiation.md)、[双差室谱恒等式](round-thirty-one-phase.md)及[双壁](round-thirty-one-attack.md)、[固定单壁](round-thirty-one-fixed.md)两类反驳。一般唯一性仍未解决。
 
 [第三十轮报告](round-thirty.md)给出[双向波束及两实相下界](round-thirty-beam.md)、[任意外域截断的谱窗排除](round-thirty-window.md)、[两壁辅助出射解](round-thirty-slice.md)、[全夹层谱求和](round-thirty-phase.md)与[差异室散射能量矩阵](round-thirty-audit.md)。一般唯一性仍未解决。
 

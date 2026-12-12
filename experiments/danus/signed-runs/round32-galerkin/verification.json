@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The four cited facts support the auxiliary radiation identities, injectivity, coercive trace factorization, and factorial angular estimates with compatible hypotheses and normalizations; their statements contain no prohibited conditional premises. The rank-one evaluation term gives the leading singular value comparable to N. The uniformly bounded Galerkin projection makes the residual vanish whenever either input has low degree, establishing the squared factorial approximation error with rank at most L². The cap estimate and the two-atom harmonic-band separation give a uniform lower bound on every E_n; the enlargement m=n+O(n/log n) costs only an exponential factor in the factorial estimate. Min-max and the stated index comparisons therefore establish both bounds through the last singular value and the logarithmic asymptotic. The final fixed basis change and triangular estimate establish the stacked map's least singular value bound. The argument applies to every nonzero real shell mode without assuming nonzero normal-source radiation. No external-paper citations requiring retrieval or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

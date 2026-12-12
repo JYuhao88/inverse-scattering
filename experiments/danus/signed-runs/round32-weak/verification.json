@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and all six proof steps pass sequential verification. Step 1 establishes fixed cavity placements with independent complex drive phases for the prescribed directions and almost every direction; the compact sets E_n provide the required uniformity and eventual membership. Step 2 correctly identifies the interface trace space, proves the scaled Dirichlet-to-normal estimates, and derives the cavity projection equations with consistent signs and scaling. Steps 3 and 4 correctly eliminate the tube traces and tune the exact real cavity block: the remaining perturbation is O(tau^2), smaller than the chosen tau^(3/2) detuning. The resulting coefficient asymptotics yield growth of the minimum real quadrature norm, while the exterior trace and scattered far field remain bounded at each fixed n. Step 5 justifies convergence under removal-only smoothing using the common variational form, compactness, and uniqueness, preserving both estimates uniformly in direction and satisfying the stated geometric constraints. Step 6 correctly applies the radiation identities to complex-coefficient differential polynomials and all real quadratures, with constants independent of differential order. Fact 1cc3efa01013b6d9 was checked: its cited proof sections supply the applicable fixed-frequency resolvent argument and radiation identities, and its statement contains no unproven conditional premise. No external-paper references require retrieval. The final choices of aperture and rounding satisfy the prescribed tolerances and frequency proximity; summable exceptional areas give the asserted direction set. Enlarging the normalization region improves the bounds, and frequency proximity allows the stated exponential rates. No hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

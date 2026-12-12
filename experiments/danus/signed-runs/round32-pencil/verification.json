@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially under the geometric and normalization conventions of fact 38a289491f02e7c9. The outgoing layer construction gives a bounded analytic boundary operator whose real part is the coercive Laplace single layer plus a compact perturbation. The mixed Green identity yields the stated factorization with the correct 4π normalization, and injectivity of the exterior far-field map together with unitarity of S_o gives dense range of Q. The outgoing energy identity has the stated positive imaginary sign and identifies the boundary kernel with the full shell normal-trace space. The compactness argument establishes coercivity on its complement for sufficiently large fixed σ. Differentiation in λ gives the positive shell L² Gram form, hence the asserted negative crossing below λ0, the expansion including mixed terms, and positivity above λ0. The negative index is exactly the full shell multiplicity below the crossing and is preserved by pullback through the dense range of Q; compact selfadjoint spectral theory then gives the claimed eigenvalue count. Analyticity also gives the asserted norm estimate for Q. No angular spectral gap or Herglotz realization of individual shell modes is required. The cited fact's statement has no prohibited conditional premise, no external-paper references require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

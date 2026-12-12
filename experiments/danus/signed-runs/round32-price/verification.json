@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. In paragraph 1, holomorphic continuation gives the complex plane-wave coefficients and addition formula; the cross-evaluation argument is indeed -1. The alternating cross term and the fixed L2 perturbation h are negligible relative to D_L squared, uniformly in beta. The Legendre integral establishes the claimed nonreal growth rate, and the real formula follows by summing 2l+1. In paragraph 2, the uniform Bessel estimate, angular orthogonality, interior trace estimates, and bounded exterior Dirichlet-to-Neumann map yield the stated tail bound and assertion (i). In paragraph 3, extending the zero-Dirichlet total field by zero gives the stated outgoing single-layer representation, including for complex incidence. Smooth separation from an interior ball bounds its incident field by the physical Neumann trace. Positive radial Bessel norms and angular orthogonality then give the displayed inverse estimate and assertion (ii), without an interior nonresonance assumption. The two cutoffs and uniform Gram asymptotic imply cost asymptotic to N/sqrt(4*pi) for real z, and logarithmic cost N*arsinh(|Im z|)+o(N) otherwise, for unit beta. No second physical wall is used. There are no external-paper or fact_id citations to check, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

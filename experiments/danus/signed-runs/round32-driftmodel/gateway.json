@@ -1,0 +1,11 @@
+{
+  "accepted": true,
+  "fact_id": "645f7367342b70f2",
+  "undefined_symbols": [
+    "(s,z)",
+    "P_i(s,z)",
+    "P_i(x_1²+x_2²,z)",
+    "z_i+",
+    "z_i+1"
+  ]
+}

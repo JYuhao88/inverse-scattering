@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. In Step 1, the prescribed smooth meridians are regular even at the stationary heights. The two bands each give exactly one transverse seam circle, with outward-normal angle arctan(delta)=pi/N. The ordering in the intervening region and caps excludes additional intersections. The horizontal disk sections establish connected individual and full common exteriors. Each obstacle has a non-grazing exterior two-bounce segment; its opposite endpoint normals impose incompatible height inequalities on any weak star center. The normal-weight calculations establish strict positivity on the closures of both hidden faces about the same c=-4e_3 for sufficiently small delta. In Step 2, polynomial approximation with finite first-jet corrections preserves the seam circles, their normal angles, and the bounce endpoints and normals. Clearance and the nonzero endpoint vertical derivatives preserve the exterior segments. The simultaneous-level flow argument preserves the domains and the topology of the pair, while compactness preserves the hidden-face positivity. The added polynomial term retains all specified jets and breaks rotation about the only possible common axis. Regular polynomial zero sets give real-analytic boundaries. The statement of internal fact 3a149f01970ae68f was checked: it supplies exactly the claimed finite-frequency exclusion, its hypotheses hold with V_i=x-c and lambda=1, and its statement contains no prohibited unproven conditional premise. No external-paper citation requires verification, and no hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

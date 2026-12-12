@@ -1,0 +1,18 @@
+{
+  "accepted": true,
+  "fact_id": "29bea565e297f910",
+  "undefined_symbols": [
+    "C_H",
+    "C_{L'}",
+    "I+",
+    "M+",
+    "N+",
+    "X_k",
+    "Y_k",
+    "g_vol(ρ,z)",
+    "ik_m",
+    "j_{m,1}",
+    "j_{m,2}",
+    "j_{m,i}"
+  ]
+}

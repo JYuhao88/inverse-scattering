@@ -1,0 +1,15 @@
+{
+  "accepted": true,
+  "fact_id": "1cb48e84903e3c65",
+  "undefined_symbols": [
+    "A_{D₁(h)}(k,d)",
+    "A_{D₁}(k,d)",
+    "A_{D₂}(k,d)",
+    "U_{D₁(h)}",
+    "U_{D₁}",
+    "U_{D₁}(y;k,d)",
+    "V_z",
+    "c_z",
+    "q_{body}(y;k,−ω)"
+  ]
+}

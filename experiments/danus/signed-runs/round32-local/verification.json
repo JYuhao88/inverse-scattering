@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification for all three parts. The normal equations, distributional field map and injectivity are valid. The Bessel estimates, Green representation on an enclosing sphere and finite propagation of smallness give (1) with only an exponential-in-L loss beyond the stated factorial coefficient factor. Truncation at ceil(2N) then gives (2); its summation yields a unique distribution with the required partial-norm growth and image v. The upper cutoff trial proves the converse in (a). For (b), the normalized projector kernel is uniformly bounded and converges to the stated diagonal kernel, so dominated convergence applies also to complex measures. The lower and upper cutoffs squeeze the cost and leave o(N) norm outside the recovered low degrees; the intervening projection band also has o(N) norm. The single-atom concentration estimate, vanishing cross terms and approximation by finitely many atoms establish the angular weak limit, including arbitrary continuous parts. For (c), the cited chamber result supplies the Dirichlet eigenfunctions on every nonempty component. Continuation and the incident oscillation give independence of the real phases. Matching the incoming coefficient of the conjugated scattered field with a smooth Herglotz density gives the asserted two atomic coefficients, and (b) supplies both constants and the exclusion criterion. Fact aa7b4c8da7301a39 supports the Bessel estimate, and fact 902e6ecd2a0d4c4d supports the chamber step; both were read and neither statement triggers the conditional-premise chain prohibition. No external-paper citations require retrieval. The statement is self-contained, and no hard-prohibition violations, critical errors or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
