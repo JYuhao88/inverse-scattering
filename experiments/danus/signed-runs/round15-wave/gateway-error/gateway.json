@@ -1,0 +1,10 @@
+{
+  "accepted": false,
+  "verdict": "error",
+  "error": "HTTP Error 500: Internal Server Error",
+  "undefined_symbols": [
+    "J_j+J_{j+2}",
+    "J_{j+1}",
+    "R_{s\u2212h}"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The statement is self-contained, and all proof items were checked in textual order. The characteristic-coordinate integral equation has the stated PDE and boundary data; its factorial iteration bound proves existence and uniqueness on finite triangles for both ordered pairs. Differentiation and integration by parts establish the intertwining and initial-derivative identities. The Dirichlet operator B has a positive spectral lower bound, and the modified scalar energy gives estimates (2) uniformly in time and spectral parameter. The asserted regularity follows from the compactly supported smooth input and powers of B. Applying the transformation in the spatial variable and using triangle uniqueness correctly proves the symmetry and trace identity (3). The spectral estimates and the summable dyadic-block pairing bound establish (4) without assuming that spatial differentiation commutes with spectral projections. The boundary flux identity has the correct signs and vanishing boundary terms; the exponentially decaying norm of H makes its remaining time integral uniformly bounded. Extension by zero and density then yield the claimed estimate on every finite interval with a constant depending only on p. No external-paper or fact-graph citations require verification, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

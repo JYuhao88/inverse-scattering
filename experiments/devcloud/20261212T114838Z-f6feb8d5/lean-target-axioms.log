@@ -1,0 +1,6 @@
+'InverseScattering.seamConic_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.seamConic_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.seamConic_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.seamConic_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.seamConic_eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.seamConic_repeated' depends on axioms: [propext, Classical.choice, Quot.sound]

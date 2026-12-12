@@ -1,0 +1,27 @@
+Source HEAD 43e65ec0e5acb7e2ece54ebce915283b4581a8ec plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 11:48:50 UTC 2026
+lake env bash -c 'set -eu
+lake build InverseScattering.SeamConic
+sha256sum InverseScattering/SeamConic.lean | tee ../logs/source-sha256
+cat <<EOF | lean --stdin >../logs/lean-target-axioms.log
+import InverseScattering.SeamConic
+#print axioms InverseScattering.seamConic_five
+#print axioms InverseScattering.seamConic_six
+#print axioms InverseScattering.seamConic_cubic
+#print axioms InverseScattering.seamConic_mean
+#print axioms InverseScattering.seamConic_eliminate
+#print axioms InverseScattering.seamConic_repeated
+EOF
+cat ../logs/lean-target-axioms.log
+echo 0 > ../logs/lean-target-axioms-exit-code'
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [1024/1024] Built InverseScattering.SeamConic (1.8s)
+Build completed successfully (1024 jobs).
+fb91f7603551c8f52cbaacd527ceb8cf496b899ea4e5d13ab8df7aaab005bf38  InverseScattering/SeamConic.lean
+'InverseScattering.seamConic_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.seamConic_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.seamConic_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.seamConic_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.seamConic_eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.seamConic_repeated' depends on axioms: [propext, Classical.choice, Quot.sound]

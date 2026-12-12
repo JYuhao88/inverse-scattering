@@ -1,0 +1,20 @@
+{
+  "accepted": false,
+  "verdict": "error",
+  "error": "HTTP Error 500: Internal Server Error",
+  "undefined_symbols": [
+    "(t,t)",
+    "H_ss+(P(t)",
+    "H_ss+q(s)",
+    "H_tt",
+    "H_tt+P(t)",
+    "I+",
+    "K_ss",
+    "K_tt",
+    "T_{P\u2192q}",
+    "T_{q\u2192P}",
+    "Y_s(t,0)",
+    "Y_ss+P(s)",
+    "Y_tt+P(t)"
+  ]
+}

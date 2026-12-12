@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 correctly obtains the principal reflected lifts, derives the disk identities from spherical means for the auxiliary wave equation, and passes to contact limits using continuous derivative traces. Steps 2–4 establish independence on the stated supporting or strictly separated planes: clearing the weight permits real analytic continuation, the pole circles force the outgoing restriction to vanish, reflection gives whole-space uniqueness, and the far-field polynomial argument reduces precisely to the Helmholtz ideal. The singleton-contact restriction supplies the required connected planar continuation domain. Step 5 correctly deduces both signs and full-dimensional convex-hull interior from the positive common measure, and obtains the annihilator dimension and a real first-derivative direction from dependent complex gradients. Step 6 correctly computes the normalized spherical weights, bounds their transverse second moments, and combines Taylor estimates to obtain both stated constants. The four cited fact statements were checked against their uses; their lift, closure, and exit definitions agree with this proof, and no prohibited conditional-premise inheritance was found. No external-paper reference requires verification. No critical errors or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,24 @@
+Source HEAD 43e65ec0e5acb7e2ece54ebce915283b4581a8ec plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 11:46:51 UTC 2026
+python -c 'import sys,hashlib,runpy;from pathlib import Path;sys.path.insert(0,"experiments");paths=[Path("experiments/"+x+".py") for x in ("certify_measure_screen",)];Path("../logs/source-sha256").write_text("".join(hashlib.sha256(p.read_bytes()).hexdigest()+"  "+str(p)+"\n" for p in paths));runpy.run_path(str(paths[0]),run_name="__main__")'
+PASS q 33/5
+PASS bound 0 1/7 87/1000 None 1 0
+screen 0 1/7 ++++++++++++++++++++++++++++++++++++++++ 73
+PASS bound 1/7 1/6 12/125 11/50 1 0
+screen 1/7 1/6 ++++++++++++++++++++++++++++++++++++++++ 49
+PASS bound 1/6 1/5 29/250 53/200 1 0
+screen 1/6 1/5 +++++++++++++++++++++++++++++++++++++++x 42
+PASS bound 1/5 1/4 18/125 67/200 1 0
+screen 1/5 1/4 x++++++++++++++++++++++++++++++++++++++x 38
+PASS bound 1/4 3/10 22/125 83/200 1 0
+screen 1/4 3/10 x++++++++++++++++++++++++++++++++++++++x 50
+PASS bound 3/10 7/20 53/250 19/40 2 1
+screen 3/10 7/20 xx++++++++++++++++++++++++++++++++++++xx 84
+PASS bound 7/20 2/5 31/125 14/25 3 2
+screen 7/20 2/5 xxx++++++++++++++++++++++++++++++++xxxxx 41
+PASS bound 2/5 9/20 3/10 69/100 1 0
+screen 2/5 9/20 xxxxxxx+++++++++++++++++++++++++xxxxxxxx 49
+PASS bound 9/20 1/2 7/20 81/100 2 1
+screen 9/20 1/2 xxxxxxxxxx+++++++++++++++++xxxxxxxxxxxxx 341
+PASS all listed continuous exclusion regions

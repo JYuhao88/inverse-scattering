@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms the Volterra kernel construction and intertwining identity, the weak gluing and analytic continuation, and the uniform L2 transfer bound obtained from the spectral estimates and boundary multiplier identity. The radial change of variables and uniform outgoing asymptotics give the claimed lower bound and exclude o(1/r) behavior on every visible ray. Continuation through connected local exterior charts handles wall tangencies and proves the obstacle-intersection assertion, including the support-gap application. Uniform bounds on radial bands exclude distinct centers even when the second center approaches the side of the cone. For coincident centers, the endpoint conditions, exponential spectral-coefficient decay, and bounded extended eigenfunctions justify the analytic series argument excluding distinct radii. Fact 2e4c5ed757261f58 was checked for the exposed spherical seed used in the application; its statement contains no prohibited unproven conditional premise. No external-paper citations require verification, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

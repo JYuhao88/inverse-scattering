@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The radial-maximum identities imply the stated closed conditions without division by a field. Spherical-harmonic orthogonality gives the exact energy normalization, and orthogonal projection gives the joint lower bound, including zero remainders and polar directions. Both angular probability measures reproduce the required moments. The discrete positive kernels have no Fourier aliasing at the retained degrees and have strictly positive deconvolution denominators; column merging gives the claimed dimensions. The positive-square Hankel identity yields the displayed coefficient bounds, and the tail ratios justify all five error estimates uniformly for the stated cutoffs. Assigning scalar errors through the first mass recovers the physical contractions. The certificate expression is nonpositive on the resulting feasible vectors, whereas a Gram matrix plus an entrywise strictly positive matrix is positive there. Fact 7aadc4e486c0893e and its cited Hankel-identity source f8049371e158f35f were read and checked for the uses made here; no unproven conditional premise is inherited. The statement supplies its hypotheses, and no hard-prohibition violation or external-paper citation requiring retrieval was found. Verification used written mathematical reasoning without executing mathematical computations.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

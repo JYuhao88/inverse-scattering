@@ -1,0 +1,15 @@
+Source HEAD 43e65ec0e5acb7e2ece54ebce915283b4581a8ec plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 11:52:05 UTC 2026
+python -c 'import sys,hashlib,runpy;from pathlib import Path;sys.path.insert(0,"experiments");paths=[Path("experiments/"+x+".py") for x in ("certify_measure_cells","certify_measure_screen")];Path("../logs/source-sha256").write_text("".join(hashlib.sha256(p.read_bytes()).hexdigest()+"  "+str(p)+"\n" for p in paths));runpy.run_path(str(paths[0]),run_name="__main__")'
+q bounds [[6.9389462305068969726562500000000000000000000000000000000000 +/- 6.32e-60], [14.720381699734522724842822327673275140114128589630126953125 +/- 1.63e-59], [51.103753132915496826171875000000000000000000000000000000000 +/- 4.62e-59]]
+pass 1 5 6 {'nodes': 108, 'leaves': 48, 'depth': 7, 'gradient': 0} s 2.25
+pass 1 4 5 {'nodes': 203, 'leaves': 84, 'depth': 8, 'gradient': 0} s 6.62
+pass 1 15/4 4 {'nodes': 88, 'leaves': 38, 'depth': 7, 'gradient': 0} s 8.84
+pass 1 7/2 15/4 {'nodes': 139, 'leaves': 60, 'depth': 8, 'gradient': 2} s 12.52
+pass 1 10/3 7/2 {'nodes': 180, 'leaves': 68, 'depth': 8, 'gradient': 21} s 17.82
+pass -1 4 5 {'nodes': 1678, 'leaves': 611, 'depth': 11, 'gradient': 22} s 61.73
+pass -1 15/4 4 {'nodes': 366, 'leaves': 183, 'depth': 8, 'gradient': 0} s 69.87
+pass -1 7/2 15/4 {'nodes': 316, 'leaves': 149, 'depth': 8, 'gradient': 0} s 77.0
+pass -1 10/3 7/2 {'nodes': 849, 'leaves': 268, 'depth': 10, 'gradient': 77} s 104.02
+PASS all requested residual caps

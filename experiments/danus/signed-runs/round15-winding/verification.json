@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The cited facts 49b6143e6d110113 and 942e1124b70a988a supply the stated support geometry, principal lifts, derivative limits, real seed, integral estimates, reduced local equations, and conjugation symmetry; their statements contain no prohibited residual-narrowing premise. Step 1 correctly identifies the safe support-plane points and ordinary contact endpoints and constructs compatible scalar equations. Step 2 preserves the uniform radial exclusions under the modified homotopy and correctly uses boundary winding cancellation to obtain a nonzero degree on an angular side for any chosen opposite-sign pair. Step 3 establishes compactness for each selected fixed normal and transports the nonzero degree through every azimuth. Step 4 correctly defines additive degree contributions for clopen pieces, proves that a continuous angular lift forces their contributions to vanish, and extracts a compact connected subset without such a lift using nested chain classes and extension to a neighborhood. This subset covers every azimuth. The final opposite-sign-pair argument establishes the uniform sign alternative for every normal of that sign. The hypotheses and cited definitions suffice, no external-paper citation requires checking, and no hard-prohibition violation, critical error, or gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

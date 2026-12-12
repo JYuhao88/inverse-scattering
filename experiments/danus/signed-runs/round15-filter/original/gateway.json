@@ -1,0 +1,20 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Make the statement self-contained by listing the assumptions from ef894e878664b6fa: two nonempty bounded connected smooth sound-soft domains in R^3 with connected exteriors; the same incident plane wave exp(ik d dot x), k>0 and unit d; Sommerfeld scattered fields with identical full complex far fields; and an open transverse intersection arc whose common exterior wedge belongs to the unbounded common exterior and whose two exposed face germs lie on fixed ordinary real spheres down to the arc. Define rho=a, z=0 as the spheres' intersection circle, w=(rho+i z-a)/(rho+i z+a)=r exp(i theta), A and B as the wedge's boundary-ray angles, phi as the azimuth, and f_m as the transverse Taylor coefficients of psi=sqrt(rho) U for the chosen real phase U. Retain the fact citations as supporting references after explicitly stating these data.",
+  "verification_report": {
+    "summary": "The sequential proof checks support spherical-face propagation, the Fourier-mode recurrence, the reflection argument at the intermediate resonance, and the stated nonzero leading coefficient under the hypotheses and coordinate definitions imported from ef894e878664b6fa. Both cited fact statements were checked and contain no prohibited conditional narrowing. However, the candidate statement does not itself specify its physical hypotheses or define the transverse jet being constrained, so it fails the mandatory self-contained-statement requirement.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement: 'Use exactly the physical matching hypotheses and two local exposed spherical faces of ef894e878664b6fa' and the definition of f_n",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The statement delegates the physical matching assumptions and exposed-face configuration to another fact instead of listing them. It also refers to that fact's meridional angles and to f_n without defining the conformal chart or specifying that the Taylor expansion is for the gauged field psi=sqrt(rho) U. The precise citation makes these omissions recoverable, but does not satisfy the explicit requirement that the statement itself supply its hypotheses and notation."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "(b,j)",
+    "L+",
+    "f_{m−j}"
+  ]
+}

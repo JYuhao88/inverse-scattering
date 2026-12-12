@@ -4,7 +4,7 @@ import re
 
 from rebuild import HERE, LAST, PROJECT, REPO, ID, sha, proof_node, stable, structural_checks
 
-END = "97ef3931f40fb18a"
+END = "28ede84a31548f58"
 RUNS = REPO / "experiments/danus/signed-runs"
 
 
@@ -20,7 +20,7 @@ def main():
                     "round8-*/**/receipt.json", "round9-*/**/receipt.json",
                     "round10-*/**/receipt.json", "round11-*/**/receipt.json",
                     "round12-*/**/receipt.json", "round13-*/**/receipt.json",
-                    "round14-*/**/receipt.json"):
+                    "round14-*/**/receipt.json", "round15-*/**/receipt.json"):
         for receipt in RUNS.glob(pattern):
             detail = json.loads(receipt.read_text())
             if detail.get("verification_id") is None:
@@ -70,13 +70,14 @@ def main():
               "ContactJetBarrier", "ShapeWitness", "ContactOrientation", "SpecularAccess",
               "NineFifths", "RadialResponse", "ComplexDirectionGap",
               "WindowResponse", "ResonantLatitude", "ResponseCircleTest", "DyadicFluxCover",
-              "OutgoingPencil", "SheetBarrier", "ContactDiscriminant")]
+              "OutgoingPencil", "SheetBarrier", "ContactDiscriminant", "SeamConic")]
     files += [REPO/"experiments"/name for name in (
         "check_nine_fifths.py", "check_radius_two.py", "certify_window_axis.py",
         "certify_window_axis_integer.py", "certify_window_poles_near.py", "near_axis_table.py",
         "certify_window_annulus.py", "check_window_dyadic.py", "emit_flux_cover.py",
         "check_ball_199.py", "check_ball_bernstein.py", "check_ball_design.py",
-        "check_window_triangle.py", "certify_window_measure.py", "search_window_lift.py")]
+        "check_window_triangle.py", "certify_window_measure.py", "search_window_lift.py",
+        "certify_measure_screen.py", "certify_measure_cells.py", "certify_measure_forward.py")]
     files += [REPO/"InverseScattering.lean", REPO/"notes"/"lean-roadmap.md", REPO/"README.md"]
     files += sorted(HERE.glob("*.md"))
     repo = []

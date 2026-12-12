@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement specifies its hypotheses. Both cited fact files were checked; the finite boundary-order subargument in 50cd3dbf01d6f453 is independent of the comparison obstacle, and translation correctly extends it to arbitrary nonzero complex weights. Neither citation introduces an unproven conditional narrowing, and the far-field hypothesis of bc4270826eed634a is not improperly applied to a bounded component. The thin-gap argument is valid: the extended averaged derivative is C^{m-1}, its derivatives vanish on the accumulating open set and hence at the contact point, contradicting the nonzero normal trace of the leading harmonic polynomial. Both normal configurations are handled correctly. The solid-angle jump establishes connectedness of each wall, allowing local oriented coincidence to propagate to equality of the obstacles and identifying B with the entire exterior. Boundary Cauchy uniqueness justifies the normal-derivative variant. The perpendicular-ray argument, outgoing uniqueness, and boundary phase comparison correctly recover the incident direction and coefficient. The rigid-motion normalization and bounded-orbit argument establish the stated symmetry constraints, and the rotational-band hypotheses justify applying them to exclude antiperiodicity and the specified Fourier support. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

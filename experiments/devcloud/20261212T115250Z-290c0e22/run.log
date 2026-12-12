@@ -1,0 +1,10 @@
+Source HEAD 43e65ec0e5acb7e2ece54ebce915283b4581a8ec plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 11:53:02 UTC 2026
+python -c 'import sys,hashlib,runpy;from pathlib import Path;sys.path.insert(0,"experiments");paths=[Path("experiments/"+x+".py") for x in ("certify_measure_forward","certify_measure_cells","certify_measure_screen")];Path("../logs/source-sha256").write_text("".join(hashlib.sha256(p.read_bytes()).hexdigest()+"  "+str(p)+"\n" for p in paths));runpy.run_path(str(paths[0]),run_name="__main__")'
+pass 3 10/3 18/125 {'nodes': 621, 'leaves': 169, 'depth': 9, 'gradient': 148} s 19.6
+pass 20/7 3 18/125 {'nodes': 400, 'leaves': 111, 'depth': 8, 'gradient': 100} s 33.49
+pass 11/4 20/7 231/1000 {'nodes': 961, 'leaves': 209, 'depth': 9, 'gradient': 197} s 67.05
+pass 21/8 11/4 231/1000 {'nodes': 1415, 'leaves': 297, 'depth': 10, 'gradient': 285} s 114.68
+pass 5/2 21/8 231/1000 {'nodes': 2498, 'leaves': 487, 'depth': 10, 'gradient': 472} s 201.56
+PASS positive-angle residual caps

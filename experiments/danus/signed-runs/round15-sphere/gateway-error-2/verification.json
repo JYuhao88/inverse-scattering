@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially by text-only reasoning. The Volterra kernel construction, intertwining identities, and matching across the spherical patch establish the analytic continuation. The scalar energy estimates, spectral pairing bound, boundary-trace identity, and multiplier argument establish the uniform L2 transfer estimate; the change of variables and outgoing-field asymptotics give the uniform inverse-radius lower bound. The local exterior continuation argument handles wall tangencies and proves the ray-intersection obstruction without nesting. Uniform boundedness on radial bands excludes distinct centers under the stated ray-containment hypothesis. For a common center, the endpoint compatibility conditions, exponential spectral coefficient decay, and bounded continued eigenfunctions justify the contradiction excluding distinct radii. Fact 2e4c5ed757261f58 was checked for the exposed spherical-seed application and the required conditional-premise chain check. No external-paper citations require verification, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
