@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The proof was checked in textual order, including local convex ray geometry, isolation near the finite supporting face, the reflected transport construction, the lacunary wave lift and coefficient extraction, and the final component and matching arguments. The four cited fact files were read; their uses are supported by their statements or supplied proofs, and their statements contain no prohibited conditional narrowing. No mathematical error was identified in the argument conditional on the explicitly assumed propagation input. However, the mandatory external-reference verification could not be completed, so the strict zero-gap acceptance criterion is not met. This verdict does not establish that the conditional theorem is false.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement: precise external input attributed to Vasy, Definition 1.1 and Theorem 8.1; proof paragraphs applying propagation to the total-field and error lifts",
+        "issue": "The required source comparison remains unverified. Neither search_arxiv_theorems nor built-in web search is available in this session; attempted literature retrieval also failed because network access and the browser host were unavailable. Consequently, the cited definition and theorem, their smooth-boundary specialization, and their energy b-wavefront regularity conventions could not be compared with the stated input. In particular, the attribution of propagation for locally H1 Dirichlet solutions with smooth forcing, the specified glancing continuation laws, and the inference of arbitrary time and tangential H1 regularity has not been independently checked against the paper. The propagation input is explicitly a hypothesis of the candidate statement, so this is an incomplete mandatory reference check, not evidence of a false hypothesis, a nonexistent paper, or a demonstrated theorem misapplication."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "Make the cited paper text available and repeat the required external-reference check with the mandated theorem-search and web-search capabilities. Compare Definition 1.1 and Theorem 8.1, together with the definitions of the energy b-wavefront spaces and the smooth-boundary glancing specialization, against the precise assumed input and its use for the lacunary H1 lifts. No independent mathematical repair to the conditional argument was identified in this verification."
+}

@@ -1,0 +1,3 @@
+'InverseScattering.contactOrientation_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contactOrientation_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contactOrientation_global' depends on axioms: [propext, Classical.choice, Quot.sound]

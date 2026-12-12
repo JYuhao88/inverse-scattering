@@ -1,0 +1,10 @@
+{
+  "accepted": false,
+  "verdict": "error",
+  "error": "HTTP Error 500: Internal Server Error",
+  "undefined_symbols": [
+    "(y,t)",
+    "H_I(n(v)",
+    "H_I(n)"
+  ]
+}

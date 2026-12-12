@@ -1,0 +1,4 @@
+'InverseScattering.specularAccess_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.specularAccess_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.specularAccess_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.specularAccess_decay' depends on axioms: [propext, Classical.choice, Quot.sound]

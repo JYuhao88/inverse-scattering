@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. For each fixed d, Sard's theorem and almost-everywhere differentiability supply the initial normal. Differentiability fixes the transverse projection of every contact, and analytic continuation along the resulting line, together with compactness, makes the contact set finite. Regularity of the projected normal gives f_aa<0, permitting analytic elimination of a. The finite-order derivative bound and countable implicit-graph cover justify excluding the exceptional slopes. At a remaining slope, the persistent derivative identities imply F_bb<=0 locally; the Schur-complement identity then gives concavity of the original graph and local convexity of the domain closure. Compactness and the ordering of finitely many analytic height branches yield an open interval of good normals inside every prescribed interval, proving the asserted open dense subset. For the segment assertion, the perturbed maximum gives the stated strict supporting inequality and positive definite second fundamental form. Its cluster points minimize d on the original support face; goodness makes that minimizer unique, while in the convex case a subsequence selects an allowed minimizer. The support deficit is o(epsilon), c=epsilon+O(epsilon^2)>0, and n dot nu tends to one, so the chosen lengths tend to zero and their endpoints exceed H. Positive outward supporting-plane component keeps the whole segment exterior. The connectedness hypotheses and the local-convexity part of goodness are not needed for this last construction; their absence from that argument is harmless. The named standard theorems are used with valid hypotheses. No external-paper citations, fact_id citations, or hard-prohibition violations occur. The statement is self-contained.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

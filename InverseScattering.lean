@@ -68,6 +68,7 @@ public import InverseScattering.ConfocalCoreIndex
 public import InverseScattering.ConjugateMeridianLayer
 public import InverseScattering.ContactHeightSeparation
 public import InverseScattering.ContactJetBarrier
+public import InverseScattering.ContactOrientation
 public import InverseScattering.ContactOverlapBall
 public import InverseScattering.ConvexCarrierEscape
 public import InverseScattering.ConvexShellBand
@@ -349,6 +350,7 @@ public import InverseScattering.SpectralBarrierVariance
 public import InverseScattering.SpectralModeLocalization
 public import InverseScattering.SpectralObstruction
 public import InverseScattering.SpectralWeights
+public import InverseScattering.SpecularAccess
 public import InverseScattering.SpecularSupportInvariant
 public import InverseScattering.SphericalPhaseFactor
 public import InverseScattering.SphericalRadialTranscendence

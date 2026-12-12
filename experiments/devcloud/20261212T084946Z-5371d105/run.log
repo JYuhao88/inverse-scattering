@@ -1,0 +1,23 @@
+Source HEAD 700106733bff872f4522025e7580b3bec77b9562 plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 08:49:56 UTC 2026
+lake env bash -c 'set -eu
+lake build InverseScattering.SpecularAccess
+sha256sum InverseScattering/SpecularAccess.lean | tee ../logs/source-sha256
+cat <<EOF | lean --stdin >../logs/lean-target-axioms.log
+import InverseScattering.SpecularAccess
+#print axioms InverseScattering.specularAccess_support
+#print axioms InverseScattering.specularAccess_unique
+#print axioms InverseScattering.specularAccess_escape
+#print axioms InverseScattering.specularAccess_decay
+EOF
+cat ../logs/lean-target-axioms.log
+echo 0 > ../logs/lean-target-axioms-exit-code'
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [2017/2017] Built InverseScattering.SpecularAccess (2.6s)
+Build completed successfully (2017 jobs).
+60d7307a1f73795357df60e561dffa0ab821fd8a0c5bec09ac2999f2727d4fba  InverseScattering/SpecularAccess.lean
+'InverseScattering.specularAccess_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.specularAccess_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.specularAccess_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.specularAccess_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
