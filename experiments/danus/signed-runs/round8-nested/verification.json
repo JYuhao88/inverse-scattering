@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement specifies its hypotheses, including distinct matching directions with fixed n and no separation requirement. The strictly nested implication of fact f487807b16567fc2 applies to these hypotheses, supplies the shell-mode and outer-layer reduction, and has no inherited unproven conditional premise relevant to this application. Independence of the incident plane waves and the fixed-shell elliptic estimate justify the initial independence and source bound. Tensor divided-difference interpolation controls clustered coefficients without angular separation. The support-point construction, analytic wall patch, contour estimate, and rescaled moment lower bound establish (1) uniformly by contradiction. The optical identity and interpolation yield exponentially small far field, allowing the outgoing and incoming representations with the same source. Outside the compact chord union, the absence of opposite source rays gives the uniform nonstationarity needed for the Gaussian contour estimates; the additional Fourier decay makes inversion valid and establishes (2), including fixed derivatives. Finally, the real quadratic-form min-max argument supplies n real shell modes, and localization gives a common cutoff and exponentially small residual for every permitted comparison geometry. The spectral theorem then proves (3), the window-dimension assertion, and the stated H1 localization with constants independent of the comparison geometry. No external-paper citations require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

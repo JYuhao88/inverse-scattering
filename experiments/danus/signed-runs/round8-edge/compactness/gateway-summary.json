@@ -1,0 +1,30 @@
+{
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "4bde2208cbf979a6",
+    "undefined_symbols": [
+      "A_{j,n}",
+      "A_{j,n}(∂_j)",
+      "E_{1,n}",
+      "E_{2,n}",
+      "E_{i,n}",
+      "F_{j,n}",
+      "N+",
+      "Q_{i,n}",
+      "U_{i,n}",
+      "W_i",
+      "W_{i,n}",
+      "X_i",
+      "X_{1,n}",
+      "X_{2,n}",
+      "X_{i,n}",
+      "q_{i,n}",
+      "q_{j,n}",
+      "t_{i,n}"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": true,
+  "verification_id": "5c7450c277c0caae",
+  "verifier_dir": "/private/tmp/round8-edge.jWN4g8/danus-verifier-_1dgpl95"
+}

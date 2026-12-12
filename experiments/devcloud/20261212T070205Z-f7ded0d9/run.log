@@ -1,0 +1,19 @@
+Source HEAD f210d0ddf02f364cb5772c851d81f2c6b8ff707f plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 07:02:15 UTC 2026
+lake env bash -c 'set -eu
+lake build InverseScattering.TraceIdeal
+sha256sum InverseScattering/TraceIdeal.lean | tee ../logs/source-sha256
+cat <<EOF | lean --stdin >../logs/lean-target-axioms.log
+import InverseScattering.TraceIdeal
+#print axioms InverseScattering.traceIdeal_of_local
+#print axioms InverseScattering.traceIdeal_of_jet_spanning
+EOF
+echo 0 >../logs/lean-target-axioms-exit-code
+cat ../logs/lean-target-axioms.log'
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [1446/1446] Built InverseScattering.TraceIdeal (1.6s)
+Build completed successfully (1446 jobs).
+bc27b8f12f4aa4aa8390f81bdb22e0e435310f17e5d5c45aa1c8e68b2401fc17  InverseScattering/TraceIdeal.lean
+'InverseScattering.traceIdeal_of_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.traceIdeal_of_jet_spanning' depends on axioms: [propext, Classical.choice, Quot.sound]

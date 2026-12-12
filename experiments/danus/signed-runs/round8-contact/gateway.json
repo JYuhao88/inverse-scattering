@@ -1,0 +1,12 @@
+{
+  "accepted": true,
+  "fact_id": "db301f2adb6e91dd",
+  "undefined_symbols": [
+    "U_{t_j}",
+    "U_{t₀}",
+    "ds_p",
+    "ds_x",
+    "ds_x(v)",
+    "ds_{x_j}"
+  ]
+}

@@ -1,0 +1,34 @@
+---
+fact_id: 7be2dcff33ece8f3
+problem_id: single-wave-uniqueness
+author: audit-speed-eight
+predecessors: [0a3711a83355301d, b4b702444e42142e, 9d71444d41fcc25a, f487807b16567fc2]
+glossary_introduces: {}
+external_refs: []
+---
+
+## statement
+First-order escape of the whole double-resonant layer space from every pure exponential, with no direction cutoff and the inner obstacle fixed. Let I,O be bounded connected nonempty smooth obstacles in R³ with connected exteriors, cl I⊂O and connected shell Q=O minus cl I. Let k>0 and assume the real Dirichlet eigenspace at k² of Q has dimension exactly two. Write F_w for the outgoing single layer (kernel exp(ik|x−y|)/(4π|x−y|)) on ∂O of the outward normal derivative of a complex shell mode w, restricted to O. Let E₀ be the complex image of all these modes. Set E_{j+1}={f∈E_j: all ∂_i f∈E_j}. Suppose ∩ E_j has complex dimension one. Its generator after scaling is p(x)=exp(λ₀·x), λ₀·λ₀=−k² bilinearly. For any entire Helmholtz incident a write U_I[a] for the exterior solution with zero Dirichlet trace on ∂I and outgoing correction to a. Let q be the outer normal derivative on ∂O of U_I[p]. Define a real exceptional velocity space on ∂O by
+  B={real smooth v: v q lies in the complex space {U_I[(μ·x)p]|∂O : μ∈C³, μ·λ₀=0}}.
+Then dim_R B≤2.
+
+Take any smooth one-parameter outer deformation O(t) with O(0)=O and real normal velocity v outside B at zero, holding I and k fixed with full shell multiplicity two retained at k². Assume admissibility, strict nesting and shell connectivity persist. For any fixed nonempty ball B₀ with cl B₀⊂I write E(t) for the corresponding two-mode outer layer image, restricted to B₀. As real t→0,
+  D(t)=inf_{0≠f∈E(t), λ∈C³} ||∇f−λf||_{L²(B₀)}/||f||_{L²(B₀)}
+satisfies c|t|≤D(t)≤C|t| for some c,C>0. No dispersion constraint on the trial λ is needed. Moreover if S=∂O is real analytic, the analytic arc can be chosen with such a velocity and simultaneously with the conclusion of all-frequency uniqueness on its punctured interval: for every t≠0 sufficiently small, every κ>0, every z∈C³ with z·z=1 and every bounded smooth nonempty connected competitor with connected exterior, equality of full complex scattered far fields with O(t) for the one exp(iκ z·x), sound-soft and Sommerfeld outgoing corrections, implies equality of domains. This does not rule out matching at t=0.
+
+## proof
+Use smoothly transported bases of the two-dimensional eigenspaces along the deformation, from the fixed-domain spectral cluster as in 9d71444d41fcc25a (outer component variation as in 0a3711a83355301d). Pullback of the smooth domains and the contour inverse on H²∩H¹₀ give smooth dependence, with higher regularity by elliptic estimates, in particular smooth dependence of normal derivatives. Write F_t c for the layer of the mode with coefficients c. The maps into H¹(B₀) are smooth in t by separated kernels. They are injective: zero on B₀ gives zero throughout the connected O(t), then the exterior layer has zero trace and is zero by outgoing uniqueness, and the jump forces zero Neumann data for the mode on the outer wall; zero Cauchy uniqueness gives the zero mode. Hence they have uniform lower L² bounds on unit coefficient vectors locally in t.
+
+The stable line is invariant under the partial derivatives, so has the exponential generator stated, by connectedness and Helmholtz. Conversely any pure exponential in E₀ belongs to that line. Choose c₀ with F₀ c₀=p. The physical total U_I[p] equals the associated mode in Q and has zero trace on ∂O by the single-layer jump gluing of b4b702444e42142e. Thus q is nonzero on a dense open subset by zero Cauchy uniqueness. Multiplication by q preserves complex independence of any family of real functions independent over R, since real functions independent over R are independent over C. The complex target space has dimension at most two, proving dim_R B≤2.
+
+Consider the residual R(t,c,λ)=∇(F_t c)−λ F_t c in L²(B₀). Fix a complex linear form ℓ on coefficients with ℓ(c₀)=1, and use ℓ(c)=1 near the only possible limiting line. The derivative of R at (0,c₀,λ₀) in (c,λ), on increments (a,μ) with ℓ(a)=0, is injective. Indeed its kernel would give
+  F₀ a=(α+μ·x)p
+first on B₀ by taking the gradient after division by p, then throughout O. The span with p is invariant under all partial derivatives. By stable dimension one, μ=0, and ℓ(a)=0 and injectivity force a=0. Thus this linear derivative is bounded below.
+
+Testing with c₀,λ₀ proves the upper bound. If the lower bound fails, choose nonzero t_j→0 and trials giving residual ratio o(|t_j|). Initially set ||c_j||=1. Then λ_j are bounded by the residual and uniform layer gradient bounds and lower norm bound. On a subsequence the limit must give the stable line, so after rescaling ℓ(c_j)=1 we have c_j→c₀ and λ_j→λ₀. The residual at t=0 for these trials is O(|t_j|) by smoothness. The lower bound for the derivative just proved and differentiability imply |c_j−c₀|+|λ_j−λ₀|=O(|t_j|). Passing to limits of the difference quotients a,μ in the full first-order equation gives, for w_t with coefficients c₀+t a and F(t)=F_t(c₀+t a),
+  F'(0)=p'=(α+μ·x)p
+on B₀, hence throughout O by continuation at fixed interior points. Here F(t) is viewed on the entire O(t) when evaluating away from the moving wall. Each derivative solves Helmholtz, so μ·λ₀=0.
+
+For clarity, the following transfer avoids differentiating a singular moving potential at its own support. Let R_i(t) denote the outgoing layer on the FIXED inner wall of ∂_{ν_I}w_t, normal pointing out of I. Green representation for w_t with zero traces gives F(t)=R_i(t) in I and F(t)=w_t+R_i(t) in the moving shell. Consequently p'=R_i'(0) in I by the just obtained equality, and continuity and outgoing uniqueness give U_I[p']=p'−R_i'(0) outside I. In Q at fixed points this is precisely the Eulerian derivative of w_t. Its trace from Q on ∂O equals −v q by differentiating the transported zero Dirichlet condition there. Since the term αp gives zero total trace there this forces v∈B, a contradiction. The argument holds for arbitrary fixed B₀ as stated.
+
+Finally in the construction of 0a3711a83355301d the initial real normal velocities are the correction of the bracket B(X)+P(X)H(X) in that proof by a fixed three-dimensional space of analytic functions, using the projection to the kernel of the three independent first-order resonance constraints. Here B(X) denotes the marked perturbation function of that proof, unrelated to the exceptional velocity space. As H varies, the image has infinite-dimensional affine span since P>0 on the real surface and the uncorrected range is dense in C∞. Choose the central parameter with corrected velocity outside the exceptional finite-dimensional space and shrink its open ball to retain this. The Baire eliminations in that proof hold in every such open ball and all the geometric margins are obtained by shrinking the time interval. This yields the required arc.

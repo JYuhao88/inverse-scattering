@@ -2,6 +2,8 @@
 
 ## 12 December 2026
 
+The [eighth-round build](20261212T070229Z-a41df495/run.log) completed 4,073 jobs, retaining the deprecated import warning in TwistingRimPeriod. The [source hashes](20261212T070229Z-a41df495/source-sha256) cover TraceIdeal and the umbrella import. The [focused build](20261212T070205Z-f7ded0d9/run.log) completed 1,446 jobs with [two axiom checks](20261212T070205Z-f7ded0d9/lean-target-axioms.log) for the algebraic ideal argument. The first focused run 20261212T070130Z-708f2bfd failed before the multiplication map and maximal ideal application were corrected.
+
 The [final seventh-round build](20261212T063745Z-e97b5430/run.log) completed 4,070 jobs, with the existing deprecated import warning in TwistingRimPeriod. Its [manifest](20261212T063745Z-e97b5430/source-sha256) covers both new modules and the final umbrella. [QuarticGap](20261212T063713Z-2406e177/run.log) completed 826 jobs and [four axiom checks](20261212T063713Z-2406e177/lean-target-axioms.log). [InwardDiskJet](20261212T062415Z-c11bba7a/run.log) completed 1,084 jobs and [six axiom checks](20261212T062415Z-c11bba7a/lean-target-axioms.log). Only standard axioms occur. The [earlier integrated run](20261212T062415Z-1ef53031/run.log) covered the umbrella before QuarticGap. [Proof boundaries](../../notes/audit-20261212/round-seven.md)
 
 The [integrated sixth-round build](20261212T060216Z-c285f97f/run.log) completed 4,068 jobs. The [focused AxialSourceBarrier build](20261212T060216Z-2b7abeee/run.log) completed 1,994 jobs. [Nine axiom checks](20261212T060216Z-2b7abeee/lean-target-axioms.log) use only the standard three axioms. [Source hashes](20261212T060216Z-2b7abeee/source-sha256) · [Scope of the proof](../../notes/audit-20261212/round-six-tube.md)

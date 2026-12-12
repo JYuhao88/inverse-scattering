@@ -1,0 +1,2 @@
+'InverseScattering.traceIdeal_of_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.traceIdeal_of_jet_spanning' depends on axioms: [propext, Classical.choice, Quot.sound]

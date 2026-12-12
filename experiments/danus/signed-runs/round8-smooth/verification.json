@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification under the stated smoothness, connectedness, incidence and radiation hypotheses. The local common divisors agree up to real analytic units, and their real zeros yield sign-changing regular common zero patches. Trivializing their sign cover from the top of the tubular collar produces a nonempty negative region if all patches remain near the wall; the justified H1_0 restriction and vertical Poincare estimate contradict the Helmholtz energy identity. This supplies the required compact detector strictly inside the common exterior without analytic continuation across the wall or curvature bounds on varying graphs. Fact 8aa7ee5edd537d51 supplies the applicable C1 shape continuity, static positivity and uniform far-zone bounds. The interior preparation and resultant arguments from db301f2adb6e91dd apply on this detector; the proof supplies the additional holomorphic parameter dependence and continuity of frequency derivatives under C1 shape variation. These give local analytic defining functions for each fixed obstacle and, by low-frequency exclusion, nonzero finite-order frequency derivatives. Compactness and Rolle's theorem yield the stated locally uniform frequency bound. The exposed-patch argument, nested separation from 2eaf68c70e7b4b0e, and analytic-wall criterion used in 89c8799ea25867de establish the comparison consequences. The cited fact statements introduce no prohibited unproven narrowing, and no hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

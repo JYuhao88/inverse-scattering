@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Smooth spectral transport and layer injectivity provide uniform coefficient-to-function bounds. The stable-line hypothesis identifies the unique exponential line and makes the normalized residual derivative injective. Nonvanishing of q on a dense open set and complex independence of real independent functions establish dim_R B <= 2. Uniform gradient and norm bounds control all trial exponents without a dispersion restriction; compactness and the residual derivative bound then justify the first-order contradiction argument. The fixed inner-wall Green representation has the stated signs and identifies the differentiated shell mode with U_I[p']; its outer trace is -v q, forcing v into B if the lower bound fails. The upper bound follows from the fixed initial trial. The statements and relevant proof constructions of 9d71444d41fcc25a, b4b702444e42142e, and 0a3711a83355301d support their uses and contain no prohibited conditional narrowing. The last construction admits an open parameter ball of velocities outside B, on which its cited Baire argument retains simultaneous all-frequency uniqueness. No external-paper citations or hard-prohibition violations require additional findings.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 establishes joint analytic continuation and uniform exclusion of exterior zeros at small frequencies. Steps 2–3 correctly use Weierstrass preparation, resultants, bounded monic common factors, and harmonic leading terms to detect exterior real zero surfaces and obtain persistence away from the wall. Step 4 establishes the closed real analytic exceptional set, uniformly bounded fixed-direction frequency counts, and finitely many full angular slices; Step 6 supplies the asserted dimension bound. Step 5 correctly applies exposed-patch and touching arguments, excludes frequencies tending to zero for interior matches, and converts closing gaps into persistent exterior zero patches. The finite analytic sign partition and tangent-derivative argument in Step 6 establish positive clearance at each fixed experiment, completing the fixed-direction conclusion. The four cited fact files were checked for the specific statements and proof portions used; their hypotheses fit these applications and their statements introduce no prohibited conditional premise. No external-paper citations require verification. The statement is self-contained, and no hard-prohibition violation, critical error, or gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

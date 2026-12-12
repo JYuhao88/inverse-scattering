@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and all four proof steps pass sequential verification. Step 1 correctly removes the frequency restriction by the harmonic lift u(x)e^{ks}; coercivity depends on geometric smallness alone, while the lifted norm may depend on k. The four-dimensional H5 estimates supply the required boundary evaluations and first parameter derivatives without shrinking the indicated imaginary widths. Step 2 establishes the Fredholm formulation and justifies unique continuation for the special complex pullback coefficients through the continued fundamental kernel and local holomorphic ambient representations. Step 3 removes interior poles using remote volume loads and unique continuation for both the operator and its bilinear transpose. Its face argument correctly selects a fixed remote load outside the hypothetical limiting range and obtains a contradiction by normalization and compactness; it does not assume uniform inverse bounds in k. Step 4 supplies the boundary Runge approximation through the transpose Green identity and connected complement. Analytic Cauchy data give arbitrary finite density jets at interior shifts, while the rescaled affine construction gives a nonzero density value at each face point. Boundary regularity and finite-dimensionality then yield the stated surjectivity. Both cited facts, da5aa00172d0c2a5 and 8aa7ee5edd537d51, were read: the former supports the local continuation construction, and the latter contains the required compact spherical DtN multiplier estimate. Neither cited statement contains an unproven residual-narrowing premise. No external-paper citations require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -369,6 +369,7 @@ public import InverseScattering.ThinMirrorTraceProbe
 public import InverseScattering.ThinShellCurvaturePotential
 public import InverseScattering.ThirdAnnularPhase
 public import InverseScattering.TiltedSectionEscape
+public import InverseScattering.TraceIdeal
 public import InverseScattering.TraceODEWitness
 public import InverseScattering.TracePerturbation
 public import InverseScattering.TraceWitness
