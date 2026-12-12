@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 correctly combines the projected Dirichlet estimate, independence of the radiation moments, and the exterior Green representation to obtain uniform compact bounds. Steps 2 and 3 establish exponential decay by distant holomorphic estimates and harmonic propagation, then obtain the smooth trace-pairing estimates using the shrinking collar and finite-order boundary construction. Step 4 correctly normalizes the angular kernel vector, identifies its leading plane-wave trace, and derives the singular-value expansion and projection limits. The statements and relevant proofs of facts 37d9d24eefeade40 and d5caf61756e49900 were checked: their hypotheses match the application, and neither cited statement contains an unproven conditional narrowing. No external-paper references require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

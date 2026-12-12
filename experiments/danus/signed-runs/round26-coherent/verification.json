@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially, including its self-contained hypotheses and the hard-prohibition checks. Step 1 establishes the exponential patch estimate and the unequal-modulus case. Steps 2–3 justify the differential elimination and its exhaustive alternatives: a quantitatively invertible local system, or a polar metric with an integer azimuthal frequency. The analytic continuation and antipodal symmetry arguments establish the global exceptional representation and vanishing at both poles. Step 4 proves the exact kernel and the exponential estimate on its complement; its explicit exponential-sum example also justifies the absence of a nonzero polynomial first-order angular relation. Checked internal fact d5caf61756e49900, including its relevant proof identities and predecessor context: its physical hypotheses match, its pure-translation estimate applies to exact positive degrees, and no prohibited conditional narrowing is inherited. Step 5 correctly combines the angular estimate, shell projection estimate, and factorial moment tails to obtain the trace bound and singular-value count. Step 6 controls the exceptional value through the layer representation and plane-wave evaluations, and its summable perturbation argument for the associated Legendre recurrence proves the consecutive-degree bounds. The basis-change and singular-Gram conclusions follow with the stated dimensions and norms. No external-paper citation requires retrieval. No critical errors or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

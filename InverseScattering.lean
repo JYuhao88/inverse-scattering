@@ -11,6 +11,7 @@ public import InverseScattering.AnalyticOrdinateRoot
 public import InverseScattering.AngularIntervalPoincare
 public import InverseScattering.AngularJetOrder
 public import InverseScattering.AngularMeridianPolynomial
+public import InverseScattering.AngularTraceJets
 public import InverseScattering.AngularWallCorrection
 public import InverseScattering.AnnularModeCutoff
 public import InverseScattering.AnnularTraceLimit
@@ -62,6 +63,7 @@ public import InverseScattering.ComplexEscape
 public import InverseScattering.ComplexDirectionGap
 public import InverseScattering.ComplexRaySpeed
 public import InverseScattering.ComplexSourceDecay
+public import InverseScattering.CircularConeResidue
 public import InverseScattering.ComponentMonodromyAveraging
 public import InverseScattering.CompressedTrace
 public import InverseScattering.CommonExteriorChamber

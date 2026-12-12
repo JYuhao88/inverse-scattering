@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The statement supplies its hypotheses explicitly. The cited facts d6794240e69bd69e, 8aa7ee5edd537d51 and 1c4f9d5e02d60583 were read and checked for applicability and unproven conditional premises; none introduces a prohibited premise. In Step 1, positive definiteness gives the connected negative well and regular oval surface. The public-seam condition and the open-and-closed continuation argument place this surface on the exposed comparison wall, so both phases vanish there without continuation through hidden exterior components. Smooth convergence and the leading harmonic expansion then give T_n(A)g=0. The finite-order boundary argument applies to every nontrivial real phase projection independently of a bending bound; compactness over complex-zero boundary points, frequencies and unit phases supplies the uniform order bound. In Step 2, harmonic reflection, the factorial-coefficient recurrences and their compatibility yield the stated integer-factor contradiction, proving that D_n is not identically zero for every n>2. In Step 3, the supplied coefficient formula yields the four displayed determinants. Their zeros exclude degrees three through five and force AB=20/9 at degree six, hence ratios 5:4 or 4:5. Together with the uniform order bound and determinant nonidentity, this gives a finite algebraic list. The displayed differential identities also verify that W and W(R_4+R_2) are independent harmonic polynomials of degrees three and seven, odd in s and vanishing on the entire stated plane and waist. No external-paper citations require retrieval. Verification used written mathematical reasoning without executing mathematical computations.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

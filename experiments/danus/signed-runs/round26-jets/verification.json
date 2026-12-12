@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification, with C a sufficiently large fixed constant depending on the fixed data. Step 1 correctly proves strict growth of the derivative-stack ranks until saturation, the rational-field sufficient condition by meromorphic descent to CP¹, and the two-function specialization using antipodal symmetry. Step 2 correctly reduces mixed jets, tracks their weights, and obtains the codimension bound d(d+1), where d=m−h₀, by completing the leading jet equations at one point. Step 3 correctly combines the normalized first-order differential inequality, Sobolev interpolation, and the explicit great-circle interpolation argument to obtain exponential coercivity on that subspace. In Step 4, the cited fact d5caf61756e49900 was read: its orthogonal Dirichlet estimate, moment differentiation identity, and finite-dimensional factorial approximation argument extend as stated to arbitrary multiplicity without physical matching. Its statement contains no prohibited unproven residual premise. The band width of order N/log N preserves the exponential lower bound while allowing the factorial tail estimate, giving the trace bound on the same subspace. The min-max conclusion follows. No external-paper citations require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

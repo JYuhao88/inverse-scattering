@@ -1,0 +1,21 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Provide an accessible copy or verifiable transcription of Morrey pp. 210–212, 266, and 271–277, including Theorem 6.7.6′ and its referenced definitions and hypotheses, and repeat the external-reference check. Confirm explicitly that negative boundary weights permit the order-m full-jet boundary operator and that the Taylor-subtracted system satisfies the theorem's normalization. Alternatively, supply a complete proof of the exact analytic boundary regularity result used here. No separate defect was identified in the remaining arguments.",
+  "verification_report": {
+    "summary": "The proof was checked sequentially. Fact 0d5860fa7b64ae11 has matching hypotheses, supplies the entire field and its nontriviality, and has no prohibited conditional premise in its statement. The normalization, real factorization, hodograph transformation, principal-symbol calculation, complementing-condition calculation, and degenerate-locus arguments are consistent. However, the essential external analytic boundary theorem could not be independently checked. Acceptance is therefore withheld under the strict verification rule; this is an unresolved reference-verification gap, not a demonstrated counterexample to the statement.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Step 2, Morrey Theorem 6.7.6′ and Definitions 6.1.1–6.1.3; applications in Steps 3 and 4",
+        "issue": "The claimed specialization of Morrey's boundary analyticity theorem remains unverified against its source. In particular, the proof needs the theorem to allow full boundary jets of order m with negative boundary weight 2−m, and needs the stated Taylor-polynomial normalization to meet its precise hypotheses. The supplied paraphrase alone does not independently establish those source requirements. Neither search_arxiv_theorems nor built-in web search was available in this session. Retrieval of the supplied scan failed because the configured proxy was unavailable and direct DNS resolution failed; browser access was also unavailable. Consequently no source text was obtained to confirm the theorem, weight conventions, or normalization. The local analyticity conclusion depends essentially on this unresolved check. These access failures do not establish that the citation is false or nonexistent."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "(y,r)",
+    "U+",
+    "V+",
+    "h_{y_j}"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Fact 0d5860fa7b64ae11 supplies the entire Helmholtz field, its nontriviality, and the forward-amplitude nonvanishing under matching hypotheses; its statement contains no prohibited conditional narrowing. The antipodal-conjugation argument, real-linear normalization, and real factorization of S establish the required nonvanishing boundary symbol. Morrey's Theorem 6.7.6′ and its definitions were checked directly against the supplied scans: negative boundary weights, higher-order boundary operators, the stated regularity requirements, and the Taylor normalization are supported. The prescribed arXiv and web-search tools were unavailable; reference verification used the supplied primary-source scans instead. The hodograph equations are analytic in their jets, their linearizations are properly elliptic, and the adjugate calculation verifies the complementing condition. Analytic inversion gives the claimed wall and field extension. The degeneracy argument establishes the dense-set phase formula, and the minimal-vanishing-order argument for m=1 establishes joint analyticity on a relatively open dense subset. The statement is self-contained, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

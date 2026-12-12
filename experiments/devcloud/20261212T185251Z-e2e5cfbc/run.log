@@ -1,0 +1,12 @@
+Source HEAD b9aa7733f13dd529ca6b39071875a733157d996f plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 18:53:06 UTC 2026
+python experiments/check_transverse_cone.py
+source-sha256 ec66f7442c4ad6c92856fb875b29c02743e6e46edf934cfd576895b462ba4511
+D_3 verified at 5 distinct points, degree <= 4
+D_4 verified at 11 distinct points, degree <= 10
+D_5 verified at 13 distinct points, degree <= 12
+D_6 verified at 22 distinct points, degree <= 21
+5:4 waist, degree 3, odd and harmonic, exact common factor
+5:4 waist, degree 7, odd and harmonic, exact common factor
+PASS

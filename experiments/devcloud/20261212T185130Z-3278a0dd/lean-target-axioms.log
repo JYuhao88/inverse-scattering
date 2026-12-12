@@ -1,0 +1,4 @@
+'InverseScattering.coherent_frame_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.coherent_transport_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ellipse_jet_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.circular_cone_order' depends on axioms: [propext, Classical.choice, Quot.sound]

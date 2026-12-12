@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Checked sequentially, Step 1 establishes pole vanishing, nonaxial incidence, nonzero incident coefficients, and the entire-field identity with the stated sign and normalization. Its Fourier argument operates off the characteristic sphere and then uses continuity of the compactly supported distribution's transform to establish all claimed transverse moments. Step 2 correctly retains the higher-order boundary distributions; for m=1, boundary vanishing at horizontal tangencies makes the weighted section integral continuous even at critical heights. Step 3 proves uniform nonvanishing of the pair consisting of F and its indicated horizontal derivative at infinity, finite and globally bounded transverse order, and the contact-order bound through boundary differentiation. Step 4 correctly normalizes the coefficients, constructs the global horizontal primitive and the two closed three-dimensional forms, and uses null-homology to obtain the full-region integral identities. Analyticity then supplies both signs, and tangential differentiation gives the Hessian formula and the regular-zero conclusion when Q is nonzero. The optical identity cited through db88ad62dbc0980d was checked against its referenced flux calculation in 01df25841d4c2bac; it requires only the present single-obstacle hypotheses. The exceptional representation in 37d9d24eefeade40 gives the asserted independent polynomial pair. No inherited unproven narrowing, prohibited justification, or missing hypothesis was found. No external-paper citation requires verification.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

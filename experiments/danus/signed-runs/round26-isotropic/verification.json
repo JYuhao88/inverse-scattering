@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Fact 22ad8962e419e2f3 has matching hypotheses and no prohibited conditional premise; its Steps 1–3 apply in the isotropic case and supply the asserted polynomial and integral identities. Taking highest homogeneous components and the largest azimuthal frequency is valid. The raising-operator calculation and both integrations by parts yield L=4l+3, with the canceled factors nonzero. Polynomial parity then gives l=2h and j=3h+1 with h>=1. The harmonic-extension formula is correct. Every coefficient 6^v/(2v+1)! has denominator prime to 3 after cancellation; for v>=2, the falling products contain 15h^2, so their contributions divided by h vanish modulo 3. The first two terms divided by h have residue 1, giving the required contradiction. No external-paper references require checking, and no errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

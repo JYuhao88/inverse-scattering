@@ -1,0 +1,2 @@
+'InverseScattering.cone_power_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.circular_cone_sum_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
