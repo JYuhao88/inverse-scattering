@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 correctly obtains the exponential stable line, applies the full-eigenspace layer equivalence, establishes the nonzero coefficient determinant, and identifies the two wall integrals. Step 2 correctly extends the Green pairing to complex spectral directions and derives the polarized finite-rank correction with the stated signs and normalization. Step 3 establishes the correction ranks, determinant ratio, Frobenius growth exponent, and inertia in every positive degree; the even-degree zero vector is correctly shown not to belong to the radical. Step 4 proves existence of a uniform finite degree using even polynomial approximation and compactness, and the rank-five condition gives uniqueness of the correction. Step 5 gives Hermitian operators whose mixed terms cancel under the specified inner-product convention and whose quadratic form has the claimed coefficients. The required nonzero derivative component outside E follows from the one-dimensional stable core and dim E = 2. The three cited fact statements were checked against the strict-nesting hypotheses and contain no prohibited conditional premises. No external-paper citation requires retrieval, and no hard-prohibition violation or unresolved gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

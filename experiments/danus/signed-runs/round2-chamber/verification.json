@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially, including the hypotheses and all three cited facts. Step 1 correctly constructs the exterior fields with full zero wall traces and proves componentwise injectivity for fields admitting entire Helmholtz extensions. Step 2 correctly uses derivative invariance, exponential-polynomial decay, and outgoing/incoming uniqueness to establish the exact conjugation-intersection identity. The dimension estimate from 6e74cf564a641b3b then gives the stated componentwise bounds, including the plane-wave and non-antipodal cases. Step 3 correctly constructs Hermitian strict duals by a descending invariant-subspace filtration: each new compressed form is positive semidefinite with the required kernel, and the stated scaling controls the cross terms. Step 4 correctly finds an exposed smooth patch for each component, continues omitted-component layers across that patch, and obtains a positive definite dual from the path-integral identity and uniform exterior decay. Restrictions to single-side subspaces are justified. The statements and relevant proofs of f487807b16567fc2, 6e74cf564a641b3b, and 5ce2460583624eb8 match their uses and contain no prohibited conditional premises. No external-paper citations require retrieval. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

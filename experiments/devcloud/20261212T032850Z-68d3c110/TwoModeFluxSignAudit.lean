@@ -1,0 +1,20 @@
+import InverseScattering.TwoModeFluxSign
+
+open InverseScattering
+
+#print axioms fluxDirection
+#print axioms fluxDirection_unit_iff
+#print axioms evenFluxMatrix
+#print axioms evenFluxMatrix_eq_im
+#print axioms fluxQuadratic
+#print axioms HasOppositeFluxSigns
+#print axioms fluxQuadratic_evenFluxMatrix
+#print axioms evenFluxMatrix_directional_values
+#print axioms evenFluxMatrix_test_product_neg
+#print axioms evenFluxMatrix_oppositeSigns_iff
+#print axioms evenFluxMatrix_rank_one_of_real
+#print axioms evenFluxMatrix_residual_of_no_oppositeSigns
+#print axioms re_ik_fluxDirection
+#print axioms sum_sq_re_ik_fluxDirection
+#print axioms evenFluxMatrix_oppositeSigns_iff_spectral
+#print axioms strictHermitianDual_iff_oppositeFluxSigns_of_core_line

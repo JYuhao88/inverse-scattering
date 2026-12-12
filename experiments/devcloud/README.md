@@ -2,7 +2,9 @@
 
 ## 12 December 2026
 
-The [final full build](20261212T030919Z-bc163a6e/run.log) completed 4,057 jobs, with a pre-existing deprecated import in TwistingRimPeriod. Check [the source hashes](20261212T030919Z-bc163a6e/source-sha256) against the integrated tree. The [differential and stationary factor audit](20261212T030919Z-21c17ed4/lean-target-axioms.log) and [wall access audit](20261212T030013Z-fb8c3cfc/lean-target-axioms.log) report only the standard axioms. Intermediate snapshots predate later umbrella imports. See [the theorem boundaries](../../notes/audit-20261212/round-one.md).
+The [second-round integrated build](20261212T034505Z-f94af60a/run.log) completed 4,061 jobs with the same deprecated import warning. The focused axiom logs cover [the direct dual](20261212T032445Z-b179535d/lean-target-axioms.log), [flux signs](20261212T032850Z-68d3c110/lean-target-axioms.log), [three sites](20261212T033759Z-d8eaec25/lean-target-axioms.log) and [first-step stabilization](20261212T034505Z-7fd6df0c/lean-target-axioms.log). Each source manifest covers its named modules. The last [umbrella hash](20261212T034505Z-f94af60a/source-sha256) supersedes the earlier umbrella hashes. For the other three modules use the [dual and flux hashes](20261212T032850Z-91ff1a96/source-sha256) and [three-site hash](20261212T033759Z-636be217/source-sha256). [Scope and limits](../../notes/audit-20261212/round-two.md)
+
+The [first-round full build](20261212T030919Z-bc163a6e/run.log) completed 4,057 jobs, with a pre-existing deprecated import in TwistingRimPeriod. Check [the source hashes](20261212T030919Z-bc163a6e/source-sha256) against the integrated tree. The [differential and stationary factor audit](20261212T030919Z-21c17ed4/lean-target-axioms.log) and [wall access audit](20261212T030013Z-fb8c3cfc/lean-target-axioms.log) report only the standard axioms. Intermediate snapshots predate later umbrella imports. See [the theorem boundaries](../../notes/audit-20261212/round-one.md).
 
 ## 1–2 December 2026
 

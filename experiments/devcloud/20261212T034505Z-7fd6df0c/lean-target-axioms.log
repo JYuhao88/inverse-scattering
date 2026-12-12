@@ -1,0 +1,3 @@
+'InverseScattering.twoMode_exists_annihilating_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.twoMode_jointEigenvector_of_first_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.twoMode_first_step_eq_differentialCore' depends on axioms: [propext, Classical.choice, Quot.sound]

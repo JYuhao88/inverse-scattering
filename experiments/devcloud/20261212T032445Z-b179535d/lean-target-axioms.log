@@ -1,0 +1,16 @@
+'InverseScattering.HasStrictHermitianDual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.not_strictHermitianDual_of_imaginary_jointEigenvector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InverseScattering.hermitianCorrection_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.exists_twoMode_hermitian_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.twoMode_diagonal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.strictHermitianDual_span_pair_iff_of_external_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InverseScattering.strictHermitianDual_span_pair_iff_of_escape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InverseScattering.strictHermitianDual_span_pair_iff_of_core_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

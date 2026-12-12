@@ -1,0 +1,3 @@
+'InverseScattering.twoMode_threeSite_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.twoMode_threeSite_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.twoMode_twoSite_not_strict' depends on axioms: [propext, Classical.choice, Quot.sound]

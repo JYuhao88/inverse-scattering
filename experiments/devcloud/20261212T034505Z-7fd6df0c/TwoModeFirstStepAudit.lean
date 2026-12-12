@@ -1,0 +1,7 @@
+import InverseScattering.TwoModeFirstStep
+
+open InverseScattering
+
+#print axioms twoMode_exists_annihilating_direction
+#print axioms twoMode_jointEigenvector_of_first_step
+#print axioms twoMode_first_step_eq_differentialCore

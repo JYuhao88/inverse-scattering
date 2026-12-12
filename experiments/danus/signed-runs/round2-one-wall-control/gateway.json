@@ -1,0 +1,21 @@
+{
+  "accepted": true,
+  "fact_id": "669a3985142efb76",
+  "undefined_symbols": [
+    "B_sphere(conjugate(p_d)",
+    "B_sphere(conjugate(s)",
+    "B_sphere(p_d,v)",
+    "E_{n+1}",
+    "F_1+iF_2",
+    "I+",
+    "M_11",
+    "M_11+M_22",
+    "M_12",
+    "M_22+2i",
+    "M_{ij}",
+    "U_ext",
+    "iF_2",
+    "p_d+b",
+    "q_1+i"
+  ]
+}

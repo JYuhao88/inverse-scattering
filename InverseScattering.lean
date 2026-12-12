@@ -379,6 +379,10 @@ public import InverseScattering.TriaxialFocalDisk
 public import InverseScattering.TriaxialMovingMeridian
 public import InverseScattering.TrialFarField
 public import InverseScattering.TwoCuspCapacity
+public import InverseScattering.TwoModeFirstStep
+public import InverseScattering.TwoModeFluxSign
+public import InverseScattering.TwoModeStrictDual
+public import InverseScattering.TwoModeThreeSite
 public import InverseScattering.TwoPhaseSpectralWindow
 public import InverseScattering.TwoWallResidual
 public import InverseScattering.TwistingRimPeriod

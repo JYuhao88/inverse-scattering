@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The real-density sine layers are entire Helmholtz solutions with the stated decay. The rank-one phase argument is valid. For positive-definite X, the real normalization and sum-of-squares identity are correct; the derivative bounds justify entire extension. The exterior phase construction, convergent Newtonian-potential representation, harmonic affine-growth argument, and translated Helmholtz limit establish the plane-wave asymptotic. The improved real-part decay gives an L2 function whose Fourier transform is supported on a measure-zero union of translated spheres, so it vanishes. This forces the sine layers to vanish and contradicts the stipulated exterior property. The abstract-space counterexample is valid. The trace-slice projection argument yields the strict positive-definite certificate, affine spanning gives at most five sites and simultaneous equivalence of the sampled equations, and analyticity proves the almost-everywhere spanning assertion. The segment integrals produce Hermitian matrices with the claimed strict dual identity. Both cited facts were read: 5ce2460583624eb8 matches the derivative-matrix dual, and the strict-nesting specialization of f487807b16567fc2 supplies layer injectivity and the precise common-incident, full-complex-far-field equivalence required in (iii). Neither cited statement contains an unproven conditional narrowing premise. The statement is self-contained, no prohibited justification occurs, and there are no external-paper citations requiring retrieval. No mathematical computation was executed.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

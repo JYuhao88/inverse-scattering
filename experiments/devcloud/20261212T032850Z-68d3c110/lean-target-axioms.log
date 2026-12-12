@@ -1,0 +1,20 @@
+'InverseScattering.fluxDirection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.fluxDirection_unit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.evenFluxMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.evenFluxMatrix_eq_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.fluxQuadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.HasOppositeFluxSigns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.fluxQuadratic_evenFluxMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.evenFluxMatrix_directional_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.evenFluxMatrix_test_product_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.evenFluxMatrix_oppositeSigns_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.evenFluxMatrix_rank_one_of_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.evenFluxMatrix_residual_of_no_oppositeSigns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InverseScattering.re_ik_fluxDirection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.sum_sq_re_ik_fluxDirection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.evenFluxMatrix_oppositeSigns_iff_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.strictHermitianDual_iff_oppositeFluxSigns_of_core_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

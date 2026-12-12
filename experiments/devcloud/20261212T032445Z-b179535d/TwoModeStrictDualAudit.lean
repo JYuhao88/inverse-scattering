@@ -1,0 +1,12 @@
+import InverseScattering.TwoModeStrictDual
+
+open InverseScattering
+
+#print axioms HasStrictHermitianDual
+#print axioms not_strictHermitianDual_of_imaginary_jointEigenvector
+#print axioms hermitianCorrection_pairing
+#print axioms exists_twoMode_hermitian_diagonal
+#print axioms twoMode_diagonal_form
+#print axioms strictHermitianDual_span_pair_iff_of_external_row
+#print axioms strictHermitianDual_span_pair_iff_of_escape
+#print axioms strictHermitianDual_span_pair_iff_of_core_line

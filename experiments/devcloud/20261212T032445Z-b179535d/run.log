@@ -1,0 +1,9 @@
+Source HEAD 2096b21b81722069684574fa303af25d35366a01 plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 03:24:57 UTC 2026
+lake build InverseScattering.TwoModeStrictDual
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [3001/3003] Built InverseScattering.BoundaryGeneratorSpace (2.9s)
+✔ [3002/3003] Built InverseScattering.DifferentialCore (4.0s)
+✔ [3003/3003] Built InverseScattering.TwoModeStrictDual (7.0s)
+Build completed successfully (3003 jobs).

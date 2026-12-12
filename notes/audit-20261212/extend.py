@@ -4,7 +4,7 @@ import re
 
 from rebuild import HERE, LAST, PROJECT, REPO, ID, sha, proof_node, stable, structural_checks
 
-END = "0e02bd7967cd9f13"
+END = "016963dd959ec8e3"
 RUNS = REPO / "experiments/danus/signed-runs"
 
 
@@ -14,7 +14,7 @@ def main():
     keys = [r["id"] for r in ledger]
     rows = ledger[keys.index(LAST)+1:keys.index(END)+1]
     stored = {}
-    for pattern in ("pivot-*/**/receipt.json", "round1-*/**/receipt.json"):
+    for pattern in ("pivot-*/**/receipt.json", "round1-*/**/receipt.json", "round2-*/**/receipt.json"):
         for receipt in RUNS.glob(pattern):
             detail = json.loads(receipt.read_text())
             stored[detail["verification_id"]] = (receipt.parent, detail)
@@ -43,14 +43,24 @@ def main():
     stats = structural_checks(base["nodes"] + nodes, len(base["nodes"]))
     assert not stats["laterParent"] and not stats["hashMismatch"]
     files = [REPO/"InverseScattering"/(stem+".lean") for stem in
-             ("WallAccess", "DifferentialCore", "StationaryFactor")]
-    files += [REPO/"InverseScattering.lean"]
+             ("WallAccess", "DifferentialCore", "StationaryFactor",
+              "TwoModeFirstStep", "TwoModeFluxSign", "TwoModeStrictDual", "TwoModeThreeSite")]
+    files += [REPO/"InverseScattering.lean", REPO/"notes"/"lean-roadmap.md", REPO/"README.md"]
+    files += sorted(HERE.glob("*.md"))
     repo = []
     for f in files:
         body = f.read_text()
         imports = re.findall(r"(?m)^(?:public )?import (?:all )?(InverseScattering\.[\w.]+)", body)
+        links = {m.replace(".", "/")+".lean" for m in imports}
+        if f.suffix == ".md":
+            for href in re.findall(r"\]\(([^)#\s]+)", body):
+                if "://" in href or not href.endswith((".md", ".lean", ".json", ".log")):
+                    continue
+                target = (f.parent/href).resolve()
+                if target.is_relative_to(REPO) and target.is_file():
+                    links.add(str(target.relative_to(REPO)))
         repo.append(dict(file=str(f.relative_to(REPO)), tracked=True, sha256=sha(f.read_bytes()),
-                         links=sorted({m.replace(".", "/")+".lean" for m in imports}),
+                         links=sorted(links),
                          ids=sorted(set(ID.findall(body)) & ids)))
     data = dict(nodes=nodes, failures=failures, repo=repo, stats=stats)
     (HERE/"round.js").write_text("const followup = " + stable(data) + ";\n")

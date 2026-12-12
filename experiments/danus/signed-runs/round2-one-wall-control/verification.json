@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The zero-extension identity has the correct source sign and gives F_1+iF_2=exp(ikd·x), with the stated outgoing DtN relation and nonzero far field. Cauchy uniqueness and the incident sinusoid establish real independence of the boundary densities. The entire, decaying sine-layer correction establishes complex independence and excludes derivative invariance of E; since the incident exponential belongs to every E_n, the stable core is exactly its span. The constant-congruence description of P proves rank(dP)≤2. Evaluation on the incident exponential rules out both zero-sum diagonal positive-definite certificates and strict Hermitian differential duals. The exterior Green pairings use the correct wall orientation and far-field normalization. Their differentiated forms give the asserted even-order identity and optical theorem. Translation invariance of the pairing proves symmetry for odd operators, and the two complex pairings give the stated real matrix, including its signs and constants. The three cited internal facts were checked: the specific sine-layer and flux calculations used here are applicable or explicitly rederived, without importing their shell-eigenspace hypotheses. Their statements contain no prohibited conditional narrowing. No external-paper citations require checking, and no hard-prohibition violations were found. The conclusion is correctly restricted to the stated one-wall conditions and does not assert a shell eigenspace construction or failure of inverse uniqueness.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

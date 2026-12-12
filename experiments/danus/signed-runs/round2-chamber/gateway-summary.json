@@ -1,0 +1,22 @@
+{
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "d879a17a3bedb4fc",
+    "undefined_symbols": [
+      "(s,a)",
+      "E+",
+      "M+",
+      "Sq_F",
+      "Sq_H",
+      "U+",
+      "X_i",
+      "m_L",
+      "q_H",
+      "x_i"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": true,
+  "verification_id": "a63be85b5c8c5168",
+  "verifier_dir": "/private/tmp/audit-chamber-20261212.L7Dlga/danus-verifier-6ess6rno"
+}
