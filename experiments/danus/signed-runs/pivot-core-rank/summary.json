@@ -1,0 +1,18 @@
+{
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "6e74cf564a641b3b",
+    "undefined_symbols": [
+      "U+",
+      "p_i",
+      "t_H",
+      "t_{H_0}",
+      "t_{H_i}(p_j)",
+      "x_a"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": true,
+  "verification_id": "39a7233e042fec1f",
+  "verifier_dir": "/private/tmp/pivot-core-rank.o3hV3SbR/retry/danus-verifier-tp7z3hk3"
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Internal fact f487807b16567fc2 matches the stated geometric hypotheses, mode spaces, normal convention, and single-layer construction, and supplies connectedness, finite dimension, coverage, and the prescribed-direction physical equivalence. Its statement contains no prohibited unproven conditional premise. The two-point kernel equations are equivalent to the matrix equations because evaluations of a basis of W span its dual. Factoring a positive semidefinite solution yields an invariant function space with commuting skew-Hermitian derivative matrices; simultaneous diagonalization and the Helmholtz equation give precisely positive sums of real unit-direction plane-wave generators. The direction bound, independence of the generators, prescribed-direction test, and trace normalization follow correctly. Compact convex separation gives the stated strict dual alternative, and the residual estimate follows with the stated constant. Analyticity and invertible evaluation on n generic interior points justify the sampling claim. The statement is self-contained, no hard prohibition is triggered, and no external-paper reference requires checking.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -24,8 +24,26 @@ VERIFIER_SKILLS = (
 )
 
 
-def provision_verifier_home(work):
+def provision_verifier_home(work, project, problem_id):
     from danus.execution.layout import repo_root
+
+    # The verifier resolves citations relative to its isolated working directory.
+    # Copy the mathematical inputs only. A symlink to the live project would
+    # let a verifier accidentally mutate the graph it is supposed to check.
+    if not problem_id or Path(problem_id).name != problem_id or problem_id == "..":
+        raise ValueError("expected a single project name")
+    graph = project / "fact_graph"
+    snapshot = work / "runtime" / "projects" / problem_id / "fact_graph"
+    (snapshot / "facts").mkdir(parents=True)
+    for fact in (graph / "facts").glob("*.md"):
+        if fact.is_file() and not fact.is_symlink():
+            shutil.copyfile(fact, snapshot / "facts" / fact.name)
+    if (graph / "glossary.json").is_file():
+        shutil.copyfile(graph / "glossary.json", snapshot / "glossary.json")
+    glossary = Path("danus/core/glossary_global.json")
+    if (repo_root() / glossary).is_file():
+        (work / glossary).parent.mkdir(parents=True)
+        shutil.copyfile(repo_root() / glossary, work / glossary)
 
     agents = repo_root() / "agents"
     contract = (agents / "contracts" / "verifier.md").read_text(encoding="utf-8")
@@ -95,7 +113,7 @@ def wait_for_verifier(process, port):
 
 @contextmanager
 def local_verifier(work, args, codex):
-    provision_verifier_home(work)
+    provision_verifier_home(work, args.project_dir.resolve(), args.problem_id)
     with socket.socket() as reserve:
         reserve.bind(("127.0.0.1", 0))
         port = reserve.getsockname()[1]

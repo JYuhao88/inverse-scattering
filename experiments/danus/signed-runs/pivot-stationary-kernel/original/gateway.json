@@ -1,0 +1,22 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Make the physical specialization self-contained by explicitly defining the domains and connected exteriors, G, K, Q_j, the exposed faces and accessible intersection set; list the strict-nesting alternative and the full transverse-crossing alternative, including finite Lipschitz discrepancy components and their boundary decomposition. Define the piecewise H² Dirichlet mode spaces, the outward-normal density on the exposed faces, and the outgoing single-layer image E. Retain f487807b16567fc2 as the justification for coverage and physical equivalence. Alternatively, submit only the already self-contained abstract convex theorem and remove the physical-specialization assertions from this candidate statement. No change to the abstract matrix argument is needed.",
+  "verification_report": {
+    "summary": "The abstract finite-dimensional convex criterion is proved correctly: the two-point identities force commuting skew-Hermitian derivative operators on the range of each feasible positive matrix, yielding precisely real plane-wave generators. The independence, prescribed-direction test, strict dual alternative, quantitative bound, and generic interior sampling argument are valid. The physical specialization agrees with signed fact f487807b16567fc2, whose statement has no prohibited conditional narrowing. However, the candidate statement imports its geometric hypotheses and physical layer-space definition without stating them, violating the mandatory self-contained-statement requirement. The strict verdict is therefore wrong.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement, opening physical specialization: 'Take the pair, filled interior K, piecewise H² Dirichlet modes and layer image E on K of signed fact f487807b16567fc2, with the geometric hypotheses there.'",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The physical specialization delegates the precise strict-nesting or transverse-crossing assumptions, the discrepancy-component boundary decomposition, and the definitions of K and the layer image E to another fact. These are substantive hypotheses and definitions for the asserted physical matching equivalence. The later proof and the cited fact supply them, but the candidate statement itself does not. The separately stated abstract theorem is self-contained and is not affected by this issue."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "D_j+D_j",
+    "E+",
+    "L_3",
+    "X_{ih}",
+    "c_i(d)"
+  ]
+}

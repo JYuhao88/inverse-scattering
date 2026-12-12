@@ -1,0 +1,14 @@
+import InverseScattering.DifferentialCore
+
+open InverseScattering
+
+#print axioms boundaryGeneratorSpace_stable
+#print axioms differentialCore
+#print axioms isGreatest_differentialCore
+#print axioms jointEigenvector_mem_differentialCore_iff
+#print axioms exists_jointEigenvector_of_invariant
+#print axioms differentialCore_ne_bot_iff_jointEigenvector
+#print axioms differentialCore_ne_bot_iff_jointEigenvector_of_pairwise
+#print axioms sum_sq_jointEigenvalues_of_helmholtz
+#print axioms differentialCore_ne_bot_iff_helmholtz_jointEigenvector
+#print axioms finrank_add_observationRank_le_of_conjugate_overlap

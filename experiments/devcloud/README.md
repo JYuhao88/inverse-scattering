@@ -1,5 +1,11 @@
 # DevCloud validation receipts
 
+## 12 December 2026
+
+The [final full build](20261212T030919Z-bc163a6e/run.log) completed 4,057 jobs, with a pre-existing deprecated import in TwistingRimPeriod. Check [the source hashes](20261212T030919Z-bc163a6e/source-sha256) against the integrated tree. The [differential and stationary factor audit](20261212T030919Z-21c17ed4/lean-target-axioms.log) and [wall access audit](20261212T030013Z-fb8c3cfc/lean-target-axioms.log) report only the standard axioms. Intermediate snapshots predate later umbrella imports. See [the theorem boundaries](../../notes/audit-20261212/round-one.md).
+
+## 1–2 December 2026
+
 These runs completed on `orbenchtest` (`VM-208-8-tencentos`, Linux x86-64) on 2026-12-01 and 2026-12-02. The original snapshots and reports are under `~/research-compute/inverse-scattering/runs/<run-id>/src` and `logs`, respectively. The archived files were checked byte-for-byte by SHA-256 against the remote logs. To verify an archive copy, run `shasum -a 256 -c SHA256SUMS` from this directory.
 
 | Check | Remote run | Outcome |

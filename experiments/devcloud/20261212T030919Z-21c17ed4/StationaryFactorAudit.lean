@@ -1,0 +1,22 @@
+import InverseScattering.StationaryFactor
+
+open InverseScattering
+
+#print axioms boundaryGeneratorSpace_stable
+#print axioms differentialCore
+#print axioms isGreatest_differentialCore
+#print axioms jointEigenvector_mem_differentialCore_iff
+#print axioms exists_jointEigenvector_of_invariant
+#print axioms differentialCore_ne_bot_iff_jointEigenvector
+#print axioms differentialCore_ne_bot_iff_jointEigenvector_of_pairwise
+#print axioms sum_sq_jointEigenvalues_of_helmholtz
+#print axioms differentialCore_ne_bot_iff_helmholtz_jointEigenvector
+#print axioms finrank_add_observationRank_le_of_conjugate_overlap
+#print axioms stationary_factor_of_leftInverse
+#print axioms exists_continuous_leftInverse_of_finite_source
+#print axioms exists_skewAdjoint_factor_of_stationary
+#print axioms eigenvalue_re_eq_zero_of_skewAdjoint
+#print axioms eigenvalue_re_eq_zero_of_stationary
+#print axioms exists_imaginary_jointEigenvector_of_stationary
+#print axioms exists_unitDirection_of_imaginary_helmholtz
+#print axioms exists_unitDirection_of_stationary_helmholtz

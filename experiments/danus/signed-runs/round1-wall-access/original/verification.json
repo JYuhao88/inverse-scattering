@@ -1,0 +1,30 @@
+{
+  "verification_report": {
+    "summary": "The proof was checked in textual order. Its explicit path construction, column elimination, localized divergence argument, collar limit, and conditional local frontier argument reveal no independent error. However, the supplied workspace has no runtime fact graph, and none of the five cited fact files was found in the supplied temporary directory tree. Essential cited premises and the mandatory inherited-premise checks therefore remain unverified. The strict acceptance rule requires verdict wrong for these unresolved gaps; this does not establish that the statement or the missing facts are false.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Proof paragraph 1: citation d8352ab801b2abc0",
+        "issue": "The cited fact is unavailable, so its statement, hypotheses, and inherited conditional premises cannot be checked. In particular, finiteness of the bounded nonzero components is asserted by citation without a written derivation here. That finiteness supports the finite row bound and the later closedness and compactness arguments for the union of component closures. The tail assertion is consistent with the scattering asymptotics, but does not itself establish finiteness."
+      },
+      {
+        "location": "Proof paragraph 2: citation 62fee3613f2d0b26",
+        "issue": "The enclosure-or-accessible-transverse-crossing dichotomy cannot be verified because the cited fact is unavailable. It is not proved in the submitted text. Its applicability to every comparator in exactly the stated smooth physical class is essential to obtaining a nonempty open patch of partial D inside C, to ensuring that every probe meets C, and to the strictly positive pressure bound. The mandatory check of the cited statement for inherited unproven premises also cannot be completed."
+      },
+      {
+        "location": "Proof paragraph 2 and proof of (1): citation bc4270826eed634a",
+        "issue": "The claim that all pairwise accessible common-wall contacts lie in a finite union of smooth compact curves, with no tangencies, rests on an unavailable fact. The submitted curve-avoidance argument works assuming this contact description, but does not prove that description for the stated comparator class. Thus the unique-first-contact step and the resulting column independence depend on an unchecked premise. The cited statement's hypotheses and inherited-premise status cannot be inspected."
+      },
+      {
+        "location": "Proof of (2): citations e2a180703f0b8809",
+        "issue": "This cited fact is unavailable, preventing the required statement comparison and inherited-premise check. The submitted proof does independently justify the zero extension's C1 regularity and supplies a direct localized divergence construction, so no separate mathematical defect in those arguments is inferred from the missing reference. Nevertheless, the mandated audit of this citation remains incomplete."
+      },
+      {
+        "location": "Proof of (3): citations 6a870807afdd4259",
+        "issue": "The cited fact establishing the properties of F and the smooth-filling implication is unavailable. The local quadrature argument explains smoothness of the frontier conditional on the asserted properties of F, but the submitted proof invokes the missing result to conclude that the selected component's interior is an admissible connected obstacle with connected exterior and the same scattering data. The exact smooth-filling hypotheses and the cited statement's inherited-premise status therefore remain unchecked, leaving the sufficiency assertion unverified."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "Supply the five cited signed fact files under runtime/projects/<PROJECT>/fact_graph/facts/ so their statements, hypotheses, and inherited premises can be inspected. In particular, establish finiteness of the bounded components; the enclosure-or-transverse-crossing dichotomy for the exact comparator class; the finite-curve description of accessible pairwise contacts; and the compactness, complement, and smooth-filling conclusions used for F. Alternatively replace these dependencies with complete written proofs. For e2a180703f0b8809, either provide the source for the required audit or remove the citation if the included direct arguments are intended to be fully independent. Then repeat verification of the cited premises and their applications."
+}

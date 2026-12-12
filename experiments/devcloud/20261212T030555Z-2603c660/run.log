@@ -1,0 +1,8 @@
+Source HEAD 7b355e6c6fa2b5bc7ba4491db8b33d61a7fababc plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 03:06:07 UTC 2026
+lake build InverseScattering.DifferentialCore
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [2996/2997] Built InverseScattering.BoundaryGeneratorSpace (2.2s)
+✔ [2997/2997] Built InverseScattering.DifferentialCore (5.2s)
+Build completed successfully (2997 jobs).

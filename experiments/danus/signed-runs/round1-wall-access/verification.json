@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained and the proof passes sequential verification. The five cited fact-graph records were read; their physical hypotheses match this experiment, their cited conclusions apply, and their statements contain no prohibited unproven conditional narrowing. For (1), vanishing on the common-exterior frontier partitions the nonzero components. Avoiding the finite accessible contact curves gives a first contact with exactly one comparator and hence a row isolating its column; iteration establishes independence and the localized cardinality bound. The zero-minimum characterization follows from density of nonzero points and the admissible choice W=Omega. For (2), the componentwise cutoff argument gives the lower bound without boundary regularity of the bounded components. The explicit compactly supported divergence construction transfers the Omega contribution outside B_R and proves the reverse bound. Normal-coordinate expansion and dominated convergence give the stated wall integral, including at critical wall points. Boundary Cauchy uniqueness establishes positivity on every nonempty open wall patch, yielding the vanishing criterion and comparator pressure bound. For (3), saturation is equivalent to an empty Omega collar and thus positive wall distance. This distance places the original closed solid inside the interior of the finite filling. Nonzero exterior frontier gradient then gives a smooth local halfspace, so the cited smooth-filling implication constructs the required strictly enclosing admissible comparator without a wall-gradient assumption. No external-paper theorem is directly cited by the candidate proof, and no hard-prohibition violation, critical error, or gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

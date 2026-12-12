@@ -1,0 +1,20 @@
+{
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "2dcab467d058c59b",
+    "undefined_symbols": [
+      "A_{B_R(c)}",
+      "B_{R₁}(c)",
+      "L+",
+      "M+",
+      "N+",
+      "U_E(c+Rω)",
+      "U_{E_n}",
+      "q_{Mm}"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": true,
+  "verification_id": "b2086d73fe9c6431",
+  "verifier_dir": "/private/tmp/audit-aperture-fresh-20261212.OfnG5R/danus-verifier-r_zdlbsz"
+}

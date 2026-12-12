@@ -80,6 +80,7 @@ public import InverseScattering.CylindricalQuarticGraph
 public import InverseScattering.CylindricalTangentFilter
 public import InverseScattering.DataSymmetry
 public import InverseScattering.DescendingOrdinateExample
+public import InverseScattering.DifferentialCore
 public import InverseScattering.DilatedNeumannDistance
 public import InverseScattering.DiskContactOrder
 public import InverseScattering.DiskTracePair
@@ -353,6 +354,7 @@ public import InverseScattering.StandingAtomicLimit
 public import InverseScattering.StandingPathPencil
 public import InverseScattering.StandingQuadratureFluxGap
 public import InverseScattering.StandingWave
+public import InverseScattering.StationaryFactor
 public import InverseScattering.StarCavityCalibration
 public import InverseScattering.StripSampleBudget
 public import InverseScattering.SwitchingWallJet
@@ -385,6 +387,7 @@ public import InverseScattering.UpstreamRay
 public import InverseScattering.VariationalShellMatching
 public import InverseScattering.VerticalResultant
 public import InverseScattering.VerticalSlabEnergy
+public import InverseScattering.WallAccess
 public import InverseScattering.WallIntersectionAngle
 public import InverseScattering.WallChartSlices
 public import InverseScattering.WallLoopRadiation

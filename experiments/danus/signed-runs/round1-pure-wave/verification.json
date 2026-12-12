@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 establishes the bounded, connected Lipschitz filled domain and the boundary patches under the stated geometric alternatives. Step 2 correctly proves finite dimensionality, obtains L2 normal traces from componentwise H2 regularity, and establishes the distributional identities and injectivity of the interior single-layer map. Step 3 proves both directions of the physical far-field equivalence with consistent normal orientations; the actual smooth physical fields supply the required H2 modes, and reconstruction is performed separately on each connected exterior without assuming agreement in inaccessible pockets. Step 4 correctly derives the affine real phase of a constant-modulus Helmholtz field and removes its constant complex factor using linearity. Step 5 covers every nonglobal sampled solution by countably many smooth manifolds after removing the common coefficient phase. For 2m samples their dimensions are one less than the sample-space dimension, so their projections are null; this establishes the simultaneous quantifier over all coefficients. Step 6 correctly uses analytic evaluation determinants for the prescribed-direction m+1-sample result and handles m=0. The statements of all four cited signed facts were checked: the geometric coverage matches the present hypotheses and the closed-versus-open convention for K, and the gluing references are consistent with the supplied argument. No cited statement contains a prohibited unproven conditional narrowing. There are no external-paper citations requiring retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

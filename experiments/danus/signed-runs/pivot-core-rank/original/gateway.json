@@ -1,0 +1,23 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Expand the geometry alternatives directly in the statement. For nesting, specify cl(D_1) ⊂ D_2 after relabeling. For the transverse case, define A_j^wall = ∂D_j ∩ X_(3-j) ∩ cl(G) and C = ∂D_1 ∩ ∂D_2 ∩ cl(G); require neither domain to contain the other, C to be a nonempty finite disjoint union of smooth closed transverse intersection curves, and each Q_j to be a nonempty finite union of connected Lipschitz components with ∂Q_j = (∂D_j \\ (A_j^wall ∪ C)) ∪ A_(3-j)^wall ∪ C, smooth off C. Retain the stated mode regularity and the citation to f487807b16567fc2 for the layer-map properties. No change to the dimension argument is needed under these explicit hypotheses.",
+  "verification_report": {
+    "summary": "Checked steps 1–6 sequentially and read fact f487807b16567fc2. Under that fact's full geometric and regularity hypotheses, the analytic extension, conjugation argument, wall-trace argument, and dimension estimates are valid. The cited fact's statement contains no prohibited unproven residual-narrowing premise. No external-paper citation requires checking. The submission fails the strict acceptance rule solely because its statement does not explicitly specify the admissible transverse geometry, as required by P6.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement, opening hypothesis paragraph",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The phrases 'Use either geometry and all regularity hypotheses of f487807b16567fc2' and 'in its admissible transverse case' import essential geometric conditions without listing them. In particular, the statement omits the finite transverse-curve condition on the exposed wall intersection, the finite Lipschitz-component condition on each Q_j, and the precise boundary decomposition of Q_j. Reading the cited fact resolves these conditions for verification, but does not make the candidate statement itself self-contained."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "U+",
+    "p_i",
+    "t_H",
+    "t_{H_0}",
+    "t_{H_i}(p_j)",
+    "x_a"
+  ]
+}

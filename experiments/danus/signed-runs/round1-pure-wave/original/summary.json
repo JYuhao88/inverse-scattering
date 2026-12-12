@@ -1,0 +1,31 @@
+{
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "Supply the signed fact-graph records for 62fee3613f2d0b26 and c595d892f496fc9c and verify that their actual conclusions establish every part of the asserted exhaustive geometric classification, with no additional unproved narrowing assumptions. Alternatively, remove the universal coverage claim and explicitly restrict the theorem to pairs satisfying (i) or (ii). Supply 3c3ee8011efeeec5 and e377db8f0205219e for applicability and chain checking, or remove those ancillary citations and retain the self-contained gluing proof in Steps 2–3.",
+    "verification_report": {
+      "summary": "Checked the proof sequentially through Steps 1–6. Under the explicitly stated geometric hypotheses, no independent error was found in the geometry argument, distributional layer identities and injectivity, physical equivalence, constant-modulus characterization, or simultaneous generic sampling arguments. However, the claimed coverage of the full equality problem relies on unavailable signed facts. All four internal citations also remain unchecked under the mandatory reference-chain rule. The complete statement therefore cannot be accepted on the supplied evidence.",
+      "critical_errors": [],
+      "gaps": [
+        {
+          "location": "Statement, universal coverage assertion; proof opening paragraph",
+          "issue": "The assertion that every possible equal-data pair falls into geometry (i) or (ii) depends entirely on facts 62fee3613f2d0b26 and c595d892f496fc9c. Neither fact is supplied, and the required runtime/projects/<PROJECT>/fact_graph directory is absent from the provided workspace. Their precise hypotheses, conclusions, filled-set convention, and possible conditional premises could not be checked. Steps 1–6 assume the stated geometries and do not independently establish this universal classification. Consequently the advertised reduction of the full problem remains unsupported. This is an unresolved reference gap, not a finding that these facts are false or nonexistent."
+        },
+        {
+          "location": "Proof opening paragraph, gluing references",
+          "issue": "Facts 3c3ee8011efeeec5 and e377db8f0205219e are also unavailable in the supplied workspace. Their statements could not be read to verify applicability or perform the mandatory P3-supplement chain check. Steps 2–3 supply an independent gluing argument with no identified defect, but that does not complete the required audit of the citations as written. No inherited P3 violation is asserted without seeing the cited statements."
+        }
+      ]
+    },
+    "undefined_symbols": [
+      "U+",
+      "c_i",
+      "p_d+S",
+      "x_N"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": false,
+  "verification_id": "fc7c97b3a1039ade",
+  "verifier_dir": "/private/tmp/audit-round1-pure-wave.DMUfvdoQ/danus-verifier-ayq2_myp"
+}

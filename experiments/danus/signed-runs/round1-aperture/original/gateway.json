@@ -1,0 +1,29 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Supply the project fact-graph files for e229612df3786e44 and 3c95b1d8f47d6793 so their exact statements, hypotheses, and conditional-premise chains can be checked. Alternatively, replace the first citation with a complete derivation of the two-sided Hankel bounds, including the finite squared-magnitude identity. For the final application, provide a verified construction establishing every geometric and scattering hypothesis with fixed c and R, or remove the approximant-existence claim from both statement and proof.",
+  "verification_report": {
+    "summary": "The proof was checked in textual order. The outgoing coefficient normalization, polynomial localization, absorption of constants, super-polynomial divergence, logarithmic estimate, annular trace implication, and analytic zero-patch argument are consistent, conditional on the cited estimates. However, neither cited fact is available in the supplied workspace, so their statements, applicability, and required conditional-premise chain checks could not be verified. The physical approximant application also depends entirely on an unavailable fact. These unresolved reference gaps require verdict wrong under the strict acceptance rule; no mathematical counterexample or confirmed hard-prohibition violation was established.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Proof paragraph 1, citation of e229612df3786e44 and the two-sided spherical Hankel bounds",
+        "issue": "The file e229612df3786e44.md is absent from the supplied workspace, which contains no project fact graph. Consequently, equations (3) and (4), the cited positive squared-magnitude formula, and the cited statement's conditional premises cannot be inspected. The proof derives the outgoing projection identity locally, but does not reproduce the finite formula or a derivation of the uniform two-sided Hankel bounds used both in (2) and in the exponential approximation argument. This citation and the required chain check remain unresolved. Unavailability alone does not establish that the fact is false or contains a prohibited premise."
+      },
+      {
+        "location": "Final proof paragraph and the statement's application to fact 3c95b1d8f47d6793",
+        "issue": "The file 3c95b1d8f47d6793.md is absent from the supplied workspace. The proof supplies no independent construction of the claimed approximants. It is therefore unverified that this fact provides smooth connected solid domains with connected exteriors inside one fixed closed ball, actual zero total trace outside a shrinking single cap, convergence to A_D for the same unit incident plane, and the required strict containment and non-ball target condition. Its statement also cannot undergo the mandatory conditional-premise chain check. The general inequality alone does not establish the existence of these examples."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "A_{B_R(c)}",
+    "B_{R₁}(c)",
+    "L+",
+    "M+",
+    "N+",
+    "U_E(c+Rω)",
+    "U_{E_n}",
+    "q_{Mm}"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Step 1 establishes the quadratic-form identity, constructs the bounded-component null vectors by smooth cutoffs, proves finiteness by Rellich compactness, and identifies the entire real kernel. Step 2 correctly combines the exterior ray estimate with compactness after subtracting the component means to prove the stated coercivity inequality. Step 3 proves necessity and sufficiency of the component compatibility conditions, the minimum-dissipation formula by real Hilbert-space projection, and the distributional extension across the physical wall using its vanishing weighted collar energy. Step 4 establishes the capacity equivalences and the continuous one-sided traces; boundary unique continuation supplies the density needed for the final wall-closure equivalence. The cited fact d8352ab801b2abc0 was read: its step 2 supports the finiteness claim, and its statement contains no prohibited conditional premise. The present proof also establishes finiteness independently. No external-paper citations or hard-prohibition violations were found. No mathematical errors or gaps remain.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially under the stated smoothness, connectedness, radiation, and common-incidence hypotheses. The differentiated outgoing field, Green pairings, plane-wave pairing sign, and boundary Hessian calculation give the stated pressure and tensor identities with the correct constants. The covariance is strictly positive definite because the nonzero continuous far field is nonzero on an open spherical patch. The trace, signature, plane restrictions, nonvanishing pressure, and strict scalar bounds follow. The internal reference f487807b16567fc2 supplies the claimed geometric coverage and physical Dirichlet-mode restrictions; its statement contains no unproven conditional narrowing. The physical restrictions have the required higher regularity, and the Lipschitz-domain Green identities transfer both integrals from each physical wall to the exposed faces with the stated orientations and no edge contributions. Finite dimensionality and the phase-current formula establish the determinant polynomial and its necessary nonvanishing at a match. The exclusion test uses only geometry and mode traces at k, without requiring the incidence or far field as inputs. No external-paper citations require checking, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

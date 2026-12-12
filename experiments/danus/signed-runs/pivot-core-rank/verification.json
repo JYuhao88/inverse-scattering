@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct under the stated geometric and regularity hypotheses. Checked Steps 1–6 sequentially and read the statement and proof of f487807b16567fc2. That fact supplies the required geometry, injectivity, surface-density regularity, and distributional identities under matching hypotheses; its statement contains no prohibited unproven conditional premise. Step 2 correctly constructs unique entire analytic extensions from the commuting derivative matrices and proves the required two-sided decay obstruction for exponential polynomials. In Step 3 the outgoing-minus-incoming kernel gives an entire analytic convolution decaying along every real affine line, so the exponential-polynomial obstruction forces it to vanish; the simultaneous radiation conditions then force the layer to vanish in G. Step 4 correctly performs continuation separately on each connected X_j and uses the global Sobolev trace to obtain U intersect JU contained in N, yielding m >= 2r - s. Steps 5–6 correctly use boundary Cauchy uniqueness, surjectivity of the Gauss map, and finite-dimensional evaluation to construct at least s+2 independent boundary traces when s>0. Thus r >= 2s+2, and the two stated integer bounds follow, including the case s=0. The assertions about the largest invariant subspace and spans of exponential solutions also follow. No external-paper citations require checking, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,16 @@
+{
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "f487807b16567fc2",
+    "undefined_symbols": [
+      "U+",
+      "c_i",
+      "p_d+S",
+      "x_N"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": true,
+  "verification_id": "d625fac827b3584f",
+  "verifier_dir": "/private/tmp/audit-round1-pure-wave.DMUfvdoQ/retry/danus-verifier-s1752tl8"
+}

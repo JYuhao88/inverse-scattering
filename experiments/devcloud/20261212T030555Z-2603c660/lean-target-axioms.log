@@ -1,0 +1,18 @@
+'InverseScattering.boundaryGeneratorSpace_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.differentialCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.isGreatest_differentialCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.jointEigenvector_mem_differentialCore_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.exists_jointEigenvector_of_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.differentialCore_ne_bot_iff_jointEigenvector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InverseScattering.differentialCore_ne_bot_iff_jointEigenvector_of_pairwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InverseScattering.sum_sq_jointEigenvalues_of_helmholtz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.differentialCore_ne_bot_iff_helmholtz_jointEigenvector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InverseScattering.finrank_add_observationRank_le_of_conjugate_overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,16 @@
+'InverseScattering.HasZeroFreeWallAccess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.hasZeroFreeWallAccess_of_preconnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.closure_zeroFree_subset_compl_of_same_farField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InverseScattering.bounded_nonzero_component_of_mem_of_same_farField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InverseScattering.disjoint_frontier_of_same_farField_of_wallAccess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InverseScattering.subset_interior_of_meet_of_disjoint_frontier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InverseScattering.subset_of_same_farField_of_wallAccess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.eq_of_same_farField_of_wallAccess' depends on axioms: [propext, Classical.choice, Quot.sound]

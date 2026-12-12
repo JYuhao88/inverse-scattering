@@ -1,0 +1,17 @@
+{
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "2896cdc8c6e1033b",
+    "undefined_symbols": [
+      "B_{2R}",
+      "B_{3R}",
+      "Tw_C",
+      "a_{jn}",
+      "w_{C_j}"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": true,
+  "verification_id": "c000dcb0e890b9c5",
+  "verifier_dir": "/private/tmp/audit-conductance-20261212.VTUj4c/danus-verifier-8fyfd6b8"
+}

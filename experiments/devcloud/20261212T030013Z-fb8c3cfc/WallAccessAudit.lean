@@ -1,0 +1,12 @@
+import InverseScattering.WallAccess
+
+open InverseScattering
+
+#print axioms HasZeroFreeWallAccess
+#print axioms hasZeroFreeWallAccess_of_preconnected
+#print axioms closure_zeroFree_subset_compl_of_same_farField
+#print axioms bounded_nonzero_component_of_mem_of_same_farField
+#print axioms disjoint_frontier_of_same_farField_of_wallAccess
+#print axioms subset_interior_of_meet_of_disjoint_frontier
+#print axioms subset_of_same_farField_of_wallAccess
+#print axioms eq_of_same_farField_of_wallAccess

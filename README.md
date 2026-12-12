@@ -2,7 +2,9 @@
 
 The research goal is to determine whether the full complex far field of one plane wave at one fixed positive wavenumber and incident direction uniquely identifies a bounded smooth sound-soft obstacle in three dimensions with connected exterior. A proof must include both strict nesting and mutually noncontained pairs. An exact counterexample in this class would also resolve the question. [AIM #054](https://github.com/MColbrook/AIM/blob/main/problems/054-single-wave-obstacle.md) · [Clopen OP-00559](https://clopen.solutions/OP-00559/) · [Left to Solve proposal #139165](https://github.com/lefttosolve2/open-math-agents/pull/139165)
 
-[中文研究审计与证明缺口](notes/audit-20261212/README.md) · [完整 Danus 依赖图（离线）](notes/audit-20261212/index.html)
+**Current focus, 12 December 2026** · [第一轮中文研究报告](notes/audit-20261212/round-one.md) · [接管审计](notes/audit-20261212/README.md) · [离线依赖图](notes/audit-20261212/index.html)
+
+For a fixed candidate pair, the [stationary two-point kernel](notes/audit-20261212/differential-core.md) gives an exact semidefinite test for a matching real plane wave. The same test covers strict nesting and the surviving transverse crossings. General uniqueness still requires a strict dual certificate for every admissible pair, or one exact feasible pair would disprove it. The [boundary flux tensor](notes/audit-20261212/flux.md) supplies necessary inequalities. [Weighted conductance](notes/audit-20261212/conductance.md) tests a stronger sufficient condition. Further special-shape extensions are paused.
 
 For the universal theorem one can fix \(k=1\) and \(d=e_3\) without restricting the shapes. With \(Qd=e_3\), transform both solids by \(y=kQx\); the new field is \(u(Q^\mathsf T y/k)\) and its complex far field is \(k\,u^\infty(Q^\mathsf T\hat y;d,k)\). This preserves and reflects equality of the two full data sets.
 
