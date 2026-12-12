@@ -1,0 +1,24 @@
+{
+  "accepted": true,
+  "fact_id": "b85b1d8aeb415e81",
+  "undefined_symbols": [
+    "N+",
+    "W_i",
+    "W_i+",
+    "X+",
+    "Z_i+X",
+    "c_{j,+}",
+    "c_{j,σ}",
+    "c_{j,−}",
+    "e_1+i",
+    "e_2",
+    "f_y",
+    "f_y(η)",
+    "s_y",
+    "w_j+O(1/R)",
+    "x_i",
+    "x_i+i",
+    "x_j+i",
+    "x_j+r_j"
+  ]
+}

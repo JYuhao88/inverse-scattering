@@ -1,6 +1,8 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[第十五轮报告](round-fifteen.md)把严格嵌套的共同零集定位到[支撑方向与实圆盘](round-fifteen-contact.md)。横交时排除[两张暴露球面片的若干交角](round-fifteen-conic.md)，并得到[非轴向条件](round-fifteen-slope.md)和[任意几何的共壁传播](round-fifteen-patch.md)。一般问题仍开放。
+**后续进展**　[第十六轮报告](round-sixteen.md)在[固定支撑点](round-sixteen-wind.md)排除共同零面的特定无穷远逃逸，给出[方位计数](round-sixteen-count.md)和[实拓扑约束](round-sixteen-parity.md)。[真实单束构造](round-sixteen-challenge.md)证明有限点、有限阶检验有假阳性。
+
+[第十五轮报告](round-fifteen.md)把严格嵌套的共同零集定位到[支撑方向与实圆盘](round-fifteen-contact.md)。横交时排除[两张暴露球面片的若干交角](round-fifteen-conic.md)，并得到[非轴向条件](round-fifteen-slope.md)和[任意几何的共壁传播](round-fifteen-patch.md)。一般问题仍开放。
 
 [第十四轮报告](round-fourteen.md)把任意不同匹配对归入[非脐接触图或球面接触](round-fourteen-kelvin.md)。[紧性与容量](round-fourteen-screen.md)去掉了整片壁重合条件。[分布实现](round-fourteen-distribute.md)允许任意正概率，[解析消元](round-fourteen-pencils.md)和[方向管估计](round-fourteen-strata.md)给出统一有限例外表，[实权扰动](round-fourteen-sites.md)得到一般光滑外包面上的物理排除。原问题未判定。
 

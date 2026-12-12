@@ -1,0 +1,25 @@
+Source HEAD ea559d569a60689fec98f9d1a9a4863e40989854 plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 12:23:10 UTC 2026
+lake env bash -c 'set -eu
+lake build InverseScattering.EscapingPhase
+sha256sum InverseScattering/EscapingPhase.lean | tee ../logs/source-sha256
+cat <<EOF | lean --stdin >../logs/lean-target-axioms.log
+import InverseScattering.EscapingPhase
+#print axioms InverseScattering.supportDegree_balance
+#print axioms InverseScattering.supportDegree_real
+#print axioms InverseScattering.escapingPhase_cos
+#print axioms InverseScattering.escapingPhase_arc
+#print axioms InverseScattering.escapingPhase_crossing
+EOF
+cat ../logs/lean-target-axioms.log
+echo 0 > ../logs/lean-target-axioms-exit-code'
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [1991/1991] Built InverseScattering.EscapingPhase (2.7s)
+Build completed successfully (1991 jobs).
+4a90ae9199c53ca3fcd3eb36464f5e92cf131f2f8a4c6c58e6d28a8b794f08f6  InverseScattering/EscapingPhase.lean
+'InverseScattering.supportDegree_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.supportDegree_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.escapingPhase_cos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.escapingPhase_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.escapingPhase_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The real reduced defining equations yield the asserted sign double cover; the collar gluing and loop-avoidance arguments establish its triviality under either stated topological hypothesis. With M=1, the regular outer wall separates components of opposite sign, giving odd total real intersection multiplicity on each specified support ray. Conjugate pairing and the checked facts fe4a74294a7ce37f and 242faa7089181981 then give the contact and open dense conclusions, respectively. The same argument proves the stated alternatives, and the Sobolev truncation, independence, and min-max arguments justify the spectral bound. All five directly cited facts were checked for applicability and prohibited conditional premises; no external-paper references or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

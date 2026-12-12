@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The ellipsoidal metric and separated equations are consistent. Angular perturbation splits the relevant levels, and the positive radial ground-state identity, together with exclusion of the remaining lowest angular level, establishes exact real shell multiplicity two. The Herglotz intertwining calculation and outgoing radial current produce the claimed physical total field, identical nonzero scattered far fields, and two independent real shell phases. The complex quadratic root continues uniformly through the null endpoint. The characteristic-disk calculation proves strict exterior separation before the endpoint and unique, nondegenerate rim contact there. The analytic radial-coordinate formulas establish continuation of both fields, and analytic density of the nonvanishing set establishes the required closure of common simple noncharacteristic germs. On the terminal chart, the explicit ratio has real rank two and modulus different from one; the quadric shape operator gives distinct nonzero principal curvatures with nonzero sum. These properties persist for sufficiently small positive deformation, and the contact recovery argument establishes immersion. The layer jump argument identifies E with the two-dimensional Herglotz space; injectivity of the Herglotz transform excludes every nonzero jointly derivative-invariant subspace. Finally, the common radial oscillation and even homogeneity cancel the leading Wronskian, so Green's identity gives the asserted vanishing pairing. The statement is self-contained, no hard-prohibition violations occur, and there are no external-paper or signed-fact citations requiring reference checks. The construction explicitly uses a Herglotz illumination and does not claim a plane-wave counterexample.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

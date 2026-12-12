@@ -1,0 +1,5 @@
+'InverseScattering.supportDegree_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.supportDegree_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.escapingPhase_cos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.escapingPhase_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.escapingPhase_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]

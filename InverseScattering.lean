@@ -93,6 +93,7 @@ public import InverseScattering.DilatedNeumannDistance
 public import InverseScattering.DiskContactOrder
 public import InverseScattering.DiskTracePair
 public import InverseScattering.DyadicFluxCover
+public import InverseScattering.EscapingPhase
 public import InverseScattering.EffectiveOverlapCapacityBound
 public import InverseScattering.EllipsoidCircularCone
 public import InverseScattering.EllipsoidCrossingMoments

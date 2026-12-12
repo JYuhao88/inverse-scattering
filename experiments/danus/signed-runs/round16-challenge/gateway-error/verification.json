@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially through Steps 1–6 and the final finite-order construction. The small base ball supplies the nonzero normal derivative and zero-free positive ray. The satellite construction spans each Helmholtz jet space and separates the outgoing and incoming blocks with strict exponential margins; the base contribution is subexponential. The tilted-disk independence argument is established separately, using the base far-field reflection injections and their finite-dimensional stability. The capacity and compactness argument justifies convergence after connecting the balls, and the analytic boundary approximation preserves the support, ray, far-field, and jet estimates uniformly in the controls. Brouwer's theorem then gives exact attainment of the prescribed lists. The final degree-(N+1) discrepancy is incompatible with common-sheet closure while leaving the simple noncharacteristic sheet jets unchanged through order N. The cited facts were checked for the disk formulas, principal derivative limits, common-sheet definitions, exit context, and Hankel bound; the latter identity was also checked in the predecessor explicitly cited by 7aadc4e486c0893e. No external-paper citations required retrieval, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
