@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The collar approximation establishes convergence of the varying spaces for arbitrary one-sided squeezes, and the compact perturbation argument supplies uniform inverse bounds and convergence of solutions and parameter derivatives. The exact wall identity then combines with linear isolation to give the stated o(sqrt(E)) retuning bound. The two fixed test incidences are valid at the original match; reciprocity and the shell Green identity give the claimed frequency derivative and its sign. For enlargement, orthogonality justifies the conjugate-field pairing; for excavation, the conjugate loadings and symmetry justify its conjugated counterpart. The uniform bounds and weakly null normalized differences permit replacement of a_k0 by b with o(E) error. These two tests recover all three real entries of the matrix identity, whose trace yields the O(E) frequency bound. The uniform separation conclusion follows by contradiction, and positive definiteness of M separates normalized rank-one matrices from its span. The cited facts b0ce0333b411d824, 6f7c0cfc0fd83ef8, and 65d6c55dc288a427 were checked against their statements and relevant proofs; their uses are applicable and their statements contain no prohibited conditional narrowing. The statement is self-contained, and no hard-prohibition violation or external-paper citation requiring retrieval was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

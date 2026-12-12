@@ -1,0 +1,12 @@
+{
+  "accepted": true,
+  "fact_id": "b1808df50914faa6",
+  "undefined_symbols": [
+    "F_top",
+    "H_T+conjugate(H_R)",
+    "P_d",
+    "P_d(x)",
+    "T+",
+    "y_1+i"
+  ]
+}

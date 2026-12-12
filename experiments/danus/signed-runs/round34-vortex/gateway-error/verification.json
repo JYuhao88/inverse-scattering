@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The commuting-vector-field identity has the stated sign and weight; boundary unique continuation and strict positivity of W force both signs of B. The stream, normalized to zero on the connected meridian boundary, consequently has positive and negative interior extrema, and its local elliptic equation places these extrema at common zeros. When l_0=1, the variational restriction argument gives exactly two sign domains for every real projection. Planar separation excludes critical zeros, and persistence of compact nodal arcs justifies the orientation arguments establishing exactly two transverse common zeros and an open set of phases with a compact interior nodal circle. The resulting exterior sign yields the asserted boundary half-plane constraint. Under H, the rotational derivative has compatible boundary signs but both interior signs; its truncated order-one trial function proves l_1>=1 by the variational principle and unique continuation. Finally, Rellich uniqueness, continuation, and independence of distinct plane waves justify the axial-incidence reduction and independence of the physical quadratures. The physical trace identifications and the conclusion at the full second eigenvalue, including multiplicity, follow. No external-paper or fact-graph citations require reference checking, and none of the hard prohibitions is violated.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct under the stated hypotheses. Sequential verification confirms the weak Dirichlet chamber argument, continuation of the characteristic-polynomial identity, and separation of the exponential from the outgoing correction on growing rays. The polynomial degree argument gives the stated form of A. For the degree-raising operator, the pure-power coefficients and evaluation on u+v=0 together force its multiplying part to vanish; the opposite-support normal equations then exclude a nonzero A. Consequently the incident exponential is an eigenfunction with real eigenvalue, and the full-wall trace condition and exterior uniqueness give the same eigenvalue equation for the total field. The subsequent angular divergence, support-point, and Fourier-mode arguments exclude every remaining nonscalar tensor for nonreal z. The nested-shell conclusion follows from automatic invariance and Hermiticity, a common eigenvector for the commuting derivatives, and the layer-potential gluing argument. The real classification fixes the common axis and restricts all joint derivative eigenfunctions to the two real axial plane waves. The cited facts fc4bd0ac0c49e444, c001c389ee329a07, and 46bcb949e11f6b3b were checked directly: the specific arguments used have the required scope, and their statements introduce no prohibited conditional narrowing. No external-paper references require lookup. No critical errors, gaps, or hard-prohibition violations were found in the submitted statement and proof.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

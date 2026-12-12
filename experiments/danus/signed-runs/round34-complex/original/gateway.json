@@ -1,0 +1,22 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Correct the coefficient comparison and retain (C22-C11)x3 in the support equation. To recover the proposed contradiction, prove n=n' from additional consequences of the full identity D₊^N1=0, rather than only its two pure-power coefficients, or give a different full-wall argument excluding a≠0 while allowing C22-C11=a(n−n')/(2k). Once that case is rigorously excluded, the subsequent A=0 calculation and nested-subspace argument can be used as written.",
+  "verification_report": {
+    "summary": "The proof fails in its new arbitrary-multiplicity argument excluding a nonzero quadratic block A. A coefficient comparison incorrectly asserts C11=C22, and the ensuing support-width contradiction omits a potentially nonzero term. The chamber and polynomial reductions preceding this step are valid. The subsequent A=0 argument and nested-subspace deduction are valid conditional on establishing A=0, which this proof has not established. The three cited internal facts were checked for the portions invoked and for prohibited conditional premises; no additional reference defect was found. No external-paper citation requires checking.",
+    "critical_errors": [
+      {
+        "location": "Paragraph beginning 'If a≠0', from 'The x₃ coefficient is imaginary, forcing C₁₁=C₂₂' through the support-width contradiction",
+        "issue": "This coefficient comparison is incorrect. In the stated frame z=(b,ic,0), m=(-ic x3,b x3,ic x1-b x2), so the x3 coefficient of m·Cz is b² C21+c² C12+i bc(C22-C11). The displayed formula m·Cz=−a(n−n')l/(4k)+ia(n+n'+1)(R_z l)/(4k) has x3 coefficient ia(n−n')bc/(2k). Consequently it gives b² C21+c² C12=0 and C22-C11=a(n−n')/(2k), not C11=C22. The proof has not established n=n'; vanishing of the two pure-power products only supplies the separate nonnegative integers n and n'. With C32=0, the actual normal-line equation at an e1 support is 0=C31 x1+(C22-C11)x3+(B0)21. Subtracting it at opposite supports therefore gives C31 Δx1+(C22-C11)Δx3=0. Positive width Δx1>0 does not force C31=0 because the height difference Δx3 is uncontrolled. Thus the claimed contradiction for a≠0, and hence the reduction to A=0 on which both conclusions depend, is unproved. The analogous calculation in c001c389ee329a07 starts from an incident eigenfunction identity and does not supply the missing equality for this polynomial-orbit argument."
+      }
+    ],
+    "gaps": []
+  },
+  "undefined_symbols": [
+    "HP_z",
+    "P_z+s",
+    "R_barz",
+    "R_barz+R_barz",
+    "X+"
+  ]
+}

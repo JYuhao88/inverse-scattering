@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Checked sequentially: the application of fact fc4bd0ac0c49e444 to the full smooth nested shell; coefficient normalization under translations and rotations; the analytic transport argument at extreme eigenvectors; the supporting-point identities and elimination of the remaining mixed coefficients; the support-function integration without convexity; and the Fourier and boundary-uniqueness argument excluding the final nonzero mixed term. The surviving fields are precisely scalar identities and axial rotation squares about a single common axis parallel to the incident direction, giving the asserted space classification and exclusions. The cited fact supplies the conclusions used and its statement contains no prohibited unproven conditional premise. No external-paper citations require checking, and no hard-prohibition violations or mathematical gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

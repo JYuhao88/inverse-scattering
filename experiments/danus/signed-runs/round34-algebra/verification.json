@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Rellich uniqueness reduces non-scattering to vanishing on the wall, and Fourier injectivity makes every occupied point contribution nonzero. The algebraic-curve restriction and minimal-dependence argument correctly separate the exponentials; irreducibility then gives divisibility by F. The transport equation yields the ordinary and weighted degree restrictions. The two-variable harmonic factorization and the positive polynomial inner product establish the remaining factor obstructions. For the two-obstacle argument, the boundary vanishing and Lipschitz cutoff justify membership in the weak Dirichlet eigenspace even for irregular chambers. Unique continuation, nondecay of finite real-frequency exponential polynomials, and outgoing/incoming uniqueness show that an intersection with the conjugate image would produce non-scattering inputs. The one-wall exclusions therefore give the doubled dimension bound, including antipodal pairs. Fact 6f7c0cfc0fd83ef8 was read: its chamber argument and local dual-space description apply, and its statement contains no prohibited conditional narrowing. Applying the bound to arbitrary finite sets of its local dual spaces gives the asserted total-length bound; point evaluations give the pure-direction count. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

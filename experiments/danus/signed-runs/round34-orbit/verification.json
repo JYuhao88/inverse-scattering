@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The discrepancy-chamber restriction lies in the full Dirichlet eigenspace, and polynomial annihilation and degree growth establish the restrictions on A and C and the incident eigenvalue. The additional total-field eigenvalue conclusions use the stated multiplicity or full-shell hypotheses correctly. For C=0, the latitude ground-state, complex-meridian, and quadratic-potential arguments establish that B is scalar; fact 63bb1c478263b96b then supplies rotational invariance. The even-quadratic argument associated with fact 7ecc6418a0ff78c4 is reconstructed in the proof. Both cited facts were checked for applicability and unproven conditional premises, with no defects found. The divergence-form and boundary-trace calculations establish the nested modal and geometric tests, Hermiticity, and the rank obstruction. No external-paper citations require verification, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,26 @@
+{
+  "accepted": false,
+  "verdict": "error",
+  "error": "HTTP Error 500: Internal Server Error",
+  "undefined_symbols": [
+    "A_{C_+}",
+    "A_{C_\u2212}",
+    "B_{2r}(p)",
+    "I_e",
+    "L+",
+    "U_{C_+}(d)",
+    "U_{C_\u2212}(d)",
+    "U_{D'}",
+    "V_{3\u2212i}",
+    "V_{C_+}",
+    "V_{C_\u2212}",
+    "V_{D'}",
+    "W_{\u2212\u03c9}",
+    "d_e",
+    "k_e",
+    "k_max",
+    "k_min",
+    "q_d",
+    "{z}"
+  ]
+}

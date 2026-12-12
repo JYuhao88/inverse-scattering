@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The five cited fact statements apply under the stated hypotheses and contain no prohibited conditional narrowing. They justify the finite jet framework, accessible transverse contact geometry, Green far-field identity, and injectivity of the coefficient map on one wall. The scaled image construction gives the asserted leading singularity for every nonzero finite wall derivative list; its principal coefficient cannot vanish on an open cone, proving the public-point exclusion, including the stated two-wall case. The angular ideal argument proves dim V <= H+2. In a nonempty chamber on the opposite exterior, the zero-trace restriction and weak pairing force b(s)=0, a genuine codimension-one constraint, giving H+1. Injectivity then gives the relation-space and individual-site bounds, with the stated distinction from mixed support unions. No directly cited external-paper theorem requires separate retrieval, and no critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. In (A), 6f7c0cfc0fd83ef8 supplies isolation of matches, so compactness gives finitely many matches on the prescribed band. Boundary Cauchy uniqueness gives the asserted open dense marker sets. The uniform asymptotics and energy bound in b0ce0333b411d824 apply independently to both surgeries, including arbitrarily small energies. Green reciprocity identifies their columns with those in d9fe48cc83cc172a. That fact's uniform finite-dimensional approximation, column independence, and analytic continuation justify both observation estimates, including the full-sphere norm on the right. Compactness handles parameters away from the matches. In (B), the chamber argument supplies a uniform positive frequency floor. The proofs of 5f18798daa0dbefc and 72596904a4aa96c2 supply the required uniform local mass bound using fixed affine fields, enclosing regions, and cutoffs; moving-wall derivative estimates are unnecessary. At hypothetical new matches, 902e6ecd2a0d4c4d supplies the public-wall geometry. A supporting normal perpendicular to the limiting incidence can avoid the finitely many marker normals, leaving its contacts unchanged. Its first contact along the incident line lies on only one wall and has positive backward-ray clearance from the other solid. This justifies the fixed cutoff, unchanged exposed chart, uniformly nonstationary phase, and three integrations by parts contradicting unbounded matching frequencies. Part (A) then applies on a common compact band. Strict nesting preserves the margin and reduces the sign conditions exactly as claimed. All six directly cited fact statements and their relevant proofs were checked; no conditional-premise chain defect or external-paper citation requiring retrieval was found. No hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

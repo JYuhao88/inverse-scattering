@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The assumption A is not contained in B supplies a fixed ball outside the closed B, ensuring distinctness of the approximating pairs and a nonempty fixed chamber. The discrepancy-chamber argument gives a uniform positive lower frequency bound. The cited space-convergence proof extends to nonmonotone squeezes because its weak-limit and strong-approximation conditions use only the two parallel-set inclusions. Thus a limiting match exists. Public transversality gives the stated local geometry and finitely many free faces; the cited smooth analytic-graph principle applies to the nonzero analytic germ of the squared modulus of the B total, including at critical zeros. Positive surface measure therefore forces each new B total to vanish on every fixed free face. Its restriction to the fixed chamber is a nonzero Dirichlet eigenfunction. Compact resolvent and the demonstrated independence of distinct plane-wave incidences reduce the experiments to a finite set. At a constant experiment, equality for A and A' contradicts the Sobolev lower bound for a mode supported in a collar whose volume tends to zero. For finitely many shrinking balls, connectivity of both the solid and its exterior establishes squeezing; patches avoiding the limiting centers remain public by paths with positive clearance. Finally, the cited multiplier proof gives uniform mass bounds using only the new-pair signs. The untouched supporting chart and fixed cutoff justify the uniform nonstationary-phase contradiction at unbounded frequency. The cited facts support the portions used, and their statements contain no prohibited unproven narrowing premise. No hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

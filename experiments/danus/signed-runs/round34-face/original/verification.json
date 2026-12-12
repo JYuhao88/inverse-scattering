@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The sequential mathematical audit found no substantive error in the squeezing convergence, fixed-chamber spectral reduction, independence of incident directions, thin-collar contradiction, finite-ball localization, or high-frequency fixed-chart argument, conditional on the analytic-face theorem. The cited facts were read; their relevant arguments support the applications here, and their statements contain no prohibited residual-narrowing premises. The high-frequency mass estimate uses signs on the new pairs only. However, the mandatory external-source verification of the Malgrange theorem could not be completed. Under the strict zero-gap acceptance rule, the verdict is wrong because of this unresolved verification gap, not an established mathematical counterexample.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Proof paragraph 2: Malgrange analytic graph theorem, Chapter VI Proposition 3.11 and Example 3.11.2",
+        "issue": "The inference that every smooth free face is real analytic depends on the theorem that a C-infinity graph annihilating a nonzero real-analytic scalar germ is real analytic, including at critical zeros. The fact graph corroborates this precise formulation and application in 0b49d27d1c6a1fd7, proof section 1, and corroborates the Malgrange citation in 001366596bb05eb8. Nevertheless, the required independent external-reference check was not completed: neither search_arxiv_theorems nor built-in web search is available in this session, and attempted web retrieval failed because browser access and network resolution were unavailable. Consequently the primary-source statement and context were not retrieved and checked as required. This is an unresolved verification limitation; it does not establish that the citation is nonexistent or incorrect. The later positive-measure analytic-continuation step depends on this input."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "Resolve the analytic-graph input by citing the explicit verified formulation in fact 0b49d27d1c6a1fd7, proof section 1, or supply a complete proof of that input. Alternatively, rerun verification with the required literature tools available and check Malgrange VI Proposition 3.11/Example 3.11.2 or Thilliez, arXiv:0809.2057, Theorem 1, including its applicability to C-infinity hypersurface graphs at critical zeros. No other mathematical repair was identified."
+}

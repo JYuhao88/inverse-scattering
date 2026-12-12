@@ -1,0 +1,13 @@
+{
+  "accepted": true,
+  "fact_id": "d9fe48cc83cc172a",
+  "undefined_symbols": [
+    "G_i(x,p)",
+    "P_ip",
+    "X_i",
+    "a_ip",
+    "ev_0",
+    "p_i",
+    "v_i+"
+  ]
+}

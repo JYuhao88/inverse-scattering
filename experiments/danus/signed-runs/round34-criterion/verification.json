@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially and checked the cited facts b0ce0333b411d824 and b3b90cb1c25ec52b, including the relevant multiplicity and time-reversal references. Their hypotheses and conventions fit the present excavation problem, and no prohibited conditional premise is inherited. The isolation estimate and fixed tests justify h=o(sqrt(E)) and |k-k0|=O(E). The localized multiplier estimate controls the receiver remainder relative to E without a lower size assumption, while retaining the constant receiver term correctly accounts for potentially unbounded coefficients in S. The smooth graph construction with a diagonal choice of depth realizes every proposed limit, including singular covariance matrices. Finally, the two tests establish attainment of the minimum, force the stated matrix and frequency shift for zero residual, and yield the necessary and sufficient cancellation criterion and the uniform positive lower bound when it fails. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

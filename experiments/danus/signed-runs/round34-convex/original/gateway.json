@@ -1,0 +1,28 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Explicitly identify the predecessor as fact d2b5a19981522422 at the places where its results are used. Define l_0 as the number of axisymmetric Dirichlet eigenvalues strictly below k^2, counted with multiplicity, and state that the predecessor applies with a=0 because the current topology and strict positivity of W imply its hypotheses. Alternatively, reproduce the required predecessor arguments in the proof. No other repair was identified.",
+  "verification_report": {
+    "summary": "The affine Green identities, convex-boundary sign argument, stream-component argument, spectral counting, and perturbative geometric construction are consistent. Fact d2b5a19981522422 supplies the predecessor results under compatible hypotheses. The proof is rejected as submitted solely because its essential imported results are attributed to an unnamed predecessor rather than the specific fact citation required by AGENTS.md.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Paragraphs beginning 'At the wall', 'Use the stream Psi', and 'If the second axisymmetric eigenvalue were multiple'",
+        "issue": "The proof repeatedly invokes 'the predecessor' without identifying a fact_id or an external reference. These invocations supply the constant-weight integral identity, nonvanishing of B on open wall segments, the globally boundary-zero stream and its expansion, the exactly-two-common-zeros theorem when l_0=1, and the scattering reduction to independent axisymmetric quadratures. The symbol l_0 is also not defined in the submitted proof. I located and read fact d2b5a19981522422, which supplies these results and defines l_0; its hypotheses match here with a=0, and its statement has no prohibited residual-narrowing premise. Nevertheless, the submitted proof omits the specific citation required for these substantive dependencies. This is a citation gap, not a demonstrated mathematical contradiction."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "(x,e)",
+    "J_r",
+    "N_r",
+    "N_z",
+    "R_I",
+    "R_O",
+    "e_I",
+    "e_O",
+    "n_r",
+    "n_z+r(n_r^2-n_z^2)",
+    "n_z+zr(n_r^2-n_z^2)"
+  ]
+}

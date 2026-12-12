@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Stabilization gives the exponential generator, and the single-layer jump relations correctly glue a common total field with an outgoing correction. For nonreal z, the total and its conjugate span the complex shell eigenspace; invariance and Hermitian symmetry, together with growing-ray asymptotics, yield HP_z=lambda P_z and HU=lambda U with real lambda. The homogeneous coefficient identities and opposite support points force A=0. The angular divergence identity excludes a nonreal eigenvalue of C, further support-point identities reduce C to its axial component, and the latitude Fourier equation and wall-normal geometry exclude that component. Thus every common K would be scalar if z were nonreal. The nonscalar hypothesis therefore forces real z and a physical scattering match. The cited facts fc4bd0ac0c49e444, c63da9488f6a20d4, and 46bcb949e11f6b3b were checked: their geometric invariance, calibrated-gap equivalence, and real-match classification apply as used, with no prohibited conditional narrowing in their statements. The asserted zero gap and exact common-axis classification follow. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

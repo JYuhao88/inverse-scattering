@@ -1,0 +1,7 @@
+'InverseScattering.marker_frequency_evaluation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.marker_two_phase_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.marker_hidden_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.marker_response_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.marker_common_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.marker_sampling_absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.marker_orbit_three_lines' depends on axioms: [propext, Classical.choice, Quot.sound]

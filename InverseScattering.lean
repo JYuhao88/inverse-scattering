@@ -71,6 +71,7 @@ public import InverseScattering.CircularConeResidue
 public import InverseScattering.ComponentMonodromyAveraging
 public import InverseScattering.CompressedTrace
 public import InverseScattering.CommonExteriorChamber
+public import InverseScattering.ConcentratedWall
 public import InverseScattering.ConeTiltEnvelope
 public import InverseScattering.ConfocalCoreIndex
 public import InverseScattering.ConjugateMeridianLayer

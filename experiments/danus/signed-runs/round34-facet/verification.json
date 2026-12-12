@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially, including the general exclusion argument and the explicit geometric example. The statement specifies its hypotheses. The cited fact fc4bd0ac0c49e444 was checked: its relevant boundary-trace and polynomial-degree arguments match their uses here, and its statement contains no prohibited unproven narrowing premise. Under a hypothetical far-field match, the physical field has smooth exterior-side jets and zero boundary values on the discrepancy chamber. The face identity and density propagate zero boundary values to every H-iterate. Bounded derivatives and the distance cutoff argument place these iterates in H¹₀(L), without requiring regularity of arbitrary chamber eigenfunctions. Finite-dimensionality, continuation, and outgoing decay then give a polynomial relation for the incident plane wave. The two successive leading-degree arguments force rank A at most one, contradicting the hypothesis. For the example, the coordinate map, smooth regular boundary profile of D1, smooth boundary of D2, and escape paths establish the required domain and exterior properties. The walls intersect transversely exactly on the two stated curves, and D2 minus the closure of D1 is precisely the stated connected chamber. Its three open faces lie on the indicated confocal quadrics and satisfy the normal-eigenvector condition for K with A equal to the identity. The triaxial ellipsoid face excludes invariance under rotations about any line. Neither solid is a full confocal ellipsoid. No external-paper references require lookup, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

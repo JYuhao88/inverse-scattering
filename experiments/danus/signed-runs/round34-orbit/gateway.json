@@ -1,0 +1,15 @@
+{
+  "accepted": true,
+  "fact_id": "fc4bd0ac0c49e444",
+  "undefined_symbols": [
+    "A>=2",
+    "A_ij",
+    "C_ij",
+    "R_j+ik",
+    "R_{d,omega}",
+    "T_j+T_j",
+    "T_j+ik",
+    "V_tan",
+    "f_n+"
+  ]
+}

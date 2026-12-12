@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification establishes the moment estimate by cost-reducing multiplication and the required weak compactness. Limits need only remain finite-support distributions, since the matching kernel is defined on all such distributions; preservation of the original cost bound is not needed. Restriction to the bounded component L gives an injective map into its weak Dirichlet eigenspace, including for irregular L, and proves finiteness of the kernel. The differentiated radiation argument and weak self-adjointness establish transversality against arbitrary finite-support inputs. Moment projection, compactness, and absorption then give both uniform inequalities. The multiplicity-two argument correctly uses independence of the incident frequencies and incompatibility of nonzero incoming and outgoing corrections. The isolating polynomials, forward-difference construction, and min-max argument establish the explicit bound, sharpness, and singular-value estimate. The single-wall assertion and compact-band uniformity follow from the same compactness argument. For the opposite-pole exclusion, harmonic planar sections at the sinusoid's zeros supply Dirichlet boundaries for slabs of height pi/k0; the enclosing box has first eigenvalue strictly greater than k0 squared, yielding the claimed contradiction. The conjugation argument and the order bounds on local duals then prove the dimension and length assertions. Internal fact 6f7c0cfc0fd83ef8 was checked: its hypotheses and conclusions support the uses made here, and its statement contains no prohibited conditional premise. No external-paper citations require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

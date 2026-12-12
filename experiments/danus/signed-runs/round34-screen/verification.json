@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Linear isolation and rotational symmetry justify axial incidence and the stated real leading harmonic polynomial. Even tangential order makes its pure normal coefficient nonzero; the distinct contraction samples therefore yield the claimed lower bound for S and Lipschitz coefficient estimates. The contraction hypothesis ensures that T represents v on the entire addition. Its H1 estimate uses fixed coordinate maps and the local Sobolev bound, with no dependence on derivatives of the modified wall. Compactness of the Helmholtz-form perturbation then transfers this estimate to the physical residual, giving the rank-one separation required by b3b90cb1c25ec52b and the uniform positive amplitude bound. The cited facts a4f09307c57277a8, b0ce0333b411d824 and b3b90cb1c25ec52b were checked for applicability and conditional-premise defects. The compact-band argument is valid, and the frequency-cutoff argument in 3c434a52cca35a4d supports the all-frequency extension under the stated additional isolation and affine-field hypotheses. For the countermodel, the Helmholtz recurrence, boundary vanishing orders, nonzero degree-five value on the degree-three nodal cone, and smooth non-graph enlargement construction are consistent. The cutoff representatives give squared energy O(r^11). The cone trace controls beta squared times r^11, while the half-ball controls alpha squared times s^7 with an absorbable beta squared times s^11 error. Since s^7=r^11 and s^11=o(r^11), these establish the uniform two-sided quadratic-form estimate and both eigenvalue scales. No prohibited justification or external-paper citation requiring retrieval occurs in the submitted proof.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

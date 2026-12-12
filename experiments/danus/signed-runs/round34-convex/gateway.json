@@ -1,0 +1,17 @@
+{
+  "accepted": true,
+  "fact_id": "131efa7fd535d328",
+  "undefined_symbols": [
+    "(x,e)",
+    "J_r",
+    "N_r",
+    "N_z",
+    "R_I",
+    "R_O",
+    "e_I",
+    "e_O",
+    "n_r",
+    "n_z+r(n_r^2-n_z^2)",
+    "n_z+zr(n_r^2-n_z^2)"
+  ]
+}
