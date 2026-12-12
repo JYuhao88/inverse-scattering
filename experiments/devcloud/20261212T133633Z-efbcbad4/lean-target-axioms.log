@@ -1,0 +1,4 @@
+'InverseScattering.rim_indicator_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.rim_indicator_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.rim_indicator_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.rim_oval_separation' depends on axioms: [propext, Classical.choice, Quot.sound]

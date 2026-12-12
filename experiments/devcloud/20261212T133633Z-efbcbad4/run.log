@@ -1,0 +1,23 @@
+Source HEAD 0e415f5e9b5db8b5c6648943703d684db0c42cfc plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 13:36:42 UTC 2026
+lake env bash -c 'set -eu
+lake build InverseScattering.ContactCutoff
+sha256sum InverseScattering/ContactCutoff.lean | tee ../logs/source-sha256
+cat <<EOF | lean --stdin >../logs/lean-target-axioms.log
+import InverseScattering.ContactCutoff
+#print axioms InverseScattering.rim_indicator_flat
+#print axioms InverseScattering.rim_indicator_square
+#print axioms InverseScattering.rim_indicator_continuous
+#print axioms InverseScattering.rim_oval_separation
+EOF
+cat ../logs/lean-target-axioms.log
+echo 0 > ../logs/lean-target-axioms-exit-code'
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [2143/2143] Built InverseScattering.ContactCutoff (2.4s)
+Build completed successfully (2143 jobs).
+3aec063a61df603b4004dd7c2b3e5ab4d8e35d6b3c1468183dd61c69d1d4ab89  InverseScattering/ContactCutoff.lean
+'InverseScattering.rim_indicator_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.rim_indicator_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.rim_indicator_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.rim_oval_separation' depends on axioms: [propext, Classical.choice, Quot.sound]

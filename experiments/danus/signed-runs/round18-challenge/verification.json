@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Step 1 establishes regular support-contact coordinates, holomorphic dependence on c, finite root orders using the nonzero normal derivative, and countably many measurable multiplicity charts. In Step 2, differentiation at density-one points makes each lower ambient derivative tensor annihilate the complex span of the graph tangents; its value on repeated L supplies the remaining component. This justifies the fixed ambient equation H and the transverse one-sided complex surface without a simple-root or noncharacteristic-gradient hypothesis. Step 3 correctly derives the determinant identity and uses the bracket relation to force both holomorphic projection derivatives to vanish on a positive-measure failure set. Step 4 supplies a valid boundary uniqueness argument, forcing F to vanish on an open part of an affine complex plane. The Gauss-map null-set argument selects a real direction in that plane which enters the safe side and remains separated from the obstacle; analytic continuation along this ray contradicts the nonzero incident modulus and decay of the scattered field. Step 5 correctly obtains absolute continuity and the stated null-set consequences through countable charts, root multiplicities, and Fubini. The statements and relevant proofs of internal facts 41762b49a7456d40, b6dd978386af2c45, and d21e605dbe51967a were checked; their cited ingredients apply, and no prohibited conditional premise is inherited. No external-paper citations require verification. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

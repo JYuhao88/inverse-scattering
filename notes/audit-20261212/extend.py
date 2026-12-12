@@ -4,7 +4,7 @@ import re
 
 from rebuild import HERE, LAST, PROJECT, REPO, ID, sha, proof_node, stable, structural_checks
 
-END = "8ed8240d00905b3c"
+END = "8ea5e5dba1f5f925"
 RUNS = REPO / "experiments/danus/signed-runs"
 
 
@@ -21,7 +21,8 @@ def main():
                     "round10-*/**/receipt.json", "round11-*/**/receipt.json",
                     "round12-*/**/receipt.json", "round13-*/**/receipt.json",
                     "round14-*/**/receipt.json", "round15-*/**/receipt.json",
-                    "round16-*/**/receipt.json", "round17-*/**/receipt.json"):
+                    "round16-*/**/receipt.json", "round17-*/**/receipt.json",
+                    "round18-*/**/receipt.json"):
         for receipt in RUNS.glob(pattern):
             detail = json.loads(receipt.read_text())
             if detail.get("verification_id") is None:
@@ -72,7 +73,7 @@ def main():
               "NineFifths", "RadialResponse", "ComplexDirectionGap",
               "WindowResponse", "ResonantLatitude", "ResponseCircleTest", "DyadicFluxCover",
               "OutgoingPencil", "SheetBarrier", "ContactDiscriminant", "SeamConic", "EscapingPhase",
-              "ContactPolynomial")]
+              "ContactPolynomial", "ContactCutoff", "PhaseSlice")]
     files += [REPO/"experiments"/name for name in (
         "check_nine_fifths.py", "check_radius_two.py", "certify_window_axis.py",
         "certify_window_axis_integer.py", "certify_window_poles_near.py", "near_axis_table.py",

@@ -1,5 +1,7 @@
 # Lean 4 formalization plan
 
+[Round eighteen](audit-20261212/round-eighteen.md) adds [PhaseSlice](../InverseScattering/PhaseSlice.lean) for the distance factorization, level bound and abstract barrier with one varying coordinate, and [ContactCutoff](../InverseScattering/ContactCutoff.lean) for the boundary cutoff and separation argument. The [three slice checks](../experiments/devcloud/20261212T135418Z-76d767b3/lean-target-axioms.log) and [four cutoff checks](../experiments/devcloud/20261212T133633Z-efbcbad4/lean-target-axioms.log) leave the lift, existence of analytic disks, CR filling, Whitney extension and the actual path theorem to the paper proofs.
+
 [Round seventeen](audit-20261212/round-seventeen.md) adds [ContactPolynomial](../InverseScattering/ContactPolynomial.lean). The [four checks](../experiments/devcloud/20261212T125821Z-7e670b66/lean-target-axioms.log) prove polynomial rigidity for XY = 1, bound normalized directions by relative distance and exclude full phase coverage under a small relative product bound. Analytic elimination, uniform estimates and actual crossings remain paper inputs.
 
 [Round sixteen](audit-20261212/round-sixteen.md) adds [EscapingPhase](../InverseScattering/EscapingPhase.lean). The [five axiom checks](../experiments/devcloud/20261212T122258Z-7eca9af8/lean-target-axioms.log) cover integer balance and a connected-set obstruction to cancellation of a fast quadratic phase. The complex analytic continuation, growth estimates, existence of the connected crossing, and divisor counts are paper arguments.

@@ -1,0 +1,22 @@
+Source HEAD 0e415f5e9b5db8b5c6648943703d684db0c42cfc plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 13:54:30 UTC 2026
+lake env bash -c 'set -eu
+lake build InverseScattering.PhaseSlice
+sha256sum InverseScattering/PhaseSlice.lean | tee ../logs/source-sha256
+cat <<EOF | lean --stdin >../logs/lean-target-axioms.log
+import InverseScattering.PhaseSlice
+#print axioms InverseScattering.phaseSlice_factor
+#print axioms InverseScattering.phaseSlice_bound
+#print axioms InverseScattering.phaseSlice_contact
+EOF
+cat ../logs/lean-target-axioms.log
+echo 0 > ../logs/lean-target-axioms-exit-code'
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [2848/2849] Built InverseScattering.SheetBarrier (2.5s)
+✔ [2849/2849] Built InverseScattering.PhaseSlice (2.0s)
+Build completed successfully (2849 jobs).
+82e1b51373ea36cab2960993ab8b71ed302e6e790ae01c7dd762aa95f89c1758  InverseScattering/PhaseSlice.lean
+'InverseScattering.phaseSlice_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.phaseSlice_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.phaseSlice_contact' depends on axioms: [propext, Classical.choice, Quot.sound]

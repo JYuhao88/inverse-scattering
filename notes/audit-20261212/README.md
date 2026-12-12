@@ -1,6 +1,8 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[第十七轮报告](round-seventeen.md)给出[分离圆盘统一界](round-seventeen-escape.md)、[奇交数的连通接触集](round-seventeen-winding.md)、[有理角向运动的共同多项式限制](round-seventeen-angular.md)和[两壁谱约束](round-seventeen-sign.md)。[整圈真实单波构造](round-seventeen-challenge.md)通过任意预定有限阶检验，但仍能唯一重建。
+**后续进展**　[第十八轮报告](round-eighteen.md)给出[从实壁到非实接触的固定相位路径](round-eighteen-slice.md)，覆盖任意不同匹配对，包括横交。另见[全阶光滑扩张](round-eighteen-whitney.md)、[奇交数下的解析计数](round-eighteen-rim.md)和[局部三触对照](round-eighteen-geometry.md)。一般唯一性仍然未决。
+
+[第十七轮报告](round-seventeen.md)给出[分离圆盘统一界](round-seventeen-escape.md)、[奇交数的连通接触集](round-seventeen-winding.md)、[有理角向运动的共同多项式限制](round-seventeen-angular.md)和[两壁谱约束](round-seventeen-sign.md)。[整圈真实单波构造](round-seventeen-challenge.md)通过任意预定有限阶检验，但仍能唯一重建。
 
 [第十六轮报告](round-sixteen.md)在[固定支撑点](round-sixteen-wind.md)排除共同零面的特定无穷远逃逸，给出[方位计数](round-sixteen-count.md)和[实拓扑约束](round-sixteen-parity.md)。[真实单束构造](round-sixteen-challenge.md)证明有限点、有限阶检验有假阳性。
 

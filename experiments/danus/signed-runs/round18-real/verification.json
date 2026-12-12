@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The stated support, positive-curvature, and nonzero-normal-derivative hypotheses match the cited root-chart construction. Fact 41762b49a7456d40 supplies the principal lift and smooth limiting derivatives; Steps 1–2 of 3baae82c24ba66fe supply the countable finite-order root charts and the fixed ambient equation H, without assuming simple roots of F. The density-one Taylor-jet argument justifies the differentiations of identities on the measurable set E. In Step 1, the angular rational-square obstruction, Codazzi symmetry, and curvature commutator correctly force umbilicity and then dc=0 on E. In Step 2, the nonisotropic normal and boundary uniqueness correctly yield a fixed complex sphere with real center and radius. In Step 3, the sphere path stays in principal safety and produces a visible exterior spherical zero patch. Fact 2b187afec069f0a5(i) supplies the analytic cone continuation. Flatness of the smooth support-radius function at the chosen density point correctly produces the second fixed-radius zero patch without assuming constancy on a measurable set. The cited same-center spectral argument applies to this single continuation: endpoint compatibility gives exponential coefficient decay, the extended eigenfunctions are bounded, and analytic continuation contradicts the physical far-field asymptotics. The three directly cited fact statements were checked for applicability and inherited conditional-premise defects; none were found. No external-paper citations or hard-prohibition violations occur. Both the measure-zero conclusion and the absence of additional nondegeneracy assumptions are justified.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

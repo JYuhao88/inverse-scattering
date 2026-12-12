@@ -73,6 +73,7 @@ public import InverseScattering.ContactJetBarrier
 public import InverseScattering.ContactOrientation
 public import InverseScattering.ContactOverlapBall
 public import InverseScattering.ContactPolynomial
+public import InverseScattering.ContactCutoff
 public import InverseScattering.ConvexCarrierEscape
 public import InverseScattering.ConvexShellBand
 public import InverseScattering.ConvexShellTuning
@@ -260,6 +261,7 @@ public import InverseScattering.PeriodicIncidenceGap
 public import InverseScattering.PeriodicPhaseSelection
 public import InverseScattering.PeriodicRimWronskian
 public import InverseScattering.PeriodicSlabChambers
+public import InverseScattering.PhaseSlice
 public import InverseScattering.PhysicalAxisGreen
 public import InverseScattering.PhysicalCurrentTrapping
 public import InverseScattering.PhysicalMeridianFlux
