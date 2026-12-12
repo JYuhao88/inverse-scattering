@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The radial ODE and Wronskian arguments establish the required zeros and positivity, and the implicit-function construction produces nested analytic strictly convex bodies. The regular/outgoing decomposition gives the smooth-density Herglotz incidence and the common nonzero scattered field, with the stated uniform bound and far-field normalization. The isolated three-dimensional shell eigenvalue cluster splits as claimed: the Hadamard matrix has two zero entries and one nonzero entry, while the two explicit real eigenfunctions persist at eigenvalue 1. Unique continuation then excludes matching for any plane-wave incidence. The Newton-potential calculation, its uniform limit, and superharmonic comparison establish W_D>1 throughout the region needed for interpolation; the mass asymptotics follow by sufficiently small perturbations. The shell phase-excess density is positive almost everywhere, integrable without an axis measure, and has the asserted vanishing mass ratio. The cutoff construction preserves the absolute upper bound and gives a positive distributional source, including the correct wall measures and the exact excess-difference identity. The spherical-mean ODE and the radial-mollification argument justify every stated centered Kato identity, including convergence at the kernel singularity. All parameter requirements can be met separately for each sufficiently large R. No external-paper or fact_id citations require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

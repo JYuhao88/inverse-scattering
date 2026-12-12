@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The distributional source sign and outgoing single-layer representation are consistent with the stated normal convention. In part 1, planar polar integration gives the asserted complex endpoint identity; convexity supplies one radial interval, and the modulus estimate remains valid for overlapping angular sectors. In part 2, the differentiated kernel primitive, upstream endpoint phase, and both integrations by parts are correct. Circular cancellation gives the stated bounds on u and its derivative, yielding exactly B_L = 3LH_2/2 + 5L^2H_3/8. Equality of complex far fields implies equality of the layers in the upper half-space, and the projection gap eliminates the C integral, giving the claimed downstream constant. In part 3, rotations, persistent compact supports, and finite nonnegative partitions justify the localized mass estimates and passage to the liminf. The projection boundaries are critical-value sets of smooth wall projections and have zero area by Sard's theorem; the resulting area accounting gives both asserted limiting bounds. The named uniqueness, Rellich, continuation, and Sard applications have the required hypotheses. There are no external-paper or fact_id citations requiring separate retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

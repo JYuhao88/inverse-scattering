@@ -1,6 +1,8 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[第二十八轮报告](round-twenty-eight.md)将单方[容量界提高到 27/50](round-twenty-eight-balanced.md)，给出[局部牛顿势检验](round-twenty-eight-screen.md)、[远场支撑与圆柱](round-twenty-eight-pair.md)、[任意有限阶角向关系](round-twenty-eight-poly.md)、[局部形变与精确保谱](round-twenty-eight-rigid.md)及[公开窄带宽度定律](round-twenty-eight-arc.md)。一般唯一性仍未解决。
+**后续进展**　[第二十九轮报告](round-twenty-nine.md)给出[真实交集及任意空腔的容量界](round-twenty-nine-glue.md)、[第三 Dirichlet 特征值体积界](round-twenty-nine-nodal.md)、[移心涡线环流](round-twenty-nine-defect.md)、[真实双壁对照](round-twenty-nine-model.md)及[单束横截面检验](round-twenty-nine-slice.md)。一般唯一性仍未解决。
+
+[第二十八轮报告](round-twenty-eight.md)将单方[容量界提高到 27/50](round-twenty-eight-balanced.md)，给出[局部牛顿势检验](round-twenty-eight-screen.md)、[远场支撑与圆柱](round-twenty-eight-pair.md)、[任意有限阶角向关系](round-twenty-eight-poly.md)、[局部形变与精确保谱](round-twenty-eight-rigid.md)及[公开窄带宽度定律](round-twenty-eight-arc.md)。一般唯一性仍未解决。
 
 [第二十七轮报告](round-twenty-seven.md)给出[单点全方向判别](round-twenty-seven-one.md)、[两壁方向滤波](round-twenty-seven-filter.md)、[相邻阶相位恢复](round-twenty-seven-phase.md)、[任意方位阶的截线解析与稠密性](round-twenty-seven-wall.md)及[秩一出口的真实消失弧](round-twenty-seven-rank.md)。一般唯一性仍未解决。
 

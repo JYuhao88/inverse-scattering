@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified all seven steps in textual order using text-only reasoning. Step 1 correctly applies the antipodal zero argument to continuous odd maps on S²; the resulting sign parts have Rayleigh quotients at most one, and the sign balances give the stated intersection-volume caps. Step 2 justifies the distribution functions, inverse profiles, and coarea energy inequality, including the treatment of critical levels. Step 3 correctly normalizes the radial ground state, uses the second radial eigenvalue to control the remainder, and derives the perimeter-excess bound. Step 4 validly combines perimeter submodularity, isoperimetry, and the capped cell-volume minimization to obtain (3). The rational lower bounds and chord integration in Step 5 give W−2 ≥ 0.00406593, contradicting W ≤ 0.004+2; the strict margins also provide a uniform positive extension of the excluded interval. Step 6 preserves this margin when approximating arbitrary bounded open sets by smooth connected domains containing the test spaces; the added connecting segments have zero three-dimensional volume. In Step 7, equality in the unbounded common exterior gives the required zero boundary values, and truncation proves H¹₀ membership on each possibly irregular component. Unique continuation and the incident plane wave imply independence of the two real quadratures. Simplicity of the first eigenvalue on a connected component therefore gives λ₃ ≤ k². Component existence and containment in the filled hull establish the remaining claims. The named theorem applications have the required hypotheses. There are no external-paper citations or fact_id citations requiring retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

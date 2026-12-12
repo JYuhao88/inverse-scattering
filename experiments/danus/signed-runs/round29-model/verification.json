@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The radial construction yields nested analytic strictly convex walls and exact matching for the stated smooth-density Herglotz field. The spectral comparison and derived shape-derivative matrix establish full real shell multiplicity exactly two; continuation then excludes matching for any plane wave. The incident-field bound, far-field directional identity, uniform Newton-potential lower bound, mass asymptotics, and positive shell excess are justified. The scalar interpolation preserves the pointwise bounds and nonnegative distributional sources, including the wall contributions, and gives the asserted excess difference. The centered identities follow from the spherical-mean ODE and the justified singular-kernel limit. No external-paper or signed-fact citations require retrieval, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

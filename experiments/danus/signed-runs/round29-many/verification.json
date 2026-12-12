@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The finite germ construction is locally Lipschitz, and the induction using nonnegative extension establishes the distributional domination and source support on K. The representation, difference-domain volume bound, pocket estimate, and balanced convolution therefore yield the stated capacity bounds without a multiplicity factor. The potential comparison argument remains valid for positive Newton potentials with infinite point values, and the spherical comparison gives the stated scalar obstruction. Omitting compatible pairwise components preserves the required properties. Internal facts 9d64e543f9821633 and caf09b22e19965a0 were checked against their statements and proofs; their applications are valid and neither contains an unproven conditional premise. No external-paper citations require verification, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

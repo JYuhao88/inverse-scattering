@@ -2,6 +2,8 @@
 
 ## 13 December 2026 (Shanghai)
 
+The [round twenty-nine build](20261212T200751Z-3757ee9b/run.log) passed 4,134 jobs with the existing TwistingRimPeriod import warning. [Source hashes](20261212T200751Z-3757ee9b/source-sha256) cover PocketNodalCost and the umbrella. The [six axiom checks](20261212T200751Z-3757ee9b/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound. Initial targeted run 20261212T200717Z-60d361b9 needed the real division definition marked noncomputable. The full build uses that correction.
+
 The [round twenty-eight build](20261212T194932Z-7b476ca6/run.log) passed 4,133 jobs with the existing TwistingRimPeriod import warning. [Source hashes](20261212T194932Z-7b476ca6/source-sha256) cover BalancedCapacity and the umbrella. The [six axiom checks](20261212T194932Z-7b476ca6/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound.
 
 The [round twenty-seven build](20261212T191718Z-d415f466/run.log) passed 4,132 jobs with the existing TwistingRimPeriod import warning. [Source hashes](20261212T191718Z-d415f466/source-sha256) cover AngularFilter and the umbrella. The [six axiom checks](20261212T191718Z-d415f466/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound.

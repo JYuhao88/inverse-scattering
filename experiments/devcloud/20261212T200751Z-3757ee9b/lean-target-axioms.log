@@ -1,0 +1,6 @@
+'InverseScattering.pocket_overlap_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.pocket_local_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.nodal_perimeter_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.nodal_perimeter_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.nodal_chord_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.nodal_chord_volume' depends on axioms: [propext, Classical.choice, Quot.sound]

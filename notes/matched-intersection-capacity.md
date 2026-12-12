@@ -1,5 +1,7 @@
 # Capacity of the actual overlap of matching obstacles
 
+[Round twenty-nine](audit-20261212/round-twenty-nine-glue.md) strengthens the dimensionless lower bound to 27/50 for pairwise connected common exteriors and to 12/25 with the bounded pockets included. The earlier proof follows.
+
 Fix \(k>0\) and one real unit incidence direction \(d\). Let \(D_1,\ldots,D_N\) be bounded smooth sound-soft solids in three dimensions with connected exteriors \(X_j=\mathbb R^3\setminus\overline D_j\), and suppose their complete far fields agree for \(p(x)=e^{ikd\cdot x}\). Assume each **full** pairwise common exterior \(X_i\cap X_j\) is connected. With the Newtonian normalization \(\operatorname{cap}(\overline B_a)=a\), put
 \[
  K=\bigcap_{j=1}^N\overline D_j .

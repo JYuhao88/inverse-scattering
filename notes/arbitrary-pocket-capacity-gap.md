@@ -1,5 +1,7 @@
 # A positive capacity bound with arbitrary bounded common-exterior components
 
+[Round twenty-nine](audit-20261212/round-twenty-nine-glue.md) strengthens the dimensionless lower bound to 27/50 for pairwise connected common exteriors and to 12/25 with the bounded pockets included. The earlier proof follows.
+
 Fix \(k>0\), \(d\in S^2\), and two distinct bounded connected smooth sound-soft solids \(D_1,D_2\subset\mathbb R^3\) with connected exteriors \(X_i=\mathbb R^3\setminus\overline D_i\). Let \(G\) be the unbounded component of \(X_1\cap X_2\) and \(P=(X_1\cap X_2)\setminus G\), the union of all its bounded components. Set
 \[
  K=(\overline D_1\cap\overline D_2)\cup\overline P .

@@ -280,6 +280,7 @@ public import InverseScattering.PhysicalMeridianFlux
 public import InverseScattering.PocketCapacityExample
 public import InverseScattering.PocketCrossEnergy
 public import InverseScattering.PocketDipoleCapMoment
+public import InverseScattering.PocketNodalCost
 public import InverseScattering.PointSourceTrialError
 public import InverseScattering.PolarCapCurrent
 public import InverseScattering.PoleAxialWeights
