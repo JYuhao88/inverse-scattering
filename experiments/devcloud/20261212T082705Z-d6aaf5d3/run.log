@@ -1,0 +1,21 @@
+Source HEAD 58eb29393eb596510009275dd10a06e1e8fc7a71 plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 08:27:15 UTC 2026
+lake env bash -c 'set -eu
+lake build InverseScattering.ContactJetBarrier
+sha256sum InverseScattering/ContactJetBarrier.lean | tee ../logs/source-sha256
+cat <<EOF | lean --stdin >../logs/lean-target-axioms.log
+import InverseScattering.ContactJetBarrier
+#print axioms InverseScattering.contactJet_rank
+#print axioms InverseScattering.contactJet_forced
+#print axioms InverseScattering.contactJet_finite
+EOF
+cat ../logs/lean-target-axioms.log
+echo 0 > ../logs/lean-target-axioms-exit-code'
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [1764/1764] Built InverseScattering.ContactJetBarrier (1.7s)
+Build completed successfully (1764 jobs).
+6efe160e87e99652f0c227d7680c7621280cfdacc256a87c3cb18d94eb1099c9  InverseScattering/ContactJetBarrier.lean
+'InverseScattering.contactJet_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contactJet_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contactJet_finite' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,22 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Make the cited Valette source available with its exact version, bibliographic or arXiv identifier, and the relevant theorem statements and definitions, then rerun verification with the required reference-search capabilities. Confirm coverage of cell decomposition, dimension under definable projection, strict frontier dimension drop, and the fiber-dimension bound used in C. Alternatively, replace this external dependency with a complete written derivation or a specific signed fact establishing these results. No independent defect in A–D was identified.",
+  "verification_report": {
+    "summary": "The statement is self-contained. The cited facts ba54fd9d7c1bb7f8 and 59da0cc2c61c0005 were read: they support the witness/rank alternative and the uniform tree bounds, and their statements contain no prohibited conditional narrowing. Sequential checking found no internal logical error in the analytic Taylor reduction, A's Noetherian/Baire domination argument, B's limiting-polynomial classification, C's regular and singular incidence dimension counts, or D's perturbation and compactness argument, conditional on the stated subanalytic dimension results. However, the mandatory external-reference validation could not be completed. The strict verification contract therefore prevents acceptance; this verdict does not establish that the mathematical conclusion is false.",
+    "critical_errors": [
+      {
+        "location": "B, paragraph citing Valette, On subanalytic geometry, section 2.3, Propositions 2.3.1 and 2.3.4; subsequent uses in C",
+        "issue": "The external reference remains unverified under the required reference-checking procedure. Neither search_arxiv_theorems nor built-in web search is available in this session. Alternative literature retrieval also failed: browser access was unavailable, HTTP retrieval failed, and direct arXiv retrieval failed at DNS resolution. Consequently, the cited propositions and their contextual definitions could not be inspected to confirm the projection, frontier, cell-decomposition, and fiber-dimension results used to bound the limiting-plane family and exceptional set. This is an unresolved mandatory verification requirement, not evidence that the reference is nonexistent or that these dimension results are false. The citation is specific enough that Hard Prohibition P5 is not independently implicated."
+      }
+    ],
+    "gaps": []
+  },
+  "undefined_symbols": [
+    "D_hF(0,z)",
+    "L_{z*}",
+    "L_{z_j}",
+    "Q_{a_j}",
+    "Q_{a_j}(A_jη_j)"
+  ]
+}

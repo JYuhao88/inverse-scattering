@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially under the stated smoothness, boundedness, connectedness, and scattering hypotheses. Step 1 correctly constructs the canonical continuations: disk avoidance fixes the square-root branch, and source flatness controls every derivative at boundary contacts. Step 2 establishes a common zero-free ceiling for a cap of directions and a uniform spatial bound below that ceiling. Step 3 correctly characterizes active roots by local resultants, establishes their persistence and interior closedness, and derives all truncated-jet rank bounds and compactness of E_a. Step 4 correctly obtains active roots from neighborhood-wise real zeros and proves the escape obstruction by an open-and-closed argument with compact lifts. Step 5 proves separation for every 0<a<h, positive three-dimensional Hausdorff measure by a Lipschitz image containing an open three-dimensional set, and the consequence for strictly enclosing equal-data obstacles. Step 6 correctly uses last exits from comparison obstacles, stability of transverse escape paths, the explicit Hausdorff-measure slicing argument, and translations avoiding sets of zero length to prove both projection assertions. The cited facts f4c0343bb66efcd0 and db301f2adb6e91dd were inspected; their proofs contain the respective flat-source and preparation arguments invoked here, and their statements contain no prohibited residual-narrowing premise. The present proof supplies the needed arguments in its own setting. No external-paper citations require checking, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

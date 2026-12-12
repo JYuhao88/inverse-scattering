@@ -1,0 +1,21 @@
+Source HEAD 58eb29393eb596510009275dd10a06e1e8fc7a71 plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 08:15:08 UTC 2026
+lake env bash -c 'set -eu
+lake build InverseScattering.ShapeWitness
+sha256sum InverseScattering/ShapeWitness.lean | tee ../logs/source-sha256
+cat <<EOF | lean --stdin >../logs/lean-target-axioms.log
+import InverseScattering.ShapeWitness
+#print axioms InverseScattering.shapeWitness_finite
+#print axioms InverseScattering.shapeWitness_uniform
+#print axioms InverseScattering.shapeWitness_rescale
+EOF
+cat ../logs/lean-target-axioms.log
+echo 0 > ../logs/lean-target-axioms-exit-code'
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [1651/1651] Built InverseScattering.ShapeWitness (1.9s)
+Build completed successfully (1651 jobs).
+95df7d2aa72c1dee8c2d1c8eb3a8ab9e61be05d6f3aa9db2b13079776dc34263  InverseScattering/ShapeWitness.lean
+'InverseScattering.shapeWitness_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.shapeWitness_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.shapeWitness_rescale' depends on axioms: [propext, Classical.choice, Quot.sound]

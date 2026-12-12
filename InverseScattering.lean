@@ -67,6 +67,7 @@ public import InverseScattering.ConeTiltEnvelope
 public import InverseScattering.ConfocalCoreIndex
 public import InverseScattering.ConjugateMeridianLayer
 public import InverseScattering.ContactHeightSeparation
+public import InverseScattering.ContactJetBarrier
 public import InverseScattering.ContactOverlapBall
 public import InverseScattering.ConvexCarrierEscape
 public import InverseScattering.ConvexShellBand
@@ -334,6 +335,7 @@ public import InverseScattering.ScreenSkirtEnergy
 public import InverseScattering.ShapeJetRank
 public import InverseScattering.ShapeMoment
 public import InverseScattering.ShapePathAvoidance
+public import InverseScattering.ShapeWitness
 public import InverseScattering.ShellAngularPacking
 public import InverseScattering.ShellGluing
 public import InverseScattering.ShellParity

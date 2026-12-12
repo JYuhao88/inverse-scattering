@@ -1,0 +1,3 @@
+'InverseScattering.contactJet_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contactJet_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contactJet_finite' depends on axioms: [propext, Classical.choice, Quot.sound]

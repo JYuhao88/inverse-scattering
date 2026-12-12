@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms the local tree conductance bound, its passage to vector-valued bump integrals, and joint real analyticity on finite-dimensional shape slices. The five cited internal facts were checked for the specific constructions used and for prohibited conditional premises; their hypotheses fit these applications. The transpose source is nonzero, and the connected complement of the interior graph disk justifies the continuation arguments. At a vanishing first variation, the phase relation forces simultaneous nonzero phase and amplitude-ratio differentials on a wall subpatch. The frozen-observation Hessian consequently has a nonzero inverse-distance off-diagonal singularity. Moving the real nodal graph contributes only a smooth wall kernel, so this singularity persists and yields arbitrarily large Hessian minors using disjointly supported real controls. Compactness in the scalarization direction and experiment parameters then supplies one finite control space and a common shape neighborhood. The static endpoint is covered by the positive-bound alternative, and arbitrary finite enlargement of the control space is compatible with shrinking that neighborhood. The statement is self-contained, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

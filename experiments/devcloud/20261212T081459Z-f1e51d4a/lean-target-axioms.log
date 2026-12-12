@@ -1,0 +1,3 @@
+'InverseScattering.shapeWitness_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.shapeWitness_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.shapeWitness_rescale' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified all five proof sections in order using text-only reasoning. The zero-trace approximation, energy and current identities, and transverse Poincare estimate justify 0<delta<1. The signed phase pushforward is valid without a global phase lift; the cutoff and mollification arguments justify the periodic multiplier, including its corners. The clipping estimates and gauged equations establish both phase-energy bounds, and the constants 420 and 820 give the stated strict contradictions. Outgoing decay, slab containment, disjointness, and the strict component estimate justify the global volume and reachability tests and replacement of A by (|s|-1)_+. The cited facts 2896cdc8c6e1033b, d8352ab801b2abc0, and dad617b65e58d1f2 were read and support the boundary approximation, two-sign volume bound, and competitor-exclusion, separation, and nonanalytic-boundary consequences used here. Their statements contain no prohibited conditional narrowing. No external-paper references require checking, and no hard-prohibition violations were found. The proof establishes the full statement under its stated hypotheses.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

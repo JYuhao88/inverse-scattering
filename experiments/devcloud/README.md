@@ -2,6 +2,8 @@
 
 ## 12 December 2026
 
+The [tenth-round build](20261212T082941Z-a1add1c1/run.log) completed 4,077 jobs with the existing deprecated import warning in TwistingRimPeriod. The [source hashes](20261212T082941Z-a1add1c1/source-sha256) cover both modules and the umbrella. [ContactJetBarrier](20261212T082705Z-d6aaf5d3/lean-target-axioms.log) and [ShapeWitness](20261212T081459Z-f1e51d4a/lean-target-axioms.log) each have three axiom checks using only the standard three axioms. [Scope of the proofs](../../notes/audit-20261212/round-ten.md)
+
 The [final ninth-round build](20261212T075651Z-7fafebf4/run.log) completed 4,075 jobs with the existing deprecated import warning in TwistingRimPeriod. Its [source hashes](20261212T075651Z-7fafebf4/source-sha256) include both new modules and the umbrella. [ChamberConductance](20261212T074322Z-c2331c16/lean-target-axioms.log) checks three finite-dimensional results. [ChamberThin](20261212T075625Z-43f0beb2/lean-target-axioms.log) checks two estimates in the extinction argument. The [intermediate build](20261212T074322Z-b06928c3/run.log) precedes the ChamberThin import.
 
 The [eighth-round build](20261212T070229Z-a41df495/run.log) completed 4,073 jobs, retaining the deprecated import warning in TwistingRimPeriod. The [source hashes](20261212T070229Z-a41df495/source-sha256) cover TraceIdeal and the umbrella import. The [focused build](20261212T070205Z-f7ded0d9/run.log) completed 1,446 jobs with [two axiom checks](20261212T070205Z-f7ded0d9/lean-target-axioms.log) for the algebraic ideal argument. The first focused run 20261212T070130Z-708f2bfd failed before the multiplication map and maximal ideal application were corrected.

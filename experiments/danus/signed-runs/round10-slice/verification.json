@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The statement specifies its hypotheses, and the cited facts ba54fd9d7c1bb7f8 and 59da0cc2c61c0005 match the obstacle, localized controls, actual scattering field, and weighted quotient used here. Their statements contain no prohibited conditional premise. The opening argument justifies the extension of the graph witnesses and tree bounds to a C1 neighborhood and the uniform cubic Taylor remainder. In A, finite generation of analytic germs followed by Baire yields the continuous-seminorm domination needed for controls outside the finite-dimensional space. In B, the derivative-or-rank alternative gives the uniform coefficient bound and full row dimension. B1 supplies a valid local algebra argument for the three-dimensional covering of limiting planes, including the prime-chain bound, finite analytic module construction, and root-stratum charts. The classification of nonzero limiting polynomials follows from that coefficient bound and A. In C, both regular and singular incidence sets have covering dimension at most dim(D)-1 when p=l+3 and R=2p-1=2l+5. Compactness makes the exceptional set closed, yielding dense admissible independent tuples. In D, the cubic remainder and seminorm domination justify passage to limiting polynomials even for varying tuples; the resulting contradiction proves a common positive quadratic bound on a neighborhood of each selected tuple. These neighborhoods give the asserted open dense set, and the countable intersection over integer frequency bands gives the residual conclusion. No positivity at the center is used. No external-paper citation requires retrieval, and no hard-prohibition violation, critical error, or gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

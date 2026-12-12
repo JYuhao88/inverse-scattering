@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and the proof passes sequential verification. In Part A, the zero-trace Sobolev arguments, Helmholtz energy identities, transverse Poincare estimate, signed phase pushforward, and periodic multiplier calculation are valid. The clipping estimates imply both claimed strict bounds with the stated constants. The scattered-field comparison, slab localization, volume exclusion, and reachability criterion follow with the required strictness. In Part B, rotation preserves the local hypotheses; the angular-sector trial functions give the claimed strict Rayleigh and volume bounds, with multiplicity correctly distinguished for the larger scattered-amplitude set. Analyticity and the nonzero current at infinity establish positivity of D(u). Flow invariance justifies the signed arc identities on each bounded component and on T, while averaging constant phase shifts and applying the cited minimax formula proves the exact optimized value for every nonzero integer multiplier and every arc. All four directly cited facts were read: 2896cdc8c6e1033b supports the cutoff framework, d8352ab801b2abc0 supplies the finite-component and two-sign volume arguments, dad617b65e58d1f2 supplies the comparison and nonanalytic-wall consequences, and 80e6ed2f72523a96 supplies the physical-current flow and minimax formula under satisfied hypotheses. Their statements contain no prohibited unproven conditional premises. No direct external-paper citation requires a separate literature lookup. No hard-prohibition violation, critical error, or mathematical gap was found. Verification used written mathematical reasoning without computational testing.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
