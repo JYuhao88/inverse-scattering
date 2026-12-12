@@ -1,0 +1,23 @@
+Source HEAD 53730eab0bcc1b31efef1942931edcd27662d408 plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 09:24:59 UTC 2026
+lake env bash -c 'set -eu
+lake build InverseScattering.RadialResponse
+sha256sum InverseScattering/RadialResponse.lean | tee ../logs/source-sha256
+cat <<EOF | lean --stdin >../logs/lean-target-axioms.log
+import InverseScattering.RadialResponse
+#print axioms InverseScattering.radialResponse_block
+#print axioms InverseScattering.radialResponse_incident
+#print axioms InverseScattering.radialResponse_lower
+#print axioms InverseScattering.radialResponse_exclusion
+EOF
+cat ../logs/lean-target-axioms.log
+echo 0 > ../logs/lean-target-axioms-exit-code'
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [1006/1006] Built InverseScattering.RadialResponse (3.4s)
+Build completed successfully (1006 jobs).
+c50ac0531d24c37a467ddf616fd59d54deae6857f4e9d000861b31bdb314b91f  InverseScattering/RadialResponse.lean
+'InverseScattering.radialResponse_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.radialResponse_incident' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.radialResponse_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.radialResponse_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]

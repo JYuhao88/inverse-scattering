@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and the proof passes sequential verification. The translation, scaling, incident-phase normalization, and spherical-harmonic reconstruction have the correct far-field factors. Smooth exterior-sphere convergence and the finite endpoint sums justify the radial evaluations and boundary limit. The positive outgoing-mode expansions give the stated decay bounds and nonpositive cross term, yielding the C(s) estimate. At a farthest wall point, the curvature inequality and Dirichlet Helmholtz equation give the required normal equation; the incident lower bound contradicts any radius strictly exceeding s max(1,sqrt(C(s))). This proves closed-ball containment, including C(s)=1, without a monopole contribution. The discrepancy-region argument supplies two independent real Dirichlet solutions, and the strict second-eigenvalue bound persists in a slightly larger open ball, establishing uniqueness at the stated endpoint. The scalar comparison and its strictness follow from the coefficient bound, positivity, uniform convergence, and attainment of the maximum. Fact 1870ae462ccc03ce and its predecessor ce1b469bf5017144 were inspected and support the cited identities and spectral argument; neither statement contains an unproven conditional narrowing. No external-paper citations or hard-prohibition violations were found. Verification used text-only reasoning.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

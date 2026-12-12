@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms that the immersion and rank-three hypothesis make (Lambda,s) local coordinates, and that fixing the label gives regular real analytic fibers despite the frame being only smooth. The critical set of rho is null, and second countability permits the countable chart covers needed for Fubini. A constant-rho subarc with nonzero tau derivative lies in the stated measurable exceptional set by the holomorphic identity theorem. If that set had positive measure, analytic continuation would give N=N(r) and N dot V=0. Differentiating the smooth frame equality at density points correctly forces rank D_r N at most one. The constant-rank theorem and the identity theorem then force N to be constant, contradicting rank Lambda=3. Thus the exceptional sets are null, and Fubini excludes every such subarc for almost every label. Analyticity on connected arcs supplies the claimed nonconstancy and discrete derivative-zero sets. All hypotheses and hard prohibitions were checked; no external-paper or fact-graph references require verification.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification for each lift choice separately. The real-zero stratification and Fubini argument supply a regular sheet seed for almost every eligible label. Complexification gives a common simple noncharacteristic hypersurface, and constant normal-derivative ratio is excluded by zero Cauchy data, unique continuation, and the travelling-wave asymptotics. The local Weierstrass factorization argument establishes that the relative closure D consists of qualifying common hypersurface branches and that D minus S has real dimension at most two. Sard's theorem and the axial implicit function theorem then give regular graph coordinates for almost every label; the unit-modulus ratio locus has null slices and consequently discrete intersections with the selected analytic arc. Preparation at real lifted points establishes local path connectivity and a right-going branch from the maximal real point of the seed component. The cited bounds force a finite endpoint, and generic regularity excludes every safe endpoint, leaving a compact connected contact limit set. The contact rank tests, support-function bound, height crossings, and real-linear independence conclusion follow as stated. Facts 41762b49a7456d40 and 9e468e04cab0b82a were checked against their statements and relevant proofs; they supply the required lift properties, bounds, contact tests, and supporting-ball seed construction. Neither cited statement contains a prohibited unproven conditional premise. There are no external-paper citations requiring lookup, and no hard-prohibition violations were identified.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

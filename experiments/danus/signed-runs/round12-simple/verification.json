@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 correctly identifies the closure of good points with the hypersurface defined by the selected common Weierstrass factors, including over exceptional base fibers. Step 2 establishes density of regular noncharacteristic points on real smooth common zero patches using the Helmholtz equation, and obtains the bounded open-block assertion by axial isolation, generic real fibers, conjugation symmetry, and compactness. Step 3 validly transports this analytic closed subset through the circle-path argument and preserves compatibility under limits and reflection. Step 4 correctly restricts the predecessor's countable-graph and Baire construction by the additional closed condition of membership in the ambient closure of D. Step 5 constructs an interior complex hypersurface transverse to the safe-side boundary; boundary uniqueness applies to the lower derivatives because its edge is an open real hypersurface in that complex sheet. Step 6's uniform real-coordinate Taylor estimate confines nearby zeros to this sheet. Approaching good points then force M=N=1, and boundary uniqueness excludes an open characteristic subpatch, permitting the required noncharacteristic restriction. The statements and relevant proofs of facts 41762b49a7456d40 and 0676cd79221cb605 were checked against their uses; neither cited statement contains a prohibited conditional narrowing. The inherited support, slab, radius, projection, and differential constraints remain applicable. No external-paper references require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

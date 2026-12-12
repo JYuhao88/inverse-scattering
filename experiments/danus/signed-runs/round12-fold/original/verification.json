@@ -1,0 +1,18 @@
+{
+  "verification_report": {
+    "summary": "The local exclusion of singular departure points, generic quadratic tangency argument, and phase-drift expansions are valid conditional on the asserted arc and component construction. The submitted proof does not establish or explicitly invoke the result supplying that construction and the global conclusions (i)–(ii), so the full statement is not proved. The cited facts 41762b49a7456d40 and 9e468e04cab0b82a were checked; neither supplies the missing analytic-arc theorem, and neither has the prohibited conditional-premise defect in its statement.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Proof paragraph 4 ('the real departure point of the nonreal open arc') and the global conclusions (i)–(ii)",
+        "issue": "The argument assumes an existing nonreal analytic common-zero arc without constructing it from the open-interval real-zero hypothesis or citing a signed fact that does so. In particular, it does not prove existence of a positive regular sheet seed for almost every label, simplicity and noncharacteristicity throughout the open arc, exclusion of axial critical points there, or continuation to a compact connected contact limit set with the claimed jet conditions and height crossings. The real-point exceptional-label arguments only refine an already available arc. Fact 41762b49a7456d40 supplies common-factor continuation and contact separation, not these stronger arc properties; 9e468e04cab0b82a supplies starting balls. A graph search identified b8861ff9b922607f as the relevant arc theorem, but the submitted proof never cites or invokes it for these conclusions. The phrase 'As in the predecessor' concerns only the harmonic leading-term calculation and does not specify this essential dependency."
+      },
+      {
+        "location": "Additional component-selection assertion and proof paragraphs 4–7",
+        "issue": "The proof does not construct the stated component of D in the slice s≥s_seed, prove that its real points have an attained maximal s, or show that a positive-imaginary right-departing arc stays in that component and is reachable from the positive real seed. These properties are needed to identify the locally analyzed departure point with the particular endpoint required by the statement. The proof of b8861ff9b922607f contains a relevant construction, but this proof neither imports it explicitly nor reproduces its component, path-connectivity, and maximal-real-point arguments."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "Explicitly cite and apply b8861ff9b922607f to obtain conclusions (i)–(ii), checking that the lift choice, cap, frame, label hypothesis, and support margin agree. Specify that the arc is chosen by the D-component and maximal-real-point construction in that fact's proof, or reproduce the needed construction and connectivity arguments. Intersect its full-measure label set with the further full-measure set established here, and then apply the submitted local fold and phase-drift argument to that selected arc."
+}

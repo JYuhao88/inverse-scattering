@@ -1,0 +1,4 @@
+'InverseScattering.nineFifths_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.nineFifths_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.nineFifths_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.nineFifths_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]

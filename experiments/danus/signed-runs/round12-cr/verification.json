@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 correctly identifies the complex tangent distribution, computes its bracket, and derives the CR equation, positive determinant, and displacement recovery formula. Step 2 justifies the interior zero hypersurface and boundary uniqueness; the noncharacteristic Helmholtz recurrence then rules out a constant ratio using the physical far-field asymptotics. Step 3 correctly establishes the dense open rank and modulus conclusions and the quadrature determinant. Step 4 proves positive-measure boundary uniqueness: superharmonicity bounds the interior integrals uniformly, and Green's identity transfers that bound to the boundary, contradicting a positive-measure zero set. Step 5 correctly combines differentiation on zero sets, the contact bracket, and boundary uniqueness for the holomorphic partial derivatives to obtain almost-everywhere rank two. Submersion coordinates and Fubini establish absolute continuity and preservation of the null-set conclusions under smooth local changes of labels. The cited facts 41762b49a7456d40, 0676cd79221cb605, and 942e1124b70a988a were checked and support their stated uses; their statements contain no prohibited unproven narrowing premise. The candidate statement is self-contained, and no external-paper references or hard-prohibition violations occur.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

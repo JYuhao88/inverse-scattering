@@ -1,0 +1,9 @@
+Source HEAD 53730eab0bcc1b31efef1942931edcd27662d408 plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 09:22:12 UTC 2026
+python experiments/check_radius_two.py
+PASS  c, V and r^4 |T'|^2, including a separate polynomial check
+PASS  tail ratios at first degree n=6
+PASS  rational upper bounds D=4879251/1000000, Q=28519933/800000, P=76590663/1900000
+PASS  both curvature coefficients and the second eigenvalue sign
+PASS  rational checks for one-obstacle kR <= 2

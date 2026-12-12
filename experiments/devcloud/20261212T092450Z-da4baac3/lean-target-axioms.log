@@ -1,0 +1,4 @@
+'InverseScattering.radialResponse_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.radialResponse_incident' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.radialResponse_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.radialResponse_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]

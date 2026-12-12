@@ -1,0 +1,4 @@
+'InverseScattering.complexDirectionGap_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.complexDirectionGap_sphere' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.complexDirectionGap_radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.complexDirectionGap_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]

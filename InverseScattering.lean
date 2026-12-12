@@ -58,6 +58,7 @@ public import InverseScattering.CollarAveragedGap
 public import InverseScattering.CollarModeTraceGap
 public import InverseScattering.ComplexCylindricalRadius
 public import InverseScattering.ComplexEscape
+public import InverseScattering.ComplexDirectionGap
 public import InverseScattering.ComplexRaySpeed
 public import InverseScattering.ComplexSourceDecay
 public import InverseScattering.ComponentMonodromyAveraging
@@ -220,6 +221,7 @@ public import InverseScattering.MixedParityJet
 public import InverseScattering.MovingBallEstimate
 public import InverseScattering.NativeWeakShellActualInner
 public import InverseScattering.NestedFoldOrder
+public import InverseScattering.NineFifths
 public import InverseScattering.NodalBridgeEnergy
 public import InverseScattering.NodalCandidates
 public import InverseScattering.NodalChamberTruncation
@@ -294,6 +296,7 @@ public import InverseScattering.RadialCollarPoincare
 public import InverseScattering.RadialIntervalTrace
 public import InverseScattering.RadialPressureKernel
 public import InverseScattering.RadialPressurePhase
+public import InverseScattering.RadialResponse
 public import InverseScattering.RadiusFreeCapacityChecks
 public import InverseScattering.RationalLineWitness
 public import InverseScattering.RadiatingComponent

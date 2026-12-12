@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification under the explicitly stated local wave propagation hypothesis for part (ii). In part (i), the common-exterior accessibility, zero-trace layer argument, weighted fiber inequality, and exclusion of equality by phase rigidity establish the strict separation bound. In part (ii), degree-22 polynomial perturbations provide the independent two-jets at up to six marked points; the incidence codimension establishes density of the open geometric set. The countable certificates are closed using the continuity supplied by 8aa7ee5edd537d51, and cover that set using the fixed-wall estimates explicitly established in the proof of 72e97ac795ed59b4 and the launches of 8a7fa21779c5cbb8. Baire's theorem supplies the required neighborhood certificates without uniform propagation assumptions across walls. The support bound from 844fb7309cb90b48 makes the marked rays accessible for a matching pair; the last-exit argument and bc4270826eed634a then exclude two distinct obstacles satisfying both low-field hypotheses. The single-layer bound yields both claimed large norms on the same obstacle. Part (i) handles the remaining bounded frequencies and gives frequency escape for convergent distinct matching pairs. The residual conclusion and the star-shaped conclusion follow with the stated quantifiers, the latter using the multiplier estimate in the proof of 61a3dbb0edd2975b. All six directly cited facts were checked for applicability and prohibited conditional-premise defects. No hard-prohibition violation, critical error, or gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

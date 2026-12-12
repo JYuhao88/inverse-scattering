@@ -4,7 +4,7 @@ import re
 
 from rebuild import HERE, LAST, PROJECT, REPO, ID, sha, proof_node, stable, structural_checks
 
-END = "d809a3b3abb29ecf"
+END = "2641763aa35b096a"
 RUNS = REPO / "experiments/danus/signed-runs"
 
 
@@ -18,7 +18,8 @@ def main():
                     "round3-*/**/receipt.json", "round4-*/**/receipt.json", "round5-*/**/receipt.json",
                     "round6-*/**/receipt.json", "round7-*/**/receipt.json",
                     "round8-*/**/receipt.json", "round9-*/**/receipt.json",
-                    "round10-*/**/receipt.json", "round11-*/**/receipt.json"):
+                    "round10-*/**/receipt.json", "round11-*/**/receipt.json",
+                    "round12-*/**/receipt.json"):
         for receipt in RUNS.glob(pattern):
             detail = json.loads(receipt.read_text())
             if detail.get("verification_id") is None:
@@ -65,7 +66,9 @@ def main():
               "TwoWallFluxTransfer", "TwoWallFluxVariance", "TwoWallQuadraticGap",
               "TwoWallDifferentialRank", "PressureRankLift", "AngularJetOrder", "AxialSourceBarrier",
               "InwardDiskJet", "QuarticGap", "TraceIdeal", "ChamberConductance", "ChamberThin",
-              "ContactJetBarrier", "ShapeWitness", "ContactOrientation", "SpecularAccess")]
+              "ContactJetBarrier", "ShapeWitness", "ContactOrientation", "SpecularAccess",
+              "NineFifths", "RadialResponse", "ComplexDirectionGap")]
+    files += [REPO/"experiments"/name for name in ("check_nine_fifths.py", "check_radius_two.py")]
     files += [REPO/"InverseScattering.lean", REPO/"notes"/"lean-roadmap.md", REPO/"README.md"]
     files += sorted(HERE.glob("*.md"))
     repo = []

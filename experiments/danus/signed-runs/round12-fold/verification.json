@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Fact b8861ff9b922607f has the required hypotheses and supplies conclusions (i) and (ii); its proof also supplies the specified component construction and maximal real departure point. The formulas in 41762b49a7456d40 justify conjugation and the decaying corrections on either real sign, and 9e468e04cab0b82a supplies the stated ball construction. The cited statements contain no prohibited unproven conditional premises. At singular real zeros, the harmonic leading term has derivative span of rank at least two. Rank-three strata are countable; for rank-two strata, the stated Sard and Fubini exclusions make the slice transverse and its leading polynomial have distinct finite real roots. Implicit inversion and Weierstrass preparation then exclude nonreal departure there. At a regular departure point, analytic continuation gives the shared simple surface, its smooth real locus, and its non-null gradient. Cauchy uniqueness and the incident-wave asymptotics exclude locally constant gradient ratio. The unit tangent bundle argument correctly removes null sets of labels to ensure a nondegenerate quadratic tangency and nonzero tangential phase derivative. The positive imaginary departing branch forces the negative second derivative and yields both square-root expansions. Analyticity propagates nonconstancy along the open arc. Finally, real-coefficient inversion and reciprocal-conjugate reflection give the even axial coordinate and odd logarithmic modulus in height, including the cubic remainder. The hypotheses are accounted for, no hard-prohibition violation was found, and no external-paper citation requires retrieval.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

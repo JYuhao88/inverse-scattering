@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially using text-only reasoning. The statement supplies the required geometric, spectral, and stable-core hypotheses. Normalization preserves the common incident and far-field equality. Step 1 correctly extends the spherical-harmonic coefficient identity and energy comparison to complex incidence; factorial decay of the scattered coefficients justifies the relevant series, and the cited rational bounds give D_t<4.90. Step 2 establishes nonvanishing on the radius-ten sphere and a ray connected to infinity, then correctly excludes both intersection with that sphere and an entirely exterior competitor. This supplies R<10 independently of the competitor's original size and placement. Step 3 correctly uses the farthest-point curvature identity and controls both the complex-direction perturbation and exponential modulus; the incident lower bound strictly exceeds the scattered upper bound. Step 4 validly applies the discrepancy-region eigenvalue argument, with independence of the real phases justified along a ray parallel to X. Step 5 uses the stable exponential and matching normal derivatives to obtain a common auxiliary scattering experiment. The exclusion therefore forces |Y|>10^(-5), and the calibrated estimate gives the stated strict positive gap, rank one, and nonvanishing J. Checked the cited facts 1870ae462ccc03ce, c8a42caa5b624e1e, and c63da9488f6a20d4 against their statements and proofs, with supporting predecessor text for the discrepancy and gluing constructions. Their hypotheses and conclusions match the uses here; no inherited unproven narrowing premise was found. No external-paper citation requires retrieval, and no hard-prohibition violation was identified.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

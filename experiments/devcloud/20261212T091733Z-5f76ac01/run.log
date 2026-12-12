@@ -1,0 +1,23 @@
+Source HEAD 53730eab0bcc1b31efef1942931edcd27662d408 plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 09:17:44 UTC 2026
+lake env bash -c 'set -eu
+lake build InverseScattering.NineFifths
+sha256sum InverseScattering/NineFifths.lean | tee ../logs/source-sha256
+cat <<EOF | lean --stdin >../logs/lean-target-axioms.log
+import InverseScattering.NineFifths
+#print axioms InverseScattering.nineFifths_joint
+#print axioms InverseScattering.nineFifths_caps
+#print axioms InverseScattering.nineFifths_phase
+#print axioms InverseScattering.nineFifths_exclusion
+EOF
+cat ../logs/lean-target-axioms.log
+echo 0 > ../logs/lean-target-axioms-exit-code'
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [1551/1551] Built InverseScattering.NineFifths (6.9s)
+Build completed successfully (1551 jobs).
+6c9599f67671201968c24b91afc86a9fe9397ea50922a153a949fba12bd0155b  InverseScattering/NineFifths.lean
+'InverseScattering.nineFifths_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.nineFifths_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.nineFifths_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.nineFifths_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]

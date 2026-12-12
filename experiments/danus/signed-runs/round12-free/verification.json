@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained and the proof passes sequential verification. The translation and scaling give the stated measured harmonic coefficients. Exterior spherical expansions, the positive radial identities, and the finite endpoint majorants justify the estimates and the exterior limit at a farthest wall point. The wall equation contradicts the estimate whenever the claimed containment radius is exceeded, including when C(s)=1. The discrepancy-region argument and the strict second-eigenvalue bound justify uniqueness at the stated closed-ball threshold. The scalar comparison is strict by positivity and attainment, and the scaled monotonicity, its degree-at-least-two strictness, and the fixed-L equivalence follow as claimed. Fact 1870ae462ccc03ce and its predecessor ce1b469bf5017144 support the identities and uniqueness argument used here; their statements contain no unproven conditional narrowing. No external-paper citations require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

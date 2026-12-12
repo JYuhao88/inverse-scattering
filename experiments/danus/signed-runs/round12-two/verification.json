@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The empty-ball energy comparison, positive shifted weights, limiting argument, and weighted Cauchy-Schwarz inequality establish (1). The radial identities and positive coefficient expansions establish (2); the nonpositive correlation for eta >= 0 gives (3). The rational table, geometric tail estimates, and subsequent inequalities (4)-(5) are valid. The incident contribution strictly dominates the scattered contribution, proving the differential exclusion without imposing value or tangential-derivative conditions. At a farthest comparison-wall point, the curvature inequality supplies the required nonnegative eta and the boundary Helmholtz equation contradicts that exclusion. The discrepancy-region construction, independent real phases, H1_0 truncations, and min-max argument then prove uniqueness. The cited fact ce1b469bf5017144 was read: its proof supplies the referenced spherical identities, discrepancy argument, and lambda_2(B_b) > 1 bound independently of its smaller enclosing-radius hypothesis. Its statement contains no prohibited conditional premise. The candidate statement is self-contained; no hard-prohibition violations or external-paper references requiring retrieval were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

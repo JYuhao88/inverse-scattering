@@ -1,0 +1,26 @@
+{
+  "accepted": true,
+  "fact_id": "1870ae462ccc03ce",
+  "undefined_symbols": [
+    "B+",
+    "F_{rr}",
+    "H_{rr}",
+    "J+",
+    "M_{l+1}",
+    "T_{l+1}",
+    "T_{l−1}",
+    "U_{rr}",
+    "V_{l+1}",
+    "V_{l−1}",
+    "c_{l+1}",
+    "hU_r",
+    "j_l+i",
+    "m_l",
+    "p_{l,j+1}",
+    "p_{l,l+1}",
+    "p_{lj}",
+    "u_{l+1}",
+    "u_{l−1}",
+    "y_{l−1}"
+  ]
+}

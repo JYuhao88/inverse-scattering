@@ -1,0 +1,10 @@
+Source HEAD 53730eab0bcc1b31efef1942931edcd27662d408 plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 09:12:48 UTC 2026
+python experiments/check_nine_fifths.py
+PASS  Taylor bounds, radial coefficients and Hankel majorants
+PASS  geometric tails and all four weighted sums in (2)
+PASS  reverse hemisphere and combined jet budget
+PASS  forward projection, phase cost and derivative compensation
+PASS  sin(b)-b cos(b) > 1/25
+PASS  all rational checks for kR <= 9/5

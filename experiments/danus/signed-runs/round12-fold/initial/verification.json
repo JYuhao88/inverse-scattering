@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The sequential mathematical argument supports the claimed quadratic fold and nonzero first-order phase drift when the full hypotheses of b8861ff9b922607f are imported. Both cited facts were checked and contain no prohibited conditional narrowing in their statements. No mathematical critical error was found, but the candidate statement fails the mandatory self-contained-statement requirement, so the strict verdict is wrong.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement, opening setup referring to b8861ff9b922607f",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The instruction to use the physical setup, cap, interval seeds, lifted charts and notation of b8861ff9b922607f imports substantive hypotheses without listing them. In particular, the statement does not specify the obstacle and exterior assumptions, the positive support margin a and interval condition s>H_I(n(v))+a for every label in the open block, or the definitions and component restrictions of the two safe lifted spaces. The reference resolves these omissions for checking the proof, but does not meet the explicit standalone-statement requirement."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "Expand the statement to list the physical obstacle and wave assumptions, define the disk and circle safety choices and their lifts, specify the cap and orthonormal frame, and state the open label-block hypothesis with a fixed a>0 and an open interval of s>H_I(n(v))+a containing a real zero on every corresponding axial line. Define F,G and the selected component and arc endpoints explicitly; retain b8861ff9b922607f as the citation establishing the arc construction. The fold and phase-drift proof can then be retained under those explicit hypotheses."
+}

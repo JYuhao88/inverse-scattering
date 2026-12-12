@@ -1,5 +1,7 @@
 # An explicit one-obstacle size criterion at a single frequency
 
+**Update.** [Round twelve](audit-20261212/round-twelve-double.md) proves the same one-sided statement up to \(kR\le2\) by testing the second radial derivative at the farthest point of any matching wall. This note keeps the earlier proof and constants.
+
 Let \(D\) be any nonempty bounded smooth sound-soft solid with connected exterior, contained in some ball of radius \(R>0\) in three dimensions. Fix any one unit plane-wave direction and \(k>0\). If
 \[
                               kR\le\tfrac12 ,
