@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The jump and continuation argument in Step 1 of 1fc9589a2afcdd08 applies to the two chosen independent real modes and to complex z with z·z=1; the oscillatory ray parallel to X proves independence of Re c and Im c. The sine-kernel representation gives the asserted entire decaying correction h, and its nonvanishing follows from real outgoing uniqueness and continuity of the layers. The change to the basis (p,g), the jet identity d=z+lambda w, and the transverse asymptotics are valid. The phase-level argument adapted from b1e1c767f285c6ff is reconstructed in the proof and does not require the full eigenspace to have dimension two. An identically vanishing planar Jacobian would force |g|=|p| globally; the displayed Helmholtz and drift identities then force an affine phase, and decay on every transverse line forces g=conjugate(p), contradicting h nonzero. Real analyticity therefore gives a fixed measure-zero exceptional set. Outside it, projected reality forces lambda=0, and independence of the value-and-gradient jets gives d=z and a=c simultaneously for every complex a and real d, without a unit-length assumption. The stable-line specialization agrees with c63da9488f6a20d4 and follows from its generator's constant first-order equations. All three cited fact statements were checked and contain no prohibited unproven conditional narrowing. There are no external-paper citations requiring literature retrieval and no hard-prohibition violations. The result remains conditional and does not assert universal absence of a physical match.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

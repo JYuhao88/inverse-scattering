@@ -1,0 +1,23 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Provide accessible source excerpts of Gilbarg–Trudinger Theorems 6.6 and 6.30, including their hypotheses and norm estimates, or rerun with working literature-retrieval tools. Verify the specialization to zero Dirichlet data and pure normal derivative data on a fixed smooth domain, retaining the supremum term for the Neumann constant and treating k^2 by interpolation. No mathematical alteration to the submitted argument is indicated by the completed checks.",
+  "verification_report": {
+    "summary": "The sequential mathematical check found no error in the reduction to the scalar wall law, the equations for u, B and r, the cutoff and jet identities, the absorption argument, or the majorant convergence argument. Both cited fact-graph entries were read: they supply the asserted normalization, nonzero-symbol regularity and exclusion of horizontal planar patches, and their statements contain no prohibited conditional premise. The statement is self-contained. However, independent verification of the external Schauder references could not be completed in this environment. Under the requested strict verification gate, the proof is therefore not certified; this verdict does not identify a mathematical counterexample or establish that the claimed theorem is false.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Step 4 — Gilbarg–Trudinger, Theorems 6.6 and 6.30",
+        "issue": "External-reference verification remains incomplete. The argument depends on the scalar Dirichlet and Neumann C^{2,alpha} estimates with a supremum term, C^{0,alpha} interior data, and C^{1,alpha} Neumann data. Their stated forms appear appropriate for the fixed smooth domain and the interpolation argument, but the cited theorem texts and their precise hypotheses were not retrieved. Neither search_arxiv_theorems nor built-in web search is available in this session; browser access was unavailable, and direct literature retrieval failed because network name resolution was unavailable. This is an unresolved verification gap, not evidence that the references are nonexistent or incorrectly cited."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "(y,z)",
+    "E_n+",
+    "T+",
+    "h_y",
+    "h_z",
+    "w_{n−1}"
+  ]
+}

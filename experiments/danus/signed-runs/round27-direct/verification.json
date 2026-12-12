@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified all five proof sections in textual order. The single-layer jump convention gives the claimed physical equivalence and modal independence, including at an interior resonance of O. The Wronskian root multiplicities contradict its degree bound under the stated inequality, establishing the finite axis bound. The null-cone differentiation argument correctly descends through harmonic orders for at most three independent fields; the ordinary-jet plateau argument then proves generic injectivity. Iterating this result gives the stated number of sampling points, uniqueness of coefficients, and the full-measure assertions in any fixed inner ball. On a matching physical plane, the outgoing/incoming layer identity and compact-source Taylor estimate establish the factorial remainder. The adjacent-degree coupling coefficient and Gram normalization recover the axis, while the pressure identity and optical identity give a strictly positive projection in the incident direction, establishing signed recovery and the denominator bound. Checked facts 2b841f2bb4883df0 and d5caf61756e49900: the required identities occur in their proofs, and their statements contain no prohibited conditional narrowing. The identities used beyond full multiplicity two are also justified directly in the submitted proof. No external-paper citations require retrieval. The statement is self-contained, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

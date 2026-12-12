@@ -1,6 +1,8 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[第二十六轮报告](round-twenty-six.md)给出[任意多列的例外维数与两旋转判据](round-twenty-six-jets.md)、[双列抵消分类与外壁集中](round-twenty-six-coherent.md)、[单壁横截面矩](round-twenty-six-sections.md)及[非脐点出口 Hessian 降秩](round-twenty-six-curvature.md)。一般唯一性仍未解决。
+**后续进展**　[第二十七轮报告](round-twenty-seven.md)给出[单点全方向判别](round-twenty-seven-one.md)、[两壁方向滤波](round-twenty-seven-filter.md)、[相邻阶相位恢复](round-twenty-seven-phase.md)、[任意方位阶的截线解析与稠密性](round-twenty-seven-wall.md)及[秩一出口的真实消失弧](round-twenty-seven-rank.md)。一般唯一性仍未解决。
+
+[第二十六轮报告](round-twenty-six.md)给出[任意多列的例外维数与两旋转判据](round-twenty-six-jets.md)、[双列抵消分类与外壁集中](round-twenty-six-coherent.md)、[单壁横截面矩](round-twenty-six-sections.md)及[非脐点出口 Hessian 降秩](round-twenty-six-curvature.md)。一般唯一性仍未解决。
 
 [第二十五轮报告](round-twenty-five.md)证明[单体一阶复欧氏运动刚性](round-twenty-five-motion.md)，得到[一、二、三中心秩排除及任意重数的完整迹检验](round-twenty-five-rank.md)和[两壁奇异值估计](round-twenty-five-mixed.md)。[出射反模型](round-twenty-five-model.md)的最简例被[两极法向检验](round-twenty-five-poles.md)排除。另见[同焦复交点与真实横交](round-twenty-five-branch.md)及[公开壁逐尺度弯曲能](round-twenty-five-cross.md)。一般唯一性仍未解决。
 

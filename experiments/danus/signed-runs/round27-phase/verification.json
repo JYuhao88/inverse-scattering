@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 establishes the factorial lower bound for an arbitrary externally extendable field with nonzero moment, controls the full shell eigenspace projection using the injective combined moment/layer observation, and obtains exponential outer-wall concentration and superpolynomial decay against smooth probes. Step 2 correctly derives the dark-mode representation and extends the reciprocal-factorial lower bound to complex incident directions: the displayed polynomial annihilates both incident exponentials, and the cited spherical Herglotz estimate applies to the remaining nonzero compact-source densities. Step 3 correctly computes the evaluation-kernel Gram matrix and uses the triangular factorization to separate the large, middle, and reciprocal-factorial singular-value blocks. Step 4 controls the middle right spectral projection without amplifying its error by the large first column, and the harmonic multiplication calculation gives the stated adjacent-degree limits with the correct conjugation, parity signs, and factor one-half. Positivity, the dimensions of the limiting operator spans, the signed imaginary traces, modal-basis invariance, and recovery of the growth exponent follow. The cited facts c63da9488f6a20d4, d5caf61756e49900, 37d9d24eefeade40, and e9b21d1f0367cb2c were checked, together with the supporting stable-line construction and calibration in their fact-graph dependencies. Their relevant hypotheses and conventions match the uses here, and the generalizations beyond their original physical hypotheses are justified in the submitted proof. No external-paper citations require retrieval, and no hard-prohibition violations were found. Verification used written mathematical reasoning only.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

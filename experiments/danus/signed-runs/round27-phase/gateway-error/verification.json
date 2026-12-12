@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 establishes the factorial lower bound and concentration for the stated general exterior field, including control of the full shell eigenspace through the injective moment-and-layer map. Step 2 obtains the dark-mode representation and extends the reciprocal-factorial lower bound to complex incident directions using a polynomial that annihilates both exponential terms. Step 3 correctly separates the large, middle, and small singular-value blocks; the evaluation-kernel Gram estimates give the stated positive middle asymptotics. Step 4 controls the middle right spectral projection without amplifying its error by the large column, and its harmonic-projection calculation yields both adjacent-degree operator limits with the stated conjugations, parity signs, and factors of one half. The span, trace, basis-invariance, calibration, and growth-exponent conclusions follow. The four cited facts were read and their relevant arguments and hypotheses checked, including the stable-line construction through its cited predecessors. No prohibited conditional premises or other hard-prohibition violations were found. No external-paper reference requires retrieval. Verification used written mathematical reasoning without computational testing.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

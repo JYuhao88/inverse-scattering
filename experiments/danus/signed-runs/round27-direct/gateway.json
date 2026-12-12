@@ -1,0 +1,29 @@
+{
+  "accepted": true,
+  "fact_id": "1fc9589a2afcdd08",
+  "undefined_symbols": [
+    "A_{N,i}",
+    "A_{N,j}",
+    "B_{bar U}",
+    "B_{bar U}(ω)",
+    "D_{N+1}",
+    "H_{N+1}",
+    "H_{N,ij}",
+    "J_{N,j}",
+    "L+",
+    "N+",
+    "P_d",
+    "P_d(x)",
+    "P_d+",
+    "P_{−d}",
+    "R_{N+1}",
+    "R_{j−1}(a)",
+    "U+",
+    "k_{N+1,d}",
+    "k_{N,d}",
+    "l_N",
+    "l_{N,j}",
+    "v_{−ε}",
+    "x_i"
+  ]
+}

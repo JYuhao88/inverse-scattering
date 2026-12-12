@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Independence and analytic continuation make Z finite and bound every represented exponential direction. The cited filter convergence extends uniformly over the finite-dimensional unit sphere of amplitudes; the separating polynomial lists and rank-two determinant give a strictly positive limiting minimum, without assuming an exponential exists. For fixed order, polynomial truncations with certified uniform errors and real quantifier elimination provide a sufficient strict-margin certificate, and diagonal search terminates. Under an exponential representation, the contraction identities give the claimed zero cone. For real directions their invertible congruence coordinates give entrywise divisibility by L squared, and the uniform lower bound makes the quotient S_N/L^4 positive even on L=0 by continuity. For nonreal directions the zero cone is a line and cannot contain the plane required by a real linear factor. Necessity at every order and the quadratic-gap implication follow as stated. The cited facts were checked for applicability and unproven conditional premises; no prohibited citation pattern, critical error, or gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

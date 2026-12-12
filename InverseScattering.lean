@@ -11,6 +11,7 @@ public import InverseScattering.AnalyticOrdinateRoot
 public import InverseScattering.AngularIntervalPoincare
 public import InverseScattering.AngularJetOrder
 public import InverseScattering.AngularMeridianPolynomial
+public import InverseScattering.AngularFilter
 public import InverseScattering.AngularTraceJets
 public import InverseScattering.AngularWallCorrection
 public import InverseScattering.AnnularModeCutoff

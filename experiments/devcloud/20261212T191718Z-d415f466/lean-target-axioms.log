@@ -1,0 +1,6 @@
+'InverseScattering.angularFilter_product' depends on axioms: [propext, Quot.sound]
+'InverseScattering.angularFilter_kill' depends on axioms: [propext, Quot.sound]
+'InverseScattering.angularFilter_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.angularFilter_cancel' depends on axioms: [propext, Quot.sound]
+'InverseScattering.adjacentJet_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.axisWronskian_surplus' depends on axioms: [propext, Classical.choice, Quot.sound]
