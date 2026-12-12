@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the self-contained statement and all six proof steps in textual order using text-only reasoning. Step 1 correctly obtains independent real Dirichlet modes on arbitrary connected chambers; fact a665b0201a930dde supplies the strict volume bound with the required scaling and without boundary regularity assumptions. Step 2 correctly combines volume-preserving deformation, Faber–Krahn, and the determinant bound to obtain the strict directional energy estimate. Step 3 correctly derives the mode orthogonality identity, completes the square, converts matrix positivity to the complex inequality, and establishes the 11/8 bound. Step 4 correctly uses the double zero of R at -1 to eliminate boundary distributions and proves the bilinear gauge moments. Step 5 correctly integrates against the positive definite matrix and the vanishing moments to exclude protruding competitors; reversing the obstacles proves uniqueness under the volume bound. Step 6 correctly adapts fact 889fe2ad28023ce4 to a zero of j_1, preserves strict convexity and full shell multiplicity two, retains a nonzero scattered far field, and obtains simultaneous negativity of both matrix eigenvalues after normalization. Both cited fact statements were read and checked for applicability and inherited conditional premises; neither has the prohibited defect. No external-paper citations require retrieval. No mathematical errors, proof gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

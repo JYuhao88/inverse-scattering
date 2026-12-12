@@ -17,6 +17,7 @@ public import InverseScattering.AngularWallCorrection
 public import InverseScattering.AnnularModeCutoff
 public import InverseScattering.AnnularTraceLimit
 public import InverseScattering.AnnulusTuningJacobian
+public import InverseScattering.AperturePolarization
 public import InverseScattering.AtomicOpticalInjection
 public import InverseScattering.AtomicResidual
 public import InverseScattering.AtomicWallEscape

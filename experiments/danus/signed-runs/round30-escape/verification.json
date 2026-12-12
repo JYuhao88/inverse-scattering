@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The cited fact 92995bb9b64c3c5c supplies the separated tubes, escaping reflected rays, slab identity, and far-field pairing identity; its geometric construction does not require its polynomial trace hypothesis, and its statement contains no prohibited conditional premise. A fixed match supplies analytic exit patches through the nonvanishing-gradient argument. Step 1 correctly normalizes the spherical test and establishes exponential off-axis decay, including the weighted estimates needed in the unbounded slab. Step 2 constructs the reflected complex eikonal with positive transverse imaginary Hessian in a short exterior collar. Step 3's coefficientwise majorant gives factorial amplitude bounds: two differentiations followed by transport integration produce the required single factorial growth, permitting truncation at a sufficiently small multiple of k with exponentially small residual. Step 4 supplies cutoffs with controlled derivatives through the required order and uniform nonstationary phase estimates for both the incident wave and the single-layer kernel. Escape excludes stationary points for every boundary source, while the source-to-band separation controls the kernel derivatives. These estimates retain the factor 1+||q_O||_1 without imposing polynomial growth. Step 5 correctly combines the two conjugate Herglotz readings to obtain a uniform estimate for every unit complex phase, and shrinking the exponential rate gives the stated inequality. Subexponential growth on O yields the claimed lower bound for both real polarizations on I. Strict nesting supplies the support gaps needed for a finite directional cover. No external-paper citations require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

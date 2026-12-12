@@ -1,0 +1,25 @@
+{
+  "accepted": false,
+  "verdict": "error",
+  "error": "HTTP Error 500: Internal Server Error",
+  "undefined_symbols": [
+    "A_O",
+    "F_O",
+    "H_{h_p}",
+    "H_{h_q}",
+    "N+",
+    "U+",
+    "c_i",
+    "dS_x",
+    "e_1+i",
+    "e_1+sin",
+    "e_2",
+    "h_p",
+    "h_q",
+    "h_q(\u03c9)",
+    "p_z+s",
+    "s_3(H_N)",
+    "s_5(H_N)",
+    "w_1+c_2"
+  ]
+}

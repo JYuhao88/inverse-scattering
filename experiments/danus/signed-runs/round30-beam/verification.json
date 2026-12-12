@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement supplies the required geometric, scattering, and trace hypotheses. A fixed match justifies finite-order supporting-line contacts through analyticity and outgoing decay; the shifted-line construction provides transverse last exits with escaping reflected rays for both orientations. The localized Herglotz tests have separately justified exponential off-aperture decay and arbitrary-order smooth expansions. The outgoing cutoff identity gives the pairings -2ik and 0 up to rapidly decreasing errors, using only the polynomial bound on q_O. The reflected-phase transport construction suppresses the remaining exit terms: its phase solves the eikonal equation, and escape excludes stationary points in the source integrals. Conjugate-test pairing then yields -ika+o(1) uniformly for every complex scalar a of modulus one. Exponential smallness of the test on the inner boundary proves the asserted lower bound without a growth assumption on q_I. The constructions persist locally in direction, and compactness gives the uniform strictly nested conclusion. The statement of fact 722bcdbb4b87de1e was checked; it contains no prohibited conditional narrowing and is mentioned only for comparison. There are no external-paper citations requiring verification and no hard-prohibition violations.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and the proof passes sequential verification. The continuation and ray arguments establish the required independence and injectivity of the far-field difference operator. The flux normalization gives the stated operator bound. The symmetric bilinear form and its real block representation correctly yield balanced inertia and paired singular values, with the stated control under modal congruence. The incoming-wave construction yields the asserted representation of B as a bounded symmetric form C plus a perturbation of rank at most two; density and injectivity justify the trivial radical of C and the unbounded ranks. The evaluation-functional estimates give the exact real-direction norm and the claimed exponential rate for nonreal directions. Both determinant arguments are valid, including when b=0; orthogonality of the unit test vectors is unnecessary because their exterior-product norms are at most one. These estimates establish the singular-value product asymptotics, the bounded fifth singular value, and divergence of both inertia indices. They also imply eventual failure of every fixed real-direction polynomial bound for nonreal z. The far-field reconstruction and invariance under rescaling the modal representative are valid. No external-paper or signed-fact citations require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

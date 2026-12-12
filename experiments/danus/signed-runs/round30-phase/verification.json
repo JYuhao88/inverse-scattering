@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification under the stated hypotheses. Section 1 correctly establishes the probe identities, shell connectivity, strict energy bound, and compact self-adjoint operator with trivial kernel. Its correspondence with Dirichlet modes and its normalization within repeated eigenspaces give the asserted complete modulated basis. Section 2 correctly derives the Green identity coefficients and the factor 4 in the Parseval sum rule. The transport argument along a line or ray joining the walls rules out finitely many nonzero frequency blocks and establishes strictness for finite truncations. Section 3 correctly obtains the shell mode from equal far fields, proves independence of its real and imaginary parts, and derives both Rellich identities with the appropriate inner-wall orientation. These identities establish positivity, origin independence, and the stated positive-definite Gram matrix. The projection formula and its equality assertion for multiplicity two are valid. Section 4 uses the outgoing fundamental solution with the correct sign and normalization, yielding the point-source value 4π exp(ik d_k·z), the plane-probe value −4π A_k(ω), and the coefficient 32π² in the necessary bounds. Summing distinct spectral blocks proves all stated inequalities, including strictness for finite collections after the projection increase. The statement is self-contained, and no hard-prohibition violations occur. There are no external-paper or fact_id citations requiring retrieval; the named foundational theorems are applied with appropriate hypotheses.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

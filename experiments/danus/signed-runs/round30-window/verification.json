@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 establishes the complex trace lower bound using a fixed analytic exposed patch and a uniform contour shift. Step 2 obtains polynomially controlled normalized densities and exponentially accurate representations with both layer signs. Step 3 correctly applies fact 077ab09cf355521d and controls every normalized real phase separately, yielding the stated line or two-plane without a conditioning assumption. Step 4 justifies exponential localization off the chord set. Step 5 transfers these common subspaces to every permitted truncation by compactly supported cutoffs and the spectral theorem, with constants independent of the artificial boundary. In strict nesting, the shell restrictions are exact Dirichlet eigenfunctions; their independence and the multiplicity-two conclusion follow, without requiring the inner chord set to lie inside O. The statements and relevant arguments of facts 92995bb9b64c3c5c, 077ab09cf355521d, and 722bcdbb4b87de1e were checked against their uses. No prohibited conditional premises or external-paper references occur.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

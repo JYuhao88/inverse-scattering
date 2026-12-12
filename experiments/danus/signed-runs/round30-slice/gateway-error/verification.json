@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The multiplicity-two hypothesis and continuation justify the modal representation and injectivity of the far-field difference operator; flux conservation gives the stated operator bound. The bilinear radiation identity yields balanced inertia and paired singular values, and the modal congruence preserves inertia with uniform singular-value comparison constants. The bounded form C is symmetric with trivial radical, so its growing compression ranks imply divergence of both inertia indices. The rank-two correction and the displayed minors establish the singular-value product estimate in both cases b != 0 and b = 0, while controlling the fifth singular value. The evaluation-norm estimates give the real polynomial growth and the complex exponential rate. In particular, s_1 >= sqrt(s_1 s_3) supplies exponential growth for nonreal z, forcing eventual failure of every fixed real-version bound. The finite bound, far-field reconstruction, and invariance under changing the nonzero modal representative are consistent with the stated normalization. The statement is self-contained. No prohibited justification patterns or external-paper or fact-ID citations requiring lookup were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
