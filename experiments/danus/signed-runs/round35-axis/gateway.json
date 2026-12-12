@@ -1,0 +1,14 @@
+{
+  "accepted": true,
+  "fact_id": "3b8ebbbec0624445",
+  "undefined_symbols": [
+    "A>=0",
+    "D>=0",
+    "L_{delta+A delta^3}",
+    "L_{delta-A delta^3}",
+    "S+",
+    "dS_mid",
+    "h_+",
+    "mu_n+C"
+  ]
+}

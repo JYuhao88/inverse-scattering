@@ -2,6 +2,8 @@
 
 ## 13 December 2026 (Shanghai)
 
+The [round thirty-five build](20261212T230239Z-d24a16df/run.log) passed 4,140 jobs. [The two source hashes](20261212T230239Z-d24a16df/source-sha256) match ExcavationMoments and the umbrella. The [six axiom checks](20261212T230239Z-d24a16df/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. An earlier build 20261212T230146Z-8fb157ce passed with an unused hypothesis in the cubic estimate. The recorded rebuild removes it. The existing TwistingRimPeriod import warning remains.
+
 The [round thirty-four build](20261212T223543Z-ac95eaa8/run.log) passed 4,139 jobs with the existing TwistingRimPeriod import warning. [Source hashes](20261212T223543Z-ac95eaa8/source-sha256) cover ConcentratedWall and the umbrella. All [seven axiom checks](20261212T223543Z-ac95eaa8/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. After fixing the algebra map rewrite in the first draft, an intermediate six-lemma build passed. The linked build includes the later three-line orbit argument.
 
 The [round thirty-three build](20261212T215538Z-ac4497e7/run.log) passed 4,138 jobs with the existing TwistingRimPeriod import warning. [Source hashes](20261212T215538Z-ac4497e7/source-sha256) cover ApertureJetScale and the umbrella. The [six axiom checks](20261212T215538Z-ac4497e7/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound. The final targeted run 20261212T215243Z-5d28e3bb passed. The first full upload for that revision (20261212T215305Z-107ddbd0) lost a moved receipt during rsync and did not start compilation. The linked build used a fresh snapshot.

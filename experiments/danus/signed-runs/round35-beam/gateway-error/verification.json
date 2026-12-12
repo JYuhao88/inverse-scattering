@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct under the stated hypotheses. Checked sequentially: the scattering and rotation arguments reduce any possible match to an axisymmetric shell eigenfunction with axial incidence; the multiplier identity and layer representation provide the required trace and incident-amplitude bounds; and the supporting surface patch yields the oscillatory trace restriction. The tube conjugation, inverse expansion, and variational cutoff estimate control arbitrary admissible rough outer walls by an O(h^4) inverse perturbation. The locality argument makes each limiting transverse compression a bounded multiplication operator. The finite spectral reduction and skew-adjoint conjugation give longitudinal profiles with uniformly bounded residuals without requiring eigenvalue separation between transverse bands. The round-meridian comparison and explicit Legendre estimates justify eliminating all nonvanishing high longitudinal profiles through the trace restriction. The remaining profile satisfies the stated scalar equation with bounded potential; its vanishing on an interior interval and ordinary differential equation uniqueness contradict normalization. The fixed frequency window and cubic thickness tolerance supply the required uniform bounds, and the single-meridian hypothesis supplies the connected interval needed for the final uniqueness argument. No external-paper or fact_id citations require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

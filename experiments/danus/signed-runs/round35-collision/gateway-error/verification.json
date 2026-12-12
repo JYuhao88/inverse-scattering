@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 correctly conjugates the full-layer operator, obtains the uniform meridian eigenvalue asymptotics, and establishes the resolvent expansion. Step 2 controls arbitrary admissible thickness perturbations by an O(h^4) inverse error; the cutoff estimates also justify locality and the multiplication form of each transverse compression of its weak limit. Step 3 correctly removes the centered first-order transverse coupling and obtains uniform O(1) spectral localization. Step 4 handles unbounded longitudinal indices by growing spectral gaps and bounded indices by compactness and the limiting scalar equation. The weak endpoint identity forces the weighted Wronskian to vanish, establishing the simplicity needed for the contradiction. Finally, equal far fields imply common shell solutions; axial incidence forces outer rotational symmetry, nonaxial incidence for coaxial obstacles contradicts finite eigenvalue multiplicity, and axial incidence supplies two independent real axisymmetric solutions. The estimates require smoothness only of the fixed reference geometry, as claimed. The statement is self-contained. No fact-graph or external-paper citations require reference matching, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

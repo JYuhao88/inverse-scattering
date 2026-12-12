@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The initial scattering reduction produces a normalized shell eigenfunction with a positive, bounded limiting scaled frequency. Step 1 correctly obtains polynomial physical-field bounds and the localized trace estimate; the sign of the test phase and the forward escaping-ray condition agree with the nonstationarity argument. Step 2 establishes uniform tube resolvent estimates, the O(h^4) domain-comparison bound without derivative assumptions on the second wall, and locality of the compressed weak limit. Step 3 correctly removes the centered first-order transverse coupling and obtains the surface quasimodes and weak inner-trace comparison. Step 4 supplies the frequency-localization and commutator estimates needed for propagation; the geometric condition and nonzero normal curvature rule out incident-phase matching along an entire eligible geodesic interval. Step 5 handles both diverging longitudinal frequency at a transverse threshold and the bounded-frequency alternative, yielding a nonzero limiting profile that vanishes on an open patch. Step 6 correctly derives its scalar surface equation with bounded potential, including the domain-comparison multiplier, and proves the required unique continuation through conformal coordinates and the stated Carleman inequality. Connectedness then gives the contradiction. The supporting-plane special case follows from the positive outward normal component of the ray. The statement is self-contained, and no hard-prohibition violations, incorrect inferences, or unresolved gaps were found. There are no external-paper or fact-ID citations requiring reference checks.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

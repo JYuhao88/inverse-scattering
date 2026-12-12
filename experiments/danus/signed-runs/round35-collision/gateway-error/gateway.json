@@ -1,0 +1,23 @@
+{
+  "accepted": false,
+  "verdict": "error",
+  "error": "HTTP Error 500: Internal Server Error",
+  "undefined_symbols": [
+    "A>=0",
+    "D+",
+    "D_0+O(1)",
+    "D_0+h",
+    "D_Sigma+V_0",
+    "D_Sigma+V_0+a_p",
+    "L_{delta+A delta^3}",
+    "L_{delta-A delta^3}",
+    "R_G",
+    "S_pp",
+    "S_pq",
+    "T_pp",
+    "T_pq",
+    "V_0+a_p",
+    "a_p",
+    "e_p"
+  ]
+}

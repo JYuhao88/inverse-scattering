@@ -1,0 +1,23 @@
+{
+  "verification_report": {
+    "summary": "The proof does not establish the stated result. The angular-analyticity and far-field reflection reduction, the case where the obstacle misses the plane, and the odd-parity contradiction at the exposed planar point are valid. In the remaining even-parity case, the proof incorrectly infers a horizontal wall tangent plane from a nonzero vertical derivative. The subsequent harmonic Taylor-polynomial argument consequently imposes Dirichlet data on the wrong plane. The normal-coordinate reflection construction for the flat case is consistent, but it does not resolve the surviving finite-order case. The external unique-continuation citation could not be independently verified with the available tools. This verdict rejects the submitted proof, not the theorem itself.",
+    "critical_errors": [
+      {
+        "location": "Proof paragraph 3: 'Since the Dirichlet total has gradient normal to the wall, the wall tangent plane at p must be horizontal.'",
+        "issue": "This implication is false. Writing the boundary gradient as grad U(p) = c nu(p), the identity partial_3 U(p) = ik only gives c nu_3(p) = ik. It implies nu_3(p) is nonzero, not that the horizontal components of nu(p) vanish. The maximization of x_1 over the planar section also permits a tilted wall. For example, the local Helmholtz field U(y) = exp(ik y_3) - exp(ik y_1) has correction s(y) = -exp(ik y_1), which is even in y_3, and vanishes on the tilted wall y_3 = y_1. At the origin its gradient is (-ik, 0, ik). Taking the solid locally on the side y_3 > y_1 also leaves the positive y_1 planar ray free, as in the proof. This is a counterexample to the local inference, not an outgoing bounded-obstacle counterexample to the statement. Additional global reasoning would be needed to exclude this local configuration."
+      },
+      {
+        "location": "Proof paragraph 4: finite-order Taylor polynomial and recursive elimination of its coefficients",
+        "issue": "The zero wall trace makes H vanish on the actual tangent plane, which has not been shown to be y_3 = 0. Thus H(y_1,y_2,0) = 0 is unjustified, and the claimed zero Cauchy data on a single plane are unavailable. This failure is substantive: for the local field above, w = cos(k y_3) - cos(k y_1) has leading harmonic polynomial H = (k^2/2)(y_1^2 - y_3^2). It vanishes on the wall tangent plane y_3 = y_1 and satisfies partial_3 H = 0 on y_3 = 0, while H is nonzero. Hence the established horizontal derivative identities and the wall trace do not exclude finite order. Strong unique continuation for the separate flat case cannot repair this failure."
+      }
+    ],
+    "gaps": [
+      {
+        "location": "Proof paragraph 4: 'Standard strong unique continuation ... (Garofalo–Lin)'",
+        "issue": "The citation gives authors and a theorem description but no identifiable paper and theorem number. The prescribed search_arxiv_theorems and built-in web-search tools are unavailable in this session, and a browser literature-search attempt failed because browser access was unavailable. Consequently, the exact cited theorem and its hypotheses could not be checked against the reflected weak equation. This is an unresolved reference-verification gap, not a finding that the unique-continuation theorem is false or nonexistent."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "Replace the horizontal-tangent inference with a valid argument using the global scattering hypotheses, or supply a different even-parity argument that handles tilted tangent planes. Merely observing that the wall is a graph over the horizontal plane is insufficient. Rework the finite-order step using the actual tangent plane and explicitly exclude the nonzero harmonic-polynomial configurations compatible with the horizontal Neumann identities. For the flat case, supply a precise Garofalo–Lin paper and theorem identifier, with its statement available for verification, and match its weak-solution, ellipticity, coefficient-regularity, potential, and infinite-order-vanishing hypotheses to the reflected equation."
+}

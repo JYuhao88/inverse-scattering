@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The four cited fact-graph entries support the specific injectivity, hidden-support, boundary-cutoff, and reciprocity identities used; their statements contain no prohibited conditional premises. The real-source argument has the correct incoming amplitude and establishes smoothness and zero trace of the imaginary part even for higher-order point distributions. The chamber restrictions belong to the weak Dirichlet eigenspaces, and continuation together with the growing angular incident term establishes independence modulo the two original real modes. The real-linear kernel dimension gives the stated multiplicity bounds. The two shell tests, strict Gram inequality, and real first-jet kernel argument establish the constant-order and first-order consequences, including the real intersection bound. No external-paper references require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

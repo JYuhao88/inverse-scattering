@@ -1,0 +1,23 @@
+{
+  "run_id": "20261212T225857Z_5a2a622c993e",
+  "project_id": "single-wave-uniqueness",
+  "danus_revision": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "entry_point": "experiments/danus/submit.py",
+  "route": "direct",
+  "model": "gpt-6-astra",
+  "effort": "high",
+  "predecessors": [
+    "f3ee4a52c04079f0",
+    "92c8d13a22aae7c6"
+  ],
+  "exit_status": 2,
+  "fact_id": null,
+  "verification_id": null,
+  "verdict": "error",
+  "reviewer_verdict": "correct",
+  "gateway_error": "HTTP Error 500: Internal Server Error",
+  "codex_exec_error_excerpt": "Invalid prompt: your prompt was flagged as potentially violating our usage policy",
+  "verification_sha256": "da581fa9438d61bfef6197de553bdab524077834e063ca70e6a6e21c791e329e",
+  "proposal_sha256": "7a7ddfbdb4c4394e325434b758b7e343665760b6ed8c60dd4462076941e1f06f",
+  "native_gateway_sha256": "cef6f92a55e23194293079777fd5e271d127703c8a91165ce5a91bc8eced149c"
+}

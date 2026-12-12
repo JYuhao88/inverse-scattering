@@ -1,0 +1,28 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Make the statement standalone by explicitly listing the hypotheses on D and C, the base experiment and observation patch, F(0)=0 and real injectivity of J=DF(0), and the simple complex pressure zero at p. Define V, the Taylor columns and filtration T_j, the admissible excavations and retunings, and J_i through the restricted Laplace Green kernel and its potential. State the finite-receiver bound with its constants and quantifiers, and specify that the sequence assertion concerns these same admissible changes and receivers. Retain the signed citations as support for the estimates and independence results; the quadratic proof itself needs no substantive correction identified here.",
+  "verification_report": {
+    "summary": "The sequential argument is valid after importing the hypotheses and definitions from the cited facts: the degree-two expansion gives z=b u+O(J_4) with |b| comparable to J_2; the moment inequalities make the quadratic expansion remainder o(J_8); and the quotients by T_6 and T_7 force Z in T_7\\T_6 and J_8 comparable to J_2 squared. The three internal references support the uses made of them and contain no prohibited residual-narrowing premises. No external-paper reference requires checking. Nevertheless, the candidate statement fails the mandatory self-containment requirement, so the strict verdict is wrong.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement, opening sentences and references to the lower bound and sequences 'as there'",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. 'Keep its notation, hypotheses' imports the entire setting of 6b402d927ba41022 without listing it. In particular, the statement does not define F, J, V, T_j, the moments J_i, or the admissible inward changes, and it omits the geometric assumptions, the matching experiment, injectivity of DF(0), the simple pressure-zero condition, and the quantifiers of the uniform receiver bound. The signed citation makes these recoverable for verification, but does not satisfy the required standalone statement check."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "J_3+h",
+    "J_4+h",
+    "J_7",
+    "J_8",
+    "J_9+h",
+    "J_{j+1}",
+    "T_2",
+    "T_5",
+    "T_6",
+    "T_7",
+    "T_8"
+  ]
+}

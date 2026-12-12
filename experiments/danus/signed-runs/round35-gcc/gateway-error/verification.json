@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The physical trace estimate has the stated scaling and uses the escaping-ray condition with the correct negative tangential sign. The tube resolvent estimates and localization argument control the arbitrary outer boundary using only the prescribed inclusions. The finite transverse-mode reduction, weak boundary-trace identity, and propagation argument eliminate positive limiting surface energies. The rescaled argument also eliminates diverging longitudinal frequencies at zero limiting energy. For bounded longitudinal frequency, the resolvent limit yields the asserted scalar surface equation with bounded potential; the supplied continuation argument rules out its nonzero profile vanishing on an open patch. The geometric hypothesis supplies the required escaping points and incident-direction mismatch, and the supporting-plane sufficient condition is valid. The statement is self-contained. No external-paper or fact_id citations require reference checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

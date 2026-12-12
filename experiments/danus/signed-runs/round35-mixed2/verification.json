@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Fact 21b98b885dff9caa applies to the stated chamber orbit assumption and supplies the common real eigenvalue for the incident wave and both complete totals. The incident-wave constraints and angular conservation equation are consistent with the defined operator. In the symmetric distinct-eigenvalue case, the formal divisibility and logarithm argument correctly force B to be scalar after the unique translation; the local invariant-polynomial argument establishes all three reflection identities. Fact e46447fb30e40277 then supplies precisely the asserted planar intersection and angle conditions for each solid. In the repeated-eigenvalue case, the equatorial and Fourier arguments force axial symmetry, and fact 63bb1c478263b96b applies to obtain parallel incidence and rotational invariance. For nonsymmetric C, the extremal-eigenvector and rotation-circle arguments exhaust the excluded cases. The saddle Taylor calculation yields the stated resonance, amplitude zeros, and equality of the required diagonal entries of B. Translation removes the cross terms, and the optical theorem together with the local periodic-orbit phase argument forces the remaining diagonal difference to vanish. All three cited fact statements were checked for applicability and inherited conditional-premise defects; none was found. The statement is self-contained, and no hard-prohibition violations or external-paper citations requiring retrieval were identified.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

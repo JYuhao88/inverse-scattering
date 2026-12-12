@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The initial symmetry arguments reduce any matching configuration to coaxial walls and axial incidence. The collar Poincare and multiplier estimates justify the frequency scale and physical trace bounds. The supporting patch and outgoing representation justify the oscillatory trace restriction without an exterior resolvent estimate. The tube conjugation, inverse expansion, and cutoff comparison control arbitrary permitted outer-wall geometry uniformly; the localization argument makes each transverse compression of the limiting inverse defect a bounded multiplication operator. The finite-mode reduction and skew-adjoint conjugation yield the stated bounded longitudinal residuals without requiring separation between different transverse bands. The inner-wall testing identity transfers the physical trace restriction to those profiles. The round-meridian comparison, Legendre level spacing, and interior oscillatory expansions exclude every nonvanishing high longitudinal profile. The remaining bounded-frequency profile satisfies the derived scalar equation with bounded potential and vanishes on an open meridian interval, so ordinary differential equation uniqueness contradicts normalization. The statement is self-contained, and no hard-prohibition violations were found. There are no external-paper or fact_id citations requiring retrieval. The contradiction establishes the asserted uniform exclusion for every fixed finite A and K, without asserting exclusion at all frequencies for a fixed thickness.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

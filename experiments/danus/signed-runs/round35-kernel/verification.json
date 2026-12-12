@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The cited facts b0ce0333b411d824 and c46a29d30f90e513 were read: their hypotheses and conventions fit the applications, and neither statement contains an unproven conditional narrowing. The variational loading and reciprocity give the exact Green formula. Newton domination, the uniform variational inverse, and estimates on fixed collars justify the uniform bound for the regular remainder. Integrating the Laplace majorant and comparing the auxiliary Poisson solution with the joined old-domain solutions plus a multiple of S1 establish the relative row bound without geometric control of the excavation. The self-interaction estimate, symmetric splitting, interpolation, and weighted AM-GM yield the stated positive moments and mixed-moment bounds. The cited higher odd-moment estimate applies after normalizing each tangent linear form. For m=1, the local barrier is nonnegative, dominates one on the local sphere, and becomes superharmonic after its negative wall source is canceled by 12/s times the volume potential of the unit patch load. This bounds the contribution from Y<epsilon X by C epsilon squared P(x), yielding the required lower bound for the XY interaction. The angularly cut-off coefficients satisfy the asserted multiplier bounds by the three-dimensional Hardy inequality, preserve the variational subspace, and give the final comparison with the two tangent-load energies by duality. Constants depend only on the fixed data and indicated moment orders, not on the changing geometry. No external-paper citations require retrieval, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

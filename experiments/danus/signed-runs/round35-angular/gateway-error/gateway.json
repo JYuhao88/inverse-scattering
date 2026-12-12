@@ -1,0 +1,11 @@
+{
+  "accepted": false,
+  "verdict": "error",
+  "error": "HTTP Error 500: Internal Server Error",
+  "undefined_symbols": [
+    "C_ij(R_i\u2202_j+\u2202_jR_i)",
+    "HU_D",
+    "HU_i",
+    "e_i"
+  ]
+}

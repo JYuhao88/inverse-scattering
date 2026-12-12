@@ -124,6 +124,7 @@ public import InverseScattering.EscapeRay
 public import InverseScattering.EscapeStability
 public import InverseScattering.EssentialMeridianZeros
 public import InverseScattering.ExactReferenceClipping
+public import InverseScattering.ExcavationMoments
 public import InverseScattering.ExceptionalFrequencies
 public import InverseScattering.ExceptionalMeasurements
 public import InverseScattering.ExplicitThinMirrorBounds

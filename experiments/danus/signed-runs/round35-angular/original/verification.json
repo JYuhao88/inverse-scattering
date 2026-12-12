@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The independent angular assertion passes: the conserved density produces a regular periodic annulus, the eigenvalue difference forces a common period, analyticity extends that period globally, and the equilibrium linearization rules it out for every nonzero stated Z. The cited facts were read and contain no prohibited conditional premises. The cyclic-space argument, nonvanishing of the outgoing projections, angular amplitude calculation, and continuation to both walls are justified for the intended real symmetric tensor K. However, the candidate statement does not impose that essential symmetry hypothesis, so the scattering conclusion is not established as written.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement: definition of H and K; scattering proof: Hermitian restriction and rotation-translation representation of H",
+        "issue": "The displayed identity for n.K(x)n determines only the symmetric part of K. The statement never requires K to be real symmetric, whereas both cited facts explicitly do. If S(x) is any smooth real skew-symmetric matrix field, replacing K by K+S preserves the displayed identity but adds div(S grad u) = sum_{i,j}(partial_i S_{ij}) partial_j u to H. This additional first-order term is absent from the asserted rotation-translation representation and need not commute with the Laplacian or yield a Hermitian restriction. The orbit hypothesis does not remove this freedom: S can be supported in a ball far outside the bounded chamber, leaving every chamber iterate unchanged while altering HP there. For example, S_{12}=a(x), S_{21}=-a(x) adds (partial_1 a) partial_2-(partial_2 a) partial_1. With a suitable smooth compactly supported a and coordinate indices, this acts nontrivially on P. Thus symmetry cannot be inferred from the quadratic identity or the chamber assumptions, and the cited results cannot be applied to every K allowed by the written statement."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "State explicitly that K is the real symmetric tensor field determined by the displayed quadratic identity for every real n. Equivalently, define H directly as sum_{i,j} C_{ij}(R_i partial_j + partial_j R_i) + B_{ij} partial_i partial_j with R_i=(e_i cross x).grad. This removes the uncontrolled skew-symmetric contribution and supplies the symmetry and operator identity used throughout the scattering proof."
+}

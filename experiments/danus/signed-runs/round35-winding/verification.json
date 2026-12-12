@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The local stream-function argument is valid: closedness preserves the weighted phase integrals, shrinking cutoffs force positive length of the distinguished level on every small circle, and polar integration followed by removal of its regular points gives a positive-area zero set of W. Analytic continuation of a real analytic field then gives the stated global conclusion. In the scattering application, strict nesting places the outer wall inside the analytic domain of U; the smooth graph principle in section 1 of fact 0b49d27d1c6a1fd7 applies to the nonzero analytic germ |U|^2, including at critical zeros. The multiplicity bound and either operator hypothesis supply the zero trace of HU, and the boundary transport identity in f3ee4a52c04079f0 applies. The A=0 classification in a0017e9c69fcb299 matches the hypotheses. Its axial alternative contradicts isolated nonzero winding, while the support-point identity correctly excludes both the symmetric distinct-eigenvalue case and the exceptional nonsymmetric case. With the additional inner-wall hypotheses, normal preservation holds on both walls and 46bcb949e11f6b3b supplies the final classification, whose nonscalar alternative is excluded by the same winding argument. All four cited facts were checked for applicability and prohibited conditional premises; no errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

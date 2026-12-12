@@ -1,0 +1,10 @@
+{
+  "accepted": true,
+  "fact_id": "21b98b885dff9caa",
+  "undefined_symbols": [
+    "C_ij(R_i∂_j+∂_jR_i)",
+    "HU_D",
+    "HU_i",
+    "e_i"
+  ]
+}

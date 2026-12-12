@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Checked sequentially, angular analyticity, the reflected far-field phase, and Rellich uniqueness establish the asserted correction parity on the unbounded common exterior. When the plane misses the solid, parity extension produces an entire outgoing solution and the required contradiction. Otherwise, planar escape justifies using parity throughout V and taking smooth exterior boundary limits. Odd parity contradicts the nonzero incident boundary value; even parity gives q nu_3 = ik and hence nu_3 != 0. The real part of the normalized total field is nonzero. Its leading boundary Taylor polynomial is harmonic, odd across the wall tangent plane, and even across the incidence plane. These properties exclude coincident planes and give the stated Fourier-mode angle quantization. Transversality then proves interior intersection and makes the entire boundary of V a compact smooth one-manifold, with finitely many closed components; continuity into the countable set of allowed angles makes the angle constant on each component. The final finite-order argument is valid: the harmonic lift and odd reflection give Lipschitz uniformly elliptic divergence-form coefficients, the two displayed integral identities yield a uniform upper bound for frequency toward zero, and the resulting power-law lower bound contradicts infinite-order vanishing. The hypotheses are sufficient and the statement is self-contained. No external-paper or fact-id citations require reference checks, and no hard prohibition is triggered.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,6 @@
+'InverseScattering.excavation_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.excavation_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.excavation_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.excavation_no_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.excavation_grades' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.excavation_unique_site' depends on axioms: [propext, Classical.choice, Quot.sound]

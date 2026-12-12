@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The chamber argument establishes nonzero H¹₀ eigenfunctions, and distributional integration by parts proves Hermiticity without boundary regularity assumptions on the chamber. The polynomial arguments establish HP=λP for both real and complex incidence; conjugation and outgoing uniqueness establish the multiplicity assertion and the conclusions under (a), (b), and (c). The crossing-wall argument covers the full walls using transversality and continuity. The normal-coordinate calculation gives the stated T and L₀, and the current identities justify exactness, the degenerate transport condition, and the flow-box restrictions. The cubic and quartic variations give respectively 2(Q·D)² and −(Q·D)²/2 with the specified lower jets fixed. The final smooth-mode criterion also suffices at edges under its stated extension and density assumptions. The cited facts fc4bd0ac0c49e444 and 01d2089cc7274af6 were checked: the portions used have the required hypotheses, the latter's normal-line-dependent supporting-wall argument is not used, and neither cited statement contains a prohibited conditional premise. No external-paper citations require checking. No hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
