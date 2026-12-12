@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The outgoing flux identity and strict star-shapedness give the stated normal-derivative estimate uniformly for all k>0 and real unit incident directions. The layer representation supplies exterior and local L2 bounds; the harmonic lift, homogeneous Dirichlet energy estimate, and Taylor-coefficient Baire argument supply common analytic collar neighborhoods with exponential bounds. The supporting-tube representation preserves these bounds. Adding the auxiliary variable to the graph and fold integral equations removes frequency dependence from their operators; shrinking both transverse-variable disks preserves the cited iteration estimates. The access construction permits illumination-independent graph and seed choices. Fixed three-circles chains and sphere averages also preserve exponential type. For the nested bodies, the eigenvector identities and determinant expansion are consistent, and strict monotonicity of the determinant quotient proves that the enclosing-surface normal corresponds to a simple largest eigenvalue. This supplies transverse contacts at every tangent direction and validates the compactness argument lowering the admissible parameter. At the rim, the two controlled fold charts handle the exceptional vertical directions; the remaining transverse charts and a finite cover yield a controlled holomorphic remainder. Substitution w=b=v squared divided by two resolves both roots and proves the asserted bound through v=0. All seven cited fact statements and the relevant proof passages were checked; no inherited prohibited conditional premise was found. There are no external-paper citations to verify and no detected hard-prohibition violations.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

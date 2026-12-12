@@ -1,0 +1,3 @@
+'InverseScattering.ray_order_le_scattered_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ray_count_jensen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.confocal_coefficient_difference' depends on axioms: [propext, Classical.choice, Quot.sound]

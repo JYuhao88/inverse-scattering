@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially under the stated smoothness, connectivity, and identical single-wave far-field hypotheses. The three cited fact-graph entries support the quantities and intermediate arguments invoked, and their statements pass the conditional-premise chain check. The convexification and frequency identities establish uniform doubling for boundary and nearby interior centers. The dimension-four nodal estimate matches the cited statement; both the true-boundary application and the artificial flat-boundary construction satisfy its hypotheses and yield the required scale-dependent area bound. Coordinate-line crossing estimates give the volume BMO bound and the wall trace bound. The dyadic decomposition yields centered exponential integrability, and the aggregate integral bounds control parent means and give uncentered exponential moments and subset averages. The positive-volume budget makes the contributing family countable, so monotone convergence and Fatou justify passage to arbitrary families. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

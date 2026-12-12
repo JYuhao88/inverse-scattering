@@ -1,0 +1,23 @@
+Source HEAD 9cb0243a574e19e177c4420aa2f3f8325a3f41d6 plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 17:31:31 UTC 2026
+lake env bash -c 'set -eu
+lake build InverseScattering.RayJensen
+sha256sum InverseScattering/RayJensen.lean | tee ../logs/source-sha256
+cat <<EOF | lean --stdin >../logs/lean-target-axioms.log
+import InverseScattering.RayJensen
+#print axioms InverseScattering.ray_order_le_scattered_defect
+#print axioms InverseScattering.ray_count_jensen
+#print axioms InverseScattering.confocal_coefficient_difference
+EOF
+cat ../logs/lean-target-axioms.log
+echo 0 > ../logs/lean-target-axioms-exit-code'
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [2930/2932] Built InverseScattering.EquatorialCandidates (2.2s)
+✔ [2931/2932] Built InverseScattering.RayMultiplicity (2.2s)
+✔ [2932/2932] Built InverseScattering.RayJensen (3.2s)
+Build completed successfully (2932 jobs).
+7e6a9cac7b38c9bac8736fb78917506332dc1da6ea3adf9c45e34fee63e56eb9  InverseScattering/RayJensen.lean
+'InverseScattering.ray_order_le_scattered_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ray_count_jensen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.confocal_coefficient_difference' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -4,7 +4,7 @@ import re
 
 from rebuild import HERE, LAST, PROJECT, REPO, ID, sha, proof_node, stable, structural_checks
 
-END = "0086905fd7e98923"
+END = "f9fdccd62ced18a3"
 RUNS = REPO / "experiments/danus/signed-runs"
 
 
@@ -24,7 +24,8 @@ def main():
                     "round16-*/**/receipt.json", "round17-*/**/receipt.json",
                     "round18-*/**/receipt.json", "round19-*/**/receipt.json",
                     "round20-*/**/receipt.json", "round21-*/**/receipt.json",
-                    "round22-*/**/receipt.json", "round23-*/**/receipt.json"):
+                    "round22-*/**/receipt.json", "round23-*/**/receipt.json",
+                    "round24-*/**/receipt.json"):
         for receipt in RUNS.glob(pattern):
             detail = json.loads(receipt.read_text())
             if detail.get("verification_id") is None:
@@ -76,7 +77,8 @@ def main():
               "WindowResponse", "ResonantLatitude", "ResponseCircleTest", "DyadicFluxCover",
               "OutgoingPencil", "SheetBarrier", "ContactDiscriminant", "SeamConic", "EscapingPhase",
               "ContactPolynomial", "ContactCutoff", "PhaseSlice", "ContactExit",
-              "PhaseCubic", "PhaseLockJet", "ContactPencil", "WallJetBudget", "ContactFiber", "ContactWidth", "FocalPencil")]
+              "PhaseCubic", "PhaseLockJet", "ContactPencil", "WallJetBudget", "ContactFiber", "ContactWidth", "FocalPencil",
+              "RayJensen", "ThreeOriginShear")]
     files += [REPO/"experiments"/name for name in (
         "check_nine_fifths.py", "check_radius_two.py", "certify_window_axis.py",
         "certify_window_axis_integer.py", "certify_window_poles_near.py", "near_axis_table.py",

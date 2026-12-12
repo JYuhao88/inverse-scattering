@@ -363,6 +363,8 @@ public import InverseScattering.ShellGluing
 public import InverseScattering.ShellParity
 public import InverseScattering.RadialLayerEscape
 public import InverseScattering.Radiation
+public import InverseScattering.RayJensen
+public import InverseScattering.ThreeOriginShear
 public import InverseScattering.RayMultiplicity
 public import InverseScattering.SixtyDegreeResonance
 public import InverseScattering.SolidDefectSampling

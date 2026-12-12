@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The layer representation, analytic boundary collar when applicable, and compactification at infinity provide the stated holomorphic bounds. The interpolation argument propagates the normalization at infinity to the observation balls, and Jensen's formula gives uniform directional zero counts. The same-oriented-wall argument is valid: the smooth divided difference vanishes on an open gap accumulating at the contact, so all its jets vanish there, contradicting the nonzero normal trace of the leading harmonic polynomial. Its open-and-closed propagation establishes the required overlap multiplicity without assuming pair accessibility. Radial projection then yields the area budget. The height-path construction and local curvature estimate yield the reciprocal-curvature bounds, while the enclosing case is handled by ray zeros counted with multiplicity using smooth division. The analytic collar supplies the boundary-inclusive and small-protrusion estimates. The strict support inequality supplies the claimed frequency-only bound. Facts bf3ab66644517b6c, bc4270826eed634a, and c5bc103da3220b44 were read; their cited proof ingredients apply in the stated contexts, and their statements contain no prohibited unproven residual narrowing. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

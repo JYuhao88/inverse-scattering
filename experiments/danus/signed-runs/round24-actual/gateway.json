@@ -1,0 +1,31 @@
+{
+  "accepted": true,
+  "fact_id": "0daf5bda1d7f272f",
+  "undefined_symbols": [
+    "A_j+B_j",
+    "A_n+B_n",
+    "A_p+B_p",
+    "H_b+i(κ+1/c)",
+    "L+",
+    "N+",
+    "P+",
+    "P_{j+2}",
+    "P_{n−1}",
+    "P_{n−2}",
+    "P_{n−3}",
+    "R_n+h",
+    "R_{n−1}",
+    "S+",
+    "S_F",
+    "T_{j_i}(x)",
+    "V+",
+    "X+",
+    "a_n+C",
+    "a_n+b_n+L_n",
+    "b_n+C",
+    "c_i(x)",
+    "c_i+u",
+    "j_i",
+    "j_i+2"
+  ]
+}

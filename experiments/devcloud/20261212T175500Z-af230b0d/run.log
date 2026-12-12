@@ -1,0 +1,19 @@
+Source HEAD 9cb0243a574e19e177c4420aa2f3f8325a3f41d6 plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 17:55:14 UTC 2026
+lake env bash -c 'set -eu
+lake build InverseScattering.ThreeOriginShear
+sha256sum InverseScattering/ThreeOriginShear.lean | tee ../logs/source-sha256
+cat <<EOF | lean --stdin >../logs/lean-target-axioms.log
+import InverseScattering.ThreeOriginShear
+#print axioms InverseScattering.mixed_trace_cofactors
+#print axioms InverseScattering.three_origin_shear
+EOF
+cat ../logs/lean-target-axioms.log
+echo 0 > ../logs/lean-target-axioms-exit-code'
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [862/862] Built InverseScattering.ThreeOriginShear (1.6s)
+Build completed successfully (862 jobs).
+6e15d69fd63b66297c5065e6191032d6d06e19e42f1b51d617f29d0c3c4e0630  InverseScattering/ThreeOriginShear.lean
+'InverseScattering.mixed_trace_cofactors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.three_origin_shear' depends on axioms: [propext, Classical.choice, Quot.sound]
