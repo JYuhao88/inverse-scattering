@@ -1,0 +1,21 @@
+Source HEAD 03bf3a181b4c65b0047e16f27289ee397cebdd1c plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 07:43:37 UTC 2026
+lake env bash -c 'set -eu
+lake build InverseScattering.ChamberConductance
+sha256sum InverseScattering/ChamberConductance.lean | tee ../logs/source-sha256
+cat <<EOF | lean --stdin >../logs/lean-target-axioms.log
+import InverseScattering.ChamberConductance
+#print axioms InverseScattering.privateCell_independent
+#print axioms InverseScattering.chamberEnergy_zero_iff
+#print axioms InverseScattering.chamberEnergy_grounded_iff
+EOF
+cat ../logs/lean-target-axioms.log
+echo 0 > ../logs/lean-target-axioms-exit-code'
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [1215/1215] Built InverseScattering.ChamberConductance (2.2s)
+Build completed successfully (1215 jobs).
+2f5937e5685514eec1daa6aa9f390f05455080fdb7e009cec96993aaaa4e65b2  InverseScattering/ChamberConductance.lean
+'InverseScattering.privateCell_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.chamberEnergy_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.chamberEnergy_grounded_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained and the proof passes sequential verification. Step 1 establishes the positive finite cutoff measures, excludes mass on critical zeros and non-sheet interior zeros, and identifies the regular-sheet densities, proving finiteness of the claimed integrals. Step 2 correctly obtains chamber constants, anchors the unbounded chamber using the uniform far-region bound, and derives the lower bound from normal-segment resistance. Step 3 controls the remaining transitions, including physical-wall contact, with the stated order of parameter choices. Step 4 supplies admissible recovery profiles and controls tangential and blending costs, yielding the matching upper bound, including when the coefficient vanishes. The cited facts 2896cdc8c6e1033b, 8aa7ee5edd537d51, and 924262ed583e934a support their respective uses; their statements contain no prohibited conditional premises. No external-paper references require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

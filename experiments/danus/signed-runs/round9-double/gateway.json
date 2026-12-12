@@ -1,0 +1,19 @@
+{
+  "accepted": true,
+  "fact_id": "003838bd0c9534cb",
+  "undefined_symbols": [
+    "M+",
+    "M_{ij}",
+    "N+",
+    "N_+",
+    "Y_{lm}",
+    "Y_{lm}(∂)",
+    "a_{N_+}",
+    "a_{N_−}",
+    "ev_z",
+    "ev_{−conj z}",
+    "p_{−conj z}",
+    "u_{Π_N ρ_b}",
+    "{d}"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Equal scattered far fields yield a shell mode, and the oscillatory-ray argument establishes independence of its real quadratures, so the full multiplicity-two hypothesis supplies precisely the required complex eigenspace and positive definite Gram matrix on every nonempty open B. The layer representation correctly realizes conjugation by an antipodal complex evaluation plus a smooth angular correction. The compactness argument, complex spherical-harmonic identities, factorial truncation estimate, and inverse coefficient estimate have the stated normalizations and uniformity. The shell resolvent estimate controls the component perpendicular to the full eigenspace, bounding the positive rank by two; the truncated trial data give the matching lower rank and valid min-max bounds. The chosen cutoffs yield both the real 4π/L² eigenvalue scale and the nonreal exponential rate. The final positive-form and trace argument establishes operator-norm convergence and convergence of the rank-two spectral projectors. The derivative-invariant-core implication follows from a joint derivative eigenvector and shell gluing. Both cited facts, 38a289491f02e7c9 and a7bf8f97a992c45a, support their respective uses and contain no prohibited conditional premise in their statements. No external-paper references require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

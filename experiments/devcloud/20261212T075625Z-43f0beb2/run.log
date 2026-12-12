@@ -1,0 +1,19 @@
+Source HEAD 03bf3a181b4c65b0047e16f27289ee397cebdd1c plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 07:56:34 UTC 2026
+lake env bash -c 'set -eu
+lake build InverseScattering.ChamberThin
+sha256sum InverseScattering/ChamberThin.lean | tee ../logs/source-sha256
+cat <<EOF | lean --stdin >../logs/lean-target-axioms.log
+import InverseScattering.ChamberThin
+#print axioms InverseScattering.chamberThin_geometric
+#print axioms InverseScattering.chamberThin_extinction
+EOF
+cat ../logs/lean-target-axioms.log
+echo 0 > ../logs/lean-target-axioms-exit-code'
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [1826/1826] Built InverseScattering.ChamberThin (1.9s)
+Build completed successfully (1826 jobs).
+570142b8226c76761c329b246d0ede080c9d3631c9a59fa45c71337dd3b83c2d  InverseScattering/ChamberThin.lean
+'InverseScattering.chamberThin_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.chamberThin_extinction' depends on axioms: [propext, Classical.choice, Quot.sound]

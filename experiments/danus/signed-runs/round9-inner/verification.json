@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 correctly extends the spherical truncation to a meromorphic complex-frequency family, clears its parameter poles with an entire scalar nonvanishing on L, and constructs a jointly holomorphic spatial germ. The cited fact 8aa7ee5edd537d51 was read: its Step 1 supplies the stated static invertibility and positive-frequency truncation, and its statement contains no prohibited conditional narrowing. Step 2 establishes the propagation estimate using a bounded logarithmic potential and the maximum principle, and justifies countable unions of capacity-zero Borel sets. Step 3 constructs a candidate-independent Borel polar exceptional set, including the exclusions needed to identify coincident branches. Step 4 correctly propagates and glues the family throughout each matching inner exterior using rational chains and those coincidence exclusions. Step 5 proves analyticity of exposed smooth zero walls even at critical field zeros: harmonicity gives a transverse simple root in an open set of directions, interpolation bounds give a convergent graph Taylor series, and analytic factorization excludes a smooth flat discrepancy. The path argument then establishes containment and uniqueness of the nowhere-analytic-wall inner outside the exceptional set. Step 6 uses the bounded shell's discrete Dirichlet spectrum when frequency varies, and finite eigenspace dimension together with independence of distinct incident exponentials when frequency is fixed, to obtain the final capacity-zero conclusion. The statement is self-contained; no external-paper citations require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

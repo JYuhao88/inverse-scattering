@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 correctly reduces the ray conditions to finitely many spherical components and uses the scalar thin-region argument to promote an all-orders formal zero graph of f to a common analytic zero graph of f and g. Step 2 constructs analytic residual numerators on common parameter neighborhoods; Noetherianity, finite connected analytic partitions, and analytic uniqueness justify a neighborhood on which finitely many residual equations imply all the others. Compactness then supplies the claimed uniform Taylor order, with the stated distinctions between analytic walls and compact interior subsets for smooth walls. Step 3 correctly obtains a common analytic divisor at mixed points, uses the leading-term gcd bound to make its zero set regular, and excludes further separation on either side. The closed-wall conclusions and necessity follow from the cited reconstruction criterion and separation. The statements and relevant proofs of c32f7fc4673e7dd5, db301f2adb6e91dd, and 924262ed583e934a were checked; their uses are applicable and their statements contain no prohibited conditional premises. No external-paper citations require retrieval. No errors, gaps, or hard-prohibition violations were found. The result is conditional and does not construct a physical reference satisfying the sufficient criterion.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

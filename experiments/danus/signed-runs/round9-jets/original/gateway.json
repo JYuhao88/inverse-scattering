@@ -1,0 +1,19 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Expand the statement's setup explicitly: let I be a nonempty bounded connected smooth domain in R^3 with connected exterior X = R^3 minus cl I; specify U = exp(ik d dot x) + u^s with zero Dirichlet trace and Sommerfeld outgoing correction, k > 0 and d in S^2; define C_j as the connected components of {U != 0} in X and mixed points as points in closures of components of both labels. Define the sought O as a bounded connected smooth domain with connected exterior, cl I contained in O, and the same full complex scattered far field at this incidence. Retain the fact citations as justification for the reconstruction and auxiliary results. No further mathematical repair was identified in the supplied proof.",
+  "verification_report": {
+    "summary": "Checked the proof sequentially and read all three directly cited facts. The scalar thin-region argument, uniform finite-order argument, and common-divisor argument are supported by the supplied reasoning and cited constructions; no inherited unproven conditional premise was found. Acceptance is blocked by the statement's failure to be self-contained under P6.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement, opening setup and reference to the same mixed points and admissibility requirements",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The phrases 'In the exact setting of c32f7fc4673e7dd5' and 'Use the same bits, mixed points and endpoint requirements' import essential setup. In particular, the statement does not explicitly require I to be a nonempty bounded connected smooth domain in R^3, define X and the nonzero components as components of {U != 0} in X, specify the incident plane wave and outgoing correction, define a mixed point, or define an admissible strictly enclosing match. The cited fact supplies these details, but P6 requires them in the candidate statement itself. Boundedness and connectedness, for example, enter the compactness and enclosing-wall reconstruction used by this proof."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "SO(3)",
+    "z_j+R_j"
+  ]
+}

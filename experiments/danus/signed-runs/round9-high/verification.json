@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The layer identities have consistent normal and kernel conventions and establish injectivity and the equivalence between entire incident fields in E and matching far fields. The orthogonal-complement estimate gives the upper positive-rank bound; the source-duality argument establishes the simultaneous approximation needed for the matching lower bound without assuming a match. Boundary regularity yields the fixed-truncation estimate, and full rank of the limiting coefficient map justifies convergence of the projectors onto the projected images. Harmonic decomposition and injectivity on X correctly characterize zeros as plane exponentials. The commuting derivative operators give finitely many joint generalized blocks; the outgoing asymptotics and conjugation argument establish 2s <= m. The approximate eigenvector argument proves the stated local power bound. The lower-truncation injectivity excludes approach to the target subspace at infinity, completing the uniform separation and tolerance conclusions, including restriction to real directions. The cited fact 003838bd0c9534cb was checked: its relevant identities and estimates apply as used, its double-multiplicity and matching hypotheses are replaced by arguments in this proof, and its statement contains no prohibited conditional narrowing. No external-paper citations require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
