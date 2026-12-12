@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 constructs a compact family of nonzero normalized incidents using commuting companion matrices and rectangular derivative data; imposing Helmholtz is a closed condition. The root bound includes the stated finite exponential sums and permits coalescing frequencies. Step 2 correctly extends the truncated direct-problem argument of 8aa7ee5edd537d51 to this family, including harmonic limits at k=0. Nonzero entire incidents cannot coincide with outgoing, or decaying harmonic, corrections, so the required patch normal derivatives are nontrivial. Step 3 validly enlarges the finite-mark selection in 0f00dd1ea2640506 and 60bd32e74c159491. The local regularity statement da5aa00172d0c2a5 applies to general complex Helmholtz solutions, and the proof of b51ffc9ce6a79940 uses the incident only through exterior agreement and its entire continuation in the comparison-layer representation. Thus its exclusion argument extends to the compact normalized family. Convergent rigid coordinate changes preserve the convergence needed here without requiring invariance of the Cartesian ODE class. The cited constructions preserve the real-plane connected nonzero-set and uniqueness properties, and the fixed-width construction retains the quantifier order required in (B). Step 4 correctly identifies a joint derivative eigenfunction as a nonzero exponential satisfying z·z=1. It belongs to the incident class, and continuity and the stated normal-derivative jump of the single layer give the strict-nesting gluing, contradicting (i). No shell-multiplicity bound is needed. The cited fact statements were checked for applicability and prohibited conditional premises; no inherited defect or other hard-prohibition violation was found. No external-paper citation required retrieval.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

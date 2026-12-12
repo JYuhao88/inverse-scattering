@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The cited fact c63da9488f6a20d4 has matching hypotheses and definitions and supplies the calibration, positivity, trace identity, and projected quadratic formula used here; its statement contains no unproven residual-narrowing premise. For Y=0 the projected matrix R vanishes and G=0. For s=|Y|²>0, the chosen axes give r₀²=2s(1+s), b²≤2m₂, and P≥2(s+m₂)² with m₂>0. Thus P>L=2s², the projection denominator is positive, and (r₀²−L)(P−L)>Lb². The final displayed square identity is algebraically exact and proves G/|τ|>2s². The sequential check found no missing hypotheses, invalid inferences, or prohibited justifications. The sequence conclusion follows directly from |Y|⁴≤G/(2|τ|), without any singular-value ratio assumption. No external-paper citation requires checking.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

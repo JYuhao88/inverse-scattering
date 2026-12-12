@@ -1,0 +1,14 @@
+{
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "bae23d137b532a4e",
+    "undefined_symbols": [
+      "P_i",
+      "u_r"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": true,
+  "verification_id": "04dd6ca6cb600399",
+  "verifier_dir": "/private/tmp/round7-edge.5K6anW/danus-verifier-_cexql9b"
+}

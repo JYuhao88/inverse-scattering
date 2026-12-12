@@ -1,0 +1,23 @@
+Source HEAD f812caa5e314d1a008a338eb9662a461bed9391a plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 06:37:20 UTC 2026
+lake env bash -c 'set -eu
+lake build InverseScattering.QuarticGap
+sha256sum InverseScattering/QuarticGap.lean | tee ../logs/source-sha256
+cat <<EOF | lean --stdin >../logs/lean-target-axioms.log
+import InverseScattering.QuarticGap
+#print axioms InverseScattering.quarticGap_complete_square
+#print axioms InverseScattering.quarticGap_lt_projection
+#print axioms InverseScattering.quarticGap_moment_tests
+#print axioms InverseScattering.quarticGap_strict
+EOF
+echo 0 >../logs/lean-target-axioms-exit-code
+cat ../logs/lean-target-axioms.log'
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [826/826] Built InverseScattering.QuarticGap (1.8s)
+Build completed successfully (826 jobs).
+6a4c557ecd1727b7ed34fa2792eeaeae6b73e96fd9adb61f9d848ec9e5614959  InverseScattering/QuarticGap.lean
+'InverseScattering.quarticGap_complete_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.quarticGap_lt_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.quarticGap_moment_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.quarticGap_strict' depends on axioms: [propext, Classical.choice, Quot.sound]

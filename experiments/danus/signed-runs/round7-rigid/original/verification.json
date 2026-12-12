@@ -1,0 +1,18 @@
+{
+  "verification_report": {
+    "summary": "The determinant argument, contact-jet calculations, blowup divisibility argument, and finite semialgebraic reduction are internally consistent. However, Part II relies on two uncited standard estimates, contrary to Hard Prohibition P5. These estimates support the uniform continuation and compactness needed later, so the proof cannot be accepted under the required verification contract. No external-source verification is claimed: no specific paper/theorem references are supplied for these estimates, and the required theorem-search and built-in web-search tools are unavailable in this session.",
+    "critical_errors": [
+      {
+        "location": "II. Collar jets — justification of continuity of the spherical outgoing DtN map",
+        "issue": "Hard Prohibition P5: vague gesture at classical result without specific citation. The proof invokes 'the standard fixed-argument large-order expansion' to obtain the spherical Hankel multiplier asymptotic with an O(1/l) remainder uniform on compact positive frequency intervals. It supplies neither a derivation of that uniform asymptotic nor a specific signed fact_id or external-paper theorem citation. This is a substantive input to the asserted operator continuity and compact-perturbation argument. The finding concerns the missing permitted justification, not a demonstrated failure of the asymptotic itself."
+      },
+      {
+        "location": "II. Collar jets — analytic continuation through the wall and uniform factorial bounds",
+        "issue": "Hard Prohibition P5: vague gesture at classical result without specific citation. The proof says that one applies 'the standard analytic elliptic boundary estimates' to the harmonic lifts and their differences. It does not identify a signed fact_id or a specific external-paper theorem, or prove the boundary factorial estimate being used. The claimed common continuation collar, uniform derivative bounds, and continuous dependence through the wall are substantive consequences of this input; describing the lift and finite covering does not establish the underlying estimate. These consequences are subsequently required for the uniform nonflatness bound and the Taylor remainders."
+      }
+    ],
+    "gaps": []
+  },
+  "verdict": "wrong",
+  "repair_hints": "For the DtN step, give a complete derivation of the spherical Hankel multiplier asymptotic with its uniform remainder and resulting operator continuity, or cite a specific signed fact or an external paper with an identifiable theorem and applicable hypotheses. For the continuation step, supply a specific signed fact or external-paper theorem giving quantitative analytic boundary regularity for harmonic functions with homogeneous Dirichlet data on analytic boundary patches; state the factorial estimate and explain how its constants apply uniformly to the lifts and their differences. External citations should include paper and theorem identifiers, and an arXiv identifier when applicable, so the required reference checks can be performed."
+}

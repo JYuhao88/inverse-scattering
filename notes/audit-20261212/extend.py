@@ -4,7 +4,7 @@ import re
 
 from rebuild import HERE, LAST, PROJECT, REPO, ID, sha, proof_node, stable, structural_checks
 
-END = "06960d2c3344359f"
+END = "ee2135430f16eb84"
 RUNS = REPO / "experiments/danus/signed-runs"
 
 
@@ -16,7 +16,7 @@ def main():
     stored, errors = {}, []
     for pattern in ("pivot-*/**/receipt.json", "round1-*/**/receipt.json", "round2-*/**/receipt.json",
                     "round3-*/**/receipt.json", "round4-*/**/receipt.json", "round5-*/**/receipt.json",
-                    "round6-*/**/receipt.json"):
+                    "round6-*/**/receipt.json", "round7-*/**/receipt.json"):
         for receipt in RUNS.glob(pattern):
             detail = json.loads(receipt.read_text())
             if detail.get("verification_id") is None:
@@ -61,7 +61,8 @@ def main():
              ("WallAccess", "DifferentialCore", "StationaryFactor",
               "TwoModeFirstStep", "TwoModeFluxSign", "TwoModeStrictDual", "TwoModeThreeSite",
               "TwoWallFluxTransfer", "TwoWallFluxVariance", "TwoWallQuadraticGap",
-              "TwoWallDifferentialRank", "PressureRankLift", "AngularJetOrder", "AxialSourceBarrier")]
+              "TwoWallDifferentialRank", "PressureRankLift", "AngularJetOrder", "AxialSourceBarrier",
+              "InwardDiskJet", "QuarticGap")]
     files += [REPO/"InverseScattering.lean", REPO/"notes"/"lean-roadmap.md", REPO/"README.md"]
     files += sorted(HERE.glob("*.md"))
     repo = []

@@ -1,0 +1,15 @@
+{
+  "accepted": true,
+  "fact_id": "da5aa00172d0c2a5",
+  "undefined_symbols": [
+    "(x,t)",
+    "A_{w+h}(x)",
+    "A_{z−x₀}(x₀)",
+    "D_{x,t}",
+    "G_w",
+    "J_w",
+    "T_w",
+    "b_w",
+    "x_i"
+  ]
+}

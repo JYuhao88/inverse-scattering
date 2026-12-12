@@ -178,6 +178,7 @@ public import InverseScattering.ImaginaryShadow
 public import InverseScattering.InterfaceSourceBound
 public import InverseScattering.InterfaceSpectralBudget
 public import InverseScattering.InteriorSamples
+public import InverseScattering.InwardDiskJet
 public import InverseScattering.InwardRadialODE
 public import InverseScattering.InwardRay
 public import InverseScattering.IrrationalRadialOrbit
@@ -276,6 +277,7 @@ public import InverseScattering.ProlateSeparation
 public import InverseScattering.PuncturedExterior
 public import InverseScattering.QuarticExterior
 public import InverseScattering.QuarticFarField
+public import InverseScattering.QuarticGap
 public import InverseScattering.QuarticHalfspace
 public import InverseScattering.QuarticMeridianChart
 public import InverseScattering.QuarticMeridianLayer

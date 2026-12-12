@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The proof fails as written because its parametrization covers only a smaller disk, leaving the characteristic circle relevant to the layer kernel unchecked whenever Im f(it,0) is nonzero. The cited fact 04edc39682c9ecc5 supplies the stated local continuation formula and has no unproven conditional premise, but its application to the displayed points does not establish the required source-cone avoidance for the full path. This is a defect in the proof, not a disproof of the statement.",
+    "critical_errors": [
+      {
+        "location": "Disk claim, paragraph beginning 'Every point of the disk has coordinates'",
+        "issue": "The asserted parametrization of the characteristic disk is false. With l=b/t and v=x3-a, its defining conditions give x1=-l v and (1+l^2)v^2+x2^2 <= t^2(1+l^2), since |Im Z|=t sqrt(1+l^2). The proposed coordinates v=t u/sqrt(1+l^2), x2=t w instead cover only (1+l^2)v^2+x2^2 <= t^2. For t>0 and l!=0, the real point x=(0,t sqrt(1+l^2),a) lies on the true characteristic circle, satisfies (Z-x) dot (Z-x)=0, and is omitted. The endpoint condition gives l(delta)=0 but does not give l(t)=0 for every intermediate t. Consequently the subsequent vertical-continuation estimates exclude D only from the smaller disk; they do not justify the claimed absence of layer-kernel singularities along the entire complex path. Smallness of l alone cannot close this omission because no uniform separation from the varying comparison obstacle D is assumed or proved."
+      }
+    ],
+    "gaps": []
+  },
+  "verdict": "wrong",
+  "repair_hints": "Parametrize the full characteristic disk by v=t u and x2=t sqrt(1+l(t)^2) w, with x1=-l(t)v, x3=a(t)+v, and u^2+w^2<=1. Recompute P and h0 for these points and establish the root bounds and nonvanishing continuation estimate on this full parameter set. In particular, recheck the sharp equality cases, monotonicity, and endpoint stationarity/concavity after the correction. Only then infer that the full characteristic circles avoid cl D and use the single-layer continuation argument."
+}

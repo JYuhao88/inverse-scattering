@@ -1,0 +1,22 @@
+{
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "48de677debdd745c",
+    "undefined_symbols": [
+      "N_v(R)",
+      "U_i+B",
+      "X_i",
+      "c_i",
+      "c_i(s)",
+      "dq_i",
+      "e_x",
+      "e_x(s)",
+      "e_y",
+      "e_y(s)"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": true,
+  "verification_id": "bde38ed1440bacdc",
+  "verifier_dir": "/private/tmp/round7-edge.Becelw/danus-verifier-l4al0qss"
+}

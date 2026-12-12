@@ -1,0 +1,7 @@
+import InverseScattering.InwardDiskJet
+#print axioms InverseScattering.diskGraph_binomial
+#print axioms InverseScattering.diskGraph_commutators
+#print axioms InverseScattering.diskGraph_first
+#print axioms InverseScattering.diskGraph_second
+#print axioms InverseScattering.diskGraph_leading
+#print axioms InverseScattering.diskGraph_vanish

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. In (a), zero extension and Poincare give a uniform positive lower frequency bound without any uniform inner-boundary regularity. The extension of the direct-problem continuity argument in fact 8aa7ee5edd537d51 to compact complex incident parameters is justified, yielding uniform positivity of the normalized far-field moment matrix and boundedness of the continuation ratio. The identities and singular-value estimate in c63da9488f6a20d4 and 9a0d1ed9cd3bc07e then give both quadratic bounds for |Y| <= 1; the quartic estimate gives the global lower bound and the claimed sequential equivalence. In (b), fact 2a593afe54914680 with N=1 supplies a single analytic reference with both the required uniqueness property and exclusion of stable eigenvectors with |Im z| <= L, and the quartic estimate gives the strict threshold. All four cited facts were checked for matching hypotheses and unproven conditional premises; none of the hard prohibitions applies.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

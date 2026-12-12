@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 correctly applies the cited strict frequency estimate to make the Taylor jet through degree b+1 injective. The harmonic-polynomial filtration leaves only the degree-b and degree-(b+1) contributions, giving dimension at most two; independence of the physical real and imaginary parts gives equality. Step 2 correctly obtains the nonzero phase Wronskian by differentiating the degree-b jet along the edge and ruling out the remaining zP term. The uniform normal-trace expansion transfers the winding to both sides of each physical wall. After removing boundary collars, boundary degree defines the total signed zero degree without requiring isolated or regular zeros; Stokes' theorem proves the asserted zero obstruction. The four-part conclusion applies when C consists of a single exposed curve, as in the proof's final paragraph of Step 2. Step 3 validly continues the chamber comparison on the specified connected exterior component and separates incident frequencies at infinity. Incoming/outgoing uniqueness excludes the antipode, and free-space uniqueness excludes a nonzero uniformly decaying entire incident field. Step 4 correctly uses the fixed centroid, normalized transverse polynomial transport, and phase increments to obtain the orientation and finite-order restrictions for chamber self-maps preserving the curve. Both cited internal facts were read and their relevant hypotheses and conclusions checked; neither introduces a prohibited conditional premise. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

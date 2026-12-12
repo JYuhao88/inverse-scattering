@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially using text-only reasoning. Section 1 correctly constructs the smooth-density Herglotz perturbation through four independent interpolation functionals and obtains two independent entire incidents with the stated common, nonzero outgoing fields. Section 2 resolves the outer nodal crossings and preserves the middle saddle, producing two smooth embedded spherical walls, connected exteriors, exactly two discrepancy chambers, and one exposed orthogonal crossing circle. The quadratic transverse term gives the asserted winding, and the normal-trace calculation gives precisely the crossing circle and two additional simple polar zeros on each wall. Section 3 correctly identifies multiplicity two on the limiting half-shells: only the first radial mode with the two odd degree-two angular harmonics contributes at eigenvalue 1. The domain comparisons and Rayleigh-quotient convergence preserve the upper multiplicity bound, while the two explicit modes attain it and imply smooth extendibility of every chamber mode. The cited tree and one-wall results then give real dimension two for J and complex dimension two for all matching entire incidents; their vanishing on the axis excludes a real-direction plane wave. Section 4 correctly rescales the frequency matrices to the degree-two and degree-three harmonic polynomials on the tangent cone, yielding limits 3 and 2 and the small-radius upper cap. Both cited fact statements and their relevant proofs were checked; their hypotheses fit this construction and neither introduces an unproven conditional narrowing. No external-paper citations require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

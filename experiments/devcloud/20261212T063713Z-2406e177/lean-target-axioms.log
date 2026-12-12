@@ -1,0 +1,4 @@
+'InverseScattering.quarticGap_complete_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.quarticGap_lt_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.quarticGap_moment_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.quarticGap_strict' depends on axioms: [propext, Classical.choice, Quot.sound]

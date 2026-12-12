@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The mathematical argument is valid under the full setup of c63da9488f6a20d4, which was read and checked. Its proof supplies the mass normalization, matrix identity, and projected-gap identity used here; its statement contains no unproven residual-narrowing premise. Sequentially, positivity and trace one of H, the Y=0 case, the bounds on b and P, the projection formula, the strict determinant inequality, and the final completed-square identity all check out. They establish G/|tau| > 2|Y|^4 when Y is nonzero, and the asserted convergence follows from |Y| <= (G/(2|tau|))^(1/4). No external-paper citation requires checking. Nevertheless, the candidate statement fails the mandatory self-containedness requirement P6, so the strict verdict is wrong.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement: 'Under all hypotheses and notation of c63da9488f6a20d4'",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The parenthetical summary does not fully specify the imported setup: for example, k>0, the nonempty bounded connected sound-soft obstacles in R^3 with connected exteriors, and the construction of the stable space are supplied only by the cited fact. Moreover, 'maximum signed difference' and 'calibrated mass' do not define G and tau, and the test space and M are not explicitly defined in this statement. The precise citation makes the proof checkable, but does not satisfy the separate requirement that the candidate statement stand alone."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "Make the statement self-contained by explicitly reproducing the geometric and spectral hypotheses, the stable-space construction, and the definitions of M, the constrained quadratic test space, G, and tau from c63da9488f6a20d4. Keep that fact as the proof's citation for the established identities. Alternatively, state a self-contained matrix lemma with H positive definite of trace one, X perpendicular to Y, |X|^2=1+|Y|^2, a real, R=-XY^T-YX^T, D=H-XX^T+YY^T-aR, and g=(1+a^2)||proj_{D^perp}R||_F^2; the supplied algebra proves g>=2|Y|^4 with the claimed strictness. No correction to the algebra is needed."
+}

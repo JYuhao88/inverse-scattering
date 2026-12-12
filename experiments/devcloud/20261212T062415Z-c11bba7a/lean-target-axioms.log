@@ -1,0 +1,6 @@
+'InverseScattering.diskGraph_binomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.diskGraph_commutators' depends on axioms: [propext, Quot.sound]
+'InverseScattering.diskGraph_first' depends on axioms: [propext]
+'InverseScattering.diskGraph_second' depends on axioms: [propext]
+'InverseScattering.diskGraph_leading' depends on axioms: [propext, Quot.sound]
+'InverseScattering.diskGraph_vanish' depends on axioms: [propext, Quot.sound]
