@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 establishes a nonzero scattered far field and justifies the differentiated outgoing and incoming expansions using the enclosing-sphere representation. Step 2 correctly separates the incident coefficients, including for complex z, and then separates the outgoing and incoming far-field coefficients. Analytic continuation on the real sphere and polynomial division establish injectivity modulo h and dimension (N+1)^2. Step 3 places every synthesized field in H¹(L), embeds the trace kernel into the full weak Dirichlet eigenspace, and obtains the rank bound, m_L≥2, and the exact constant kernel when m_L=2. The change to any real eigenbasis in that case is invertible. Smooth-face Cauchy data determine the required derivative traces through the equation, and surface-null omissions do not affect the trace test. Step 4 correctly cancels the incident wave and applies exterior Dirichlet uniqueness separately on each wall, proving one-wall rigidity. The statements and relevant proofs of f487807b16567fc2 and d879a17a3bedb4fc were checked: their room-boundary and regularity conclusions support the application under the explicitly referenced nesting or crossing hypotheses. Their statements contain no prohibited unproven narrowing premise. No external-paper citations require separate retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

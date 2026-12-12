@@ -1,0 +1,22 @@
+{
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "7800b581e06fa66b",
+    "undefined_symbols": [
+      "M_d",
+      "M_{d_n}",
+      "R_1+iR_2",
+      "U+",
+      "U_d",
+      "X_1+iX_2",
+      "X_3",
+      "e_2",
+      "q_d",
+      "q_{d_n}"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": true,
+  "verification_id": "dd499e3dd6bcd1f4",
+  "verifier_dir": "/private/tmp/round4-cauchy.aWMtZNMn/danus-verifier-emxu84x7"
+}

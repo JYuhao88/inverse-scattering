@@ -1,0 +1,7 @@
+'InverseScattering.twoWall_symbol_kernel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.twoWall_symbol_kernel_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.twoWall_symbol_trace_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.twoWall_extra_relation_not_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.twoWall_symbol_rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.twoWall_symbol_rank_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.twoWall_double_symbol_rank' depends on axioms: [propext, Classical.choice, Quot.sound]

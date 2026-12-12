@@ -1,0 +1,20 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Replace the complex-z ray argument by choosing a unit direction omega with b·omega<0 and a·omega nonzero. Such a direction exists because a·b=0 and |a|²=1+|b|². Writing c=P(ikz), d=Q(-ik conjugate(z)), divide the incident identity on that ray by its common growing factor. This gives c exp(i lambda r)+d exp(-i lambda r)=O(exp(-sigma r)/r), where lambda=k a·omega is nonzero and sigma=-k b·omega is positive. Evaluate at r=2pi n/|lambda| and r=(2pi n+pi/2)/|lambda| to deduce c+d=0 and c-d=0. With this separation supplied, the subsequent outgoing/incoming argument and the dependent conclusions can proceed.",
+  "verification_report": {
+    "summary": "The proof fails for the allowed complex incident directions because Step 2 incorrectly separates a plane wave from its conjugate by exponential growth. Step 1's differentiated far-field expansion, the remaining polynomial argument, Step 3's trace and eigenspace argument, and Step 4's exterior uniqueness argument are otherwise consistent, but the general conclusions depend on the defective separation step. The cited facts f487807b16567fc2 and d879a17a3bedb4fc support the stated room-boundary application under their explicit geometric hypotheses; neither cited statement contains an unproven residual-narrowing premise. No external-paper citations require checking. This finding rejects the supplied proof, not the theorem itself.",
+    "critical_errors": [
+      {
+        "location": "Proof Step 2, separation of incident terms when Im z is nonzero",
+        "issue": "The assertion that along rays parallel to plus or minus Im z one exponential grows while the other decays is false. Write z=a+ib with real a,b. Then p_z(x)=exp(ik a·x-k b·x) and conjugate(p_z(x))=exp(-ik a·x-k b·x), so both have the same growth factor. Moreover z·z=1 implies a·b=0. Consequently on either proposed ray the two incident waves coincide, and the growing ray forces only P(ikz)+Q(-ik conjugate(z))=0, not the separate vanishing of these coefficients. The transition to an identity involving only s and its conjugate is therefore unjustified for complex z, invalidating the supplied proof of injectivity and its downstream uses in (i) and (ii)."
+      }
+    ],
+    "gaps": []
+  },
+  "undefined_symbols": [
+    "N+",
+    "m_L",
+    "p_z+s"
+  ]
+}

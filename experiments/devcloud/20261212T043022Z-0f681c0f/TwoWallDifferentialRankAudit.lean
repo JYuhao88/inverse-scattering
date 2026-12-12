@@ -1,0 +1,11 @@
+import InverseScattering.TwoWallDifferentialRank
+
+open InverseScattering
+
+#print axioms twoWall_symbol_kernel_bound
+#print axioms twoWall_symbol_kernel_eq
+#print axioms twoWall_symbol_trace_eq_iff
+#print axioms twoWall_extra_relation_not_injective
+#print axioms twoWall_symbol_rank_bound
+#print axioms twoWall_symbol_rank_obstruction
+#print axioms twoWall_double_symbol_rank

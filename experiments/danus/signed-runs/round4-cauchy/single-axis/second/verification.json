@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially through steps 1–6 and the shell application. The component-rank bound, two-dimensional contraction argument, and polynomial separation by the finite menus are valid. The projective kernel argument and far-field identities establish the stated three-dimensional exceptional space. Transverse linear incidences, the single-layer conjugation identity, and independence of the opposite oscillatory phases exclude that space for conjugation-invariant T. The limiting-subspace argument also excludes the exceptional space at rank drops, establishing uniformity in d. Conjugation invariance is not needed when m=2. The cited fact 7800b581e06fa66b was read and supplies the full-vector kernel, layer representation, and shell matching results with compatible hypotheses and normal conventions; its statement contains no prohibited conditional premise. The shell trace spaces have the required dimension and conjugation invariance. The statement is self-contained, no external-paper references require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

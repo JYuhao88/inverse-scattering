@@ -1,0 +1,26 @@
+{
+  "accepted": true,
+  "fact_id": "0cef0d56ca383c57",
+  "undefined_symbols": [
+    "D_{0,3}",
+    "D_{0,n}",
+    "D_{3,n}",
+    "D_{l,0}",
+    "D_{l,1}",
+    "D_{l,n+1}",
+    "D_{l,n}",
+    "D_{l,n}(x)",
+    "D_{l,n−1}",
+    "N+",
+    "Y_{3m}",
+    "j_{l+1}",
+    "j_{l+n}(k₀r)",
+    "j_{l+n}(x)",
+    "tY_{lm}",
+    "x_i",
+    "x_o",
+    "y_{l+1}",
+    "y_{l+n}(k₀r)",
+    "y_{l+n}(x)"
+  ]
+}

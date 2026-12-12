@@ -1,0 +1,26 @@
+{
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "47d447076321bc4c",
+    "undefined_symbols": [
+      "D+",
+      "H_++(n+3)",
+      "N+",
+      "Q+",
+      "U+",
+      "U_{n+1}",
+      "U_{n+2}",
+      "U_{n+3}",
+      "c_{j+1}",
+      "f_{n+2}",
+      "f_{n+2}(T/f_{n+2})",
+      "h_{±2}",
+      "h_{−1}",
+      "h_{−2}"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": true,
+  "verification_id": "8ed8066ab7c5c4a7",
+  "verifier_dir": "/private/tmp/audit-cross4-20261212.F2GWrY/danus-verifier-e78ggqfa"
+}

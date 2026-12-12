@@ -1,0 +1,67 @@
+{
+  "goal_snapshot": {
+    "tokensUsed": 748301,
+    "timeUsedSeconds": 1239,
+    "status": "active",
+    "updatedAt": 1797050807
+  },
+  "native_verifiers": [
+    {
+      "receipt": "experiments/danus/signed-runs/round4-cauchy/receipt.json",
+      "run_id": "20261212T043341Z_8371e88a4830",
+      "verdict": "correct",
+      "tokens_used": 59876,
+      "log_sha256": "b8f05538340a96e3e581061f55924cf767e331e8a561256e9ff52e6a64ab2197"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round4-cauchy/single-axis/original/receipt.json",
+      "run_id": "20261212T043900Z_945ccb72d66f",
+      "verdict": "error",
+      "tokens_used": 52403,
+      "log_sha256": "326765fc36362c83c3a5dd44878fd08c365c4fdcb1ad51746b1cf6a359965d92"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round4-cauchy/single-axis/second/receipt.json",
+      "run_id": "20261212T044144Z_945ccb72d66f",
+      "verdict": "error",
+      "tokens_used": 54718,
+      "log_sha256": "583c099fa062821cd5c4c207e893a3a738a88a021fe264c8cdc86dcbc4b1882b"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round4-crossing/receipt.json",
+      "run_id": "20261212T043156Z_a22f1fa6712e",
+      "verdict": "correct",
+      "tokens_used": 58183,
+      "log_sha256": "5ccdc1d35277737c2d6280a97d1420f4e9c3c0f23633d7b7a9a8027edb4e6835"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round4-cylindrical/receipt.json",
+      "run_id": "20261212T043557Z_558834e90ab9",
+      "verdict": "correct",
+      "tokens_used": 52611,
+      "log_sha256": "830ec81c290fc81705fd6bfa246118e8c51d5ca88569bd344de484804e908428"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round4-jet-control/receipt.json",
+      "run_id": "20261212T043656Z_2347b53cbfb5",
+      "verdict": "correct",
+      "tokens_used": 64248,
+      "log_sha256": "e17e869a15063e3c20edb11d30866e930f63ccbf5772e09ad7e8707a47b7815e"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round4-jets/original/receipt.json",
+      "run_id": "20261212T043056Z_5ff62edd386d",
+      "verdict": "wrong",
+      "tokens_used": 65994,
+      "log_sha256": "1416fff4a366cd9e8defadada255542490eed181ec29b0b2d1c0800fb18fbaa5"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round4-jets/receipt.json",
+      "run_id": "20261212T043250Z_5ff62edd386d",
+      "verdict": "correct",
+      "tokens_used": 65308,
+      "log_sha256": "61780811daa9eb5137c9b0aa75677dcd360610be7e9592e88b9f3033f3009ce3"
+    }
+  ],
+  "verifier_cli_total": 473341
+}

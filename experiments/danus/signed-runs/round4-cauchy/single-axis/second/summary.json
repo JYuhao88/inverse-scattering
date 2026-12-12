@@ -1,0 +1,35 @@
+{
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "error",
+    "error": "HTTP Error 500: Internal Server Error",
+    "undefined_symbols": [
+      "A_{R+tS}",
+      "A_{R_v}",
+      "B_{R(v)}",
+      "B_{R_j}",
+      "F+",
+      "L_{d_n}",
+      "R_{v(a)}",
+      "Sq_d",
+      "Sq_v",
+      "U_d",
+      "a_S",
+      "a_{R+tS}",
+      "e_1+j",
+      "e_2",
+      "e_2+l",
+      "e_j+e_l",
+      "p_v",
+      "p_v+s_v",
+      "q_d",
+      "q_v",
+      "q_{v_j}",
+      "s_v"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": false,
+  "verification_id": null,
+  "verifier_dir": "/private/tmp/round4-cauchy.aWMtZNMn/scalar/retry/danus-verifier-3py82_lu"
+}

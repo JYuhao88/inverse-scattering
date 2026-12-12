@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct under the stated hypotheses. Checked sequentially: Step 1 correctly applies the full-vector kernel result and establishes component rank at least two using the outgoing divergence constraint and Rellich uniqueness. Step 2 proves injectivity for spaces of dimension at most two and correctly establishes polynomial separation by the finite menus. Steps 3–4 validly classify a three-dimensional obstruction: the projective kernel map has injective differential, all nonzero members have component rank two, distinct members have distinct component spans, and the resulting common far-field factor yields the skew-symmetric family L_*. Step 5 correctly constructs the transverse linear incidences and uses the single-layer conjugation identity and phase averaging to obtain four independent interior fields, contradicting conjugation invariance in dimension at most three. Step 6 handles changing image dimension by finite-dimensional compactness; in the rank-drop case the physical density and a transverse-incidence density belong to T and give the same four-field contradiction. This establishes a positive constant uniform over all real unit incidence directions. Conjugation invariance is unnecessary in dimension two. The shell conclusion follows from injectivity of normal traces and the cited physical-kernel equivalence. Fact 7800b581e06fa66b was read and checked: its proof supplies the frame-independent vector-kernel result and representation used here, and its shell conclusion applies with the stated normal conventions. Its statement contains no prohibited conditional premise. There are no external-paper citations requiring retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

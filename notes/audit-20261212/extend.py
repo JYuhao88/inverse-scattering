@@ -4,7 +4,7 @@ import re
 
 from rebuild import HERE, LAST, PROJECT, REPO, ID, sha, proof_node, stable, structural_checks
 
-END = "a01e2162b812b0ce"
+END = "7a09af47eac933bf"
 RUNS = REPO / "experiments/danus/signed-runs"
 
 
@@ -13,11 +13,23 @@ def main():
     ledger = [json.loads(line) for line in (PROJECT/"global_memory/verification.jsonl").read_text().splitlines()]
     keys = [r["id"] for r in ledger]
     rows = ledger[keys.index(LAST)+1:keys.index(END)+1]
-    stored = {}
+    stored, errors = {}, []
     for pattern in ("pivot-*/**/receipt.json", "round1-*/**/receipt.json", "round2-*/**/receipt.json",
-                    "round3-*/**/receipt.json"):
+                    "round3-*/**/receipt.json", "round4-*/**/receipt.json"):
         for receipt in RUNS.glob(pattern):
             detail = json.loads(receipt.read_text())
+            if detail.get("verification_id") is None:
+                assert detail["verdict"] == "error" and detail.get("fact_id") is None
+                path = receipt.parent
+                assert json.loads((path/"gateway.json").read_text())["accepted"] is False
+                proposal = json.loads((path/"proposal.json").read_text())
+                assert detail["predecessors"] == proposal["predecessors"]
+                errors.append(dict(id=detail["run_id"], claim=proposal["statement"],
+                                   review="网关错误，未入图", report=detail,
+                                   parents=detail["predecessors"],
+                                   archive="../../" + str(path.relative_to(REPO))))
+                continue
+            assert detail["verification_id"] not in stored
             stored[detail["verification_id"]] = (receipt.parent, detail)
     nodes, failures = [], []
     ids = {n["id"] for n in base["nodes"]}
@@ -46,7 +58,8 @@ def main():
     files = [REPO/"InverseScattering"/(stem+".lean") for stem in
              ("WallAccess", "DifferentialCore", "StationaryFactor",
               "TwoModeFirstStep", "TwoModeFluxSign", "TwoModeStrictDual", "TwoModeThreeSite",
-              "TwoWallFluxTransfer", "TwoWallFluxVariance", "TwoWallQuadraticGap")]
+              "TwoWallFluxTransfer", "TwoWallFluxVariance", "TwoWallQuadraticGap",
+              "TwoWallDifferentialRank")]
     files += [REPO/"InverseScattering.lean", REPO/"notes"/"lean-roadmap.md", REPO/"README.md"]
     files += sorted(HERE.glob("*.md"))
     repo = []
@@ -64,7 +77,8 @@ def main():
         repo.append(dict(file=str(f.relative_to(REPO)), tracked=True, sha256=sha(f.read_bytes()),
                          links=sorted(links),
                          ids=sorted(set(ID.findall(body)) & ids)))
-    data = dict(nodes=nodes, failures=failures, repo=repo, stats=stats)
+    data = dict(nodes=nodes, failures=failures, repo=repo, stats=stats,
+                errors=sorted(errors, key=lambda item: item["id"]))
     (HERE/"round.js").write_text("const followup = " + stable(data) + ";\n")
     print(stats["nodes"], "nodes,", stats["edges"], "edges,", len(nodes), "new,", len(failures), "rejections")
 
