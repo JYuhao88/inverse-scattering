@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The four cited internal facts support the local seed construction, compact radial continuation, smooth extensions with holomorphic jets, and the single-arc Levi calculation; their statements contain no prohibited conditional narrowing. At a contact with zero radial derivative, the regular-level argument or the indefinite-Hessian argument excludes its label outside a null set. The mixed angular derivatives handle zero angular second derivative, while the single-arc Levi calculation handles positive angular second derivative without requiring uniqueness of the touch. The rank-two kernel argument correctly contradicts the approaching safe arc at regular projected labels. Uniform strict negativity over the compact set of touching angles then gives persistence and locally Lipschitz first-exit radii and terminal positions. No external-paper citations require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Transversality supplies smooth angular support functions. Finite-order angular minima yield smooth candidate graphs, while the mixed-derivative strata project into countable unions of compact Sard-null sets and are therefore meagre. For fully angular-flat jets, the determinant identity and its trigonometric coefficients force all label derivatives of v and v·X to vanish, contradicting (a). In case (b), the additional Sard argument validly removes labels where the smooth support fails to satisfy the vanishing jets of F. The resulting fixed real subspace makes both displayed invariants real; the holomorphic jet rule and the spanning hypothesis make the imaginary-part level surface regular. Its regular projections supply smooth candidate graphs, and its critical values are meagre. The countable compact coincidence cover and Baire's theorem establish smoothness on a dense open set; chart rank establishes immersion. The seed curvature identity and the cleared numerator of T·∇Φ justify preserving condition (b) in the first-exit construction. The statements and relevant proofs of f5505e9d9cc1e107, 95171e06217dca2b, and 2d022b921b90770f were checked against their uses; their hypotheses fit, and their statements contain no prohibited conditional narrowing. No external-paper citations require retrieval. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

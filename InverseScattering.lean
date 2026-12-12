@@ -74,6 +74,7 @@ public import InverseScattering.ContactOrientation
 public import InverseScattering.ContactOverlapBall
 public import InverseScattering.ContactPolynomial
 public import InverseScattering.ContactCutoff
+public import InverseScattering.ContactExit
 public import InverseScattering.ConvexCarrierEscape
 public import InverseScattering.ConvexShellBand
 public import InverseScattering.ConvexShellTuning

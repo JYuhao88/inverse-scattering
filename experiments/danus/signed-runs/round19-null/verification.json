@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 propagates vanishing from the exposed seed, identifies the common gradient kernel, and uses the totally real subspace and signed-distance differential to establish equivalence of the null tests, equality of center and radius speeds, and uniqueness of a failing touch. Step 2 correctly uses the swept, obstacle-free disk interiors to force internal tangency and affine centers and radii, yielding the stated plane or sphere and real connecting arcs. Step 3 recovers the actual smooth wall: accumulation of coincidence patches makes its graph flat, while any accumulating departure makes the smooth composition with W flat, forcing the analytic normal trace on the plane or sphere to vanish. Cauchy uniqueness excludes that departure. The tangent-space calculation then gives orthogonal intersection, exposure follows from the connected local exterior wedge, and varying t gives a regular contact arc. Compactness and continuity establish closedness of the failure locus and hence the final dense-open assertion. The statements of f300d1d996823a7f, bbf27fcf3c1a73fe, and 41762b49a7456d40 were checked against their uses, including the conditional-premise chain check; they supply the required seed, lift, and limiting-jet properties. No external-paper citations or hard-prohibition violations were found. Analyticity of either full physical wall is not required.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

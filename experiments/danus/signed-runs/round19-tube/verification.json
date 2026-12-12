@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification under the explicitly assumed local energy b-wavefront propagation law. The incident amplitude and its reciprocal have fixed polynomial bounds on compact sets, while its differentiated normalized amplitudes have polylogarithmic bounds. These bounds justify the transport construction, asymptotic summation, and extension of the cited real microlocal comparison. The reflected amplitude estimate gives a zero-free segment in both regimes, with a uniform small constant in (ii). The weakly star-shaped multiplier argument supplies the required polynomial field bound. On the transverse region H, the upper bound on e·P controls incident amplification independently of the competitor. The simultaneous-root inequality excludes cutoff equality, bounds the root set, and supports the finite-fiber analytic projection argument, contradicting an open projection from an enclosing zero wall. Compactness gives the stated uniformity. Stable-line gluing and the calibrated inequality G/|τ|≥2t⁴ then yield both claimed defect bounds, including the uniform quantified divergence without assuming existence of a sequence. All six directly cited fact files were checked for the statements and arguments used; their statements contain no prohibited residual-narrowing premises. No external-paper citation requires retrieval, and the propagation law is used as an assumption rather than asserted as a verified theorem. No hard-prohibition violation, critical error, or gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

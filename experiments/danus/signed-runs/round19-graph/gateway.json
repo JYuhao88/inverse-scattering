@@ -1,0 +1,17 @@
+{
+  "accepted": true,
+  "fact_id": "cd02e78256ee780d",
+  "undefined_symbols": [
+    "(s,u)",
+    "F_ext(Z(s,u,P(s,u,θ)",
+    "F_ext(Z*)",
+    "X+",
+    "Z_r",
+    "Z_u",
+    "a_u",
+    "b_s+c_s",
+    "b_u+c_u",
+    "e_i",
+    "v_u"
+  ]
+}

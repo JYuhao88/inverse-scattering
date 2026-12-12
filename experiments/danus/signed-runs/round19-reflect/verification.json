@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The endpoint conditions imply d·v=0, so the proposed affine complex coordinates are invertible and turn the stated reflection into conjugation. The chart rank and limiting holomorphic differential justify the choice of q, the transverse imaginary direction, and the smooth graph obtained using fact 95171e06217dca2b. Strict transversality, compactness of the active-angle set, and clearance at the other angles establish the safe wedge and the connected local safe graph region without assuming finitely many contacts. Root continuation preserves the specified anchor and physical component; the inverse and identity theorems then identify this graph with the incident common sheet. Schwarz reflection on complex lines gives uniform directional factorial bounds, and the displayed interpolation estimate supplies the mixed derivative bounds needed for real analyticity. The resulting holomorphic graph agrees with the incident sheet and is invariant under the stated reflection; its real locus parametrizes the endpoint patch. Both cited fact statements were checked and contain no prohibited conditional narrowing premises. No external-paper citations require verification, and the argument does not assert separate continuation of F or G.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

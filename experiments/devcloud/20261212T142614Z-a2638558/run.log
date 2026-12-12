@@ -1,0 +1,23 @@
+Source HEAD 6ed9f5de5b07f1b0e0bc68a8b08b2ac926d94f71 plus the synchronized working tree
+VM-208-8-tencentos
+Sat Dec 12 14:26:29 UTC 2026
+lake env bash -c 'set -eu
+lake build InverseScattering.ContactExit
+sha256sum InverseScattering/ContactExit.lean | tee ../logs/source-sha256
+cat <<EOF | lean --stdin >../logs/lean-target-axioms.log
+import InverseScattering.ContactExit
+#print axioms InverseScattering.contact_mixed_descent
+#print axioms InverseScattering.contact_ray_nonneg
+#print axioms InverseScattering.contact_radical_misses_label
+#print axioms InverseScattering.contact_stratum_not_submersive
+EOF
+cat ../logs/lean-target-axioms.log
+echo 0 > ../logs/lean-target-axioms-exit-code'
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [1927/1927] Built InverseScattering.ContactExit (2.4s)
+Build completed successfully (1927 jobs).
+60f426935acaf778ea9ccf7faabde69fd39838815f4bc388557c8fcc85fb5974  InverseScattering/ContactExit.lean
+'InverseScattering.contact_mixed_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contact_ray_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contact_radical_misses_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contact_stratum_not_submersive' depends on axioms: [propext, Classical.choice, Quot.sound]

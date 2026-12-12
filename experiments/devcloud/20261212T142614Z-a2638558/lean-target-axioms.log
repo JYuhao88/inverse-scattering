@@ -1,0 +1,4 @@
+'InverseScattering.contact_mixed_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contact_ray_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contact_radical_misses_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.contact_stratum_not_submersive' depends on axioms: [propext, Classical.choice, Quot.sound]

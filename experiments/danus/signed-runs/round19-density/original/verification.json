@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The sequential check found no mathematical error in the carrier continuation, mixed-sign asymptotics, algebraic completion under a length-zero contact projection, divisor argument, residual-circle classification, or path-approximation argument. The maximal-domain application correctly uses extension across the entire overlap. Fact f5505e9d9cc1e107 supports the exposed-patch argument for obstacles in the stated smooth connected class having identical full complex scattered far fields at the same k and d; its statement contains no prohibited conditional narrowing. No external-paper references require checking. However, the candidate statement does not specify these matching-pair hypotheses and instead refers to the original problem. This violates the required self-contained-statement condition, so the strict verdict is wrong.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement, final paragraph: 'every distinct matching pair in the original problem'",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The second obstacle's class and the meaning of matching are not defined. In particular, the statement does not say that both obstacles satisfy the specified smoothness and connectedness assumptions and have identical full complex scattered far fields for the same incident plane wave, wavenumber, and incident direction. Those are the hypotheses used by the cited fact in Step 5; referring to the original problem does not state them."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "Replace 'every distinct matching pair in the original problem' with an explicit quantification over distinct nonempty bounded connected smooth open obstacles I and O in R³, each with connected exterior, whose sound-soft scattering problems have identical full complex scattered far-field patterns for every observation direction at the same k>0 and real unit incident direction d. Specify that ordering may interchange I and O before choosing the exposed patch. Alternatively, remove this application from the candidate statement."
+}
