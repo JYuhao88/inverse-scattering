@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The cited internal facts were read and their hypotheses match the candidate statement; no prohibited conditional premises or external-paper references requiring retrieval were found. Fact 28d4f1dd24c94696 supplies the injective coefficient map and the row-minor degree bound, which applies to the increasing-degree basis. The degree-one argument correctly yields the first-moment hypothesis of 78d9c70c7c9e9ee0, while the compact-source argument excludes simultaneous vanishing of the zeroth and all first moments. The cited exclusion of a constant together with degree one or two also applies. In the new cubic case, analytic division by z.z-k^2 and the tangent derivative identities are valid. On a real open set, the Hessian of the rational coefficient vanishes on infinitely many distinct planes, forcing it to vanish identically; the plane restrictions then remove the affine constant. Tangential integration and Fourier symmetry give the claimed exponential form with purely imaginary exponent. Translation therefore makes both sphere data rotation invariant, exactly as required by the rotation argument in 57a64da368ca8ea4. This establishes the stated degree alternatives. Finally, l<=5 and c>=2 force c=2 and the listed low-degree possibilities on both solids, making both balls. The nonzero simultaneous Dirichlet field allows the two-ball argument in 4b49ba0fe84730fb, contradicting the exclusion of concentric balls. Thus l>=6, and the exterior-power bound from 0a73a6a2e689a147 gives r>=12.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

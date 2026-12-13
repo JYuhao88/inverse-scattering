@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially. Step 1 correctly reduces each genuine multipole to a nonzero harmonic top symbol and uses independent monodromy around distinct complex cones to prevent cancellation, including when their real loci coincide. Step 2 correctly separates integer and half-integer ray expansions; smoothness excludes exterior and boundary singularities, and monodromy gives the even-winding condition. Step 3 correctly relates conjugate densities and physical quadratures, obtains analytic continuation across each wall, and proves analyticity of a smooth graph contained in a nontrivial analytic zero set, including critical zeros, through convergence of its formal series and exclusion of a flat discrepancy. Step 4 correctly uses the independent physical phases at dimension two and applies constant transport on the complex quadric to rule out stabilization of the derivative spans for arbitrary entire lifts. The statements and relevant proofs of d2bdc43b5f38550b, d229cfe9298d65d9, and 5a8b3b7570fe580c were checked against their uses; the assembly's exposed-patch exclusion and phase independence are supported by its cited facts. No inherited unproven conditional premises or other hard-prohibition violations were found. There are no external-paper citations requiring retrieval. The hypotheses suffice for all stated conclusions, including the empty amplitude sum.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

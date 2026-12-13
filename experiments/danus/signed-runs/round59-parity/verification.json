@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The cited normal-polynomial construction applies under the stated nesting and assembly hypotheses without condition (C). Spatial degree zero yields a linear kernel generator whose values span the compressed space, forcing s=3 and r=2; the cited classification then gives the same triple's common Schiffer form. Positive spatial degrees give the moment-space stabilization required for the simultaneous polynomial-exponential jet conclusion. The spherical-inner-wall argument correctly excludes that case. Corank one, elliptic normal patches, and the cited polynomial comparison give the local homotheties. Analytic continuation and boundedness turn the negative inner homothety into central reflection, yielding the asserted polynomial parity and a common parity for M. The fields G are smooth simultaneous Dirichlet Helmholtz fields, so the assembly construction in the cited lifting proof applies without condition (C). Their opposite parity and the three-dimensional normal-data bound imply n >= s+3 = r+4. The cited fact statements and relevant proofs were checked for applicability and unproven conditional premises; no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

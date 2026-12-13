@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. All nine cited internal facts were read; their hypotheses and conclusions match the uses made here, and their statements contain no prohibited unproven narrowing premises. The multiple-corank bound excludes c>=2 under either stated size restriction. For c=1, a spatially constant normal polynomial yields a linear kernel column whose values span the compressed coefficient space, permitting the cited classification of the same triple. In the positive-degree case, the opposite-normal comparison applies on strictly elliptic patches; analyticity extends the resulting negative homothety to the whole inner boundary, and compactness fixes its ratio at -1. The resulting common parity of M and opposite parity of G, together with the three-dimensional normal-polynomial span and the explicit assembly construction, justify n>=r+4. Finally, parity reduces spatial degrees one, two, and three to the cited first-jet, quadratic, and cubic rigidity arguments, excluding r<=9. These bounds give the claimed n<=13 alternative and the more general failure statement. The statement is self-contained, no hard prohibition is triggered, and no external-paper citation requires retrieval.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

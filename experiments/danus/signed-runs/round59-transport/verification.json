@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and the proof is correct. Checked sequentially: the parametrization gives the stated quadric chart and both affine null rulings; the transport equation yields matrix exponentials along these lines. Local generalized eigenprojections and independence of distinct exponentials over meromorphic germs justify the equality of corresponding projected terms. Continuing this identity with the second parameter fixed prevents monodromy of any active eigenvalue. The matrix bounds then make each active eigenvalue an entire polynomial of degree at most two, uniquely expressible as k a.tau(u). After removing exp(a.z), the two ruling descriptions give a polynomial in each parameter upon multiplication by (v-u)^q. Interpolation and the four displayed affine coordinate fractions produce a vector polynomial representative of total degree at most q=m_j-1. Active terms are nonzero on the quadric, and holomorphic uniqueness extends the decomposition globally. Summing the active algebraic multiplicities proves the degree-sum bound; scaling the parametrized null directions proves the generic isotropic eigenvalue multiplicity bound. The zero solution admits the empty sum. No commutation or symmetry assumption is needed. There are no external-paper or fact-graph citations to check, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

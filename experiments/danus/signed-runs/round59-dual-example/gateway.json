@@ -1,0 +1,24 @@
+{
+  "accepted": true,
+  "fact_id": "446d63a949650321",
+  "undefined_symbols": [
+    "F_{0,z}",
+    "F_{t,z}",
+    "F_{t,η+iβ}",
+    "F_{t,η}",
+    "F_{t,η}(X/k)",
+    "S_O",
+    "S_{I(t)}",
+    "S_{O(t)}",
+    "h_z",
+    "h_{t,η}",
+    "h_{t,η}(X)",
+    "kB_t",
+    "q_I",
+    "q_O",
+    "q_{D,t,z}",
+    "q_{I(t),t,z}",
+    "q_{O(t),t,z}",
+    "w_{t,z}"
+  ]
+}

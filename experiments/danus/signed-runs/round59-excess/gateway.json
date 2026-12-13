@@ -1,0 +1,13 @@
+{
+  "accepted": true,
+  "fact_id": "709ee6f7683d3a51",
+  "undefined_symbols": [
+    "P_i",
+    "W_i",
+    "W_i+S_i",
+    "X_i",
+    "x_i",
+    "x_part",
+    "x_part+lambda"
+  ]
+}

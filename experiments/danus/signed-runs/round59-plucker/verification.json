@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms the cofactor kernel basis, the boundary polynomial construction, the normal derivative and moment identities, and injectivity after common-kernel compression. The cited internal facts support the constructions used and contain no prohibited residual-narrowing premises. At every nonzero complex parameter, including isotropic parameters, independent wall evaluations give a regular extension of the coefficient map. Applying its exterior power to the primitive complementary minor vector therefore yields polynomial components of degree l-sum(1+j_a), proving the stated bound. For c>=2 and l<=4, the resulting two-dimensional polynomial image contains a constant and a polynomial of degree one or two; their moment identities force both the Fourier integral and its gradient to vanish on the sphere, contradicting the cited compact-potential argument. Thus c(c+1)/2<=l and, when c>=2, l>=5 and r>=10. No gaps, incorrect applications, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

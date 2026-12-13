@@ -1,0 +1,21 @@
+{
+  "accepted": true,
+  "fact_id": "2ec76affb330ce85",
+  "undefined_symbols": [
+    "B<=9",
+    "E<=23",
+    "G>=2",
+    "M_i",
+    "P_i",
+    "TW+",
+    "W_i",
+    "W_i+S_i",
+    "X>=0",
+    "X_i",
+    "c_{12}",
+    "c_{23}",
+    "c_{31}",
+    "c_{ij}",
+    "t_3"
+  ]
+}

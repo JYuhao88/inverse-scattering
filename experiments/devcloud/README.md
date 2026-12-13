@@ -2,6 +2,8 @@
 
 ## 13 December 2026 (Shanghai)
 
+The [round fifty-nine build](20261213T132803Z-d02f99f8/run.log) passed 4,168 jobs. The [four axiom reports](20261213T132803Z-d02f99f8/lean-target-axioms.log) for CubicTransport list only propext, Classical.choice and Quot.sound. The pre-existing TwistingRimPeriod import warning remains.
+
 The [round fifty-eight build](20261213T123850Z-771e57d0/run.log) passed 4,167 jobs after importing the complex RCLike instance. The existing TwistingRimPeriod deprecation remains. The [four axiom reports](20261213T123850Z-771e57d0/lean-target-axioms.log) cover KernelFaces. [Source hashes](20261213T123850Z-771e57d0/source-sha256) bind the new file and root imports.
 
 The [round fifty-seven build](20261213T114053Z-5a863190/run.log) passed 4,166 jobs with the existing TwistingRimPeriod deprecation warning. The [source hashes](20261213T114053Z-5a863190/source-sha256) cover the root import and HermitianPencil. The [four axiom checks](20261213T114053Z-5a863190/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. They check the finite-dimensional lift and spin block argument in the [positive weight construction](../../notes/audit-20261212/round-fifty-seven-dual.md).

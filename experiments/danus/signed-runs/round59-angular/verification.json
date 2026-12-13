@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The cited fact statements have compatible hypotheses and contain no prohibited unproven narrowing premises. For corank at least two, db6536307dba86e7 and 709ee6f7683d3a51 give n>=16. In the remaining non-Schiffer case, b51ca24f3daa60e8 supplies r>=10, s=r+1, central symmetry, and the opposite-parity kernel fields. The local differential argument in f2a10fc9a6373b50(ii) supports independence of F_x and its two parameter derivatives on a subpatch. Removing the fixed coefficient gcd preserves span dimension and leaves finitely many projective base points. Under a three-dimensional span assumption, simultaneous zeros of t.w(x) and A_x(t) must be common annihilators of w or base points. This excludes a three-dimensional real span of w. A one-dimensional span contradicts strict ellipticity. The remaining two-dimensional case gives a local surface of revolution; the root-free polynomial in s must be constant, and its coefficient of s^(m-a) contradicts the minimal Taylor order a<m. Thus the polynomial span has dimension at least four, and parity gives n>=s+4=r+5>=15. The proof of 2ec76affb330ce85 consequently extends to n<=14, including both the certificate equivalence and the observable covariance cone assertion. Its independent rank B<=9 alternative remains applicable, and rank-nullity gives coverage of dim E<=24. No external-paper citations require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

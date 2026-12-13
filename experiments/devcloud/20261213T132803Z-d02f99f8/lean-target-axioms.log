@@ -1,0 +1,4 @@
+'InverseScattering.volume_mixed_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.volume_common_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.volume_radial_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.volume_split_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]

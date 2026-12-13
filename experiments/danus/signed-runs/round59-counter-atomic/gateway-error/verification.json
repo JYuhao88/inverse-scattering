@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The conjugation and layer-potential reduction uses |lambda| != |mu| correctly and preserves the required angular regularity and finite far-field class. The multipole realization, generic transverse direction, pole clearing, and locally analytic projection justify simultaneous cleared roots for every positive real t. The subsequent estimates isolate a unique exceptional site and establish the exponential displacement estimate (*); conjugate pole orders give the contradiction for real centers with L1 angular data. For complex centers, the complex rotation yields the claimed subexponential bound, and the finite product of nonzero Taylor coefficients leads to a valid subharmonic contradiction. The compactly supported distribution example and the common-far-field consequence follow. No external-paper or fact-graph citations require retrieval, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

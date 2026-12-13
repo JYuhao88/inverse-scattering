@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The cited fact statements and relevant subproofs support the compressed-pencil bounds, polynomial boundary identities, inner-wall analyticity, exclusion of spherical patches, and constant-degree Schiffer classification; their hypotheses match and no prohibited conditional premise is inherited. Sequentially, the coefficient-map injectivity justifies the polynomial reconstruction of the normal derivative row. In positive spatial degree, the escape estimate restricts both limiting directions to finitely many factors of Lb. The chosen normal section gives finite generic fibers and an algebraic curve; the argument excluding a transcendental longitudinal coordinate justifies adjoining x algebraically. At a pole, the contact and cross-product identities force coincident null directions, while conjugation invariance yields the contradiction with the same polynomial coefficients. This remains valid at complex null normals. In degree zero, injectivity forces corank one, and the cited classification reduces the quotient bound to two independent real Euclidean symmetries. Centering at the inner solid's centroid makes these rotations, which force the excluded sphere. Consequently the quotient has dimension at least two and n >= s + 2. No external-paper citations require checking, and no hard prohibition is violated.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

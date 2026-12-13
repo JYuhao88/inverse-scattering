@@ -1,0 +1,24 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Make the cited original theorem and its surrounding hypotheses available for the required reference check, or supply a complete self-contained proof of the smooth-graph regularity result. Confirm explicitly that it applies to a graph in two real variables satisfying a nonzero real analytic equation without a nonvanishing-gradient assumption. Then rerun verification; no other mathematical repair was identified in this review.",
+  "verification_report": {
+    "summary": "The proof was checked sequentially. No mathematical error was identified in the harmonic reduction, divisor monodromy argument, raywise singularity exclusion, winding conclusion, quadrature identity, or conditional rank and derivative-span arguments. The four cited fact-graph entries were read and match their uses; no prohibited conditional premise was found in their statements. However, the required independent external-reference check for the smooth-graph regularity theorem could not be completed. The strict verdict is wrong because this verification gap remains, not because a counterexample or false theorem was established.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Step 3: smooth-graph regularity at critical wall zeros",
+        "issue": "The conclusion that both complete walls are real analytic depends on the theorem that a smooth graph satisfying a nonzero real analytic equation is real analytic, including at critical zeros. Fact 11869d7475e9851c reproduces this theorem in its proof and identifies Malgrange, Chapter VI Proposition 3.11 and Example 3.11.2, and Thilliez, arXiv:0809.2057, Theorem 1. Its stated hypotheses fit the present squared-modulus application. Nevertheless, the required external-source validation remains incomplete: search_arxiv_theorems and built-in web search are unavailable, browser access failed, and direct arXiv retrieval failed. The fact's quotation has therefore not been independently compared with the original theorem and contextual definitions. This is an unresolved reference-verification gap, not evidence that the cited theorem is nonexistent or incorrectly stated. The analyticity conclusion and its uses in Step 4 depend on resolving it."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "U_i+",
+    "V_{h−1}",
+    "W_i",
+    "X_i",
+    "a_j+O(1/|x|)",
+    "p_d+",
+    "q_i+"
+  ]
+}

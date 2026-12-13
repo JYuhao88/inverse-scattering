@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and the proof passes sequential verification. Rellich uniqueness and continuity give the required zero traces on the filled-union boundary, including in the presence of bounded common pockets. The Lipschitz phase construction, divergence identity, wall-flux signs, single-layer normalization and limiting far-field flux give the stated B(a,L). The modulus extension is admissible for the capacity bound, proving (i). The zero-trace truncation argument justifies H^1_0(Q) without boundary regularity; the resulting energy, current and integration-by-parts identities give exactly the residual cost in (ii). Plancherel and compact support establish that T is real positive definite with trace one. Orthogonality, the Gram-matrix Bessel inequality and the transverse Dirichlet inequality establish the claimed beta bounds and completed-square estimate, including its monotonicity under the proposed replacement of beta. Independence of the real quadratures supplies two nonempty sign sets; Faber-Krahn gives the volume bound, and its equality case together with unique continuation excludes equality in the capacity threshold. The layer-potential distance estimate gives the support-function bound and both necessary tests. When Q is empty, reversal supplies a two-dimensional Dirichlet trial space in D, contradicting lambda_2(D)>1. The named classical results have the required hypotheses and normalizations. No external-paper or fact_id citations require reference or chain checks, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

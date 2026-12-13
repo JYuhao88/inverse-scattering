@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification: equality of the derivative spans supplies constant transport matrices for the chosen basis, and holomorphic uniqueness extends the relations from the real sphere to Q. The statement and proof of cited fact 5a8b3b7570fe580c were checked; its hypotheses apply and its statement contains no prohibited conditional premise. It supplies common centers and degree budgets with sum_a(1+q_a)<=m. In the simultaneous realization argument, vanishing lower jets gives divisibility by r^j and the stated normal derivative tensor. Differentiating earlier corrections preserves the separate degree bounds because every surviving r factor is differentiated at least once. Independence on generic null rulings separates centers. Contraction produces polynomial-exponential representatives of the quotient, and comparison of the first-coordinate tensor component gives degree at most q_a-j: multiplication by z_1^j raises least degree modulo r by exactly j, since the leading quadratic is irreducible and does not divide z_1. Thus the corrections match the full jet and have ambient degree at most q_a+h; omitting zero terms preserves both bounds. Finally, the additional rationality and regularity hypothesis permits a monic relation at generic null directions. On a generic ruling, least degree on Q equals polynomial degree along the line, so the constant-coefficient ODE requires characteristic-root multiplicity at least one plus that degree at each distinct frequency. Their sum is at most h. The zero-dimensional case is valid. No external-paper citations or hard-prohibition violations occur.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The three cited facts supply the claimed initial construction, exact multiplicities, and physical-wall assembly, and their statements contain no prohibited unproven conditional premises. Finite differences preserve the Helmholtz equation and converge with the derivatives needed for the nodal walls and spectral compactness arguments. The circle-integral identities give finite, nonzero singular measures supported strictly inside the prescribed caps, without atoms or distributional derivatives. The singular radial perturbation preserves exactly two shell modes; Green pairing and the nonzero spherical-Bessel Wronskian exclude every individual solid resonance for sufficiently small nonzero perturbations. The incident/scattered decomposition has the stated signs, arbitrarily small smooth degree-l densities, and independent nonzero outgoing multipoles. The assembly injection and the exhibited columns establish dimension two and both ranks two. Axis vanishing excludes a common derivative eigenvector, proving derivative-stable dimension zero and excluding a matching real-direction plane wave. The separate two-atom construction has the asserted simple shell modes and visible monopole. No external-paper citations requiring retrieval or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

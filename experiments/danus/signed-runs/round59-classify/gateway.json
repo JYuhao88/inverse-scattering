@@ -1,0 +1,14 @@
+{
+  "accepted": true,
+  "fact_id": "b51ca24f3daa60e8",
+  "undefined_symbols": [
+    "P_i",
+    "R_I(sigma+t.o;t)",
+    "R_I(t.x;t)",
+    "W_i",
+    "W_i+S_i",
+    "X_i",
+    "g_a",
+    "g_a(x)"
+  ]
+}

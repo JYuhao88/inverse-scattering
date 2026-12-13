@@ -92,6 +92,7 @@ public import InverseScattering.ConvexShellBand
 public import InverseScattering.ConvexShellTuning
 public import InverseScattering.CrossingAnnularPhase
 public import InverseScattering.CubicTraceEnergy
+public import InverseScattering.CubicTransport
 public import InverseScattering.CuspidalWallJet
 public import InverseScattering.CyclicGeneratorSelection
 public import InverseScattering.CylinderDirichletGap

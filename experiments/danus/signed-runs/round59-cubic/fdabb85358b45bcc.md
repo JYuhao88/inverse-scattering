@@ -1,0 +1,28 @@
+---
+fact_id: fdabb85358b45bcc
+problem_id: single-wave-uniqueness
+author: audit-cubic-fifty-nine
+predecessors: [57a64da368ca8ea4]
+glossary_introduces: {}
+external_refs: []
+---
+
+## statement
+Cubic volume rigidity. Let D be a nonempty bounded connected smooth domain in R^3 with connected exterior, centrally symmetric about zero. Let F(z)=integral_D exp(i z.x) dx, k>0. Suppose for every generic real t (on a dense open set), there is a scalar beta(t), independent of z, such that D_t^3 F(z)=beta(t) D_t F(z) on the real sphere |z|=k, where D_t denotes an ambient directional derivative. No regularity or polynomial hypothesis on beta is required. Then D is a ball centered at zero.
+
+## proof
+We use the compact-source arguments of 57a64da368ca8ea4. For reference, the Fourier transform of P(x)1_D and its full gradient cannot both vanish on the sphere if P is a nonzero complex polynomial independent of some real direction e!=0. Indeed successive outgoing inverses (Delta+k^2)U=P1_D, (Delta+k^2)V=U are supported in cl D by Rellich and connected continuation, the second because differentiating (k^2-|z|^2)F_U=F_{P1_D} gives F_U=0 there. Both are H^2. The derivatives partial_e U and partial_e V lie in H^1_0(D), the former is homogeneous there and the latter maps to it under Delta+k^2. Symmetric pairing gives partial_e U=0, absurd for a nonzero compactly supported U. Also, if F and its normal derivative are constant on that sphere, D is a ball about zero by the infinitesimal rotation argument of that fact: for any rotation X the transform of X1_D and its first jet vanish and its first outgoing potential is H^1 and homogeneous inside D, so the same pairing with the second potential gives X1_D=0.
+
+Write g=grad F, H=Hess F, T=third derivative, all real by symmetry. If g vanishes throughout the sphere the ball criterion already applies. If the values g span just one line R b (unit b), write g=f b. Then T=f T_0 for a fixed symmetric tensor by the hypothesis at a point with f nonzero and polynomial identity in t. For tangent u the derivative d_u g=H u=b d_u f. Symmetry of H implies that d f is proportional to b.dx on tangent planes away from the poles. Hence f depends only on b.z on the sphere. It is odd and nonzero, so has nonzero derivative in the height variable on an open band. There, commute the two coordinate derivatives of H, using d_u H=f T_0(u,.,.). For tangent u,v one gets d_u f T_0(v,.,.)=d_v f T_0(u,.,.). The coordinate second derivatives of z cancel. Taking v along latitude shows T_0 annihilates every latitude tangent on the band, hence the whole plane perpendicular to b. Now H v is constant on the sphere for any fixed v perpendicular to b since its tangential derivatives vanish. It is zero somewhere: take z perpendicular to v and not a pole so v is tangent and d_v f=0. Thus both D_v F and H v vanish everywhere. This contradicts the compact-source argument with P=v.x for nonzero such v.
+
+Otherwise two values of g give independent linear forms in t. The cubic polynomials T[t,t,t] at these two points multiplied by the opposite linear form are equal. Coprimality forces a common homogeneous quadratic quotient B(t,t), with B real symmetric. Thus by density
+    3 T(u,v,w)= B(u,v)g.w+B(v,w)g.u+B(w,u)g.v .
+If B=0, H is constant on the sphere. Choose a nonzero complex v with H(v,v)=0 (a homogeneous quadratic in three complex variables has a nontrivial zero). Then D_v^2 F and its gradient both vanish there. The source P=(v.x)^2 is independent of a real nonzero direction perpendicular to both real and imaginary parts of v, a contradiction.
+
+For nonzero B, commute coordinate derivatives of H again. For tangent u,v and arbitrary t this gives
+              B(u,t) H(v,t)=B(v,t) H(u,t).
+Indeed d_u H(t,t)=(2B(u,t)g.t+B(t,t)g.u)/3 and symmetric terms cancel. If B has rank one, write B=lambda b b^T. In particular H kills all latitude tangents perpendicular to b off the poles. For fixed v perpendicular to b and z off the poles,
+   d_u H(v,v)=(2B(u,v)g.v+B(v,v)g.u)/3=0
+for all tangent u. Hence H(v,v) is constant and by choosing a latitude tangent equal in direction to v it is zero. By polarization H maps b-perpendicular vectors into R b. The latitude condition already makes g a function of height on the sphere. For each fixed v perpendicular to b, the derivative of g.v along a tangent u consequently equals a function of height times b.u; it also equals (H v).u. Thus H v equals that same height derivative times b off the poles. Taking z on any given nonpolar latitude with v tangent along it shows that height derivative is zero there. So g.v is constant, zero by oddness, contrary to the assumed span dimension.
+
+When rank B>=2, on a dense open subset the two tangent rows of B are independent. Coprimality in the last displayed mixed identity gives H u=lambda(z) B u for every tangent u with a common smooth scalar. Commuting coordinate derivatives of g now gives d lambda=0 there by row independence. Locally H=lambda B+rho(z) z z^T. Its tangent derivative tested against two further tangent vectors vanishes at that point since lambda is locally constant. Hence T(t,t,t)=0 for every tangent t. On a dense open set B(t,t) is not identically zero on the tangent plane (otherwise those planes give infinitely many distinct linear factors of a nonzero quadratic). Thus g is normal everywhere by continuity, so F is constant. Moreover locally g=lambda B z+c for a constant vector c. The identity z cross (lambda B z+c)=0 extends from the patch to the sphere by analyticity of this polynomial. Taking z and -z forces c=0 and lambda B scalar. On such a patch g is a constant multiple of z, hence globally by analyticity. Thus both data are constant as required for the ball criterion.

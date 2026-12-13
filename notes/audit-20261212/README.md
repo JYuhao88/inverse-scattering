@@ -1,6 +1,8 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[第五十八轮报告](round-fifty-eight.md)汇集[正核与严格证书](round-fifty-eight-kernel.md)、[有限复频谱临界片](round-fifty-eight-spectrum.md)、[出射常值检验](round-fifty-eight-capacitance.md)、[定相远场](round-fifty-eight-dual.md)、[高谱闭性](round-fifty-eight-phase.md)、[可达解析图](round-fifty-eight-counter.md)、[线性代价](round-fifty-eight-clearance.md)及[多层零迹反模型](round-fifty-eight-harmonic.md)。[依赖图](index.html#da7764228294d478)可按轮筛选。一般唯一性与严格反例仍未决。
+**后续进展**　[第五十九轮报告](round-fifty-nine.md)汇集[严格正定证书](round-fifty-nine-pencil.md)、[复球面微分闭合](round-fifty-nine-rulings.md)、[射影曲线](round-fifty-nine-projective.md)、[独立证明](round-fifty-nine-excess.md)、[法向行与角向秩](round-fifty-nine-probe.md)、[无定相辐射检验](round-fifty-nine-dual.md)、[单侧几何](round-fifty-nine-phase.md)、[复中心支撑](round-fifty-nine-support.md)与[可见反模型](round-fifty-nine-counter.md)。[证明图](index.html#54051d6c1247106e)已更新。一般唯一性未决。
+
+[第五十八轮报告](round-fifty-eight.md)汇集[正核与严格证书](round-fifty-eight-kernel.md)、[有限复频谱临界片](round-fifty-eight-spectrum.md)、[出射常值检验](round-fifty-eight-capacitance.md)、[定相远场](round-fifty-eight-dual.md)、[高谱闭性](round-fifty-eight-phase.md)、[可达解析图](round-fifty-eight-counter.md)、[线性代价](round-fifty-eight-clearance.md)及[多层零迹反模型](round-fifty-eight-harmonic.md)。[依赖图](index.html#da7764228294d478)可按轮筛选。一般唯一性与严格反例仍未决。
 
 [第五十七轮报告](round-fifty-seven.md)包含[双壁正定权与精确核](round-fifty-seven-dual.md)、[法线刚性](round-fifty-seven-pencil.md)、[体积矩和共同 Schiffer 函数](round-fifty-seven-moment.md)、[整壁真实单相](round-fifty-seven-phase.md)及[两侧共用双模的反模型](round-fifty-seven-counter.md)。[离线依赖图](index.html#296a3a19953a7be4)列出前提及核验回执。
 

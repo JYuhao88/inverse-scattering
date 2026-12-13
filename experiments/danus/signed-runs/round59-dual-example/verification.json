@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Checked sequentially, the cited seed supplies the common entire modes and exact double eigenvalues. Boundary Cauchy uniqueness establishes independence of the three quadratic normal-derivative products, so the explicitly derived shape derivative makes the implicit-function construction valid and preserves exactly the two shell modes. The localized perturbation breaks the inner solid's unique possible rotation axis. The distributional layer identity has the stated signs and identifies the full assembly with the shell space. Rellich uniqueness, the differentiated inner boundary condition, and the dilation identity prove complex injectivity of B'_0, yielding both singular-value bounds. Smooth wall traces and collar extensions give the claimed scaled estimates; convergence to the seed modes gives the Rayleigh bound. Independence on an interior ball gives the strict quadratic inequality uniformly in the coefficients. Its Cauchy-Schwarz consequence contradicts both strengthened alternatives of ec3b5d3e3efd8a85 for a hypothetical real plane-wave match. The final compactness argument excludes derivative-invariant subspaces throughout a sufficiently small neighborhood. All three cited fact statements were checked for applicability and prohibited conditional premises; none was found. No external-paper citation in the submitted proof requires retrieval. No errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

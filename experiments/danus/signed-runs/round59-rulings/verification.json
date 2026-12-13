@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and the proof is correct. The parametrization and both affine null rulings give the stated matrix-exponential formulas. Independence of exponentials over meromorphic germs establishes equality of the corresponding projected terms. For an active term, continuation with the other parameter fixed rules out eigenvalue monodromy; the matrix-norm bounds then imply that its eigenvalue is a polynomial of degree at most two, uniquely expressible as k a.tau(u). Removing exp(a.z) and multiplying by (v-u)^(m_j-1) produces a separately polynomial function with the asserted bidegree bounds. Interpolation and the four displayed affine fractions yield nonzero polynomial representatives of degree at most m_j-1. Holomorphic uniqueness extends the resulting identity to the connected quadric. Summing the active algebraic multiplicities proves the dimension bound, and scaling tau(u) proves the generic isotropic-direction multiplicity assertion. The zero solution is covered by the empty active set. No commutation or symmetry assumption is used. There are no external-paper or fact-graph references to validate and no hard-prohibition violations.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The cited facts 2bc0f7aeb864fa20, d2bdc43b5f38550b, and f6a5bace042ddc9b were read and checked for applicability and unproven conditional premises; none introduces a prohibited dependency. The geometry establishes nonempty open overlap and four distinct wall zeros on generic relevant fibers. The real-column identity has the correct sign and normalization, and retains the prescribed error h. The derivative estimates establish the critical graphs, and the three-row estimate proves the basic alternative with coefficient sqrt(7/15). For the strengthened alternative, condition (R) supplies the planar Rayleigh bound through a nonzero sign part. The single-index argument and boundary probability construction remain valid for disconnected projections, and the extended spectral range up to 3/2 preserves the stated numerical bounds. The final averaged-row estimate gives the claimed contradiction; the identically zero case is also covered. No antipodal phase condition, global Helmholtz extension of h, or multiplicity restriction is used. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct under the stated geometric and illumination hypotheses. Checked in textual order: the multipole representation and harmonic-symbol reduction; continuation from the connected exterior to a transverse wall patch; the generic plane selection; elimination of root signs; boundedness of joint roots over compact t-sets; and the explicit argument establishing an analytic projection onto the entire complex t-line. The large-t estimates correctly force an exceptional root near a unique separated branch curve. Its nonvanishing leading harmonic symbol excludes spurious cleared zeros there and yields the stated exponential displacement estimates. For real centers, conjugation preserves pole order, giving the contradiction for every L1 Herglotz density. For arbitrary complex centers, the compact-distribution representation supplies the required subexponential bounds near the branch curves. A pole in the other equation is impossible; when that pole is absent, the Taylor-coefficient argument correctly produces a nonzero holomorphic function of exponential type with Gaussian decay on the positive ray. The sector mapping, harmonic majorant, and Fatou/submean argument exclude that function. The empty sum is covered by the earlier necessity of an exceptional site. The stated examples of compact-distribution densities and the restricted common-far-field consequence follow. No external-paper or fact-ID citations require retrieval; the named standard theorems have the necessary hypotheses. No hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

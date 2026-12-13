@@ -1,0 +1,15 @@
+{
+  "accepted": true,
+  "fact_id": "ec3b5d3e3efd8a85",
+  "undefined_symbols": [
+    "G_g",
+    "G_g(X)",
+    "W_i",
+    "W_i+S_i",
+    "W_tt",
+    "X_i",
+    "dS_x",
+    "t_{n+1}",
+    "t_{n−1}"
+  ]
+}

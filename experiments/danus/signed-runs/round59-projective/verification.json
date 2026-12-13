@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Checked sequentially, the divergence identity makes every entry of M(x)Z(x) a simultaneous zero-trace Helmholtz field, and the cited Green-formula construction places these fields in the full ker B. The polynomial kernel columns from 28d4f1dd24c94696 span the pointwise kernel on a suitable elliptic patch; Cauchy uniqueness then shows that their collective values span the compressed coefficient space. Consequently the projective incidence set has no points with u=0. On its section u.a=0, the two displayed ratios agree on overlaps and define a global regular function. Projectivity gives a finite image, so its restriction to each actual great-circle arc is constant. The resulting differential identities force the inverse Gauss map to have constant scalar differential, producing a spherical inner patch. The analyticity conclusion of 53c29c6c9a294035 and connectedness of the inner boundary extend this to an inner sphere. Finally, the divergence identity and the cited normal formula give zero Cauchy data on that sphere for (x-o).(M Z_i b)_i. Uniqueness, nonvanishing of the outer normal polynomial, and the height-interval argument force all outer normals to be radial, hence the excluded concentric-ball configuration. This disproves the assumed constant-span identity and, by trace lifting, establishes s<n. The cited internal facts were checked for applicability and conditional-premise defects; none were found. No external-paper citation requires verification, and no hard prohibition is triggered.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
