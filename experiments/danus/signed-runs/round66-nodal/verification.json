@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially under the stated hypotheses. The exterior spectral gap and cutoff identity give exponential tail control, global L2 compactness, bounded multiplicity, and the L1 estimates needed for the boundary measures. The layer-potential compactness argument remains valid without a uniform enclosing ball. Analytic continuation, decay, and the oscillation assumption give uniform smallness of the outer columns on the moving solids. The local energy identity and capacity cutoffs establish a nonzero Dirichlet eigenfunction in C. The indicator-limit quotient is constant on components where this eigenfunction is nonzero; taking a nontrivial real part yields the asserted nonempty union of real nodal domains. The finite nodal count, simple-eigenvalue volume conclusion, uniform matrix certificates, scattering obstruction, and Faber-Krahn volume alternative follow as claimed. Fact 91099f1358a23804 was checked for the covariance decomposition, convex separation argument, and matching implication used here; no prohibited conditional premise was found. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

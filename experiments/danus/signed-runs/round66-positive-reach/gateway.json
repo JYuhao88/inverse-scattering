@@ -1,0 +1,20 @@
+{
+  "accepted": true,
+  "fact_id": "33eff4993e421dd9",
+  "undefined_symbols": [
+    "B_10(i)",
+    "B_6",
+    "B_6(i)",
+    "B_7",
+    "B_8(i)",
+    "D_i+b_i",
+    "D_i+e_i",
+    "L>=20",
+    "M_i",
+    "T+",
+    "T_phi+C(Y)",
+    "dS_{boundary I}",
+    "e_i",
+    "z_l+conjugate"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement specifies its hypotheses and capacity convention. Both cited facts, 33eff4993e421dd9 and bc4270826eed634a, were read and checked for applicability and conditional-premise defects; neither statement contains such a defect. The path argument places the unbounded nonzero component in the common exterior. At a visible nonzero-pressure foot, the full exterior collar excludes interior membership in the comparison solid, and a boundary contact would be an accessible tangency forbidden by bc4270826eed634a. Analytic continuation of the comparison field across the resulting separated patch, followed by the real-analytic implicit function theorem, therefore places the visible pressure in Gamma_an. The positive energy, flux identity, and control of the bounded-component field from 33eff4993e421dd9 do not require all pressure to be hidden. The separate modulus inequalities justify the hidden and visible mass and Newton-potential bounds; compact exhaustion correctly uses the specified inner capacity for the analytic windows. Splitting the layer densities gives the claimed H1 costs, and the cited local flux comparison applies with the replacement quantities b_i and t_i. Young's inequality and bounded overlap absorb the hidden terms and leave A bounded by a constant times the sum of s_i U_i squared. All relevant balls lie in B_{3L}. Sobolev-Poincare controls the oscillation of the gauged field, the cutoff capacity argument controls its mean, and sequence Holder gives exactly the two remaining smallness terms. Taking the absolute constant sufficiently small contradicts A>0. No additional geometry of the comparison solid is used, no hard prohibition is triggered, and the submitted proof contains no external-paper citation requiring a separate literature lookup.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

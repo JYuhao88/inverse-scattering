@@ -1,5 +1,7 @@
 # Lean 4 formalization plan
 
+[Round sixty-six](audit-20261212/round-sixty-six-index.md) adds [ResonantCore](../InverseScattering/ResonantCore.lean). The [six axiom reports](../experiments/devcloud/20261213T175322Z-0d2516ac/lean-target-axioms.log) cover the signed energy split, leakage of a cutoff into the low projection, quantitative and limiting spectral inequalities, absorption of the weighted cutoff and the oscillation witness. Strong convergence, the nodal limit and the far-field transfer remain paper proofs.
+
 [Round sixty-five](audit-20261212/round-sixty-five-newton.md) adds [NewtonTail](../InverseScattering/NewtonTail.lean). The [six axiom reports](../experiments/devcloud/20261213T171636Z-423799b4/lean-target-axioms.log) cover the scalar deficit and correction bound, maximum contradiction, strict contraction threshold and two steps of the tail argument. The PDE and strict matrix constructions remain paper arguments.
 
 [Round sixty-four](audit-20261212/round-sixty-four.md) adds [RadialCurrent](../InverseScattering/RadialCurrent.lean). The [six axiom reports](../experiments/devcloud/20261213T164703Z-c679d2fa/lean-target-axioms.log) cover the wall square completion, two anisotropic curl bounds, a shell estimate, finite concentration and averaged energy of probability measures given row bounds. The limiting PDE and the physical application are paper arguments.

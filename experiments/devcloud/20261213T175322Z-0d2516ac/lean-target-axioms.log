@@ -1,0 +1,6 @@
+'InverseScattering.resonant_core_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.resonant_cutoff_leak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.resonant_core_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.resonant_core_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.trapped_cutoff_absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.trapped_oscillation' depends on axioms: [propext, Classical.choice, Quot.sound]

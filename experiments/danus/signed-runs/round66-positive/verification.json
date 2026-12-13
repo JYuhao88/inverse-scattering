@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially using text-only reasoning. The shell multiplier and commutator identities give N_O-N_I=2 Id and conservation of J with the stated normal conventions. The divergence-free stress identity then gives the required transfer of B. The two positive Gram constructions have the asserted projections, and their remaining diagonal form is exactly K; their addition to the assumed inner completion proves outer completion without commuting matrix entries. For the square-root phase, the displayed derivative estimates imply K>=D_L for L>=4. Congruence in the positive D_L metric and the stated Gram bound establish the smallness criterion independently of an outer-radius bound. The exterior Lipschitz phase has the required trace, eikonal property and asymptotics. Its strictly negative limiting flux, together with the exterior div-curl identity, gives the strict boundary inequality needed when P=N_O. The variable wall phase changes the specified linear term without introducing missing tangential derivatives, so the polarized block identities and strict lift remain valid. The volume and far-field transfers then produce the claimed positive definite certificate, whose pairing with the nonzero positive semidefinite arrow associated with a matching real plane is contradictory. Checked internal facts b6d81e57b668b036 and 93940b01a3f2019b, together with the relevant transfer and representation arguments in 85645dee9fe29552 and aa5b8f07c45e8026. Their relevant hypotheses and conventions agree, and no inherited unproven residual-narrowing premise was found. The statement specifies its hypotheses, no hard prohibition is triggered, and no external-paper citation requires retrieval.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

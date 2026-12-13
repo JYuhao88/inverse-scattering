@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The degree-three seed has the asserted spectral multiplicity and reflection sector. The polynomial moment construction separates the other five modes, and the three spectral controls preserve exact double resonance. The pressure derivatives give independent control of the two traceless diagonal tensor entries and the vertical force; the displayed Hankel expansion correctly establishes the required nonzero radial coefficient. The shielding construction and joint degree argument apply with their stated nonresonance, symmetry and convergence hypotheses, yielding the exact identities on both walls. The limiting angular second moment is positive definite and gives the claimed positive covariance. The odd-reflection barrier, scaled boundary estimates, collar extensions and neck decay justify the uniform bounds needed for every Lipschitz phase. The exact moment identities cancel both origin shifts and additive phase constants, so those bounds prove the full strict multiplier inequality uniformly; the static consequence follows from the nonpositive support function when f is at least |X|. Finally, reflection oddness forces F(d)=0 and excludes a physical single-plane match in every real direction. All four directly cited fact-graph entries were read and checked for applicability and inherited conditional-premise defects; none was found. No external-paper citation requires verification. The statement is self-contained, and no hard-prohibition violation, critical error or unresolved gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

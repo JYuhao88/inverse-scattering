@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement specifies its hypotheses and objects. Testing the physical equation against the low-mode projection gives the sign in (1), including at exact resonance. The cutoff representation supplies the local bounds needed for compactness without controlling the unweighted projection norm. Local equilibrium-potential convergence yields strong local convergence of the potential gradients, zero limiting trace, and the exterior equation through capacity cutoffs. The source-tail estimate justifies passage to the outgoing representation, including decay when k=0. In the interior, orthogonality to all modes at or below k_n squared, the shrinking-collar estimates, and the one-sided spectral gap give the asserted coercive lower bound. Together with (3), this eliminates both the interior limit and the nonnegative energy defect; (1) then yields strong local H1 convergence. The localized Kato inequalities exclude normalization blowup and establish the far-field potential bound. Adding the stated radial Newton potential gives positive superharmonic majorants with the required spherical-average bound. Fact 0b9a2eedbda50785 and its Kato source 65aa7767dd3a98a9 were read: the particular comparison, equilibrium-potential, and Kato arguments used here apply independently of the older two-sided spectral-gap assumption. Neither cited statement contains a prohibited residual-narrowing premise. No external-paper reference requires retrieval, and no hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

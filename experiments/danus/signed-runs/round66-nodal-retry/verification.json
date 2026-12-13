@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The exterior spectral gap and truncated exponential cutoff give global L2 compactness, vanishing exterior L1 mass, and uniformly bounded eigenspace dimensions without a uniform enclosing ball. The Kato inequality bounds the wall measures; local potential compactness, exterior analyticity, decay, and the oscillation assumption then give uniform smallness of the outer columns on the moving solids. The inner-layer energy identity gives local H1 bounds, and the capacity cutoffs justify the homogeneous Helmholtz equation in C. Its nonzero limit belongs to H1_0(C), proving resonance. The indicator identity yields almost-everywhere and measure convergence; the Sobolev quotient is constant on each component where the limiting eigenfunction is nonzero, and a nontrivial real phase gives the asserted nonempty nodal union. The nodal restriction and min-max argument justify finiteness, with simplicity fixing the possible nodal volumes. Fact 91099f1358a23804 was read: its covariance decomposition and finite-dimensional separation argument apply here, and its statement contains no prohibited conditional premise. The supporting boundary-mass and matching representation arguments were also checked in facts 6cfbd052627700b5 and 93940b01a3f2019b. The contrapositive yields a uniform matrix margin with the stated number and weights of differences; matching far fields contradict that margin. Faber-Krahn gives the alternative spectral hypothesis with the stated volume threshold. No external-paper citations require lookup, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

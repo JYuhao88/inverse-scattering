@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Dirichlet monotonicity bounds the multiplicity uniformly. The modulus inequality bounds both wall measures and makes their limits vanish on V; kernel truncation yields the stated local L² compactness. The positive-volume overlap, vanishing oscillation, real analyticity on connected V, and decay at infinity force the limiting outer potentials to vanish. Green's representation then produces inner-layer fields with nonvanishing shell norm, small inner traces, and vanishing exterior cutoff errors. The disk-projection energy estimate supplies a correction small in H¹ without requiring uniform wall geometry. The resulting functions have zero Dirichlet traces and residuals tending to zero in H⁻¹, contradicting the assumed spectral gap through the stated uniform resolvent bound. Convex minimax and Carathéodory give the claimed margin, point count, zero coefficient sum, and total weight bounds. The plane-wave exclusion, far-field consequence, and trapping assertion follow. Both cited facts were read: 6cfbd052627700b5 supports the modulus boundary argument, and 93940b01a3f2019b supports the matching-to-plane representation. Neither citation introduces an unproven conditional premise. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

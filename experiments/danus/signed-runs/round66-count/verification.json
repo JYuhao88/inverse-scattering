@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms that weighted potential convergence implies local L1 convergence and that fact a0329f46817acf2e applies with the stated one-sided spectral gap. Its exterior convergence and majorant bound suffice despite possible amplification inside S. The component restrictions, connectedness argument, three-mode construction, and spherical-mean tail estimates yield simultaneous compactness for any fixed finite collection of bounded chambers. Interior cutoffs transfer their orthonormal modes to H1_0(H_n); the zero-trace strip estimate controls the cutoff error, and min-max contradicts the gap above the j counted eigenvalues whenever more than floor(j/3) chambers exist. The estimates taken from 11522060fb9f3043 are justified individually without importing that fact's stronger spectral assumptions. The containment argument is valid. Facts bc4270826eed634a and 11869d7475e9851c apply to the nonanalytic-boundary alternative, while compactness of modes supported in D_n proves the alternative involving lambda_3(S). The contradiction arguments give uniformity in frequency, direction, and obstacle. Finally, domain monotonicity leaves only the first two cavity eigenvalues as possible obstructions; their open exceptional intervals have total length at most 2 gamma in squared frequency, with the stated endpoint convention. All four cited fact statements were checked and contain no prohibited conditional narrowing. No hard-prohibition violation, critical error, or gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

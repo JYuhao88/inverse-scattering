@@ -1,0 +1,21 @@
+{
+  "accepted": true,
+  "fact_id": "c82e8124bbf9eaba",
+  "undefined_symbols": [
+    "B_D",
+    "B_I",
+    "B_I+integral_Q",
+    "B_O",
+    "B_{I,j}",
+    "B_{O,j}",
+    "J_D",
+    "K+",
+    "L>=4",
+    "N_D",
+    "N_I",
+    "T+",
+    "Z_far",
+    "h_inf",
+    "h_inf(omega)"
+  ]
+}

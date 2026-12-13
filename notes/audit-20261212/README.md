@@ -1,6 +1,8 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[第六十五轮报告](round-sixty-five.md)汇集[第 41 轮严格矩阵的直接构造](round-sixty-five-lift.md)、[相位流](round-sixty-five-positive.md)、[真实有限阶反模型](round-sixty-five-counter.md)、[牛顿势稳定性](round-sixty-five-newton.md)和[实测数据邻域](round-sixty-five-cauchy.md)。[证明图](index.html#93940b01a3f2019b)已更新。一般唯一性未决。
+**后续进展**　[第六十六轮报告](round-sixty-six.md)汇集[空腔节域与严格证书](round-sixty-six-cavity.md)、[双壁反驳](round-sixty-six-counter.md)、[可变相位与分散容量](round-sixty-six-positive.md)、[单侧谱距](round-sixty-six-index.md)和[切片零迹](round-sixty-six-cauchy.md)。[证明图](index.html#4d79727ca4b287e4)已更新。一般唯一性未决。
+
+[第六十五轮报告](round-sixty-five.md)汇集[第 41 轮严格矩阵的直接构造](round-sixty-five-lift.md)、[相位流](round-sixty-five-positive.md)、[真实有限阶反模型](round-sixty-five-counter.md)、[牛顿势稳定性](round-sixty-five-newton.md)和[实测数据邻域](round-sixty-five-cauchy.md)。[证明图](index.html#93940b01a3f2019b)已更新。一般唯一性未决。
 
 [第六十四轮报告](round-sixty-four.md)汇集[差室紧性](round-sixty-four-compact.md)、[密集尖峰](round-sixty-four-spikes.md)、[双壁矩阵](round-sixty-four-positive.md)、[真实反模型](round-sixty-four-counter.md)、[复延拓](round-sixty-four-cauchy.md)与[显式相位下界](round-sixty-four-flow.md)。[证明图](index.html#a6a72a99605ab725)已更新。一般唯一性未决。
 

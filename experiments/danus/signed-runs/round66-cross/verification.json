@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The assembly citation applies because transverse exposed intersections exclude relatively open common wall patches. The global modulus inequality correctly accounts for hidden wall sheets and transfers exposed single-wall contributions to the other modulus; exposed common intersections have zero surface area. The exterior spectral gap supplies uniform exponential localization, global strong L2 compactness, bounded dimensions and the L1 bounds needed for layer-measure compactness. Analytic continuation and decay, combined with the oscillation hypothesis, force the weighted common columns uniformly to zero on the assembled sets. The layer energy identity and local capacity assumption then produce a nonzero Dirichlet cavity eigenfunction. The indicator-ratio argument yields convergence in measure to a nonempty union of nodal domains of a real eigenfunction. The cited convex separation argument supplies the stated finite matrix certificate and excludes matching real incident planes. All three cited fact statements and their relevant arguments were checked; no prohibited conditional premise was found. No external-paper references require verification.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

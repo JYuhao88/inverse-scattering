@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The geometric, capacity, and spectral assumptions satisfy 4d79727ca4b287e4; since k_n tends to k, the stated strict spectral bound supplies its required positive spectral gap. Its nodal-partition conclusion, combined with the local spherical partition, forces the limiting real eigenfunction to vanish on the spherical patch and hence on the entire interior sphere by analyticity. The no-common-positive-zero argument explicitly supplied in ebf960b862f2acb2 justifies restriction to one spherical harmonic degree. Unique continuation and the zero boundary trace then force the continuous radial boundary function to take values in a discrete Bessel zero set, contradicting its nonconstancy. This excludes every obstructing subsequence and yields the uniform point-matrix certificates. The hypotheses of 37b84467465b8c98 hold with K=D=O_n, including smooth interior traces, so its transfer supplies the asserted positive definite far-field completion even at interior resonances. The scattering exclusion is also included in 4d79727ca4b287e4. For the examples in f4c90c5130bb074a, its explicit unscaled geometry verifies the volume and capacity conditions, the unchanged spherical patch, and containment of the exterior comparison set in the stated annulus; the annular eigenvalue bound exceeds the limiting squared wavenumber with the prescribed parameter choices. All four internal references were read and checked for applicability and conditional-premise defects. No hard-prohibition violation, critical error, or gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

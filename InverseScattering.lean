@@ -365,6 +365,7 @@ public import InverseScattering.RelativePhaseIndex
 public import InverseScattering.RepeatedFoldPolynomial
 public import InverseScattering.RelativeFactorization
 public import InverseScattering.RelativeScattering
+public import InverseScattering.ResonantCore
 public import InverseScattering.ResonantIncidences
 public import InverseScattering.ResonantLatitude
 public import InverseScattering.ResonantPhaseCoverage

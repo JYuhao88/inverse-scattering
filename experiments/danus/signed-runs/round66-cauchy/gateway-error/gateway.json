@@ -1,0 +1,14 @@
+{
+  "accepted": false,
+  "verdict": "error",
+  "error": "HTTP Error 500: Internal Server Error",
+  "undefined_symbols": [
+    "(x,y)",
+    "K+",
+    "N_{n,j}(r)",
+    "N_{n,j}(r_n(s)",
+    "R_n+s",
+    "c_n+(R_n+s)",
+    "c_n+s"
+  ]
+}

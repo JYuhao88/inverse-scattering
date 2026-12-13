@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement specifies its hypotheses, and all seven cited fact-graph records were checked for the required conclusions, compatible hypotheses, and prohibited conditional premises. The slicing assumptions give the asserted weak zero trace and cutting properties; the escape condition supplies the complement connectivity used in the argument. The reference containment and compactness results apply after frequency scaling, with the tail estimate providing global volume tightness and exterior capacity convergence. The bounded-container normalization argument preserves mass and radiation, so aperture convergence identifies the exterior limiting field. The cited ball and ellipsoid continuation facts justify connectivity of the nonzero regions and the respective point-removability and focal-face contradictions, establishing E contained in K. The remaining energy identities and compactness arguments establish strong local H1 convergence, divergence of the variational eigenvalue, and containment of unrestricted matching rivals. Reversing containment within the class proves uniqueness, and compactness of the frequency and direction parameters gives the stated uniform thresholds. No direct external-paper citation requires separate retrieval, and no hard-prohibition violation, critical error, or unresolved gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

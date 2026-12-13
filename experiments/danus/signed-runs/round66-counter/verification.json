@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The rescaling preserves the displayed forms and the Euclidean Lipschitz class. The drilled and rounded domains have the required smoothness, nesting and connectedness. The cutoff and compactness arguments establish spectral convergence with multiplicities; the computed shape derivatives separate the angular degree-three cluster, and symmetry preserves precisely the selected two-dimensional eigenspace. The pressure symmetries establish origin independence, vanishing J and the antipodal bound for every admissible phase. The modulus estimate, angular barrier and scaled boundary estimates control the shrinking passages and justify the wall-integral limits uniformly over normalized columns. Those limits yield the negative term proportional to a on both walls. The explicit exterior collars bound harmonic extension energy and the curvature contribution independently of the phase and the subsequent small parameters, proving P_f+|B_f|<0. Negative diagonal-block sums exclude positive semidefinite completions, including positive finite combinations. Finally, the radial comparison establishes interior nonresonance; Green representation, Rellich uniqueness and the derivative jump give far-field injectivity. Commuting derivative restrictions and rotational symmetry exclude a nonzero common invariant subspace, and the scattering representation excludes a common incident plane-wave match. The statement of fact 93940b01a3f2019b was checked: its static input agrees with the constant-phase specialization, and it contains no prohibited residual-narrowing premise. No external-paper citations require retrieval. No hard-prohibition violations, critical errors or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

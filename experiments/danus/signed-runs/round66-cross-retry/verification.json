@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially and checked all three cited facts, including their statements for inherited conditional-premise defects. The assembly result applies under exposed transversality. The global modulus inequality accounts for hidden walls and transfers exposed-wall contributions to the other modulus; the remaining exposed intersections have zero surface area. The spectral gap yields tightness and a uniform dimension bound. Measure and layer compactness, together with vanishing covariance oscillation, force the common columns uniformly to zero. The capacity condition then gives a nonzero Dirichlet eigenfunction in an active cavity, and the Sobolev indicator ratio establishes convergence in measure to a nonempty union of nodal domains of a real eigenfunction. The cited finite-dimensional separation argument supplies the uniform matrix margin and the plane-wave exclusion. No errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

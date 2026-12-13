@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The potential and spectral hypotheses permit application of a0329f46817acf2e; the explicit correction of its verbal sign error agrees with its displayed energy identity. The zero-trace restrictions to the common-exterior rooms, superharmonic majorization, binary-ratio argument, and spherical tail estimate justify vanishing exterior volume and global compactness of the normalized room fields. The normalization argument establishes local bounds for the comparison totals without requiring convergence inside E. The slicing hypotheses match 4b7fdefee6557ddd and f05d1ed50713a33e, and the continuation argument from 4866854a06784372 applies with the stated inputs, forcing the limiting comparison set to contain E and contradicting the normalized room limit. The zero-frequency case and both equality alternatives are justified. The cited fact statements were checked for applicability and prohibited conditional premises; no such defects or other hard-prohibition violations were found. No direct external-paper citation requires separate verification.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
