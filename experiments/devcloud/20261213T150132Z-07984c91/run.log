@@ -1,0 +1,7 @@
+Source HEAD 9f46dece0ecb78b6973e17d6169be5fc714cb04d plus the synchronized working tree
+VM-208-8-tencentos
+Sun Dec 13 15:01:57 UTC 2026
+python experiments/certify_sector_trace.py
+Phase-sector constants OK
+First spherical Bessel roots, angular and radial tails, trace cap OK
+Five-mode Ritz exponential supports and strict contradiction OK

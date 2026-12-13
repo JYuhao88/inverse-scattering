@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Checked sequentially: phase recurrence and decay of the entire sine-layer row establish P contained in L; exponential independence identifies P. The annihilator computation correctly identifies the quotient image with the real wall span. Real densities, analytic continuation, outgoing exterior uniqueness, Rellich uniqueness, trace continuity, and the normal-derivative jump relation justify both directions of that identification under the stated hypotheses. Restriction to P, exclusion of zero pair sums, and simultaneous completion of squares prove exactly conditions (i) and (ii). Positivity on the wall span forces every negative coordinate to factor through the positive-positive coordinates, yielding the asserted wall identities. Their real and imaginary parts are independent nonzero real entire Helmholtz solutions with zero Dirichlet trace. The line argument and the unique extreme frequency difference in a finite exponential sum exclude at most two positive-positive pairs, giving at least three such pairs and therefore at least eight directions when a negative weight occurs. The annihilator description also proves invariance between representations with the same coefficient columns, and interior analytic continuation proves the local version. No external-paper or fact-graph citations require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

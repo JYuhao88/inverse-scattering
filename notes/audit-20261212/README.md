@@ -1,6 +1,8 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[第六十轮报告](round-sixty.md)汇集[实对称正定权](round-sixty-real.md)、[一阶观测](round-sixty-flat.md)、[模长定轴](round-sixty-axis.md)、[角谱审计](round-sixty-dual.md)、[单侧几何](round-sixty-physical.md)及[角谱极限反模型](round-sixty-counter.md)。[证明图](index.html#29ff3ac1273ac691)已更新。一般唯一性未决。
+**后续进展**　[第六十一轮报告](round-sixty-one.md)汇集[差室体积](round-sixty-one-volume.md)、[双壁正定权](round-sixty-one-positive.md)、[有符号权](round-sixty-one-signed.md)、[横向支撑](round-sixty-one-cauchy.md)与[角谱反模型](round-sixty-one-counter.md)。[证明图](index.html#590d54138c739116)已更新。一般唯一性未决。
+
+[第六十轮报告](round-sixty.md)汇集[实对称正定权](round-sixty-real.md)、[一阶观测](round-sixty-flat.md)、[模长定轴](round-sixty-axis.md)、[角谱审计](round-sixty-dual.md)、[单侧几何](round-sixty-physical.md)及[角谱极限反模型](round-sixty-counter.md)。[证明图](index.html#29ff3ac1273ac691)已更新。一般唯一性未决。
 
 [第五十九轮报告](round-fifty-nine.md)汇集[严格正定证书](round-fifty-nine-pencil.md)、[复球面微分闭合](round-fifty-nine-rulings.md)、[射影曲线](round-fifty-nine-projective.md)、[独立证明](round-fifty-nine-excess.md)、[法向行与角向秩](round-fifty-nine-probe.md)、[无定相辐射检验](round-fifty-nine-dual.md)、[单侧几何](round-fifty-nine-phase.md)、[复中心支撑](round-fifty-nine-support.md)与[可见反模型](round-fifty-nine-counter.md)。[证明图](index.html#54051d6c1247106e)已更新。一般唯一性未决。
 

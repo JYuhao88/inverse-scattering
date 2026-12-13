@@ -386,6 +386,7 @@ public import InverseScattering.SchwarzTailDerivative
 public import InverseScattering.SchwarzVolterraBound
 public import InverseScattering.SchwarzWeightedTriangle
 public import InverseScattering.ScreenSkirtEnergy
+public import InverseScattering.SectorTrace
 public import InverseScattering.ShapeJetRank
 public import InverseScattering.ShapeMoment
 public import InverseScattering.ShapePathAvoidance

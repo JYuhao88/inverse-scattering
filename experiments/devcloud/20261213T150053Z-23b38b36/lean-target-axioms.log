@@ -1,0 +1,5 @@
+'InverseScattering.sector_moment_discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.sector_volume_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.sector_affine_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.sector_ritz_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.sector_trace_conflict' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms the far-field holomorphic extension and nonvanishing; the divisor argument on rotation orbits, where condition (b) prevents cancellation after quotienting by torsion; and the logarithmic Fourier estimates, where condition (a) eliminates both remaining exponential terms. Uncountability gives a common finite Laurent bound on a subset and then globally by holomorphic uniqueness. Away from the discrete exceptional parameters, the winding and zero counts are locally constant, and the contour formula makes B(t) holomorphic. The uniform exponential-type bound makes B bounded independently of t, so its singularities are removable and Liouville makes it constant. Reflection on real latitudes determines D(t), giving precisely the stated real transverse translation. Continuity supplies finite azimuthal support at exceptional real latitudes. Fact 63bb1c478263b96b was read: its first assertion applies to this translated amplitude with exactly the required obstacle and incidence hypotheses, and its statement contains no prohibited unproven narrowing premise. Its separate nested-obstacle assertions are not needed. The resulting order-zero amplitude proves constant longitude intensity and uniqueness of the transverse axis location, including for any matching pair. The converse follows from direct-scattering uniqueness and nonvanishing, and both stated trigger examples satisfy (a) and (b). No external-paper citation requires checking, and no hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

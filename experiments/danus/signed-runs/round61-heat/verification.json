@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification validates the Gaussian-operator trace bound, polarization inequality and convergence to the equal-volume ball, and the spectral convergence with uniform trace-tail control. The argument applies to arbitrary bounded open sets through zero extensions of H^1_0 eigenfunctions, without boundary regularity. The Bessel-zero bounds, explicit finite-series estimates, and angular and radial tail bounds yield an unshifted trace below 0.181610. Multiplication by exp(13/4) < 25.791 gives a shifted trace below 4.68390351 < 4.685. The statement is self-contained; no prohibited justifications or external-paper or fact-graph citations occur.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

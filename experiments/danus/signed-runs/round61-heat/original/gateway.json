@@ -1,0 +1,22 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Make the cited paper accessible for reference verification, including formula (5.17) and the definitions and hypotheses governing the killed process, potential, domain, and generator normalization. Alternatively, provide a specific signed fact_id establishing the required Dirichlet heat-trace comparison, or a self-contained proof of that comparison. Then repeat verification of its application to smooth bounded domains and the stated approximation argument.",
+  "verification_report": {
+    "summary": "The statement is self-contained. Sequential review found no structural error in the smooth interior approximation, ball scaling and multiplicities, radial min-max comparison, nodal-spacing argument, inductive first-root argument, or geometric tail summation. The alternating-series and exponential-series estimates specify finite rational checks; no mathematical computation was executed. The final stated trace bound gives 0.181610 times 25.791 = 4.68390351 < 4.685. However, the essential external heat-trace comparison could not undergo the mandatory reference validation. The strict verification contract therefore prevents acceptance; this verdict does not establish that the claimed inequality is false.",
+    "critical_errors": [
+      {
+        "location": "Proof paragraph 1: Luttinger heat-trace comparison via Bañuelos and Méndez-Hernández, formula (5.17)",
+        "issue": "The essential external reference remains unverified. Neither search_arxiv_theorems nor built-in web search is available in this session. Attempts to retrieve arXiv:0907.1598 directly failed because network access was unavailable, and browser access also failed. Consequently, formula (5.17), its contextual hypotheses, and its specialization to the Dirichlet Brownian heat trace with generator Δ could not be checked against the source as required. This is a failed mandatory reference check, not evidence that the reference is nonexistent or the comparison theorem is false."
+      }
+    ],
+    "gaps": []
+  },
+  "undefined_symbols": [
+    "b_4",
+    "b_l+3",
+    "b_{l-1}",
+    "z_ln",
+    "z_pn"
+  ]
+}

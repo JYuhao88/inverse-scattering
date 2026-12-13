@@ -2,7 +2,11 @@
 
 The research goal is to determine whether the full complex far field of one plane wave at one fixed positive wavenumber and incident direction uniquely identifies a bounded smooth sound-soft obstacle in three dimensions with connected exterior. A proof must include both strict nesting and mutually noncontained pairs. An exact counterexample in this class would also resolve the question. [AIM #054](https://github.com/MColbrook/AIM/blob/main/problems/054-single-wave-obstacle.md) · [Clopen OP-00559](https://clopen.solutions/OP-00559/) · [Left to Solve proposal #139165](https://github.com/lefttosolve2/open-math-agents/pull/139165)
 
-**Current focus, 13 December 2026** · [第六十轮中文研究报告](notes/audit-20261212/round-sixty.md) · [实对称正定权](notes/audit-20261212/round-sixty-real.md) · [远场模长与旋转轴](notes/audit-20261212/round-sixty-axis.md) · [单侧物理排除](notes/audit-20261212/round-sixty-physical.md) · [反例检验](notes/audit-20261212/round-sixty-counter.md) · [证明图](notes/audit-20261212/index.html#29ff3ac1273ac691)
+**Current focus, 13 December 2026** · [第六十一轮中文研究报告](notes/audit-20261212/round-sixty-one.md) · [差室体积](notes/audit-20261212/round-sixty-one-volume.md) · [双壁正定权](notes/audit-20261212/round-sixty-one-positive.md) · [有符号权](notes/audit-20261212/round-sixty-one-signed.md) · [横向支撑](notes/audit-20261212/round-sixty-one-cauchy.md) · [角谱反模型](notes/audit-20261212/round-sixty-one-counter.md) · [证明图](notes/audit-20261212/index.html#590d54138c739116)
+
+[Round sixty-one](notes/audit-20261212/round-sixty-one.md) raises the volume bound for each discrepancy component from 2.004 to 2.008 balls of radius π/k. A separate real symmetric separation test uses first derivatives on two arbitrary physical wall patches at unrestricted multiplicity. Neither establishes universal separation. General single-wave uniqueness remains open.
+
+[第六十轮中文研究报告](notes/audit-20261212/round-sixty.md) · [实对称正定权](notes/audit-20261212/round-sixty-real.md) · [远场模长与旋转轴](notes/audit-20261212/round-sixty-axis.md) · [单侧物理排除](notes/audit-20261212/round-sixty-physical.md) · [反例检验](notes/audit-20261212/round-sixty-counter.md) · [证明图](notes/audit-20261212/index.html#29ff3ac1273ac691)
 
 [Round sixty](notes/audit-20261212/round-sixty.md) proves a real symmetric separation criterion for two assembled columns and recovers continuous rotational symmetry of an obstacle from a single far-field intensity. A separate paper argument permits small cores of arbitrary topology and controlled deformations in a one-sided uniqueness estimate. The two-wall problem for an isolated real plane wave remains open.
 

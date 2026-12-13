@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct under the stated hypotheses. Checked sequentially, the assembly citation d2bdc43b5f38550b supplies injectivity, Helmholtz regularity on K, and the equivalence between assembled plane waves and physical matches. Connectedness of K gives independence on each D_i. The wall tests make D_x E symmetric and trace-free; vanishing tangential derivatives then force its normal derivative to vanish. The stated zero-extension argument establishes Cauchy uniqueness on a smooth patch. After continuation in x, the identities for D_x E and D_y E justify the second Cauchy argument and yield E=0 on K times K. Consequently all diagonal mixed moments are constant, satisfying the hypotheses of 957c16b491111973 for independent real-density layers on the complete wall of D_1. Its signed decomposition gives exactly rank X distinct real matched directions and strictly positive total weight without requiring X itself to be positive semidefinite. The real-symmetric cone separation argument correctly produces an annihilating Hermitian X with nonzero positive semidefinite real part when no positive definite certificate exists; a matched direction gives the converse obstruction. Complex spans of the stacked first jets justify at most 4m sample points per patch, and the real dimension of Hermitian matrices gives at most m^2 certificate generators. Both cited fact statements were checked for applicability and prohibited conditional premises. No external-paper references or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

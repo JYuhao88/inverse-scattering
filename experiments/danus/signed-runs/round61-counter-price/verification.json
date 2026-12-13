@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Analytic continuation propagates the local separation and reality identities to the exterior of a sphere, where angular projection and reflection are valid without obstacle symmetry. Entire outgoing uniqueness then separates the incident and scattered angular factors. The antilinear operation, the stated spherical integral asymptotics, and entire incoming uniqueness correctly establish the far-field identity and its one-dimensional measure version (1). The angular variation estimate and the written uniform oscillatory-integral bound justify concentration near the axial poles. The value and gradient assumptions make one of the even or odd tests uniformly nonzero, yielding the linear lower bound in b. For bounded-Lipschitz approximation, the two cutoff arguments locate the target direction near a pole and yield the reciprocal-distance bound, including l=0; taking arbitrarily small positive upper bounds excludes delta=0. Constants can be chosen depending only on M. Fact 395df3477ef82d2e supports the invoked angular estimate and shell-doublet context and contains no prohibited conditional premise in its statement. No external-paper citations require checking. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

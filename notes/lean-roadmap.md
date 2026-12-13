@@ -1,5 +1,7 @@
 # Lean 4 formalization plan
 
+[Round sixty-one](audit-20261212/round-sixty-one-volume.md) adds [SectorTrace](../InverseScattering/SectorTrace.lean). Its [five axiom checks](../experiments/devcloud/20261213T150053Z-23b38b36/lean-target-axioms.log) cover the discriminant for a positive quadratic coefficient, the sector estimate, an affine bound on the spectral gap, a scaled inverse trace bound and the final scalar contradiction. [Exact rational checks](../experiments/certify_sector_trace.py) cover the numerical constants separately. The PDE and variational inputs are paper proofs.
+
 [Round sixty](audit-20261212/round-sixty.md) adds [DiagonalRigidity](../InverseScattering/DiagonalRigidity.lean). Its [four axiom checks](../experiments/devcloud/20261213T142355Z-633cd620/lean-target-axioms.log) cover a signed square completion, a skew multiplier for a linear functional, the scalar Gauss obstruction and a planar moment induction. The analytic hypotheses, separation theorem, wall geometry and uniqueness implications remain outside these checks.
 
 [Round fifty-nine](audit-20261212/round-fifty-nine.md) adds [CubicTransport](../InverseScattering/CubicTransport.lean) with [four axiom checks](../experiments/devcloud/20261213T132803Z-d02f99f8/lean-target-axioms.log). These verify the mixed-row identity and common multiplier in the cubic volume calculation, the sign of the variable radial endpoint term and a scalar split estimate. The geometry, analytic continuation, scattering estimates and certificate theorem remain paper proofs.

@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The general spectral statement is false as written because it does not assume k>0. The cited facts match the required hypotheses and contain no prohibited conditional premises. The phase-form argument, Ritz estimates, scalar contradiction, and scattering reduction pass verification under the additional hypothesis k>0; the scattering clause already includes that hypothesis.",
+    "critical_errors": [
+      {
+        "location": "Statement, first sentence; proof opening 'Scale k to 1' and final scaling step",
+        "issue": "The first assertion does not restrict k to be positive, although its conclusion uses k^3. For an explicit counterexample, take Ω=(0,π)^3 and k=-sqrt(6). The three independent Dirichlet eigenfunctions sin(2x)sin(y)sin(z), sin(x)sin(2y)sin(z), and sin(x)sin(y)sin(2z) have eigenvalue 6=k^2. All the stated domain and multiplicity hypotheses hold, but k^3|Ω| is negative and cannot exceed the positive proposed constant. Scaling a domain to normalize k^2 multiplies its volume by |k|^3, so the proof establishes the bound with |k|^3 unless k>0 is imposed. The explicit k>0 assumption in the subsequent scattering clause does not supply that missing hypothesis for the preceding general assertion."
+      }
+    ],
+    "gaps": []
+  },
+  "verdict": "wrong",
+  "repair_hints": "Add 'for k>0' to the first spectral assertion, or replace k^3 by |k|^3 there and normalize by |k| in the proof. The scattering assertion already assumes k>0 and needs no corresponding change."
+}

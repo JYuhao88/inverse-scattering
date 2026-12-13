@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The hypotheses are explicit, with the conditions L >= 4h and R > 0 retained for (ii). Fact 6d039c0dad43e2ef supplies the half-space representation and fixed-phase quadrature; the paired-root argument in the proof of 1c116840ce5f0860 applies for every required u, including at the exact reference support using the physical layer. The transverse distance satisfies r >= R-L+u. The azimuthal integration-by-parts estimate has sufficient constant margin even with six intervals, and weighted Cauchy-Schwarz gives the stated propagating bound. Splitting off the E_h weight gives residual squared weight at most exp(-(2u-3h)tau-h(1-theta dot d)); its integral yields the claimed evanescent denominator. Passing u to L requires no continuous root selection. Under the phase hypothesis, the paired roots annihilate the entire quadrature, and the cosine modulus is at least sinh(h), proving (ii). Fact 29ff3ac1273ac691 supplies the common physical axis and translated axisymmetric amplitude, so B(m)=|a_0(m)|, R is the scaled outer cylindrical radius, and h=L/4 gives the final radius-gap bound. All three cited facts were inspected; no prohibited conditional premises or external-paper citations requiring retrieval were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
