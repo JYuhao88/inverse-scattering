@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The four cited fact statements were checked and apply in the stated contexts; none contains an unproven residual-narrowing premise. Containment and the tangency result imply that any distinct matching obstacle has closure inside D, giving analytic continuation across the entire wall and the contradiction in (a). On a component of D minus closure O, the independent real quadratures and simplicity of the first Dirichlet eigenvalue supply three modes with eigenvalues at most 1. The variational argument and unique continuation then give lambda_3(D)<1, contradicting (b). For (c), slab capacity bounds imply uniform O(rho^3) occupied volume per unit cube outside the core neighborhoods and hence O(rho^2) mass there for functions with bounded H1 norm. The disjoint cutoffs preserve three-dimensionality and control energy uniformly in the number of cores. After removing the at most two low core modes, the selected normalized entry retains the local mass bound. Compactness and spectral convergence yield a unit limit of energy at most 1 orthogonal to every limiting core eigenfunction with eigenvalue at most 1, a contradiction. Reflection and the cited certificate theorem with zero quadratic establish the final all-directions assertion. No errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -2,6 +2,8 @@
 
 ## 13 December 2026 (Shanghai)
 
+The [round fifty-three build](20261213T090038Z-f92e33be/run.log) passed 4,162 jobs with the existing TwistingRimPeriod deprecation warning. The [source hashes](20261213T090038Z-f92e33be/source-sha256) cover the root import and StarTailMass. The [four axiom reports](20261213T090038Z-f92e33be/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. These check the finite slab recurrence and scalar flux cancellation. The PDE bounds, limit passage and spectral test remain mathematical arguments.
+
 The [round fifty-two build](20261213T081802Z-37230cb0/run.log) passed 4,161 jobs with the existing TwistingRimPeriod deprecation warning. [Source hashes](20261213T081802Z-37230cb0/source-sha256) cover DyadicRadialMean and the umbrella. Its [four axiom checks](20261213T081802Z-37230cb0/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound.
 
 The [round fifty-one build](20261213T074029Z-2e594e57/run.log) passed 4,160 jobs with the existing TwistingRimPeriod deprecation warning. [Source hashes](20261213T074029Z-2e594e57/source-sha256) cover AxialWork and the umbrella. Its [four axiom checks](20261213T074029Z-2e594e57/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound.

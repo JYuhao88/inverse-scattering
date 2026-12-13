@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification under the stated uniform smoothness, clearance, cap and nonstationarity margins. The distant polynomial-mass source follows from the large-sphere estimates in 12d29493436ebd7c. The real-field multiplier argument of 567058a88a865cfc extends to the asserted cap: all maximizing wall points have normal e, so the compact unfavorable-normal set has a strict height gap, preserved by a sufficiently small quadratic perturbation. The parallel and reflected transport constructions have matching wall traces and arbitrarily small interior residuals controlled by the available local bounds. Distant outgoing nonstationarity proves the O tests; the nearby-frequency argument and localized Fourier inversion justify removal of the conjugate scattered field in the additional D tests. The incident terms are excluded by the stated directional separations. At a specular support the wall amplitude, positive phase Hessian and two-dimensional stationary-phase factor yield exactly the coefficient -i*pi/k and a real bounded first correction. All five cited fact files were checked: the three detector-related citations are used only for the local constructions explicitly reproduced here, not for their stronger global conclusions or hypotheses. No inherited unproven narrowing premise, prohibited substantive citation, or external-paper reference requiring retrieval was found. No critical errors or gaps were identified.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

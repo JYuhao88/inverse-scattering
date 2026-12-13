@@ -1,0 +1,29 @@
+{
+  "accepted": true,
+  "fact_id": "00687fb4d2b35941",
+  "undefined_symbols": [
+    "B_{100R}",
+    "K_E+O(beta²)",
+    "K_K",
+    "M+",
+    "R_D+cof",
+    "R_O",
+    "T+",
+    "U_E",
+    "U_O",
+    "U_O+U_O",
+    "f_K",
+    "l_u",
+    "nu_O",
+    "q_O",
+    "r_z",
+    "u_direction",
+    "v_D",
+    "v_E",
+    "w_E",
+    "w_O",
+    "y_D",
+    "y_E(m)",
+    "z_direction"
+  ]
+}

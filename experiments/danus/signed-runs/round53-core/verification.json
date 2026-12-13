@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential checking validates the contradiction sequence, normalization, and compactness of the central charge and core. The capacity cutoff estimate cited from fact 57a9a90a435d6692 is present in that fact's proof and applies to the ungrouped cells; its statement contains no prohibited conditional premise. The cutoff fundamental solution has the asserted Sobolev mapping properties. The H2 testing argument controls nearby ungrouped potentials by C sqrt(rho n0) D^A_{n0}, while the remaining intermediate cells cost C sqrt(rho) n0 D^A_{n0}; both vanish under the chosen small-rho sequence. The far-shell error is bounded by C sqrt(rho) D^A_{n0}/n0. The incident replacement is controlled because b <= p_{n0}, and both axial carrier components are controlled by H_{n0}. Separation and the normalized other-core sum control the other cores. Erosion and capacity localization put the limiting charge on the limiting core boundary and force its potential to vanish inside. Its H1 trace and outgoing exterior Dirichlet uniqueness then force it to vanish outside, without interior nonresonance. The physical zero-trace energy estimate upgrades local L2 convergence to H1 convergence, yielding the final contradiction to the unit H^{-1} norm. The center-count bound and the unused auxiliary quantities are unnecessary for this particular estimate. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

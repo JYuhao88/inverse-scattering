@@ -1,0 +1,31 @@
+{
+  "accepted": true,
+  "fact_id": "b54a4d60d1ba89c6",
+  "undefined_symbols": [
+    "A_n+e_n+D_n",
+    "A_n+e_n+D_n+X_n",
+    "A_{2n}",
+    "A_{4n}",
+    "A_{8n}",
+    "D_{N0}",
+    "G+",
+    "H_{N0}",
+    "J>=10",
+    "O_Z(1/(r+|l-j|)",
+    "V_{2n}",
+    "V_{N0}",
+    "W_{2n}",
+    "W_{N0}",
+    "X_n+C",
+    "X_n+mu_n",
+    "X_{2n}",
+    "X_{N0}",
+    "d_{N0}",
+    "e_{2N0}",
+    "g_+",
+    "g_sigma",
+    "h_{2n}",
+    "mu_{N0}",
+    "p_{N0}"
+  ]
+}

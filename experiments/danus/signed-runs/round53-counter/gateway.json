@@ -1,0 +1,19 @@
+{
+  "accepted": true,
+  "fact_id": "8baf0ceada62b7a8",
+  "undefined_symbols": [
+    "C+",
+    "D_ij",
+    "E_d",
+    "E_d(x)",
+    "E_{-u_i}(x)",
+    "E_{-u}(x)",
+    "G_E",
+    "G_E(x,y)",
+    "O_r(l+1)",
+    "b_i+b_j",
+    "dS_u",
+    "iD_ij",
+    "u_j+b_j"
+  ]
+}

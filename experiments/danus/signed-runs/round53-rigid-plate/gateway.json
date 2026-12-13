@@ -1,0 +1,25 @@
+{
+  "accepted": true,
+  "fact_id": "e5a353153f349046",
+  "undefined_symbols": [
+    "A_{j-1}",
+    "B_{-1}",
+    "B_{100R}",
+    "B_{2R}",
+    "B_{j-1}",
+    "T+",
+    "U_E",
+    "U_O",
+    "X+",
+    "Y+",
+    "Z_E",
+    "Z_E(n)",
+    "Z_E+s",
+    "b_E",
+    "h_E",
+    "h_E(e)",
+    "w_E",
+    "w_E(X)",
+    "w_O"
+  ]
+}

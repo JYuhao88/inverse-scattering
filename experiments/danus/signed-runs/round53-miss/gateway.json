@@ -1,0 +1,17 @@
+{
+  "accepted": true,
+  "fact_id": "a9974c87eeed61c4",
+  "undefined_symbols": [
+    "A>=4",
+    "B+",
+    "H_{n0}(j)",
+    "J>=10",
+    "M_i",
+    "O_A((1+|h-j|)",
+    "a_{i+1}",
+    "a_{i-1}",
+    "a_{j+H+1}",
+    "a_{j+s}",
+    "a_{j-H-1}"
+  ]
+}

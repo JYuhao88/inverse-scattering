@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 establishes the required closed-shell and boundary-normal density by Green-function duality, finite-order extension, source trimming and elliptic convergence; the finite right inverses preserve arbitrarily small approximation errors while imposing the marked coordinates. Step 2 correctly retains the invertible shape-and-control system and protects K and the marks. Step 3 obtains uniform weighted bead-field bounds, giving vanishing contributions from all remote spheres and annuli. Step 4 justifies convergence of the volume errors and inherited-wall traces; its uniformly rescaled surface charts and H1 trace estimate also make the added-surface contribution vanish. The order of choices in Step 5 is compatible with the finite-dimensional adjustment, exact full multiplicity two, geometric size bounds and local estimates. The preserved planar patch supplies the asserted far-field obstruction and vanishing differentiation-stable subspace through the argument in be25f625b53c02a5. Both directly cited facts were read and their applications checked; neither statement contains an unproven conditional narrowing premise. The candidate statement is self-contained, and no hard-prohibition violations, critical errors or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

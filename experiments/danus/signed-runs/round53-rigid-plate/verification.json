@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The large-sphere estimates in 12d29493436ebd7c give the polynomial compact-source representation used only in the distant bands. The weighted argument of 567058a88a865cfc applies to the controlled real quadrature: smoothness makes every supporting wall normal equal to e, and compactness separates the unfavorable normals from the support height, providing the required negative transition levels without strict curvature. The parallel and reflected transport equations have the stated signs and residual orders. The buffered exterior tubes justify extension by zero, equality of wall traces, and the bilinear Green identities; the assumed local energy bounds control their residuals. Outgoing nonstationarity at the distant cutoffs proves the O tests. The off-shell Helmholtz iteration and near-shell transport estimates establish the Fourier extension, which removes the conjugate scattered contributions in the D tests; the stated directional exclusions remove the remaining unwanted incident terms. At the specular support, the leading wall amplitude is 2c times the ray integral and the phase Hessian is 2c R_E^{-1}. Stationary phase and division by -2ik yield the claimed -i*pi/k coefficient, with a real uniformly bounded b_E and the stated remainder. All five cited fact files were checked; the local arguments borrowed from c159a0148f7abb4a, d8c04e09f42f98b6 and 313b96de5cebf385 are reconstructed under the present hypotheses rather than invoking their stronger global conclusions. No prohibited citation, inherited conditional premise, external-paper reference requiring retrieval, or self-containedness defect was found. All conclusions are restricted to the stated fixed geometric and nonstationarity margins.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

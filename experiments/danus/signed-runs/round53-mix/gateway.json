@@ -1,0 +1,32 @@
+{
+  "accepted": true,
+  "fact_id": "f4b48bd2516a15a8",
+  "undefined_symbols": [
+    "A_{2M}",
+    "A_{2M}(j)",
+    "A_{2u}(i)",
+    "A_{8m}(j)",
+    "A_{8n}",
+    "A_{8s}",
+    "D_{n0}",
+    "H_n+mu_n",
+    "H_n+p_n",
+    "H_{n0}(i)",
+    "J>=10",
+    "M>=4",
+    "M>=8",
+    "W_{2n}",
+    "X+",
+    "dQ_m",
+    "d_{min(n,S)}",
+    "e_M",
+    "e_{2n}",
+    "mu_M",
+    "p_M",
+    "p_m+Y",
+    "p_n+D_n(j)",
+    "p_n+n",
+    "p_n+sqrt(eta)",
+    "p_{n0}"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. For sufficiently small rho, the grouping cutoffs have disjoint supports and equal one near the cores, so the repartitioned remainder has the required slab capacity bound and the inner-cell identities hold. The four cited facts were read and checked; their statements contain no prohibited conditional premises. The proof of 55f966b9fbc89a17 applies to the repartitioned remainder while retaining extraction of each core charge from the full physical charge. The support-based coercivity and moment tests in 57a9a90a435d6692 and a7ec0c6aef7bfbc4 apply to the remainder subcharges. The local-work argument of fbe9a67d6a179c80 extends to arbitrary centers and axial incidence as stated. The additional core interaction is bounded by the displayed sparse-counting estimate, and Young's inequality gives the exponents in (1). Weighted shell summation yields (2). The change-of-center estimate (3), the backward weighted estimate, and the separated-core sum give the asserted bound for V_n. The inequalities 1/16+3/4<1 and 1/16+1/2<3/4 ensure convergence and uniformity in the core supremum. Finally, the choice of n0 and sufficiently small rho permit all absorptions and yield both target bounds together with the signed subinterval estimates. No external-paper references require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

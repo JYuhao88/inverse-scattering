@@ -396,6 +396,7 @@ public import InverseScattering.SixtyDegreeResonance
 public import InverseScattering.SolidDefectSampling
 public import InverseScattering.SolidGapTraceProbes
 public import InverseScattering.SparseChannel
+public import InverseScattering.StarTailMass
 public import InverseScattering.SpectralBarrierVariance
 public import InverseScattering.SpectralModeLocalization
 public import InverseScattering.SpectralObstruction

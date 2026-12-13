@@ -1,6 +1,8 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[第五十二轮报告](round-fifty-two.md)给出[稀疏直管对任意单束入射的唯一性](round-fifty-two-tube.md)，保留参考体局部小容量条件，比较体任意。[真实远距聚焦](round-fifty-two-counter.md)说明单点一阶判据会失败。另见[强陷获与二重谱窗](round-fifty-two-rigidity.md)和[一般凸截面的角质量集中](round-fifty-two-coupling.md)。
+**后续进展**　[第五十三轮报告](round-fifty-three.md)允许[任意多个大实体](round-fifty-three-cores.md)，另证[星形比较体排除及局部谱窗](round-fifty-three-screen.md)。[真实双壁反模型](round-fifty-three-counter.md)说明任意预设有限点检查会被精确通过。另见[远端曲率代价](round-fifty-three-coupling.md)、[单片高频排除](round-fifty-three-rigidity.md)和[完整事实图](index.html)。
+
+[第五十二轮报告](round-fifty-two.md)给出[稀疏直管对任意单束入射的唯一性](round-fifty-two-tube.md)，保留参考体局部小容量条件，比较体任意。[真实远距聚焦](round-fifty-two-counter.md)说明单点一阶判据会失败。另见[强陷获与二重谱窗](round-fifty-two-rigidity.md)和[一般凸截面的角质量集中](round-fifty-two-coupling.md)。
 
 [第五十一轮报告](round-fifty-one.md)给出[稀疏直管对任意比较体的唯一性](round-fifty-one-tube.md)及二次方向范围上的严格矩阵证书。另见[任意固定参考体的高频谱窗](round-fifty-one-rigidity.md)、[凸旋转比较体的统一长度](round-fifty-one-coupling.md)和[双壁解调相位与反驳式审查](round-fifty-one-counter.md)。
 

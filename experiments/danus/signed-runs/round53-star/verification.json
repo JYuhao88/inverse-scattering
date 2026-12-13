@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statements of ff9f13f2f376a73d, b54a4d60d1ba89c6, f4b48bd2516a15a8, and 39ee519d51e8aeb8 were checked against their uses; their hypotheses match and none contains a prohibited residual-narrowing premise. Step 1 correctly obtains local capacity disappearance away from the possible exceptional plane and the limiting Helmholtz equation there. Step 2 establishes the uniform partner-field bound: the polynomial growth estimate and vanishing tail support volume yield exponential decay, and the star-shaped boundary sign in the multiplier identity rules out a nonzero bounded-center limit. Step 3 correctly uses the vanishing trace of P on the exceptional plane to eliminate the mixed flux, applies outgoing Rellich uniqueness, and obtains the contradiction with the limiting core's Dirichlet boundary. Compactness and axial reflection give the stated uniformity in incidence, and the zero-quadratic instance of 39ee519d51e8aeb8 supplies the certificate under its stated assembly hypotheses. No external-paper citations require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

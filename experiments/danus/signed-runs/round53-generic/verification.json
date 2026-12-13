@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The incident family is smooth through theta=0, consists of nonzero entire Helmholtz solutions, and has the stated ten real parameters after normalization. The constant-phase contradiction is valid even for real incident combinations: invariance along e cross t0 and decay force the rotated incident imaginary part to vanish; the real outgoing correction then vanishes, and projection of the compact obstacle boundary forces the incident field to vanish identically, a contradiction. The Green-function annihilator argument, nonconstant phase and quotient, and marked-kernel expansion establish independent boundary constraints. The dimension counts are correct: 65 marked constraints exceed 64 rank-failure parameters, and 22 site constraints exceed 21 illumination and line-position parameters. The cited finite-dimensional projection and countable-cover arguments therefore establish the simultaneous residual conclusions, including endpoint angles. Rational parallel lines detect every smooth exterior zero-surface patch. The residual absence of analytic boundary patches and the analytic-zero-set path-avoidance argument apply as cited. All three cited internal facts were read; the portions used match the proof's hypotheses, and their statements contain no prohibited conditional narrowing premises. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms that transverse confinement and the core-free local limits imply the uniform slab inequality (1). If (2) failed, normalization by sqrt(M_j^2+a*) would give local L2 and H1 bounds without assuming bounds on the comparison fields. The vanishing capacity hypothesis makes the comparison limit solve Helmholtz throughout the cylinder. Both possible normalization limits yield contradictions: c=0 contradicts the retained inner mass, while c>0 yields an entire extension of the core scattering field, contradicting the nonzero incident field's transverse constancy and zero core trace. The increasing slab masses must reach a peak near another mark. The counting hypothesis makes the proportion of indices excluded from any fixed-A growth estimate tend to zero, proving faster-than-exponential amplification. The cited polynomial comparison of M_i and M_j preserves this conclusion. All three cited facts were checked for the required statements and arguments; the portions used from 4c216223d11c715e require no star-shape assumption here. No prohibited conditional premises or other hard-prohibition violations were found, and no external-paper references require checking.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

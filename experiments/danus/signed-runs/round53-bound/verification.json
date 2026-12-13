@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement specifies its hypotheses, and the directly cited fact-graph statements contain no prohibited unproved narrowing premises. Fact f4b48bd2516a15a8 applies to the stated core geometry and supplies estimates for the repartitioned remainder at arbitrary axial centers. The maximizing boundary point supplies the required simultaneous vanishing of the value and axial derivative. The core-field kernel estimate follows from the negative-norm bounds and sparse counting. In the contradiction proving (2), the additional core work, relative to d_n H_n squared, is bounded by a constant times n^(-3/8)/sqrt(d_n), which tends uniformly to zero on the relevant scales. Thus the cited Fourier and strict-loss arguments extend to the regular charges, and the value-and-derivative reconstruction retains its strict contradiction. The zero-denominator case and axial incidence are handled consistently. The dyadic iterations provide the stated scale bounds without an axial-length restriction. For the core field, the resulting radial mean bounds and outer estimates preserve the hypotheses needed for angular-sheet exclusion; T >= b^(-8) makes the outer core contribution o(b). Finally, the nonconstant boundary arc yields an analytic inverse zero germ by the finite angular vanishing-order argument. The two cases for its starting radius are covered by the cited continuation proof and its explicitly explained zero-length initial-interval variant. All estimates used in the contradiction are uniform in the unrestricted quantities identified in the statement. No external-paper citation requires separate retrieval, and no hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

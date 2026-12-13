@@ -1,0 +1,4 @@
+'InverseScattering.star_tail_absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.star_tail_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.star_tail_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.star_screen_flux' depends on axioms: [propext, Classical.choice, Quot.sound]

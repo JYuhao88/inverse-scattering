@@ -1,0 +1,15 @@
+{
+  "accepted": true,
+  "fact_id": "4218c224f401f824",
+  "undefined_symbols": [
+    "A>=4",
+    "B+",
+    "J>=10",
+    "M_i",
+    "M_{i+s}",
+    "a_{i+1}",
+    "a_{i-1}",
+    "a_{l+1}",
+    "a_{l-1}"
+  ]
+}

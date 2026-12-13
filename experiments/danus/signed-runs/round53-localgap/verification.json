@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The four cited facts were read and their hypotheses and relevant estimates checked; no inherited unproven conditional premise was found. Sequentially, a9974c87eeed61c4 and center separation give superexponential growth of the maximal normalized slab mass. The polynomial normalization comparison in 4c216223d11c715e and the off-core recurrence locate its maximizer near a marked center and yield superexponential smallness throughout the axial cutoff transition. The local compactness statement of ff9f13f2f376a73d supplies uniform normalized local bounds for U, while b54a4d60d1ba89c6 confines K transversely. Consequently exterior agreement and the physical Dirichlet cutoff identity control both V and its gradient on all cutoff derivative supports, including fixed enlargements. The cutoff equals one on the maximizing slab within K, so its L2 norm is at least sqrt(a_i). Its support stays strictly inside the artificial cylinder, and the smooth physical obstacle's zero trace gives membership in H1_0(A_h) without regularity assumptions on the cylinder-obstacle intersection. Using V on both sides of K introduces no interface source; the stated L2 commutator therefore places the cutoff field in the Dirichlet operator domain. The spectral theorem bounds the spectral distance by the residual-to-norm ratio, which is smaller than every fixed exponential scale. This contradicts the assumed spectral gaps along any sequence negating the uniform capacity conclusion. The windows are disjoint by center separation. No external-paper citation or hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

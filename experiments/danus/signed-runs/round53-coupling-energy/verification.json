@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained and the proof passes sequential verification. The three cited facts were read and support the precise estimates used; their statements contain no prohibited conditional premises. The local surface estimate in c5bc103da3220b44 is proved independently of that fact's chamber hypotheses and applies here. Connectedness of the obstacle and its exterior gives connected boundary, and the separated-half-space gluing argument supplies the required wall path. The radial cutoff and disjoint-ball argument establish the upper and lower area bounds. The phase integration by parts uses a source-independent nonnegative weight, with uniformly controlled vector-field derivatives, and proves (4). Both subsequent first-variation tests have the stated curvature and cutoff bounds, yielding the upper area estimate C M R^(3/2). Combining it with c R^2/M gives R <= C_I M^4. All surface tests are supported away from the component's limiting cut. The low-frequency and bounded-radius cases are covered by enlarging C_I. No external-paper citations or hard-prohibition violations occur, and no errors or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

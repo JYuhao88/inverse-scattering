@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and the proof passes sequential verification. Step 1 establishes the Green-function asymptotics and uniform background solution bounds using the outgoing Dirichlet-to-Neumann operator, coercivity after a mass shift, uniqueness, and local elliptic regularity. Step 2 correctly proves decay of the oscillatory operator norm through its product with its adjoint, and transfers this estimate to the discrete weighted matrix by near-diagonal packing and separated-kernel estimates. Step 3 correctly normalizes and preconditions the single-layer equations; the self, background, and off-diagonal remainder estimates give an invertible identity-plus-small-norm system and the asserted weighted density convergence. Step 4 correctly expands the real radius modulation, controls quadrature and field errors, and eliminates the two oscillatory terms. The mesh scale and positive offset ensure disjoint balls with radii comparable to R^{-3}. The bounds also establish the stated density-family uniformity, smooth background-deformation uniformity, convergence up to the original wall in every fixed spatial derivative order, and strict nesting after increasing the outer offset. There are no external-paper or fact-id citations requiring reference checks, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

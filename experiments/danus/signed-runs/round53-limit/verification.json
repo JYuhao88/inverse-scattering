@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The five cited facts were read and their hypotheses and uses checked; none of their statements contains an unproven conditional premise. The signed estimates give positive normalization and compactness of the incident coefficients. Capacity cutoffs, the weighted regular-charge bounds, and the summable marked-charge tails justify the local field limits; the cutoff energy identity upgrades convergence to strong H1_loc. The restriction to K and its binary limiting ratio establish the claimed componentwise L2 and volume decay. Under the additional connectedness hypothesis, uniform decay of the volume of K minus D in unit cubes, together with Sobolev and the global energy identity, proves O is contained in D. The cited residual-shape result supplies the stated examples, including translations and rotations. No external-paper citations requiring retrieval or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

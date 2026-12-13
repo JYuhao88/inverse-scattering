@@ -1,5 +1,7 @@
 # Lean 4 formalization plan
 
+[Round fifty-three](audit-20261212/round-fifty-three.md) adds [StarTailMass](../InverseScattering/StarTailMass.lean). A local absorption step and a two-sided finite-window induction bound the central squared mass by the window cap times a geometric factor. A scalar identity records cancellation of the imaginary cross term. [Axiom reports](../experiments/devcloud/20261213T090038Z-f92e33be/lean-target-axioms.log) cover four lemmas. Compactness, the Dirichlet cutoff identity, homothety of capacity and distributional Green testing are separate inputs.
+
 [Round fifty-two](audit-20261212/round-fifty-two.md) adds [DyadicRadialMean](../InverseScattering/DyadicRadialMean.lean). The [four checked lemmas](../experiments/devcloud/20261213T081802Z-37230cb0/lean-target-axioms.log) establish the midpoint identity, a variance bound for arbitrary finite bisection trees, its level sum estimate and quantitative nonvanishing. The radial Fourier estimates, continuum limit, phase homotopy, holomorphic continuation and physical uniqueness are paper proofs.
 
 [Round fifty-one](audit-20261212/round-fifty-one.md) adds [AxialWork](../InverseScattering/AxialWork.lean). Its [four checked results](../experiments/devcloud/20261213T074029Z-2e594e57/lean-target-axioms.log) cover the work square, the two-sided bound, the growth inequality and the last rational strict margin. The Fourier estimates, integration, geometric exclusion, SDP separation and PDE proof remain on paper.
