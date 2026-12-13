@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The divergence and wall identities, cutoff estimates, capacity argument, and deduction of the matrix inequality are valid. The cited fact has no prohibited conditional narrowing. However, the final nonmatching argument cites a formula that requires an additional geometric hypothesis and does not state the inequality being used. The needed general inequality is present elsewhere in the same fact, making this a local citation repair, but the submitted proof fails the strict reference-checking rule.",
+    "critical_errors": [
+      {
+        "location": "Final paragraph: 'formula (2) of b6d81e57b668b036 with constant boundary phase R'",
+        "issue": "Formula (2) of the cited fact is a lower bound for d·J under the additional nearly round support condition x·n >= (1-delta)R. Neither alternative in the candidate statement assumes that condition. Formula (2) has no adjustable boundary phase or static-cost term and does not justify N-d·B<0 here. The general boundary-phase inequality described in this step is instead formula (A) in the cited fact's proof. Thus the explicitly cited formula is inapplicable, although the intended argument is supported by a different formula in the same source."
+      }
+    ],
+    "gaps": []
+  },
+  "verdict": "wrong",
+  "repair_hints": "Replace the final citation to formula (2) by formula (A) in the proof of b6d81e57b668b036. Explicitly specialize it to k=1 and the constant boundary function f=R, which is Euclidean 1-Lipschitz. Write p=integral n|q|^2 and J=integral [s j+n(x·j)], so B=J-Rp. Then h_R(omega)=max over x in the outer wall of (omega·x-R) <= 0, and formula (A) gives N-d·B+D_O(exp(-iR)q)/2 < integral h_R(omega)|omega-d|^2|A(omega)|^2 <= 0. The static cost is nonnegative, hence N-d·B<0, contradicting the proved positive bound for every nonzero shell mode."
+}

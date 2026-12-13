@@ -1,0 +1,22 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Restate the full inherited setting and hypotheses explicitly in the candidate statement, including the definitions of θ, P_n, P, U_n, k, and the incident directions, and the spectral-distance assumption. Retain 0b9a2eedbda50785 as the proof citation for convergence and the Newton-potential bounds. No additional mathematical repair was identified in the sequential proof.",
+  "verification_report": {
+    "summary": "The sequential proof checks pass when the hypotheses of fact 0b9a2eedbda50785 are imported. That fact supplies the asserted convergence and potential bounds, and its statement has no prohibited conditional premise. No external-paper references require checking. The submission nevertheless fails the mandatory self-contained statement requirement P6.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement: 'In the setting of 0b9a2eedbda50785'",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The statement imports essential assumptions and definitions without listing them: the smooth bounded connected domains S and D_n in R³ and their connected exteriors; the equilibrium potentials P_n and P and their local L¹ convergence; the uniform spectral-distance condition on H_n; convergence k_n→k and d_n→d of the frequencies and incident directions; the definition of θ through averaged equilibrium-potential tails; and the definition of U_n as the physical total for exp(i k_n d_n·x). These are substantive inputs to the cited convergence result and to the present proof."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "L+",
+    "T+",
+    "k_n+O(ε^(−1)",
+    "k_n+o(1)",
+    "w_{n,j}"
+  ]
+}

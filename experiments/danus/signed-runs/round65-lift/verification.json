@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The core certificate argument passes: the negative outer flux supplies the strict static-energy comparison; the wall calculation gives the stated diagonal and off-diagonal identities; and the constructions of G, Z, Z_b, and Z_far preserve the required projection and give strict positivity for sufficiently small positive parameters. The cited facts b6d81e57b668b036, 85645dee9fe29552, and aa5b8f07c45e8026 were read and checked. Their relevant identities support these steps, and their statements contain no prohibited residual-narrowing premises. No external-paper citations require checking. The plane-wave exclusion follows. However, the additional matching conclusion uses an undefined assembly hypothesis in the candidate statement, so the full submission fails the required self-contained-statement check.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement, final clause: 'for a complete assembled wall this rules out matching for any real incident direction'",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. Neither 'complete assembled wall' nor 'matching' is defined, and the statement does not specify how the arbitrary injective density row Q represents all possible matching fields. Fact aa5b8f07c45e8026 supplies this implication for a particular two-obstacle setup and its full complexified assembly, with geometric hypotheses and distributional compatibility conditions. The proof's citation identifies a valid application in that setup, but those conditions or an explicit replacement linking matching to the range of F are absent from the candidate statement. Thus the certificate and plane-wave conclusions are justified, while the scope of the final matching corollary is not self-contained."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "Either remove the final matching clause and retain the proved certificate and plane-wave exclusion, or make that corollary self-contained. One concise repair is to define the scattering match and explicitly assume that every such match produces a nonzero z and a nonzero scalar c with Fz=c exp(ik d·x) throughout D. Alternatively, state the two-obstacle hypotheses, full assembly conditions, and relation of Q to that assembly from aa5b8f07c45e8026. The existing citation then proves the required matching implication."
+}

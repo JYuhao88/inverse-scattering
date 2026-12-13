@@ -250,6 +250,7 @@ public import InverseScattering.MixedParityJet
 public import InverseScattering.MovingBallEstimate
 public import InverseScattering.NativeWeakShellActualInner
 public import InverseScattering.NestedFoldOrder
+public import InverseScattering.NewtonTail
 public import InverseScattering.NineFifths
 public import InverseScattering.NodalBridgeEnergy
 public import InverseScattering.NodalCandidates

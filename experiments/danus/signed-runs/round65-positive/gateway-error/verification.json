@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct under the stated hypotheses. Sequential verification confirms the exterior continuation and independence of the real and imaginary shell modes; the differential identity (3), wall flux (4), and div-curl boundary signs; and conservation of p and J together with the stated full-shell mass identity for N. The Lipschitz phase extension has the required boundary values, almost-everywhere unit gradient, and uniform asymptotics, giving the asserted exterior energy identity. Harmonic energy minimization yields a strict inequality: equality would require a constant leading harmonic far-field vector, inconsistent with the nonzero scattering amplitude and its vanishing vector factor at omega=d. The div-curl identity also establishes nonnegativity of the static form, with the stated approximation covering H^1 data. The constant-phase specialization, modal alternation formula, positive-semidefinite determinant bound including singular cases, and arbitrary-multiplicity exclusion all follow. The statement is self-contained. No external-paper or fact-graph citations require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

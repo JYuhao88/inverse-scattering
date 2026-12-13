@@ -1,0 +1,124 @@
+{
+  "goal_snapshot": {
+    "tokensUsed": 39503263,
+    "timeUsedSeconds": 133253,
+    "status": "active",
+    "updatedAt": 1797182823
+  },
+  "native_verifiers": [
+    {
+      "receipt": "experiments/danus/signed-runs/round65-cauchy/receipt.json",
+      "run_id": "20261213T170912Z_a8c7c2cfd227",
+      "verdict": "correct",
+      "tokens_used": 65741,
+      "log_sha256": "c516f3db0cd3f06915e4841047a4409ce657e2e2112552207b0267922272aae0"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round65-cauchy-data/receipt.json",
+      "run_id": "20261213T171112Z_9778a94f8a70",
+      "verdict": "correct",
+      "tokens_used": 68174,
+      "log_sha256": "56ad456b1ca8e844ede15c6aff92e45d5d70fb1d5699056ee39afd2dfda94a1a"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round65-counter/receipt.json",
+      "run_id": "20261213T170648Z_b3d80bf44670",
+      "verdict": "correct",
+      "tokens_used": 69943,
+      "log_sha256": "2f1435a4db7a616cdea6b05978518cfcc812727c30564043641344f019aea5e8"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round65-counter-exact/receipt.json",
+      "run_id": "20261213T171019Z_7e8347c2773b",
+      "verdict": "correct",
+      "tokens_used": 62231,
+      "log_sha256": "2a38e8055f28aed2089503651e685b36bba1d636e6babb3f022966e5d25f7f3e"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round65-counter-jets/receipt.json",
+      "run_id": "20261213T170329Z_d7a30267a076",
+      "verdict": "correct",
+      "tokens_used": 73405,
+      "log_sha256": "a7546cd72a7a9419535e05122b946a7f66371277a68b72e3dc0017f92f77340f"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round65-lift/receipt.json",
+      "run_id": "20261213T172022Z_76d41ac2084f",
+      "verdict": "wrong",
+      "tokens_used": 71252,
+      "log_sha256": "174bc4013aa180196ec65cbc511cc407b1ff8386c38b526c912affd2b4bfdb5e"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round65-lift-full/receipt.json",
+      "run_id": "20261213T172231Z_10cb296e8666",
+      "verdict": "correct",
+      "tokens_used": 62631,
+      "log_sha256": "fa9277fe220f520334a06e1feea760e17c16f333d969ef3b53bf90a58ec1d469"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round65-margin/receipt.json",
+      "run_id": "20261213T172521Z_6261f3fabd2d",
+      "verdict": "correct",
+      "tokens_used": 55492,
+      "log_sha256": "7a5548c7e5c422502553409c7d9bbab3103a4baef0362cc2f88bc53bc1a0ed39"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round65-newton/receipt.json",
+      "run_id": "20261213T170925Z_b91f12b350a4",
+      "verdict": "correct",
+      "tokens_used": 58429,
+      "log_sha256": "b78fa85567523f63257ad886e88281d9b42beec203f75373e8964cab190b62eb"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round65-positive/gateway-error/receipt.json",
+      "run_id": "20261213T170737Z_66545a6bc59f",
+      "verdict": "error",
+      "tokens_used": 40583,
+      "log_sha256": "f1786741e70ce8f4e457269c48e53909c204be573601e5f9371e89ac806a7a50"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round65-positive/gateway-error2/receipt.json",
+      "run_id": "20261213T170958Z_66545a6bc59f",
+      "verdict": "error",
+      "tokens_used": 39682,
+      "log_sha256": "201fbebf4860f1f4c3cc63b53f1c35e58b4ac1d5e3d6b9a24a63e13cbf223397"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round65-positive-uniform/receipt.json",
+      "run_id": "20261213T171240Z_2c75c73ec294",
+      "verdict": "correct",
+      "tokens_used": 45145,
+      "log_sha256": "6ca8af6dc73371ca1c5a3b90d9b166a85e86b6f2a1595b0b63440e5f096dbf40"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round65-scalar/receipt.json",
+      "run_id": "20261213T171810Z_b879ee6f4bb8",
+      "verdict": "correct",
+      "tokens_used": 64463,
+      "log_sha256": "4915f2330a980a9cc309d77f379a9fb58663da87078fe69e28bf20d358c3c5c4"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round65-tight/receipt.json",
+      "run_id": "20261213T171344Z_7d7e015c33ce",
+      "verdict": "wrong",
+      "tokens_used": 51351,
+      "log_sha256": "ea6b2243f01295b2f4d61101e5fb07ee4c0c5bfcbca4901fc05190a461f91073"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round65-tight-full/receipt.json",
+      "run_id": "20261213T171559Z_07443e9309cf",
+      "verdict": "correct",
+      "tokens_used": 52338,
+      "log_sha256": "cecd73e8a007dbacfb49095b5e8a3594e4a7cfc168b5a0f9966502a36fd89dc5"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round65-uniform/receipt.json",
+      "run_id": "20261213T172322Z_6261f3fabd2d",
+      "verdict": "wrong",
+      "tokens_used": 54107,
+      "log_sha256": "a6773ba63b8c559ee985c6004d3d753f36c5f4a19895cad615f23198d09d683a"
+    }
+  ],
+  "verifier_cli_total": 934967,
+  "verifier_cli_rounds_4_to_65": 57691476
+}

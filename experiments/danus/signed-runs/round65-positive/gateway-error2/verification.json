@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Rellich uniqueness and continuation give the shell eigenfunction and independence of its real and imaginary parts. The differentiated current identity, wall-flux calculation, curvature integration by parts, and div-curl identity have consistent coefficients and boundary orientations. The commutator argument and scalar Rellich identity establish conservation of p and J and the stated full-shell mass identity for arbitrary complex shell eigenfunctions. The Lipschitz extension of f has the required boundary values, almost-everywhere eikonal property, and uniform asymptotics, yielding the asserted flux at infinity. Harmonic energy minimization is strictly unequal: equality would give a constant harmonic leading coefficient, contradicting the nonzero scattering expression that vanishes at the incident direction. The div-curl identity also proves nonnegativity of the static form, with the stated approximation covering H^1 data. Taking f=R proves (2). The alternating dependence of J and the positive-semidefinite trace-determinant bound justify the two-plane criterion, including singular cases; Cauchy-Schwarz proves the arbitrary-multiplicity exclusion. The statement is self-contained. No external-paper or fact-graph citations require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

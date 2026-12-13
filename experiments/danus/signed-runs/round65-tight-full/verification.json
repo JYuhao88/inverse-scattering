@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Fact 0b9a2eedbda50785 was read: its hypotheses follow from the stated assumptions, its conclusions supply the required local convergence and Newton majorant bounds, and its statement contains no prohibited conditional premise. The stronger bound on theta gives a common spherical-average bound b<1/c. The distributional modulus inequality, spherical comparison, and two uses of the averaging bound yield the claimed contracting tail estimate for arbitrary open subdomains. Tightness and bounded Dirichlet energy give strong L2 compactness; vanishing local exterior volume and smoothness of S place limits in H1_0(S). The component truncation and connectedness argument correctly force bounded nonzero components to lose exterior volume. Independence of the real and imaginary parts, together with simplicity of the first eigenvalue, supplies three low modes. The boundary-strip cutoff argument transfers their span to H_n and contradicts its third-eigenvalue gap. Rellich uniqueness and the zero boundary of the common exterior establish containment of every matching obstacle. Proper containment along a subsequence supplies three modes inside D_n, contradicting lambda_3(S)>k^2 when assumed. All conclusions hold with the asserted eventual quantifiers. The statement is self-contained, no external-paper references require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

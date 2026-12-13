@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Fact 65aa7767dd3a98a9 supplies the stated Kato sphere identity, layer representation, and positive source inequality under matching hypotheses; its cited statement has no prohibited conditional premise. Sequential verification confirms inequality (1), the potential comparisons, and the weighted source-tail estimate. The equilibrium-potential energy identity gives strong local gradient convergence and the limiting zero boundary trace. The capacity cutoffs justify the exterior equation, and the source-tail estimate justifies the outgoing convolution limit, including at zero frequency. The boundary-strip estimates and the uniform interior spectral gap eliminate the interior limit, after which the energy identity gives strong local H1 convergence. The normalized blow-up argument establishes uniform boundedness of the Newton source potentials. Finally, splitting the wall measure into bounded and distant portions gives the averaged tail bound and the claimed bound for A. No external-paper citations require checking, and no errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

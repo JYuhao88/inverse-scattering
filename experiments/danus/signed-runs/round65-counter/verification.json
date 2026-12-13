@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement supplies its hypotheses and conventions. All five cited fact files were read; their relevant statements and arguments support the uses made here, and none introduces an unproven conditional narrowing. No external-paper citation requires retrieval. The finite dihedral symmetry preserves the construction, excludes nonaxial harmonics through degree N, and forces the asserted transverse tensor symmetries. The spectral convergence, radial normalization and tail bounds support the jet equations uniformly on the required zero sets. The three displayed limiting inner residuals have the stated coefficients and an invertible derivative. The two passage endpoints give opposite outer-residual signs, and the successive homotopies of the extended residuals preserve boundary exclusion, yielding nonzero Brouwer degree. Shell Green identities transfer the moments and radiation between the walls. Comparison with the normalized physical ball pressure gives the claimed pressure error; the optical phase adjustment preserves that error and all homogeneous equations. The single-layer scaling then gives the stated spatial derivative estimates. The small-ball scattered-field bound excludes every real plane-wave match, while injectivity and the simultaneous derivative-eigenvector argument exclude a nonzero derivative-invariant subspace. No critical errors, gaps, or hard-prohibition violations were found. Verification used only written mathematical reasoning and file reading, with no mathematical computation executed.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The divergence identity, solid-normal wall flux, and normalization integral are consistent. In the first alternative, the wall separation permits the stated nested cutoffs, and the Caccioppoli estimates control the flux error by a universal constant times R times the inner mass fraction divided by a. In the second alternative, the distributional modulus inequality and equilibrium-potential test give the claimed capacity bound on the inner normal derivative. The single-layer correction cancels the inner sheet source; Green identities and current conservation then justify the volume and flux comparisons with constants depending only on b,t. Taking all real unit directions yields the asserted joint bound on N and B. The Hermitian operator bounds imply the stated matrix inequality independently of eigenspace multiplicity. Both cited facts were read: b6d81e57b668b036 supplies the applicable wall identity, nonnegative static cost, and strict exterior inequality; 93940b01a3f2019b applies with the identity input matrix and injective derivative columns. The matching contradiction and full-eigenspace certificate follow. Neither cited statement contains a prohibited unproven narrowing premise, and no other hard-prohibition violation or external-paper citation requiring retrieval was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

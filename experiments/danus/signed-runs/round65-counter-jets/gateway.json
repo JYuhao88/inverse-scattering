@@ -1,0 +1,15 @@
+{
+  "accepted": true,
+  "fact_id": "ebf960b862f2acb2",
+  "undefined_symbols": [
+    "N+",
+    "Y_{l+1,m}",
+    "Y_{lm}",
+    "Y_{l−1,m}",
+    "c_{l+1}",
+    "c_{l+2}",
+    "c_{l−1}",
+    "j_{l−1}(R)",
+    "zY_{lm}"
+  ]
+}

@@ -2,6 +2,8 @@
 
 ## 14 December 2026 (Shanghai)
 
+The [round sixty-five build](20261213T171636Z-423799b4/run.log) passed 4,174 jobs. The [six axiom reports](20261213T171636Z-423799b4/lean-target-axioms.log) for NewtonTail list only propext, Classical.choice and Quot.sound. Both [source hashes](20261213T171636Z-423799b4/source-sha256) matched. The initial snapshot 20261213T171523Z-a7f9bca4 failed on an ambiguous power rewrite in the tail induction. Specifying the base and exponent corrected it. The previous TwistingRimPeriod import warning remains.
+
 The [round sixty-four build](20261213T164703Z-c679d2fa/run.log) passed 4,173 jobs. The [six axiom reports](20261213T164703Z-c679d2fa/lean-target-axioms.log) for RadialCurrent list only propext, Classical.choice and Quot.sound. The existing TwistingRimPeriod import warning remains. Both [source hashes](20261213T164703Z-c679d2fa/source-sha256) matched the local files.
 
 The [round sixty-three build](20261213T161550Z-7d45fcf9/run.log) passed 4,172 jobs. The [six axiom reports](20261213T161550Z-7d45fcf9/lean-target-axioms.log) for PhaseCapacityGap list only propext, Classical.choice and Quot.sound. The existing TwistingRimPeriod import warning remains. Both [source hashes](20261213T161550Z-7d45fcf9/source-sha256) matched the local files.

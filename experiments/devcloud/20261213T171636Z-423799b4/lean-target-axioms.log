@@ -1,0 +1,6 @@
+'InverseScattering.newton_escape_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.newton_tail_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.newton_tail_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.newton_tail_iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.newton_deficits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.newton_weight_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
