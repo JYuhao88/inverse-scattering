@@ -1,5 +1,7 @@
 # Lean 4 formalization plan
 
+[Round seventy-five](audit-20261212/round-seventy-five.md) adds [PortPhaseSeparation](../InverseScattering/PortPhaseSeparation.lean). The [two axiom reports](../experiments/devcloud/20261213T224110Z-167284e1/lean-target-axioms.log) cover a gain-independent margin and the residual bound from a common real line in a real normed space. The port estimates providing those inputs and the existence of separating tests remain analytic arguments.
+
 [Round seventy-four](audit-20261212/round-seventy-four.md) adds [CollarPressure](../InverseScattering/CollarPressure.lean). The [three axiom reports](../experiments/devcloud/20261213T221331Z-7bfba769/lean-target-axioms.log) cover determinant stability after independent normalizations, a remote mass bound and the weaker phase cost. The pressure limit, positive transfer measures, directional exceptions and geometric estimates use written proofs.
 
 [Round seventy-three](audit-20261212/round-seventy-three.md) adds [ChamberSeparation](../InverseScattering/ChamberSeparation.lean). The [five axiom reports](../experiments/devcloud/20261213T213355Z-d6eff7d5/lean-target-axioms.log) cover the two potential costs, square completion, the two frequency scalings and a quantitative mass contradiction. Exterior Sobolev estimates, trace arguments, the passage to physical fields and the global problem remain outside this module.

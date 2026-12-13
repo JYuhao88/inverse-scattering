@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The preliminary reductions extracted from 9eb70cb4326a025e do not use its additional determinant hypothesis; the matched-wall result in 2bc0f7aeb864fa20 supplies the required exposed-wall regularity. The chamber eigenfunction argument gives core inclusion, a positive lower frequency bound, and compactness of the minimizing normalized phase. The hypotheses of 95bc9592cc13d788 are then satisfied. The local finite-order argument in step 1 of 6bd9767f74e71dd8 applies equally on the exterior side and justifies the positive pressure integral on the prescribed port set. The local zero extension, pressure-measure estimate, and thin-layer energy iteration give the initial exponential amplification. With R=B L^2 delta, the normal-angle assumption and reference-surface geometry give the stated boundary sign without moving-wall curvature bounds. The resulting frequency monotonicity and three-ball estimate have a uniform interpolation exponent and only a logarithmic loss in L; their iteration proves the double exponential lower bound for the minimizing phase. Finally, propagation along balls scaled by physical-wall distance applies to every stated path and yields the required cost bound. The subsequence contradiction establishes constants independent of L. The cited statements contain no prohibited conditional narrowing, and no other hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

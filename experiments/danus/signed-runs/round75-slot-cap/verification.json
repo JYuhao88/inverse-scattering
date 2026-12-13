@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The cited facts aade8a6f8f05b3e0, 066c4d78a33684a5, and a8e7f372d84c645e supply the normalization and compactness estimates, circular-section propagation, and final amplitude obstruction used here; their statements contain no prohibited conditional premises. The terminal path gives the claimed exponential loss in H, and the contradiction assumption makes the cut-strip errors negligible after every fixed power-of-rho loss. The harmonic repair is valid on the bounded open product domain. Local zero Dirichlet membership and inward transport on the star-shaped domain justify the Rellich inequality without boundary regularity, yielding frequency monotonicity, a polynomial inlet lower bound, and uniform doubling. The finite-mode argument then contradicts the propagated section smallness. Both stated asymptotic exclusions follow from the resulting estimate. No external-paper citations require separate verification, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

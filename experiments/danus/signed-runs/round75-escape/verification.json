@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement is self-contained, and no hard prohibition is triggered. Fact 99407f2ec504cbb2 was checked together with the supporting geometric and local frequency arguments it invokes; the reused ingredients do not require its common-exterior accessibility assumption. The flux identity, spherical Hankel estimates and mode splitting establish (1), and propagation followed by truncation and Faber–Krahn gives the large-norm side's alternative (II). For a small-norm side with a short path, the pressure-measure argument and high-degree spherical harmonic contradiction establish (2), with sufficient margins between the stated powers of g. Thin-gap amplification dominates both the pressure loss and the common-field bound. The small side cannot support this amplification for any phase, so the other side satisfies the uniform lower bound over all phases in (I). Balancing the signs of one phase, propagating its normalized smallness from b, and applying Faber–Krahn to the two disjoint truncated sign sets establishes the two-ball volume on that same side without double counting. The final case split and the particular assertion follow with common constants depending only on R, K, a and eps.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

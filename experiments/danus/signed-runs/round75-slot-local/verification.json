@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Fact 99407f2ec504cbb2 has the required shallow-gap hypotheses and supplies the common-exterior bound, normalized chamber-mode bounds, and the stated max-inside-min phase estimate. The path-cost estimate and contradiction sequence make terminal smallness dominate both the bore length and every fixed power of its radius. The cylinder arguments cited from 066c4d78a33684a5 and a98a2e03fa01b486 use only the local circular geometry and bounds available here; their separate reference-domain and inlet-volume hypotheses are not used in those steps. The boundary lifting admits a weak harmonic correction bounded by the small disk data. Local homogeneous Dirichlet conditions then justify cutoff energy estimates and subharmonicity of the squared zero extension. An offending point supplies a uniform bulk-mass lower bound without an inlet-volume assumption. Star-shapedness permits the inward variational deformation, giving the frequency and doubling estimates needed for the finite-mode contradiction. These estimates are uniform over individual witnesses, so arbitrary unions and overlaps introduce no additional requirement. Finally, phase selection, sign truncation, and Faber-Krahn yield the claimed two side-counted volume bounds with the stated epsilon loss. All three cited fact statements were checked for applicability and inherited conditional premises; no hard-prohibition violations or external-paper citations requiring retrieval were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

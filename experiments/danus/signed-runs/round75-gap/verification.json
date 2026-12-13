@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The statement specifies its hypotheses, and the cited internal facts support the particular estimates used without requiring their stronger port-observability hypotheses. Equation (1) in the proof of 9d744a3712fe24ed supplies fixed tests and a uniform real-phase moment lower bound on B. Fact 95bc9592cc13d788 supplies both bounded total absolute pressure and vanishing pressure integrals on sets whose M-mass tends to zero. Small residuals force the real and imaginary parts of v to be independent. Compactness of orthonormal bases preserves a real two-plane in the limiting eigenspace, and the cited moving-depth estimate is uniform over its unit combinations by linearity. Every corresponding unit combination on Q is a positive multiple of a unit phase of v, so the B moments give a uniform positive lower bound for N t W(B). The two-plane hypothesis applies to the limiting plane at every index, even when the coefficients and selected set vary. Positivity of the transmission measures controls the integrated approximation error by o(1) W(A_j). Under the first ratio alternative, N t W(A_j) tends to infinity while the pressure integral stays bounded. Under the second, it remains bounded below while the pressure integral tends to zero. Both contradict the residual bound. The cited matching argument supplies an admissible v with zero residual and proves the final exclusion. The internal-reference chain checks reveal no prohibited conditional premises; no external-paper references require verification.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

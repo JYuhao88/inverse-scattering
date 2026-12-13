@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Fact 95bc9592cc13d788 applies to the stated moving exteriors and supplies both the uniform pressure mass bound and the restricted-measure limit. The local finite-order argument in step 1 of 6bd9767f74e71dd8 applies on the exterior side: each real phase is nontrivial by its incident behavior at infinity, and its boundary normal derivative has a surface-null zero set. These facts justify the fixed finite family of tests and the uniform phase separation (1). The normalized eigenfunction argument establishes compactness and the moving-depth asymptotic (2) for arbitrary open Q using the stated sandwich, zero extensions, a boundary barrier, and regularity on smooth inner parallel domains. The collar satisfies the hypotheses of 8c3ec38fd0644b5f; positivity and the exact representation control all moment errors relative to W_j. The limiting unit mode belongs to an eigenspace of D with frequency in the prescribed closed band, so the assumed transfer test applies in every experiment, even when its frequency differs from the limiting frequency. The constant test controls N t W_j, while rotation perpendicular to b and (1) give a positive residual bound. Together these yield the claimed estimate with min_j W_j, without a lower transmission bound or a bound on the number of ports. The zero mode, entry-point sufficient condition, and stated matching consequence are also justified. All four cited fact files were checked; none of their statements contains a prohibited unproven narrowing premise. No external-paper citation requires separate retrieval, and no hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

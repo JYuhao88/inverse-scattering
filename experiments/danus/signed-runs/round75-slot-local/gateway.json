@@ -1,0 +1,19 @@
+{
+  "accepted": true,
+  "fact_id": "821c3da8463282f1",
+  "undefined_symbols": [
+    "A>=1",
+    "B>=10",
+    "B_{R+4}",
+    "B_{pi/K}",
+    "B_{pi/k}",
+    "B_{r0/4}(p)",
+    "B_{r0}(p)",
+    "J+",
+    "J_G(x)",
+    "J_{Omega_i}(x)",
+    "J_{Omega_i}(z)",
+    "L+",
+    "X_i"
+  ]
+}

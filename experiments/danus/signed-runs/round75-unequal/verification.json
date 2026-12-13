@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The sequential mathematical argument is valid under the geometric and analytic hypotheses imported from 9d744a3712fe24ed. Both cited facts were checked; neither contains an unproven conditional narrowing, and no external-paper citation requires checking. The pressure convergence supplies both bounded total pressure and vanishing pressure on sets of vanishing M-mass. The two-plane extraction, uniform transfer estimate, phase representation, and both transmission-ratio contradictions are justified. However, the candidate statement does not list its imported hypotheses and therefore fails the required self-contained statement check.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement, opening sentence importing the geometry from 9d744a3712fe24ed",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The phrase 'Use the same fixed D,Gamma,k0,K and delta geometry of E,Q,P, physical q_E and dM ... as in 9d744a3712fe24ed' imports substantive assumptions without listing them. These include the ambient dimension, regularity and connectedness assumptions on D and E, the domain sandwich conditions, the common-wall and normal conventions, the frequency range, and the definitions of the physical pressure, weighted measure, and collar transfer. The precise fact citation makes these assumptions recoverable, but does not supply the explicit hypotheses required by P6."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "Expand the statement to include the geometric and analytic setup from 9d744a3712fe24ed: work in R^3; specify D, Gamma, signed distance and projection, 0<k0<=k<=K and real unit incident directions, 0<delta<delta0, the regularity and sandwich conditions on E and Q, the common wall P and normal orientations, and the definitions of q_E, dM and T_y. Keep the fact citations as justification for the pressure and moving-depth estimates. No change to the two-plane or transmission-ratio argument is needed."
+}

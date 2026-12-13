@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 supplies compatible geometric refinements of ad9d03cd9fe9781e, preserves its conclusions, and establishes the stronger exterior-path bound using the unchanged middle band. Step 2 establishes coercivity, positivity, and the relative lower-cut estimate; comparison then proves uniform concentration on the four limiting directions. The pressure-measure limit implies the asserted vanishing mass of small mean-displacement sets. Step 3 establishes exponential suppression across the upper plate and the boundary derivative estimate. Step 4 supplies a competing positive lower bound through the selected mouth; choosing the fixed patch distance sufficiently small makes the normalized error vanish for every permitted collar-depth sequence. This proves single-direction concentration on the fixed positive-mass patches. Continuity on each connected port and compactness of probability measures establish the mixture assertion, and the distinct transverse dipole evaluations establish the absence of a common limiting response. Step 5 bounds the projected eigenfunctions and makes their patch derivatives vanish by a final collar-depth-independent choice of the plate thickness. The exterior-pressure limit and Cauchy uniqueness give the contrasting positive exterior integrals. The statements and relevant proofs of all three directly cited facts were checked; their hypotheses fit these applications, and none contains an inherited unproven conditional premise. No external-paper citations require retrieval. No hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

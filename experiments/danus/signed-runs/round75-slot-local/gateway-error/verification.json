@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Fact 99407f2ec504cbb2 supplies the stated uniform exterior bound and the required max-inside-min phase-norm lower bound under the present hypotheses. The cylinder estimates in 066c4d78a33684a5 and a98a2e03fa01b486 apply using precisely the local properties identified in the proof. The small harmonic boundary correction gives a locally homogeneous Dirichlet harmonic function; an offending point supplies a fixed bulk-mass lower bound through subharmonicity. The inward-variation frequency argument then supplies uniform doubling and a polynomial inlet-mass lower bound without an inlet-volume hypothesis. This contradicts the superpolynomial smallness of every fixed transverse mode. The estimates remain valid when rho does not tend to zero and apply to any witnessing inlet, so arbitrary unions and overlaps cause no loss. The concluding phase selection, truncation, and Faber-Krahn argument yield the claimed two labelled volumes. The cited fact statements contain no prohibited unproven conditional premises. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
