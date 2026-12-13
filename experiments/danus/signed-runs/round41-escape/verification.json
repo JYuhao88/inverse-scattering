@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The layer identities and independence argument give the resonance-dependent dimension bound, and the boundary-system analysis excludes rank two, including the zero-parameter exceptional case. The full assembly transfers this obstruction to the two-body problem. For assembly dimension two with injective B, the kernel cases, commutativity argument, perturbation forms and block factorization establish the claimed constructive alternative. The three cited facts were read and apply as used; no prohibited conditional premises or external-paper references requiring retrieval were found. Analytic continuation of the far amplitudes supports the open-window assertions.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement specifies the full assembly and its geometric and physical hypotheses. Fact aa5b8f07c45e8026 supplies the injective interior realization, the trace-to-far-field identities, and the equivalence between the real unit first-order relation and an actual match under precisely these hypotheses. Injectivity on ker B justifies the coordinate normalization. The proof of Q>0 is valid: a nonzero kernel field has normal derivative nonzero on a dense open subset of the wall by boundary Cauchy uniqueness, so a hypothetical equality G_0 v=Vy would force every wall normal into one fixed complex line, contradicting the support normals of a bounded smooth solid. This also covers open observation windows through analytic continuation. The real least-squares formulas, characterization of the matching branch, and uniqueness of its direction are correct. In every other case the stated scalar perturbation produces psi(t)>0. The block products, including the unconjugated beta_j in R_j, give the required off-diagonal sums and the stated positive Schur complement. Consequently L>0 and Z>0, with the required diagonal sum; inverse congruence restores the original coordinates. The zero-dimensional kernel case is included. Finally, conjugation invariance of the full assembly makes its rank-one radiation range invariant under the antipodal conjugation involution. Facts 13e8ddc50530b074 and c4419722e27a0b69 exclude the resulting physical amplitude dependence in cases (i) and (ii), respectively, with the claimed uniformity in direction and comparison solid. All three cited fact statements were checked for applicability and inherited unproven conditional premises; none were found. No external-paper citations require retrieval, and no hard-prohibition violations were identified.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,29 @@
+{
+  "accepted": true,
+  "fact_id": "529b3d3b34d088d7",
+  "undefined_symbols": [
+    "(r,y)",
+    "(t,y)",
+    "G_D",
+    "G_O",
+    "K_{D,j}",
+    "P+",
+    "S_O",
+    "T_{D,j}",
+    "T_{O,j}",
+    "W+",
+    "dS_omega",
+    "k_N",
+    "k_N+o(k_N^(-2)",
+    "nu_I",
+    "nu_{I,j}",
+    "p_g(x)",
+    "p_{g_0}",
+    "q_I",
+    "q_I(R(y)",
+    "q_O",
+    "q_{N,alpha}(y)",
+    "u_tt+u",
+    "u_tt+u+(kr)"
+  ]
+}

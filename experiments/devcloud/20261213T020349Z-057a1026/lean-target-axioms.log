@@ -1,0 +1,7 @@
+'InverseScattering.wave_moment_first_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.wave_coordinate_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.wave_moment_helmholtz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.wave_moment_resonant_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.wave_rellich_vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.wave_moment_absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.wave_moment_zero_projection' depends on axioms: [propext, Classical.choice, Quot.sound]

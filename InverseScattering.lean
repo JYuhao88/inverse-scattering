@@ -327,6 +327,8 @@ public import InverseScattering.SupportCapTransport
 public import InverseScattering.AffineLayerRank
 public import InverseScattering.ShellRankVariation
 public import InverseScattering.LocalJetIsolation
+public import InverseScattering.WaveMoment
+public import InverseScattering.RadiationCertificate
 public import InverseScattering.RadialPressurePhase
 public import InverseScattering.RadialResponse
 public import InverseScattering.WallJetBudget

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified all six proof steps in textual order by text-only reasoning. Step 1 establishes the stated sphere-operator bounds, Hankel multipliers, and seed formulas. Step 2 correctly derives the outgoing-ray evaluation, including the source sign, boundary correction estimate, and nonstationary-phase exclusions. Step 3 provides an invertible real-linear interpolation system; the polynomial replacement preserves its uniform invertibility, reality, degree bound, and parameter estimates. Step 4 uses those estimates to justify both scalar corrections and the exact optical balance, while controlling the full angular cross moments. Step 5 correctly realizes the polynomial Cauchy data in a thin analytic shell: the degree-dependent Laplacian bound gives uniform propagation estimates, the first nodal graph defines the inner solid, and the sign-definite eigenfunction establishes a simple first eigenvalue. The distributional boundary signs agree with the cited assembly, giving m=1. The continuation argument excludes an actual common plane-wave match in every direction. Step 6 correctly reduces the scalar SDP to the minimum 1-|K|/M and establishes the claimed contrast for every positive sampling rule of total weight 4*pi. Read both cited facts, aa5b8f07c45e8026 and 55b4ac26c9341611: the assembly and SDP definitions agree with their use, the transport adaptation is justified in the submitted proof, and neither cited statement contains a prohibited conditional premise. There are no external-paper citations requiring retrieval, no hard-prohibition violations, and no unresolved errors or gaps.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

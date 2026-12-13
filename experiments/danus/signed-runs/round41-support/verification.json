@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms independence of the distinct plane waves and density of the nonzero normal derivative by the stated zero-extension and continuation argument. The polynomial relation gives the displayed differential identity with the correct sign. The boundary Hessian and tangential divergence formulas yield the transport equation, and taking real parts after multiplication by the conjugate normal derivative gives div_Gamma(|q|^2 W)=0 for complex F, including at zeros of q. The supporting cap has positive normal component; its nonnegative integral forces the normals into the largest-eigenvalue eigenspace. If that eigenspace were proper, the constant tangent vector produces an unbounded straight line in the compact maximizing set, a contradiction. Thus H is scalar, the boundary equation forces b=0, and evaluation at a support direction forces the scalar to vanish. The nine-dimensional parametrization of spherical polynomials and equality of real and complex evaluation ranks are valid. Rellich uniqueness applies to the outgoing correction on the connected exterior. The cited facts 80bc58128ff98bc0 and aa5b8f07c45e8026 were read and contain no prohibited conditional premises. The latter supplies the required physical-tuple decomposition, amplitude identification, separating readings, and positive rank-one arrows under the stated geometric exclusions. Consequently every nonzero column dependence produces a nonradiating incidence on its actual support. The asserted injectivity, rank lower bound, and bounds on directions in quadratic zero sets follow, including for arbitrary finite sets of matching directions. No external-paper citation requires checking, and no hard-prohibition violation or unjustified hypothesis omission was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

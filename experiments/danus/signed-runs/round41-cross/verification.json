@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified all five proof steps in textual order. The statement specifies its hypotheses and assembly completely. The cited fact d2bdc43b5f38550b supplies the preliminary exclusions, finite dimensionality, injectivity, and physical matching criterion; its statement contains no prohibited unproven conditional premise. Step 1 correctly derives the one-wall maps with the stated jump and far-field conventions, proves positive definiteness of M without assuming injectivity of B, and justifies both open-window observations and simultaneous generic 2m-point sampling. Step 2 correctly factors the positive semidefinite arrow matrix and proves the sum-of-squares identity, retaining the residual term needed for singular B. Step 3 correctly uses Green's identity, the conserved currents, and the stress tensor to extend the first-order boundary equations throughout D; the signs and positivity argument are consistent. Step 4 uses functional independence to eliminate the residual matrix, prove commutation, and obtain exactly rank X distinct real unit matching directions and their physical tuples. Step 5 correctly separates the zero-functional subspace from trace-one positive semidefinite matrices, normalizes the resulting positive definite certificate, and derives precisely the stated block constraints and converse. The prescribed-direction and normalized feasibility claims follow. No external-paper citations require retrieval, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

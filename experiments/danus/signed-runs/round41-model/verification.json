@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified all six proof steps in textual order. Step 1 establishes the sphere operator bounds with the stated normalization and seed values. Step 2 correctly constructs the outgoing collar parametrix, controls its boundary correction, and obtains the signed finite-direction evaluation formula. Step 3 gives an invertible real-linear interpolation system: the negative-side coefficients are recovered first, followed by the positive-side coefficients. The polynomial replacement preserves the limiting map and supplies real analytic data of degree O(k), with the required uniform bounds and parameter dependence. Step 4 uses those bounds to solve both full-sphere energy constraints by monotonicity and continuity; the prescribed forward value gives the optical identity, while the full cross moments tend to zero after normalization. Step 5 controls inward continuation uniformly on the polynomial spaces, constructs the simple first nodal surface, and obtains a connected analytic shell whose sign-definite eigenfunction realizes the first eigenvalue. The distributional wall signs agree with the cited assembly, and disjoint walls together with simplicity give m=1. The continuation argument correctly excludes every physical single-plane-wave match. Step 6 correctly reduces the scalar SDP to 1-|K|/M and proves the claimed contrast for every positive weighting of the finite receivers with total weight 4*pi. The statements of internal facts aa5b8f07c45e8026 and 55b4ac26c9341611 were checked for applicability and prohibited conditional premises; neither introduces such a defect. No external-paper citation requires verification. The statement supplies its hypotheses, and no hard-prohibition violation, critical error, or substantive gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

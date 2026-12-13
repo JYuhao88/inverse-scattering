@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement is self-contained. The translation and rotation actions agree on outgoing and reflected incoming amplitudes, and the polynomial-density argument establishes the required single-column and independent two-column density. The operator P induces exactly the same elliptic operator on pulled-back ellipsoid traces and amplitudes. The analytic-vector estimates, annihilator argument, and finite-dimensional graph argument justify spectral projection and smooth trace density on the ellipsoid. Analytic continuation of point-source pairings and the flat-source cutoff construction correctly transfer density to the whole outer boundary. Coefficient conjugation gives the real independent case; the Herglotz identity has the correct normalization and proves sufficiency in the proportional case, with necessity following by continuity. Dirichlet-to-Neumann continuity establishes the Cauchy-graph assertion. The concentric ellipsoid example proves strict geometric enlargement beyond enclosing balls. The cited fact 7e78e92dd4bd3f57 supports the invoked amplitude identity and contains no prohibited conditional narrowing in its statement. No external-paper references or hard-prohibition violations were found. Equality of obstacle far fields is not used or needed.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

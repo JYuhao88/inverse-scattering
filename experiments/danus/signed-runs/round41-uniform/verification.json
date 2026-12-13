@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms the characteristic cancellation and both Green identities, including their boundary signs and exact-resonance coefficients. The stress-tensor argument proves the normal-trace cluster bound on any fixed smooth bounded domain. Its dual estimate controls the far spectral coefficients uniformly, while the second Green identity controls the near coefficients; choosing epsilon proportional to k/|z| absorbs the volume term and gives the asserted bound without spectral separation. Connectedness supplies the Poincare consequence for real directions. At fixed positive k, the nonresonant recovery is independent of z and the resonant boundary moments are linear in z, giving affine recovery on the stated finite-dimensional spaces. The Dirichlet-eigenmode example establishes the necessity of complex-parameter growth at resonance. Both cited facts were inspected: their relevant hypotheses and assembled-field regularity support the applications, and neither introduces an unproven residual-narrowing premise. No external-paper citations require verification, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

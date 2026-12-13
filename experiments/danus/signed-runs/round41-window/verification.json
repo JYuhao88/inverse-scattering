@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and all four proof steps pass sequential verification. Step 1 establishes the local operator-norm outgoing resolvent limit using the spherical boundary operator and Fredholm invertibility. Step 2 correctly obtains a finite Hilbert-Schmidt-valued spectral measure, proves its uniform weak-type Cauchy-transform estimate, and derives the unit-frequency-window bound C K^3/u. Step 3 gives the direction-uniform normal-derivative estimate and the asserted superlevel length bound. The statement of cited fact 55b4ac26c9341611 was checked directly: its hypotheses, amplitude normalization, quantitative inequality, and exact-rank implication match their uses here, and it contains no prohibited unproven conditional premise. Step 4 correctly chooses frequency thresholds and constructs one measurable exceptional set independent of direction; containment in a fixed superlevel controls even windows crossing thresholds. The complementary geometric case follows by contraposition of the cited exact-rank implication. Equality of the full complex amplitude preserves delta, so no assumption on a matching second body is needed. No external-paper citations require checking, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms the semidefinite factorization and residual identity, the quantitative boundary-to-volume estimate, the weighted commutator and interpolation bounds, and the Fourier extraction of a real unit direction with the stated constants and rank-dependent exponent. The zero-residual case follows by the stated finite-dimensional compactness argument. The lower bounds and strict dual certificate follow with the claimed normalization and margin. Both Neumann-based sufficient conditions yield the stated positive lower bounds. The cited fact aa5b8f07c45e8026 was read and supports the separating observations, injective physical assembly, and correspondence between matches and rank-one zeros; its statement contains no prohibited unproven conditional premise. No external-paper references require checking. No errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

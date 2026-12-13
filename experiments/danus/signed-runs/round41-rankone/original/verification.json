@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The proof fails at the explicit certificate construction because of a complex-conjugation error. The normalization, positivity argument for Q, real least-squares alternative, and scalar parameter selection are valid. The three cited facts have matching hypotheses and conclusions and contain no prohibited conditional narrowing in their statements. They support the physical interpretation and geometric obstructions, but the displayed construction does not establish a strictly positive certificate as written.",
+    "critical_errors": [
+      {
+        "location": "Strict construction: definition of R_j and the displayed Schur complement of L",
+        "issue": "With the stated row R_j=-(conjugate(beta_j),h_j*)/sqrt(t), the lower-left block of sum_i R_i*R_i is H_0 conjugate(beta)/t. Consequently the actual Schur complement of L is gamma-t-(conjugate(beta))* Q_t^{-1} conjugate(beta), rather than gamma-t-beta* Q_t^{-1} beta=psi(t). These expressions need not agree for complex Hermitian Q_t. More explicitly, writing C=Im(Q_t) entrywise and using the real vector d_t and beta=Q_t d_t, the actual Schur complement equals psi(t)-4(C d_t)* Q_t^{-1}(C d_t). The hypotheses and normalization do not impose C d_t=0, and psi(t)>0 alone does not control this additional nonnegative subtraction. Thus the asserted positivity of L, and hence the claimed strict certificate and its eigenvalue bound, are not proved by the stated construction. This is a conjugation error, not a failure of the inverse identity itself."
+      }
+    ],
+    "gaps": []
+  },
+  "verdict": "wrong",
+  "repair_hints": "Replace R_j=-(conjugate(beta_j),h_j*)/sqrt(t) by R_j=-(beta_j,h_j*)/sqrt(t). The Hermitian top off-diagonal sums remain -K_j because Re(beta)=a. With this corrected row, the lower-left block of sum_i R_i*R_i is H_0 beta/t, so the stated Schur-complement computation gives exactly psi(t)>0. Then the proposed diagonal addition yields Z>0 and the claimed eigenvalue bound; retain the existing coordinate congruence and cited geometric consequences."
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct, checked in its written order. The cutoff exists because D has nonempty interior, and its support has positive distance from Gamma. The spherical-coordinate formula is valid on a fixed radial interval bounded away from zero. The angular parametrization has an integrable endpoint derivative, so integration by parts gives the stated uniform oscillatory bound, also for derivatives of chi. Differentiating the demodulated convolution therefore proves (3), including the required normal-trace bounds. The bilinear Green pairing vanishes for two outgoing exterior solutions, while the interior source equation gives J(p, partial_nu p) = -1 with the stated orientation. This establishes (2) with constants depending only on D. Connectedness of Gamma supplies the mean-zero Poincare inequality; the displayed tangential and normal identities then control the first two terms of (1). The outgoing flux identity has the correct sign and normalization, and yields ||F||^2 <= ||h|| (k^{-1}||j||), completing (1). Exterior uniqueness gives the zero-field conclusion. Substitution w = -s gives j = partial_nu p - q and hence the asserted lower bound for ||q||. No step requires an interior resolvent, a nontrapping hypothesis, or the total field to be outgoing; the conclusions do not identify the two normal traces of a glued layer. The statement is self-contained. There are no external-paper or fact-graph citations to check, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

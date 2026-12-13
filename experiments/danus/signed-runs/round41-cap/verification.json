@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 constructs analytic strictly convex nested walls and a sign-definite shell eigenfunction, establishing simplicity and the first Dirichlet eigenvalue. Step 2 has consistent distributional and normal-jump signs; its finite harmonic formulas produce the stated common Herglotz incidence, genuine scattering solutions, and one-dimensional complete assembly. The continuation argument correctly excludes every individual real plane-wave match. Step 3 gives the correct sphere multipliers and asymptotics. Its explicitly displayed divergence identity and outgoing flux estimate provide a uniform exterior bound on the inner walls, justifying the transfer of the full angular tests. Step 4 correctly computes the energy, mixed products, and scaled forward balance. The frequency root is continuous, and the opposite endpoint signs in the remaining parameter establish both exact equalities simultaneously. Step 5 legitimately takes a diagonal sequence because all preceding estimates are uniform in the compact parameter family for each fixed N. It yields both normalized directional limits, the radial smooth-norm estimates, and convergence of the incidence measures with total variation norms tending to one. The normalized feasible points and strict positivity at each fixed example follow from aa5b8f07c45e8026. That fact and its assembly predecessor were read; their hypotheses apply and their statements contain no prohibited unproven conditional premise. No external-paper references require checking. No hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

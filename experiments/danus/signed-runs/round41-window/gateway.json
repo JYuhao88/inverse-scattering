@@ -1,0 +1,19 @@
+{
+  "accepted": true,
+  "fact_id": "c4419722e27a0b69",
+  "undefined_symbols": [
+    "(k,d)",
+    "K+",
+    "K>=1",
+    "K>=2",
+    "K_{ceil M+1}",
+    "K_{n+1}",
+    "M+",
+    "P+",
+    "R_chi",
+    "R_chi(k²+i0)",
+    "R_chi(lambda+i0)",
+    "R_chi(z)",
+    "dE_H(t)"
+  ]
+}

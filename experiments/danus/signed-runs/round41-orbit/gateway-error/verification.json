@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes verification in textual order. The statement is self-contained. Coordinate changes preserve the amplitude dichotomy, and the nonvanishing argument is valid. Polynomial multiplication and angular differentiation establish the required complex amplitude density. The operator P induces exactly the same elliptic operator on pulled-back ellipsoid traces and amplitudes. The analytic-vector estimates, annihilator argument, and finite-dimensional graph argument justify spectral projection and smooth trace density on the ellipsoid. Analytic continuation of source pairings and the smooth extension argument establish density on the whole outer boundary. Coefficient conjugation yields the real independent case, and the correctly normalized Herglotz identity proves sufficiency in the proportional case. Continuity gives necessity and the Cauchy graph assertions. The explicit nested ellipsoids establish strict geometric enlargement. The cited fact 7e78e92dd4bd3f57 supports the identities used and passes the conditional-premise chain check. No external-paper citations require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

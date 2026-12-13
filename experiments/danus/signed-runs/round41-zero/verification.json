@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The three cited fact-graph entries were checked against their uses and contain no prohibited conditional premises. Real normalization and nontriviality of the exterior imaginary parts are justified. The harmonic lift, Kelvin transformation, and frequency identity establish finite boundary vanishing order; the subsequent Taylor argument excludes exposed tangencies, while the Hessian comparison excludes transverse intersections. The topology then yields strict nesting and a connected shell. The distributional signs correctly identify E with the full shell eigenspace. Rigid derivatives supply 6-h independent nonradiating modes, and the original tuple supplies nonzero radiation, proving m >= 6-h+rho with rho >= 1. The symmetry argument and the separate exclusions of nonconcentric and concentric balls establish h in {0,1} and the stated multiplicity bounds. The statement is self-contained, no hard prohibition is violated, and there are no external-paper citations requiring retrieval. The conclusions concern only the stated weakened test.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

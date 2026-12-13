@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms that Dirichlet Green's identity makes the projected derivatives and complementary solution components depend only on boundary traces, including at resonance. The curl decomposition, the at-most-one-dimensional boundary-gradient kernel, and the injectivity of a -> a cross H justify polynomial recovery of degree at most two, with affine recovery when that kernel vanishes. The resulting norm inequalities, localized row-module identities, and full column rank of P at the origin establish the singular-value comparisons and both global maximal-minor ideal formulas; the exceptional origin is a single reduced point. The exponential kernel characterization holds for complex parameters. Fact aa5b8f07c45e8026 supports the separating far-field readings and the injected assembly application, with the stated amplitude pencil having the required common sign; its assembly predecessor also explicitly supports complex incident exponentials. No prohibited conditional premise, incorrect reference application, or unresolved gap was found. The constants concern fixed D, k, and U and require no nonresonance assumption.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,10 @@
+{
+  "accepted": false,
+  "verdict": "error",
+  "error": "HTTP Error 500: Internal Server Error",
+  "undefined_symbols": [
+    "Pi_lambda",
+    "a_3",
+    "b_lambda"
+  ]
+}
