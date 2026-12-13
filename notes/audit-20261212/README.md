@@ -1,6 +1,8 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[第四十二轮报告](round-forty-two.md)从[两壁应力](round-forty-two-stress.md)及[出射法向压力](round-forty-two-normal.md)构造严格证书，进一步限制[零成本的共轭响应](round-forty-two-return.md)。[双角半径](round-forty-two-radius.md)排除了旧反模型，但[新的秩二反模型](round-forty-two-cayley.md)通过全部半径检验。真实共同零迹仍不可省。
+**后续进展**　[第四十三轮报告](round-forty-three.md)证明固定内体时的[全频支撑差下界](round-forty-three-barrier.md)。[双壁商空间惯性](round-forty-three-inertia.md)给出允许两个未控制实方向的证书，[共轭响应](round-forty-three-return.md)限制了单壁极端降秩。[解析薄层](round-forty-three-film.md)和[穿孔夹层](round-forty-three-sleeve.md)推翻普遍单号猜想，均未实现原题同测。
+
+[第四十二轮报告](round-forty-two.md)从[两壁应力](round-forty-two-stress.md)及[出射法向压力](round-forty-two-normal.md)构造严格证书，进一步限制[零成本的共轭响应](round-forty-two-return.md)。[双角半径](round-forty-two-radius.md)排除了旧反模型，但[新的秩二反模型](round-forty-two-cayley.md)通过全部半径检验。真实共同零迹仍不可省。
 
 [第四十一轮报告](round-forty-one.md)给出[单壁半正定二择](round-forty-one-cross.md)、[独立审查](round-forty-one-audit.md)和[分支正定证书](round-forty-one-strict.md)。[真实双壁实例](round-forty-one-model.md)与[抽象酉算子](round-forty-one-abstract.md)区分全角严格正性、近零和假零。一般情形仍未判定。
 

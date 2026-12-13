@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement specifies its hypotheses and is self-contained. Internal fact 233ff2de4d698f4f was read: its reference-wall separation conclusion applies to the specified Y, explicitly permits hidden common pockets, and is uniform over the comparison obstacle and incident direction. Its statement contains no prohibited unproven conditional premise. The choice r <= a/2 ensures the entire local reference patch misses closure G; the fixed smooth collar gives the stated normal coordinates and estimates. For (i), shrinking the ball preserves containment in G, the upper spherical branch is excluded by r <= b/8, and the lower spherical graph gives the claimed quadratic bound. Choosing r = min(a/2, eta b/L) absorbs the quadratic term and yields the asserted minimum. For (ii), the supporting half-space proves positivity of h and bounds the normal coordinate by h plus the support profile. The radius-r0 ball in that half-space then gives the quadratic-scale estimate. For (iii), strict nesting makes every reference point hidden and gives a = r0. The stated radius choices yield the power and flat-patch estimates, with the radius also chosen within the fixed collar. A distance-minimizing segment aligns both outward normals, so an exterior tangent ball has exactly the center required by (i). Convexity supplies such balls of arbitrary radius. Uniformity in the incident direction gives the final exclusion claim. The only substantive cited source is the internal fact; no external-paper citation requires retrieval. No hard-prohibition violation, critical error, or gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

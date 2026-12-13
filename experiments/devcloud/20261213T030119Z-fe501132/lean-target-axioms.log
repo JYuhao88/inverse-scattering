@@ -1,0 +1,4 @@
+'InverseScattering.stress_paired_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.stress_paired_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.stress_six_slot_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.stress_weighted_absorption' depends on axioms: [propext, Classical.choice, Quot.sound]

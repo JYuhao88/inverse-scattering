@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Part 1 establishes the zero-trace derivative combinations on smooth boundary charts and exposed transverse wedges, including arbitrary hidden contacts, and the Dirichlet-form argument proves their vanishing. Part 2 correctly uses injective paired Laplace transforms, leading monomials, and the row-counting inequality to obtain g(n). Part 3 correctly transfers balanced inertia through a surjective real pullback, proves the codimension bound and the stronger exclusion for c <= 2, and bounds matching directions by independence of their incident exponentials. The statements and relevant proofs of d2bdc43b5f38550b, 1fcdca391a4cf41d, and ce2527b46c1ee14c support the cited assembly, symmetry, kernel, and certificate claims with compatible hypotheses. No prohibited conditional premises or other hard-prohibition violations were found; no external-paper references require checking.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,13 @@
+{
+  "accepted": true,
+  "fact_id": "ade17b0397f3ba55",
+  "undefined_symbols": [
+    "H_I",
+    "H_I(n)",
+    "H_O",
+    "H_O(n)",
+    "U_I",
+    "c_p",
+    "c_{I,A,b,t0}"
+  ]
+}

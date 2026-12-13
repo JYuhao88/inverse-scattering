@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially. The analytic collar construction gives the claimed first Dirichlet mode, inner-wall geometry, and normal-derivative expansion. The no-return argument and star-shaped boundary estimate justify the outgoing radiation expansion with sufficient uniform error control, and its subtraction yields the stated leading formula. The curvature-localized positive analytic data give both strict signs; continuity along their compact positive segment gives an exact zero at each sufficiently large fixed wavenumber. The explicit outer-wall examples and exclusion of real plane-wave matches are valid. The cited fact-graph statements support the assembly conventions and multiplicity argument and contain no prohibited conditional premises. No external-paper references require checking, and no critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

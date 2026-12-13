@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms the isolated odd core eigenvalue, pocket nonresonance, and exact crossing with the even sleeve eigenvalue. Fact 13755f532190f82f applies to the reflection-preserving construction and supplies spectral multiplicity and the opposite radiation signs; reflection makes the complex compression diagonal and invertible. Inner nonresonance and Cauchy uniqueness establish complex rank two of B. The three localized shape controls span the symmetric two-by-two variation matrices, so the Schur-complement implicit-function argument preserves the complete double eigenspace at fixed frequency. The separate unequal caps eliminate every inner Euclidean symmetry, while the strict signs, invertibility, and geometric conditions persist. The nested-shell assembly satisfies the hypotheses of ce2527b46c1ee14c and 85645dee9fe29552, yielding the stated block certificate and excluding assembled complex exponentials and common plane-wave matches. The dilation formulas give every prescribed positive frequency. All three cited fact statements were checked for applicability and inherited conditional-premise defects; no hard-prohibition violations or external-paper references requiring lookup were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,20 @@
+{
+  "accepted": true,
+  "fact_id": "193fccf96474cb07",
+  "undefined_symbols": [
+    "(t,y)",
+    "L_O",
+    "P_Sigma(0)",
+    "P_Sigma(s)",
+    "P_{boundary I}(0)",
+    "Y+",
+    "a_{j+1}",
+    "a_{j+1}(0)",
+    "nu_I",
+    "nu_{D,j}",
+    "q_I",
+    "q_O",
+    "z_tt",
+    "z_tt+z+h"
+  ]
+}

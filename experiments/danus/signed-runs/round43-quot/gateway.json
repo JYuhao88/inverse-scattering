@@ -1,0 +1,24 @@
+{
+  "accepted": true,
+  "fact_id": "71af4e16e84b0b2b",
+  "undefined_symbols": [
+    "A_{l+2}",
+    "C+",
+    "C_{lj}",
+    "D_{e_l,j}",
+    "Y_{l,j}",
+    "a_3",
+    "c_{l,0}",
+    "c_{l,j+1}",
+    "c_{l,j}",
+    "h_l+conj",
+    "h_{l+1}",
+    "h_{l+2}",
+    "nu_i",
+    "nu_ij",
+    "p_i",
+    "p_i(a)",
+    "r_2",
+    "x_i"
+  ]
+}

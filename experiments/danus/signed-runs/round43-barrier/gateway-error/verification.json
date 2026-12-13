@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained and the proof passes verification in textual order. Step 1 correctly extends the cited convex Kelvin-chart frequency calculation to the sum of the real and imaginary components and to boundary centers, yielding uniform fixed-ratio doubling at every permitted scale. The relevant arguments in facts 8678da2c47acad7b, 68dace06f0320663, and c60379cf6e6bc180 support the fixed-scale mass estimates and B <= C_I(1+k); their statements contain no prohibited conditional premises. Step 2 justifies the localized Sobolev restriction by value truncation, obtains exponential smallness from the energy identity and form inequality, and controls the interface normal derivative through the positive measure Delta|W|. Step 3 transfers this control to the distributional Laplacian of the cut field. The Newtonian-potential decomposition, retained mass, and discarded volume provide the required harmonic lower bound and small-value set. The stated radii permit the Poisson continuation and interpolation remainder estimate; choosing the interpolation degree proportional to B yields the claimed B log(2/mu) bound. Step 4 correctly applies the radial weight, Dirichlet slicing, and fixed-wall collar estimates to obtain the eigenvalue and separation conclusions. The comparison-domain examples use field equality only in the unbounded common exterior. No comparison curvature estimate, unsupported narrowing premise, prohibited source citation, or vague appeal to a classical result is needed.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

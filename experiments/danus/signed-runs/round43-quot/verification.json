@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Section 1: the cited symmetry makes N a radical of C, so the quotient is well defined. Boundary Cauchy uniqueness, surjectivity of the wall normal map, and coprimality of independent linear forms establish dim(N intersect L^3) <= 1 and injectivity for a fixed nonzero real mode. A common complex kernel vector gives the stated balanced-inertia restriction; for h=0 and h=1 the required strict index exceeds its possible value. Real-up-to-scale kernel vectors are also excluded. Consequently the translation stack has full column rank, and the cited certificate construction applies. Section 2: the radial coefficient recurrence gives the required monotonicities of A_l. The quotient h_{l+2}/h_l stays in the lower half-plane and has strictly decreasing argument, which excludes simultaneous endpoint Dirichlet conditions for orders differing by two. Thus distinct occurring orders have disjoint output degrees. Section 3: the endpoint derivative formula and outgoing flux normalization give exactly the displayed coefficient 4k|c_l|^2/(A_l A_n). Each coefficient strictly increases with radius, proving strict negativity modulo N without cross-order cancellation. The two explicit harmonic constructions independently span both output degrees, giving kernel dimension 2l+1 for each l>=1 and zero for l=0. The three cited fact files were checked: their relevant statements and proofs support the uses made here, their geometric hypotheses hold in the nested setting, and their statements contain no prohibited conditional narrowing. No external-paper citations require retrieval. No hard-prohibition violations, critical errors, or gaps were found; verification used text-only reasoning.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

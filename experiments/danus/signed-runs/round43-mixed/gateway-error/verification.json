@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes verification in textual order. The annular spectral estimates establish isolation and inner nonresonance; the derived shape derivative separates the odd core mode. The pocket is nonresonant, and fact 13755f532190f82f applies to the reflection-preserving rod and aperture construction. Its spectral and radiation conclusions justify the exact two-mode crossing and the opposite strict signs. Reflection eliminates the complex off-diagonal entries, giving invertibility, while inner nonresonance and Cauchy uniqueness give complex rank two for B. The local normal-derivative independence argument establishes surjectivity of the three shape controls, so the fixed-frequency Schur complement preserves the complete double eigenspace during symmetry removal. The unchanged spherical area and three distinguishable caps exclude every nonidentity Euclidean symmetry. Continuity preserves the spectral, radiation, and invertibility properties. For the nested pair, the distributional assembly is exactly the complexified shell kernel, with the stated normal signs. The hypotheses and formulas of ce2527b46c1ee14c and 85645dee9fe29552 apply: invertible Delta implies full column rank of the stacked matrix and hence the specified strict certificate on either solid. Rigid moment cancellation excludes assembled complex exponentials and physical plane-wave matches. The final dilation gives every prescribed positive frequency with the stated scaling. The cited fact statements were checked; no prohibited conditional premise, external-paper reference requiring retrieval, or unresolved hypothesis was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

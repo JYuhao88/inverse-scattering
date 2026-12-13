@@ -1,0 +1,25 @@
+{
+  "accepted": true,
+  "fact_id": "13755f532190f82f",
+  "undefined_symbols": [
+    "B_{4r}(p)",
+    "G_{D,t}",
+    "G_{I,k_e}",
+    "G_{I,k}",
+    "G_{I,k}(nu_{I,j}q_I(w_C)",
+    "G_{O,k}",
+    "G_{O,k}(nu_{O,j}q_O(w_S)",
+    "G_{O_e,k_e}",
+    "O_e",
+    "k_e",
+    "nu_{I,j}",
+    "nu_{O,j}",
+    "nu_{O_e,j}",
+    "q_I(w_C)",
+    "q_I(w_e)",
+    "q_O(w_S)",
+    "q_{O_e}(w_e)",
+    "u_{-omega}",
+    "w_e"
+  ]
+}

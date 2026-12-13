@@ -322,6 +322,7 @@ public import InverseScattering.RadialCollarPoincare
 public import InverseScattering.RadialIntervalTrace
 public import InverseScattering.RadialPressureKernel
 public import InverseScattering.RadiationSkew
+public import InverseScattering.StressInertia
 public import InverseScattering.TransverseRadiation
 public import InverseScattering.SupportCapTransport
 public import InverseScattering.AffineLayerRank

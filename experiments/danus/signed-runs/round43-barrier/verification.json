@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and all four proof steps pass sequential verification. Step 1 correctly extends the cited convex-chart frequency argument to the complex harmonic lift and obtains uniform fixed-ratio doubling at arbitrary small scales. The relevant estimates in facts 8678da2c47acad7b, 68dace06f0320663, and c60379cf6e6bc180 match their uses; their statements contain no prohibited conditional premises. Step 2 justifies localized zero extension, the weighted energy estimate, and control of the interface normal-derivative measure without comparison-curvature bounds. Step 3 correctly combines a Newtonian potential decomposition with analytic interpolation on a set of controlled measure to obtain the factor log(2/mu). Step 4 correctly derives the Dirichlet eigenvalue and slab or normal-collar width bounds and verifies the stated common-exterior applications. No errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

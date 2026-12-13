@@ -1,0 +1,26 @@
+{
+  "accepted": true,
+  "fact_id": "1fcdca391a4cf41d",
+  "undefined_symbols": [
+    "C+",
+    "D_{e_l,j}",
+    "J_i",
+    "N_Dir(<=k^2)",
+    "N_Dir(<k^2)",
+    "N_mix",
+    "W_2",
+    "W_i",
+    "W_i(a_j)",
+    "X_i",
+    "a_3",
+    "f_lambda+s_lambda",
+    "g_lambda",
+    "nu_i",
+    "nu_ij",
+    "p_i",
+    "p_i(a)",
+    "p_i(b)",
+    "t_tau",
+    "t_tau(w)"
+  ]
+}

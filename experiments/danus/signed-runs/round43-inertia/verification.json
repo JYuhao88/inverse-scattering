@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified all five proof sections in textual order. The sectorwise Wronskian identity, including the transverse-contact cutoff argument, establishes symmetry. The cited translation-block annihilation gives the stated six-dimensional block form, paired real-pencil inertia, and codimension-two obstruction. In the nested case, compatibility with the Dirichlet kernel gives P, and Green's identity yields the bilinear factorization C(a,b)=(R(a)-iJ(a))[(A-iB)^{-1}(R(b)-iJ(b))] with the stated signs. The variational decomposition accounts for both negative directions and nullities, proving the mixed-minus-Dirichlet counting formula. Compactness and strict positivity of B justify the coercive shift, the U/V splitting, and inverse existence. The final square completion gives the claimed sufficient inequality. Checked facts d2bdc43b5f38550b, ce2527b46c1ee14c, and 85645dee9fe29552 against their uses and the conditional-premise chain rule; their hypotheses and conventions agree with this proof. No external-paper citations require checking, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
