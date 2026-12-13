@@ -1,0 +1,16 @@
+{
+  "accepted": true,
+  "fact_id": "87eb86c3cc12e472",
+  "undefined_symbols": [
+    "B_{1+delta/2}",
+    "B_{1−delta}",
+    "B_{b_*}",
+    "K_{m,b}",
+    "K_{m,b}(xi,omega)",
+    "K_{n,t}",
+    "K_{n,t}(xi,omega)",
+    "U_{I_n}",
+    "U_{X_n}",
+    "x_C(u)"
+  ]
+}

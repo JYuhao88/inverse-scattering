@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement is self-contained, and the cited facts ff6177d2cfb8adb9 and a6247b687b954fa5 supply the required separation and chamber results with matching hypotheses and no unproven conditional premises. The phase construction, truncation arguments and distributional inequalities justify separation without intersection regularity. The torsion comparison gives the claimed resolvent norm bound and spectral compression. The harmonic lift supplies a geometry-independent bound for every normalized vector in the trial space, and the cutoff transfer preserves its dimension with the stated energy control. Under far-field agreement, two independent modes and simplicity of each component's ground state give the required 3M eigenvalue count. The maximum-principle arguments exclude bounded superlevel components for both center classes, yielding the absolute-radius uniqueness assertion. Frequency scaling is consistent. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

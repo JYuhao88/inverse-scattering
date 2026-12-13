@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct under the stated hypotheses. The preliminary trace, positivity, and boundary uniqueness arguments establish well-posedness, positive mass, and positive definiteness of A_n. Step 1 establishes global L² compactness despite unrestricted added-set geometry, and gradient-normalized static responses have zero L² limit. The exterior integration identity and weighted energy estimate yield both the total mass bound and local domination with an o(ε_n) remainder. Step 2 correctly derives the product identity and the uniform normalized matrix formula. Step 3 establishes uniform invertibility on the orthogonal complement of the limiting full eigenspace. Its comparison of g_v with −T_n(r_v) is relative to the individual response energy, so the resulting form comparison remains valid even for shifts o(τ_n). The exact reduced eigenvalue identity, injectivity of projection, and ordered eigenvalue comparison establish positivity of the shift and the asserted multiplicity conclusion. Normalization by τ_n then preserves a repeated eigenvalue in every further weak limit. Step 4 correctly obtains two independent real Dirichlet eigenfunctions from a far-field match: boundary continuity and level truncations handle the potentially irregular Q_n, and continuation with the plane-wave asymptotic proves independence. The cited fact 878428395cd8b2e6 was read; the specific reduction and scattering arguments used here require no aperture assumptions, and its statement contains no prohibited unproven conditional premise. No external-paper citations require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

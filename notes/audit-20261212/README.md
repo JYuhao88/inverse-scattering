@@ -1,6 +1,8 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[第七十五轮报告](round-seventy-five.md)汇集[无公共外域通达预设的浅缝定理](round-seventy-five-escape.md)、[双指数放大](round-seventy-five-energy.md)、[内藏直孔](round-seventy-five-slot.md)、[有限开口读数](round-seventy-five-moments.md)、[逐点压力](round-seventy-five-pressure.md)和[多入口强近似](round-seventy-five-multi.md)。[证明图](index.html#5002b65d7c536a6b)有全部签收记录。一般几何及任意强陷获仍未解决。
+**后续进展**　[第七十六轮报告](round-seventy-six.md)汇集[正定余量及有限步构造](round-seventy-six-certificate.md)、[独立复核](round-seventy-six-review.md)、[双体几何排除](round-seventy-six-energy.md)、[可变半径路径](round-seventy-six-half.md)、[局部阈值](round-seventy-six-rate.md)、[多入口谱移](round-seventy-six-channel.md)、[方向集中](round-seventy-six-directions.md)和[整壁逼近](round-seventy-six-mix.md)。[证明图](index.html#02846ad7a5f8f7ed)可查原生签收。一般几何的严格分离仍未证明。
+
+[第七十五轮报告](round-seventy-five.md)汇集[无公共外域通达预设的浅缝定理](round-seventy-five-escape.md)、[双指数放大](round-seventy-five-energy.md)、[内藏直孔](round-seventy-five-slot.md)、[有限开口读数](round-seventy-five-moments.md)、[逐点压力](round-seventy-five-pressure.md)和[多入口强近似](round-seventy-five-multi.md)。[证明图](index.html#5002b65d7c536a6b)有全部签收记录。一般几何及任意强陷获仍未解决。
 
 [第七十四轮报告](round-seventy-four.md)汇集[有限片相位及路径下界](round-seventy-four-travel.md)、[准解析壁](round-seventy-four-quasi.md)、[整室谱代价](round-seventy-four-work.md)、[二重谱严格余量](round-seventy-four-sharp.md)、[共同弱极限](round-seventy-four-joint.md)和[真实双相强激发](round-seventy-four-excite.md)。[证明图](index.html#a8e7f372d84c645e)可查各项签收和上游依赖。长而窄的通道仍可能满足必要条件。
 

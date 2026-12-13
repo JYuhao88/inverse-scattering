@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially under the stated hypotheses. The local smooth-interface description justifies the variation and approximation arguments for either choice of Sigma. The sphere projection, spectral calculation, and polarization argument establish the stated Poincare estimate and sharp half-volume area bound pi s^2. The capacity argument correctly combines the interior Poincare estimate with the uniform-ball potential to obtain c_* s. Continuity along paths of admissible centers and positive radii then gives strictly more than half exterior volume on every accessible ball. The cited facts 2eb1fb1e94711160 and a6247b687b954fa5 were read: their relevant arguments supply the zero-extension eigenfunction estimates and the matching-implies-resonance conclusion with compatible hypotheses; neither statement contains a prohibited conditional narrowing. Scaling yields lambda_1(Q) <= k^2. A single convergent sequence of maximizing points establishes the volume inequality for every radius at the same point, and smoothness excludes that point from boundary X. Ball containment gives the strict accessible-ball inequality. Finally, the exterior tangent-ball condition gives unique nearest projection below R and the required connectivity and distance properties of U_s, yielding the stated frequency exclusion. The planar cut establishes sharpness of the local area coefficient. No external-paper citations require checking, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

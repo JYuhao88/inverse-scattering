@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially. Step 1 establishes positivity and finiteness of the model constant, exhaustion by truncated models, and the uniform local scaling estimate, including at zeros of the boundary derivative. Step 2 correctly uses the zero planar trace on annuli to control cutoff energy; disjoint charts then give both bounds for the global dual norm uniformly in the number of openings. Step 3 applies fact db9a706c1f6af70b with matching hypotheses. Its relative eigenvalue comparison gives bounded normalized shifts and repeated limiting eigenvalues, including zero. Applying its scattering multiplicity implication to both chambers and using their common scale gives the claimed exclusion. The cited fact and its supporting predecessor were read; their statements contain no prohibited unproven conditional premise. Step 4 supplies smooth bore-to-wall joins, connected solids with connected exteriors, volume-small chambers, and the exact common local model at the stated scales. Spectral convergence and the irreducible tetrahedral action preserve the isolated three-dimensional second-eigenvalue clusters. The two orbit averages equal I/3, while their different counts give disjoint repeated spectra; the ground eigenspace is simple. The statement is self-contained, no hard prohibition is triggered, and no external-paper citation requires verification. All checks used text-only mathematical reasoning.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

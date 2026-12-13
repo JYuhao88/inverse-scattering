@@ -1,0 +1,21 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Insert 'For every 0<delta<delta0' before the hypotheses on E, Q, P and F, or explicitly require 0<delta<delta0 in the property following the existence of the constants. With this restriction, the supplied argument proves the claimed bound; retain the paired-measure hypothesis when specializing F to a Neumann-trace basis.",
+  "verification_report": {
+    "summary": "The pressure approximation, uniform phase-sublevel estimate, coefficient normalization, and paired determinant argument are valid under a sufficiently small perturbation hypothesis. The cited facts support these steps and contain no prohibited conditional premises. However, the statement introduces delta0 without requiring 0<delta<delta0, whereas the proof establishes only that restricted assertion. The Neumann-trace specialization is valid subject to the same paired-measure hypothesis on its trace list.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement: 'There exist c,h,delta0>0 ... with the following property'; proof: 'Suppose the assertion fails and let delta,h ... tend to zero'",
+        "issue": "The statement never imposes 0<delta<delta0 on the admissible geometry. Thus delta0 does not restrict the asserted property. Both pressure-limit consequences used in the proof require sufficiently small delta, and the contradiction with delta tending to zero proves only a bound for sufficiently small perturbations. It does not establish the conclusion for the unrestricted delta allowed by the statement as written."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "m_D",
+    "m_D(x)",
+    "m_E",
+    "m_E(y)"
+  ]
+}

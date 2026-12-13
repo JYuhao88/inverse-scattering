@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 establishes uniform compactness, spectral localization, complementary invertibility, and positivity on the response subspace despite unrestricted downstream geometry. Step 2 proves both functional-norm bounds using separated mouths and uniform finite-order boundary jets. The cited fact 6bd9767f74e71dd8 was read: its local reflection and frequency argument applies to the smooth core, and its statement contains no prohibited conditional premise. Step 3 correctly derives the positive spectral shift and multiplicity comparison. Step 4 establishes zero boundary values, H1_0 membership, and real linear independence of the two physical quadratures. Step 5 justifies generic evaluation centers and eigenvalue separation: the fifth-order remainder is negligible relative to the smallest principal cubic scale because s_h<5/3. The statement is self-contained, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

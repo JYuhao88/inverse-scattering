@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained. Sequential checking supports the analytic-parameter argument, Gram-rank characterization including degeneracies, finite-jet sampling argument, real factorization and kernel construction, and final compact inequality application, conditional on the opening subanalytic background results. Fact 7bccef3736dc94d1 supplies the finite-jet and finite-exceptional-direction properties under the stated wall hypotheses; the radial calculation in 5002b65d7c536a6b supports the Hankel-function argument. Neither cited statement contains a prohibited conditional narrowing premise. Nevertheless, the uncited appeal to classical subanalytic theorems violates the required P5 citation rule. The prescribed arXiv theorem-search and built-in web-search tools were unavailable, so no external-source verification is claimed.",
+    "critical_errors": [
+      {
+        "location": "Proof paragraph 1; subsequently used for the uniform bound N and the final power estimate",
+        "issue": "Hard Prohibition P5: vague gesture at classical result without specific citation. The proof invokes the classical cell decomposition and one-variable Puiseux theorems of globally subanalytic geometry as standard background, without a signed fact_id or a specific external paper and theorem citation. The ensuing arguments explain their consequences but do not establish those foundational theorems. Cell decomposition supplies the uniform finite-fiber bound, and Puiseux supplies the positive power exponent, so both are substantive dependencies. This is a citation-rule defect, not a finding that either named theorem is false."
+      }
+    ],
+    "gaps": []
+  },
+  "verdict": "wrong",
+  "repair_hints": "Supply specific signed fact_ids or verifiable external-paper citations with theorem identifiers for cylindrical cell decomposition in the globally subanalytic structure and the one-sided Puiseux theorem for a globally subanalytic function germ tending to zero. State their applicable versions, including parameter-first decomposition and a convergent fractional-power expansion after shrinking the positive interval. Retain the supplied derivations of uniform finiteness and the compact power inequality, and have the external references checked through the required retrieval workflow."
+}

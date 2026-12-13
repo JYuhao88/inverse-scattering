@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially under the stated hypotheses. The global distributional inequalities and uniform local Sobolev bounds justify the discrepancy reduction and translated compactness argument. The disjoint limiting phases satisfy the hypotheses of the local mean-product bound explicitly established in fact ff6177d2cfb8adb9; that bound does not require compact support or behavior at infinity. The subsequent averaging estimates, component labels, and torsion comparison establish the claimed superlevel-set inclusions, including the improvement when D=X. The truncation and order-ideal arguments justify the resolvent comparison on arbitrary bounded open Q, and positivity, duality, interpolation, and min-max give the stated eigenvalue inequalities. Fact a6247b687b954fa5 supplies the physical chamber multiplicities under exactly the required scattering hypotheses; scaling and simplicity of each component's first eigenvalue yield the index 3M. The star-shaped and Steiner comparisons imply T is empty and establish the uniqueness and frequency-band conclusions. Both cited statements pass the conditional-premise chain check. No external-paper citations requiring retrieval, prohibited justifications, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

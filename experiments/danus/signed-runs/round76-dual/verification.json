@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "Under the definitions imported from the cited facts, the paired determinant estimate, the Poincare and trace estimates, the pressure-to-volume lower bound, and the finite projection-correction argument check out. The cited facts support their respective uses, and their statements contain no prohibited residual-narrowing premise. However, the candidate statement fails the required self-contained-statement check, so the strict verdict is wrong.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement, opening paragraph",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The phrases 'all the assembly hypotheses of aa5b8f07c45e8026' and 'the true full m-dimensional assembly' import essential definitions and constraints. In particular, the statement does not define the filled set K or specify the tuple space and distributional equations defining the full assembly. Listing connectedness of K, absence of an exposed common open wall, and m>0 does not supply those missing assembly conditions. The signed citations resolve these matters when consulted, but the statement itself does not meet the separately required self-containment condition."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "Expand the opening setup: define X_i, the unbounded component G of X_1 intersect X_2, K=R^3 minus the closure of G, Gamma_i, and Q_i=K intersect X_i. Define the real assembly as tuples (w_1,w_2,q_1,q_2), with w_i in the real H^1_0(Q_i) kernel of -Delta-k^2 and q_i smooth real wall densities, whose global zero extensions W_i satisfy (-Delta-k^2)W_i=-q_i delta_Gamma_i in K and (-Delta-k^2)(W_1-W_2)=-q_1 delta_Gamma_1+q_2 delta_Gamma_2 globally. State that m is its real dimension and that the fields and densities used in the test come from its complexification. Define the exposed common patch condition explicitly. Retain the signed citations as support for the assembly properties and quantitative certificate theorem. No change to the displayed estimates or projection iteration is needed for this identified gap."
+}

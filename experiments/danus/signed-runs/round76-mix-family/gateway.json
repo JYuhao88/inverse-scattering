@@ -1,0 +1,26 @@
+{
+  "accepted": true,
+  "fact_id": "e26e0c6033563bca",
+  "undefined_symbols": [
+    "B_{b_0}",
+    "B_{b_1}",
+    "H_{b,g}",
+    "H_{b,g}(x_C(omega)",
+    "H_{b_0,1}",
+    "T_{m,b}",
+    "T_{m,b}(g)",
+    "W_xi",
+    "a_{ii}",
+    "a_{ii}(s)",
+    "a_{ji}",
+    "a_{li}",
+    "dS_x",
+    "dw_0",
+    "m_i",
+    "m_i(xi)",
+    "x_C",
+    "x_C(omega)",
+    "x_C(omega_i)",
+    "x_i"
+  ]
+}

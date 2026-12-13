@@ -1,0 +1,16 @@
+{
+  "accepted": true,
+  "fact_id": "8c8771135bcb05ca",
+  "undefined_symbols": [
+    "M>=1",
+    "R_P",
+    "R_Q",
+    "R_{S_a}",
+    "S_{2 tau}",
+    "V<=1",
+    "V_X",
+    "V_Y",
+    "V_Z",
+    "w_Z"
+  ]
+}

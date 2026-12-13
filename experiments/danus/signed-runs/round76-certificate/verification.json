@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms that the phase decomposition and determinant elimination give the claimed boundary residual lower bound, including zero trials, dependent coefficient rows, and m=1. Marginal domination supplies the factor two accounted for in the definition of g. The Neumann Poincare, product-rule, trace, and outgoing Dirichlet-to-Neumann estimates yield the stated D0, D1, D2 and the uniform volume residual bound u; the single-layer jump uses the correct normal convention. The alternative hypothesis supplying a positive boundary residual bound supports the same argument. The statements and relevant proofs of aa5b8f07c45e8026, a377b5bb929136e1, and cb4e11b663e23963 were checked: their uses are valid, with the last citation used only for its explicitly reproduced algebraic elimination. Applying a377b5bb929136e1 with min(u,1) gives the required certificate margin 2e. Whitening and each projected rank-one update preserve the affine constraints, and the squared-distance decrease together with the initial bound m^2 proves termination within ceil(m^2/e^2) corrections. The geometric assumptions support the cited assembly and injectivity results; no regularity of the common exterior or invertibility of the radiation map is introduced. No external-paper citations require checking, and no hard-prohibition violations or inherited conditional-premise defects were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

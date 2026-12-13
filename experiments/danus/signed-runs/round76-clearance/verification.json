@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified all four proof sections in textual order. The statement specifies its hypotheses and notation. In Section 1, the local smooth-wall argument, ball Poincare estimates, radial capacity estimate, and connectedness argument establish theta>15/16 throughout U for either permitted choice of Sigma. In Section 2, the resolvent truncation argument gives an open superlevel set contained in W and the claimed spectral comparison. Fact c99ca68df3818325 contains the required truncation argument, and fact a6247b687b954fa5 supplies the physical multiplicity result under the stated hypotheses; both cited statements pass the conditional-premise chain check. Compact embedding gives finite M, and simplicity of each component's ground state yields lambda_{3M}(W)<=5/3. In Section 3, the harmonic-lift bound, zero-extension inequality, relative capacitary-potential comparison, and centered Green-function estimate justify the capacity bound on arbitrary bounded open W. A single convergent subsequence of maximizing points gives the same limiting center for every radius, with constant (9/8)lambda_1(W)<=15/8. In Section 4, the exterior tangent balls give the asserted nearest-point projection and connectivity of the distance superlevel set. The resulting complementary ball contradicts the capacity bound because it would require 1<=405s^2, whereas s<=1/32. The dilation assertion follows. No external-paper references require checking, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
