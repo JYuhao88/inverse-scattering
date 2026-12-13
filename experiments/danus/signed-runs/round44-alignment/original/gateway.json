@@ -1,0 +1,20 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Expand the resolvent assumption in the statement for each of X_1, X_2, and G: define the cutoff outgoing Dirichlet resolvent L_X(z) on L²(B intersect X); assume meromorphic continuation near the positive real ray with finite-rank principal parts, no poles on or above that ray locally, at most k^C poles in |z-k|<1, and, for every fixed A>0, log⁺||L_X(z)|| <= k^{C_A} for |z-k|<=1/2 at distance at least exp(-(A+2)k) from every pole. Retain the citation to 5bcc184273d9d049 for the resulting approximation theorem. The subsequent two-case proof needs no mathematical change identified by this verification.",
+  "verification_report": {
+    "summary": "The two-case argument is valid conditional on the resolvent hypotheses in 5bcc184273d9d049. The four cited facts support the geometry, exact room eigenspaces, trace/source estimates, and absolute approximation of every real phase by the outgoing pole spaces. The exponential margins suffice in both cases; contraction proves (A), and complexification followed by projection injectivity proves (B) and its multiplicity consequences. The cited statements contain no prohibited residual-narrowing premises. However, the candidate statement does not list its additional resolvent hypotheses, so the mandatory self-contained-statement rule prevents acceptance.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement: 'Assume the standard black-box resolvent inputs listed explicitly in 5bcc184273d9d049'",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The necessary analytic assumptions are incorporated only by reference to another fact. That fact explicitly assumes meromorphic continuation with finite-rank principal parts, local absence of poles on or above the positive real ray, a polynomial pole count, and a quantitative bound on the cutoff resolvent away from poles. These are substantive additional hypotheses used in applying the pole approximation theorem, and must be listed in the candidate statement under the required verification contract. The specific fact citation makes them retrievable but does not satisfy the requirement to list them in the statement itself."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "T+",
+    "X_K",
+    "X_i"
+  ]
+}

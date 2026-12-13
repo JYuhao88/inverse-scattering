@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The parametrix identity has the correct commutator signs, and its normalization at z0=k+i gives K(z0)=0. The physical resolvent energy estimates and separated free-kernel estimates give the required polynomial H1 bound after zero extension; Lipschitz Dirichlet regularity suffices. The Fourier truncation, factorization order, normalized finite-dimensional determinant, and adjugate bounds correctly give meromorphic continuation with finite-rank principal parts. The Taylor-coefficient argument bounds their joint ranges and hence energy-coordinate residue ranks. Self-adjointness and real outgoing uniqueness exclude upper-half-plane and real poles, with the proof accounting for wall traces and continuation to larger observation balls. Jensen, the finite Blaschke product, and Harnack give a polynomially controlled determinant lower bound on a suitable enclosing circle. Removing actual poles and applying the maximum principle then proves the stated exponential-distance estimate without treating spurious determinant zeros as poles. The cited facts 5bcc184273d9d049 and bbf25f35f5cc0462 were checked, together with the supporting geometry in 0ec0fd412d51d067 and 902e6ecd2a0d4c4d. Under a match, that geometry makes G the connected exterior of a bounded Lipschitz obstacle, so the analytic result supplies the required inputs for all three fixed exteriors. The inherited alternatives retain their fixed-pair and sufficiently-high-frequency qualifications. No external-paper citations requiring retrieval, prohibited conditional narrowing, or other critical errors or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified all five proof sections in textual order. The two-wall identity and Herglotz annihilator characterization apply with the stated normal orientations. The real-part estimate supplies the closed-graph bound; compactness makes the vertical subspace finite dimensional, and its derivative invariance justifies the annihilating polynomial and subsequent Herglotz representation. Complex polarization, polynomial density, and analyticity then force one of the two combinations into E_st. The common-eigenvector argument establishes the exponential conclusion, and the Herglotz obstruction proves the dimension-two refinement. The physical converse establishes independence, scalar balance, and the required nonvanishing. The three cited facts were checked and support their uses in the strictly nested setting; their statements introduce no prohibited conditional premise. No external-paper citation requires verification. The statement is self-contained, and no substantive logical error, missing justification, or hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

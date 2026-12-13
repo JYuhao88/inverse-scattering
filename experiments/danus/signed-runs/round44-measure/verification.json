@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The sine-layer formula and finite-dimensional kernel inclusion justify the trace bound. Symmetry makes the constraints independent of the decomposition of X. The plane-wave pairing identifies matching directions with identically vanishing kernel sections; assembly injectivity and independence of distinct plane waves make this set finite. For a match, the global distribution identity justifies cancellation against the entire companion field even at hidden contacts. The refined norm estimate is valid: its constant term 3/2 is bounded by 3L R0/area(∂D1), which is covered by the stated C0. Conversely, the all-order supremum bounds yield finite representing measures, and Taylor agreement extends throughout connected K and to the required interior traces. Complex polarization yields the product-measure identity. Taking its absolutely continuous part in the second variable retains the singular first-variable contribution and proves that cᵀμ is supported on matching directions for every c in W. Complexified assembly injectivity makes this map injective, while Hermitian symmetry of the real densities gives rho ≤ 2 dim_C W. The inequalities exclude rho = 0. Compactness and strict separation give the finite positive definite certificate with the required multiplier signs. The statements and relevant proofs of d2bdc43b5f38550b, e94927a9a859ca6d, and aa5b8f07c45e8026 were checked; their applications fit and their statements contain no prohibited residual-narrowing premise. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

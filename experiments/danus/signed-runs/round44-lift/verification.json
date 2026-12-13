@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification under the stated black-box assumptions. The right resolvent recurrence and finite-rank closure justify nesting of the Laurent coefficient ranges in the energy coordinate, giving the dimension bound and removing every principal part by output projection. The polynomial pole count permits the chosen circle, and the rectangular multiplier argument yields the required polynomial-over-r projected resolvent bound. The far-field pairing, flux identity, and transpose symmetry give the angular squared-norm estimates even for a complex projection. Taylor truncation and the spherical-polynomial evaluation bound then give the uniform square-root loss. The time-reversal density has the correct incoming coefficient and supplies the stated conjugate-field factor. For each fixed J, the distributional Laurent recurrence identifies the lifted principal ranges with T V; the matrix resolvent argument consequently proves the simultaneous graph-norm estimates. On smooth walls, the transposition argument preserves the physical zero Dirichlet condition, and local elliptic regularity and the trace theorem yield simultaneous normal-derivative control. Step 1 of the cited fact c60379cf6e6bc180 supplies the exponential physical normal-trace bound used in the final paragraph; its statement contains no prohibited conditional premise. Taylor approximation of the wall integral followed by the optical theorem gives a uniform scattered far-field L2 bound, so the conjugate estimates have polynomial prefactors for smooth obstacles. No critical errors, unresolved gaps, or applicable hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

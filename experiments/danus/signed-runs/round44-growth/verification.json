@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms the two-wall pairing and radical identities, the unique stable exponential line supplied by e94927a9a859ca6d, and the equivalence between its purely imaginary exponent and physical matching. The cited fact and its relevant supporting facts have compatible hypotheses and no prohibited conditional narrowing. The real pencils have phase-independent spectra given by signed singular values of D_N. The evaluation-functional estimates, positivity of b, weak orthogonality, and bounded remainder establish both asserted eigenvalue alternatives and their exponential rates. The sine-kernel and negative-single-layer far-field formulas give the stated real-direction constants, including the nonvanishing of A F_- in case (ii). No external-paper references require checking, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

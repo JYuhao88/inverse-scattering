@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. All four sections were checked in textual order. The character and divisibility arguments establish the harmonic seeds and their character multiplicities. The radial estimates give the required separated spectral isolation, opposite imaginary signs, and opposite endpoint signs for the ratio difference, with the stated pocket orientations. The invariant boundary perturbations split the selected modes from their spherical multiplets; the subsequent parameter-strip restriction isolates precisely two modes. The equivariant joining construction preserves the required connectivity and gives convergence with multiplicity. In Section 3, the odd-reflection comparison supplies quadratic vanishing near each construction axis, sufficient for the derivative bounds, negligible new-wall curvature terms, and strongly convergent H1 trace lifts. The truncated exterior argument and weak-strong Green pairing consequently establish convergence of the full complex DtN forms, including the coupled pocket response. The rectangle fixed-point argument then simultaneously tunes the frequency and ratio conditions. Signed-permutation symmetry makes the diagonal translation blocks scalar and inversion eliminates the cross block, yielding the claimed negative proportionality, balanced inertia, exceptional zero pencil member, and complex invertibility. The cited facts 1fcdca391a4cf41d, 0f71d0de5724f16d, and 13755f532190f82f were checked against their statements and proofs; the supporting full-rank certificate argument was also checked. These references apply in the constructed setting and introduce no prohibited conditional premise. The amplitude-rank, certificate, nonmatching, and dilation conclusions follow. No external-paper reference requires verification, and no hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The right resolvent identity and density give the nesting of Laurent coefficient ranges in the energy coordinate, establishing the dimension bound and holomorphy after projection. The polynomial pole count permits the chosen circle, and the exponential multiplier and upper-half-plane resolvent bound give (1). The far-field and flux identities have the stated signs and normalization; transpose symmetry justifies the two equal angular averages without requiring a real projection. Taylor approximation has exponentially small projected error uniformly over the allowed radii, and the spherical polynomial evaluation bound gives the first pointwise distance estimate. The time-reversal density has the correct incoming coefficient, so outgoing uniqueness and its L1 bound establish the conjugate estimate in the same pole space. The statement is self-contained, and no hard-prohibition violations or external-paper or fact-graph citations occur.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

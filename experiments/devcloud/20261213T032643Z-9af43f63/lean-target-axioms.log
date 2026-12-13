@@ -1,0 +1,4 @@
+'InverseScattering.wall_measure_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.wall_atom_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.wall_atom_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.wall_block_injection' depends on axioms: [propext, Classical.choice, Quot.sound]

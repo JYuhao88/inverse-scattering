@@ -1,0 +1,18 @@
+{
+  "accepted": true,
+  "fact_id": "3c988577ab316696",
+  "undefined_symbols": [
+    "F_x+iF_y",
+    "F_{a_j}",
+    "H_{v_a}",
+    "H_{v_x−i v_y}",
+    "H_{μ_j}",
+    "I_i(H,J)",
+    "W_i",
+    "iF_y",
+    "v_y",
+    "v_{a_j}",
+    "v_{a_j}(θ)",
+    "v_{a_j}(−θ)"
+  ]
+}

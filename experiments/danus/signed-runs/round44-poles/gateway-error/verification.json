@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct under the stated black-box assumptions. Checked sequentially: the right resolvent equation and density give nested Laurent coefficient ranges in the energy coordinate, proving the dimension bound and holomorphy after output projection. The polynomial pole count permits the chosen circle, and the exponential multiplier suppresses the bottom and sides of the rectangle while the physical upper-half-plane resolvent estimate controls its top, yielding (1). The far-field and flux identities have consistent signs and normalization. Transpose symmetry equates the two angular squared norms without requiring the orthogonal projection to preserve real functions. Taylor approximation has exponentially small projected error uniformly for r >= exp(-Ak); the spherical polynomial evaluation bound then gives the pointwise estimate. Finally, the specified time reversal density has incoming coefficient conj(A_d), so outgoing uniqueness and its L1 bound yield the conjugate-wave estimate in the same pole space. The arguments cover higher order poles and use the stated weak Dirichlet interpretation for Lipschitz boundaries. No external-paper or fact_id citations require verification, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,23 @@
+{
+  "accepted": true,
+  "fact_id": "28e86db4540e3afb",
+  "undefined_symbols": [
+    "A_O(omega;-d)",
+    "E_F",
+    "E_st",
+    "F_x+i",
+    "H_{sigma_P h}",
+    "N+",
+    "N_i",
+    "S_O",
+    "X+",
+    "dS_theta",
+    "e_N+b_N",
+    "iD_N",
+    "p_I(P,w)",
+    "p_I(R,v)",
+    "p_i(P,w)",
+    "q_O(w)",
+    "s_I(R,v)"
+  ]
+}

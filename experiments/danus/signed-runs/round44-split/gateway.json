@@ -1,0 +1,29 @@
+{
+  "accepted": true,
+  "fact_id": "51bb18523272d2b3",
+  "undefined_symbols": [
+    "A_10",
+    "A_8",
+    "II_ab",
+    "I_ij",
+    "Id_3",
+    "O_ij",
+    "Xi_5",
+    "Xi_7",
+    "Xi_l",
+    "Y_c",
+    "Y_c(eta)",
+    "Y_s",
+    "Y_s(eta)",
+    "g_ab",
+    "nu_O",
+    "nu_{D,j}",
+    "p_i",
+    "p_j+grad",
+    "q_O(w_i)",
+    "s_D(x)",
+    "s_D(y)",
+    "v_5",
+    "v_7"
+  ]
+}

@@ -2,6 +2,8 @@
 
 ## 13 December 2026 (Shanghai)
 
+The [round forty-four build](20261213T032643Z-9af43f63/run.log) passed 4,153 jobs. [Source hashes](20261213T032643Z-9af43f63/source-sha256) cover WallMeasure and the umbrella. The [four axiom checks](20261213T032643Z-9af43f63/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. The build retains a pre-existing TwistingRimPeriod import warning.
+
 The [round forty-three build](20261213T030119Z-fe501132/run.log) passed 4,152 jobs. [Source hashes](20261213T030119Z-fe501132/source-sha256) cover StressInertia and the umbrella. The [four axiom checks](20261213T030119Z-fe501132/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. The existing TwistingRimPeriod import warning remains.
 
 The [round forty-two build](20261213T023334Z-0f774d7d/run.log) passed 4,151 jobs. [Source hashes](20261213T023334Z-0f774d7d/source-sha256) cover WallCertificateTransfer and the umbrella. The [four axiom checks](20261213T023334Z-0f774d7d/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. The existing TwistingRimPeriod import warning remains.

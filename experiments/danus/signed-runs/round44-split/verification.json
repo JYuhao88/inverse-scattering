@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 correctly obtains a nonzero real limiting mixed point coupling from the spherical harmonic decomposition, radial transfer comparison, and successive limits supported by ae5886f163a6a24d. Step 2 establishes independent shape controls and an exact fixed-frequency path whose full eigenspace remains two-dimensional, consistently adapting 0f71d0de5724f16d. Step 3 correctly removes the eigenfunction-variation terms by Green's identity and kernel orthogonality and derives the point contribution +D_i dot D_j to the inner-minus-outer contraction. Step 4 constructs smooth admissible odd velocities and proves uniform strict negativity of the real pencil determinant after perturbation. Complex invertibility persists independently. The definite trace-orthogonal complement supplies the claimed common real basis, giving inertia (3,3), zero nullity, and simultaneous anticommutation. The cited facts support symmetry, amplitude rank, strict certificates, exclusion of a common plane wave, and dilation to every positive frequency. All three directly cited fact statements were checked; no prohibited conditional dependency or external-paper citation requiring retrieval was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
