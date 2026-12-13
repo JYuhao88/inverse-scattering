@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms that positivity and self-adjointness control the localized absolute value of Du and the nonnegative defect H. The stated Fourier commutator estimate and kernel tail estimate establish the global L1 bound for nu. The logarithmic potential representation has the correct sign and normalization, and its integrals converge. The supplied maximal-function and dyadic decomposition arguments establish the simultaneous selection bound uniformly in l. That bound controls the signed first derivative and absolute second derivative of the far potential, giving the claimed O(Nl) oscillation. The near mass is O(Nl); integration of the logarithmic kernel yields the L1 oscillation estimate, and Jensen's inequality gives the exponential estimate when c is sufficiently small. The final measure exclusions leave a measurable subset of length at least l satisfying both pointwise bounds. All constants can be chosen absolutely with the fixed cutoff. The real-variable statement is self-contained; the obstacle description supplies application context and is not used as a mathematical premise. No external-paper or fact_id citations require checking, and no hard prohibition is violated.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential checking confirms that aa5b8f07c45e8026 identifies the assembled plane-wave columns with actual matches, and eeb8c2e6ba88bd81 supplies exactly the stated positive-semidefinite covariance-and-flux decomposition under the given interior injectivity and joint-trace reading hypotheses, without requiring B to be nonsingular. Both cited statements were checked and contain no prohibited unproven conditional premise. Cyclic trace pairing correctly identifies the orthogonal complement of the multiplier space. Separation from the open positive-definite cone yields precisely a nonzero positive-semidefinite obstruction X with tr(XH)<=0; conversely such an obstruction excludes strict positivity. On the cited decomposition, tr(XH) is the sum of q(d) times the strictly positive weights ||Bz||^2, establishing the claimed equivalence with coefficient one on H. Replacing H by H-tau B^*B proves the threshold claim. The normalized-coefficient subsequence argument establishes compactness of the matching set: the limiting unit column satisfies the covariance and flux constraints, and the rank-one decomposition ensures it remains a plane column with nonzero B image and the limiting direction. Consequently a nonempty matching set has an attained minimum, while an empty set gives supremum +infinity. The polar-cap specialization and the prescribed-real-unit-incidence specialization follow from their displayed quadratics. No external-paper citation requires retrieval, and no hard prohibition is violated.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

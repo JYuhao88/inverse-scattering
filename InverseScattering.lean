@@ -33,6 +33,7 @@ public import InverseScattering.AxialThresholdConcentration
 public import InverseScattering.AxialTipJets
 public import InverseScattering.AxialTransferPressure
 public import InverseScattering.AxialWallDeterminant
+public import InverseScattering.AxialWork
 public import InverseScattering.AzimuthRootSeparation
 public import InverseScattering.AzimuthalEnergyCutoff
 public import InverseScattering.AzimuthalTraceGrowth

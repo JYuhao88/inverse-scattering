@@ -1,5 +1,7 @@
 # Lean 4 formalization plan
 
+[Round fifty-one](audit-20261212/round-fifty-one.md) adds [AxialWork](../InverseScattering/AxialWork.lean). Its [four checked results](../experiments/devcloud/20261213T074029Z-2e594e57/lean-target-axioms.log) cover the work square, the two-sided bound, the growth inequality and the last rational strict margin. The Fourier estimates, integration, geometric exclusion, SDP separation and PDE proof remain on paper.
+
 [Round fifty](audit-20261212/round-fifty.md) adds [ApertureSupport](../InverseScattering/ApertureSupport.lean). Its [four checked results](../experiments/devcloud/20261213T070714Z-b5915001/lean-target-axioms.log) cover the optical square, a local consequence of saturation, a differentiated support identity and equality of two area determinants. The construction of the measure on lines, control of the pressure and the phase argument are paper proofs.
 
 [Round forty-nine](audit-20261212/round-forty-nine.md) adds [WallOrbit](../InverseScattering/WallOrbit.lean). Its [four checked results](../experiments/devcloud/20261213T063317Z-7b1dc21f/lean-target-axioms.log) use commutation on a single vector to obtain real second and third moments, separation by testing and preservation of real orbit coordinates. They serve the [four-column geometric proof](audit-20261212/round-forty-nine-normal.md). The arbitrary-rank polynomial argument and propagation estimates remain paper proofs.

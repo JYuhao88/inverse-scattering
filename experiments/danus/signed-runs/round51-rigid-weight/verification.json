@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms the stress identity and wall-flux signs, all displayed derivative formulas and the expression for P, and the stated outer-boundary error estimates. The weighted energy identity gives k^2 integral |v|^2 <= integral |grad v|^2 + O(k), allowing the negative part of P to be absorbed by choosing epsilon0 small and then k large. This yields the asserted field, gradient, and nonnegative wall-weight bounds without controlling q on the nonnegative-weight portion. Step 1 of fact 12d29493436ebd7c supplies the required outer-sphere Cauchy bounds for the same obstacle and incident-field class; the checked fact statements contain no prohibited conditional narrowing. Local Dirichlet H^2 regularity transfers subexponential field growth to the normal trace. The strict quadratic support and convex separation arguments provide the required fixed level gaps, and finite covering gives the compact-region conclusion. The statement is self-contained, and no hard-prohibition violation or external-paper citation requiring separate verification occurs in the submitted proof.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

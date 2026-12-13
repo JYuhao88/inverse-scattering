@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification under the explicitly assumed propagation law. Failure of the uniform threshold produces a sequence with subexponential reference pressure, using the fixed-wall trace estimate when the field norm is the smaller quantity. The cited energy estimate supplies polynomial control outside the convex hull and in each required supporting cap. The cutoff-source replacement preserves the physical far field and exact Helmholtz test pairings, so the aperture budget and local reflection identities remain valid without global polynomial control. Saturation with the convex projected hull gives the required support recovery and graph convergence. The backward-ray argument keeps the localized wave lifts within the controlled cap through their escape to the observation sphere, justifying the reflected expansion used in the five-normal separation argument. The remaining pressure and phase comparison takes place in the true gap outside the convex shadow, where the competitor energy estimates apply. For the nonconvex variant, exterior equality and the large-sphere estimates extend the stipulated fixed-ball energy bound to every fixed ball. The cited fact statements and relevant proof steps were checked, including the conditional-premise chain check; no hard-prohibition violation was found. The propagation law is an explicit hypothesis, not an unverified external-paper citation. The final sequence contradiction establishes both uniform exponential lower bounds.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

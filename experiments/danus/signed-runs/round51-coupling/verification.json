@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Checked all six numbered sections in order. The cited facts 12d29493436ebd7c and 4af17454563c9cdd supply the low-frequency reduction, uniform spherical Cauchy bounds, downstream confinement, boundary visibility, and bounded seed required here. The section geometry and zero-flux identity are valid. The holomorphic continuation, Laurent-polynomial lower bound, Jensen and Harnack estimates, and section contraction establish the stated logarithmic L4 bound. The scalar transfer function and half-disk comparison yield (3), with an integrable majorant satisfying the hypotheses of the selection lemma 7f899b64c3d03882. Its application and the localized Helmholtz energy estimate give the frequency-independent bound on R. The homothetic-section construction provides positive injective transfers with the required complex bounds and integrable radius control uniformly over the templates. The final reduction for bodies of revolution supplies the bounded axis seed and disk sections needed to apply part (b). All three cited fact statements were checked for applicability and prohibited conditional premises; none were found. The candidate statement is self-contained, and there are no external-paper citations requiring verification or hard-prohibition violations.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

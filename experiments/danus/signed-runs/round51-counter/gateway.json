@@ -1,0 +1,21 @@
+{
+  "accepted": true,
+  "fact_id": "f0f8f65adc5cd2f7",
+  "undefined_symbols": [
+    "(y,s)",
+    "(y,t)",
+    "U_E",
+    "U_I",
+    "U_O",
+    "a_E",
+    "a_I",
+    "a_O",
+    "dS_I",
+    "dS_O",
+    "nu_E",
+    "q_O",
+    "s_E",
+    "s_E(x)",
+    "xi_perp"
+  ]
+}

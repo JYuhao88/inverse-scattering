@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement explicitly supplies the propagation hypothesis required by b42b89325e7c23db, whose uniform exponential lower bound applies to the unrestricted convex competitors and all incident directions. Step 1 of 12d29493436ebd7c supplies the fixed-annulus and far-field bounds used here. The large-neighborhood cutoff construction gives a real unit quasimode in the Dirichlet operator domain for every allowed bounded open truncation; the spectral projection estimate yields the asserted error with c = epsilon/4. For general neighborhoods, the proof supplies the needed single-reference localization argument instead of assuming uniformity from the fixed-pair statement of 0ec0fd412d51d067. The polynomial normalized wall-density bound, outgoing/incoming layer comparison, separation of opposite ray directions off the chord set, Gaussian contour estimates, and Fourier inversion justify exponential localization. Caccioppoli then controls the cutoff commutator, with constants independent of the artificial boundary. Compactness of the Dirichlet resolvent and the spectral theorem give a nonzero window projection of the same real unit vector for every truncation. The frequency conversion, cube eigenvalue count, total interval length, scaling argument, and Hausdorff-dimension-zero conclusion follow with the stated growth assumption on the sequence. Under the separately stated resolvent hypotheses, 5bcc184273d9d049 approximates both conjugate fields by the same complex pole space; normalization gives the claimed real-vector approximation and forces a genuine pole. All four cited fact records were checked for applicability and prohibited conditional premises. No hard-prohibition violation, critical error, or unresolved gap was found. Verification used text-only reasoning.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

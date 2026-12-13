@@ -1,6 +1,8 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[第五十轮报告](round-fifty.md)由[单束能量与支撑恢复](round-fifty-aperture.md)和[斜入射相位](round-fifty-oblique.md)给出高频排除。固定参考体可为弱星形，比较体可为任意光滑凸体。保留固定壁传播输入。另见[非凸比较体的两种情形](round-fifty-rigidity.md)、[支撑薄层的内切球](round-fifty-counter.md)和[任意形状的空间限制](round-fifty-coupling.md)。
+**后续进展**　[第五十一轮报告](round-fifty-one.md)给出[稀疏直管对任意比较体的唯一性](round-fifty-one-tube.md)及二次方向范围上的严格矩阵证书。另见[任意固定参考体的高频谱窗](round-fifty-one-rigidity.md)、[凸旋转比较体的统一长度](round-fifty-one-coupling.md)和[双壁解调相位与反驳式审查](round-fifty-one-counter.md)。
+
+[第五十轮报告](round-fifty.md)由[单束能量与支撑恢复](round-fifty-aperture.md)和[斜入射相位](round-fifty-oblique.md)给出高频排除。固定参考体可为弱星形，比较体可为任意光滑凸体。保留固定壁传播输入。另见[非凸比较体的两种情形](round-fifty-rigidity.md)、[支撑薄层的内切球](round-fifty-counter.md)和[任意形状的空间限制](round-fifty-coupling.md)。
 
 [第四十九轮报告](round-forty-nine.md)给出[任意秩协方差与通量分解](round-forty-nine-coupling.md)，仍需排除真实匹配列。[高频凸体证明](round-forty-nine-flat.md)去掉两体的正曲率假设及比较体的统一尺寸限制，使用固定参考壁上的传播定理。另见[迎波面恢复](round-forty-nine-front.md)、[四列的独立几何证明](round-forty-nine-normal.md)、[三维弯管](round-forty-nine-wire.md)和[直管近共振](round-forty-nine-oscillation.md)。
 

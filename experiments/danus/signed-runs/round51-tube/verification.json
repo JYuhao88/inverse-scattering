@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement is self-contained. The cited facts caf09b22e19965a0, 5cd0370ee5468f7f, and 7e3972a9b81e4544 were read and match their applications; their statements contain no prohibited conditional narrowing. The covering-charge argument excludes bounded axial length. The cell bounds and coefficient-ratio estimates justify both field expansions, including the differentiated errors. The coefficient lower bound makes the transverse phase correction negligible when R/P tends to zero; when R/P stays bounded below, the corrected coefficient has asymptotic norm one. The strict focusing bound consequently excludes simultaneous zeros of U and U_t outside the fixed tube. The maximal-radius boundary argument confines K without a size assumption on the competitor. The line-slicing argument then gives uniformly vanishing local volume. Threshold truncations justify the zero-extended restrictions and their energy identities despite possible irregularity of K. Unique continuation supplies a nonzero restriction for distinct obstacles, and the cube Sobolev estimate contradicts its energy identity. No hard-prohibition violation or external-paper citation requiring retrieval was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
