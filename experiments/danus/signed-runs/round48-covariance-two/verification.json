@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof in textual order. Connectedness of the domain and exterior justifies the connected-wall argument; the Gauss-map and Cauchy-uniqueness arguments eliminate invisible columns without assuming interior Dirichlet nonresonance. The covariance identity yields the stated matrix normalization. At rank two, the singular trace-zero commutator pencil and the varying tangent planes force commutativity, and the triangular-matrix calculation gives simultaneous unitary diagonalization. The stress-tensor identity correctly forces each complex direction to be real, yielding the asserted distinct-plane decomposition and its converse. Compact convex separation establishes the strict Hermitian certificate, and the weighted Gram construction gives the positive definite completion with the required block constraints. Checked fact aa5b8f07c45e8026: its wall maps, trace readout, plane-to-match identification, and completion constraints agree with their uses here; its statement contains no prohibited unproven conditional premise. No external-paper citations require retrieval. The hypotheses are sufficient, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

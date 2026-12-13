@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The annular cutoff construction produces an outgoing representative with the claimed H^{-1} bound. The boundary potential identity outside the source tube gives uniform scaled boundedness and permits application of the projection theorem. In an omitted curved-point neighborhood, vertical escape confines K to a fixed tube, so W has the asserted local distributional equation, support, and subexponential norm. The compactness argument establishes the local estimate for every positive epsilon; bounded-overlap summation and iteration then give the O(sqrt(L)) bound. The compact-support fundamental-solution identity has the correct signs, and tube volume together with this bound makes the commutator potentials O(1/L). Remote-source selection yields uniform convergence of U_O to the incident wave on fixed physical balls, contradicting its zero value at the indicated exit boundary. The stronger representation removes the need for the additional tube norm. The cited weak-star multiplier estimate supplies the required polynomial norm on the entire relevant ball, and the projected segment fan contradicts zero projected area. Facts 7daa5a2ef30546b6, 4c8fbe4ba4b03400, and 61a3dbb0edd2975b were read and their invoked statements or proof estimates match these uses. Their statements contain no prohibited conditional narrowing. No external-paper citations require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially and checked both cited facts, 7049317b83170618 and 49b7c32f6fc8f5ab. The statement specifies its hypotheses, and neither cited statement contains an unproven conditional reduction. Step 1 correctly confines the translated balls and connecting segments to the relevant exterior half-space. The giant-component argument identifies their large components with G, and the capacity potential gives the claimed cubic volume and quadratic face-area bounds without imposing capacity control inside the slab. Step 2 correctly derives the exterior mass and trace estimates; enlarging a narrower slab preserves the required uniform capacity bounds up to absolute constants. Step 3 correctly handles the endpoint terms in the first-mode decomposition, obtains the cubic weighted error in (3), and absorbs it under either the width margin or the logarithmic budget with one real mean constraint. The Fourier estimate for differences of square means is valid in two dimensions, and the remaining positive terms exclude every nonzero function in the relevant subspace, including at w=pi. Step 4 correctly constructs two independent real clipped field components in H^1_0(K), each real combination having zero quadratic form. Continuity, level truncation, connected-exterior continuation, and the plane-wave asymptotics justify these assertions without regularity of K. Their two-dimensional span contradicts the established positivity even after the single constraint. The cited local arguments apply with the hypotheses used here; no external-paper citations require retrieval. No hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification for both the geometric and charge formulations. The enlarged slab width below pi yields the stated rotated coercivity estimate, including uniform control near grazing frequencies. The physical work bound gives global charge energy O(L); the capacitary tests and commutator estimates give localized energy o(L), with the bounded-separation contribution O(1). Fact 4c8fbe4ba4b03400 applies to the scaled boundaries and to the remote charge, whose support is separated from the selected subarc. The maximal estimate supplies a point with the required local charge bounds. The transverse derivative estimates, exposed-wall argument, distributional inequality, and Newton-potential test justify local confinement and the two-mode approximation. Connectedness and Hausdorff proximity then provide the path on which the phase contradiction follows. Fact d75b81280486a08b is used for an argument that is explicitly adapted here, rather than applying its stronger capacity hypotheses to the present setting. Both cited facts were read; neither has an unproven conditional premise of the prohibited kind. The statement is self-contained, no prohibited justification was found, and no external-paper citation requires verification.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

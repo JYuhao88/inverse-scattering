@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially and checked both cited facts, 57a9a90a435d6692 and 71edb566229508f6, against their statements and relevant proofs. Their cutoff, measure-representation, and fixed-scale oscillatory estimates apply here; neither cited statement contains a prohibited conditional premise. The far-field subtraction has the claimed first-source-derivative error and is controlled by the tail hypothesis. The small windows satisfy the direct bound, and the intermediate windows satisfy the cited oscillatory estimate after accounting for target counting mass. For long windows, the phase derivative estimates, discrete exponential-sum bounds, comparable-scale Schur bounds, and separated-scale maximal-function domination establish the claimed operator norm uniformly over row-dependent scales. The displacement expansion and averaging preserve these bounds for the representing measures. Finally, weight truncation controls discarded columns by the local square-average hypothesis and retained columns by their bounded multiplicity across weight groups. The resulting powers are summable over all dyadic parameters. Arbitrary finite row selections therefore give the stated supremum estimate without a scale-count loss or a positive lower bound on the weights. No external-paper references require checking, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

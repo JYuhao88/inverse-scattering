@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Checked sequentially: the proposed Gram matrix has diagonal-block sum M and symmetrized first-row blocks -K_j; its added diagonal slack is sS+O(s^2), so W and Z are positive definite for sufficiently small positive s. Physical matching columns annihilate S, proving sufficiency in every rank. Finite-dimensional separation gives exactly the stated covariance and flux equations. Factoring X and resolving the range of BC correctly yields the matrices D_j,E_j, with D_j Hermitian. When rank X equals rank(BXB*), the positive zero-cost arrow invokes the physical decomposition in aa5b8f07c45e8026. This invocation remains valid for the stated injective reading map because the reading identities imply the corresponding trace identities and hence the original far-field identities. For a nonzero dark column, boundary Cauchy uniqueness makes its normal derivative nonzero on a dense boundary subset. Surjectivity of the Gauss map then forces ell>=3. At ell=3 the differentiated trace identity makes the shape operator odd at opposite normals. The enclosing-ball contact has strictly positive shape operator, whereas an opposite support point has positive semidefinite shape operator, giving the claimed contradiction. Thus any undecomposed obstruction has rank(BXB*)>=4 and rank X>rank(BXB*), establishing both rank hypotheses and the m<=4 consequence. The physical restriction can fail abstractly: B=[1,0], T_1=[0,1/sqrt(2)], T_2=[0,i/sqrt(2)], T_3=0 and X=I_2 satisfy covariance and flux, with M=I_2, but admit no nonzero real-unit-direction matching column. The cited fact and its assembly context were checked; no prohibited conditional premise or other hard-prohibition violation was found. No external-paper citations require retrieval.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

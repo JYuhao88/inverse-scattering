@@ -1,0 +1,21 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Prove a subexponential bound for U_O on the portion of G inside the source tube in the O-free neighborhood, using only the stated assumptions, before starting the iteration. Alternatively, prove a localization estimate that removes the uncontrolled terminal mass without assuming this bound. A stronger hypothesis bounding U_O on the entire O-free neighborhood, or requiring a source representation valid throughout D's exterior, would also close this particular gap. If restricting the theorem to weakly star-shaped O, explicitly use the cited multiplier estimate to bound U_O throughout the neighborhood before the localization argument.",
+  "verification_report": {
+    "summary": "The proof does not establish the stated curved-point approach for arbitrary comparison obstacles. The annular-source construction and the cited projection and remote-source results are applicable, but the localization iteration assumes a subexponential norm on a region not covered by the hypothesis. The cited facts do not supply that missing bound under the effective-source assumptions.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Proof paragraph 2, the asserted subexponential L2 bound for W; proof paragraph 3, elimination of the terminal norm",
+        "issue": "Let N_L be the O-free physical neighborhood and T_L the fixed-radius tube containing the local support of W. The hypothesis bounds U_O only on K, while the polynomial potential estimate bounds H=p-F. These facts bound W=H-U_O on N_L intersect K, and equality outside the source tube makes W zero on N_L outside T_L. They do not bound W on N_L intersect G intersect T_L. On that remaining region U_O=U_D, but the effective-source hypothesis expressly supplies no equality H=U_D inside its tube and no near-field norm bound there. Confinement of K to a tube does not put this portion of G inside K. Consequently the claimed subexponential norm of W on the entire neighborhood is unproved. The subsequent iteration leaves a term of the form 2^(-cL) times the squared outer-neighborhood norm of W, which cannot be discarded without controlling that norm. Fact 7daa5a2ef30546b6 uses an actual boundary-source representation valid throughout the exterior, so its starting norm argument does not transfer to this arbitrary effective representative. The resulting O(sqrt(L)) bound and the ensuing commutator smallness therefore remain unsupported for arbitrary O. The weak-star multiplier estimate can supply a full exterior-field bound in that special case, but does not repair the general assertion as stated."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "B+",
+    "B_{2r}",
+    "B_{3r/2}",
+    "U_O"
+  ]
+}

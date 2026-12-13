@@ -1,0 +1,28 @@
+{
+  "accepted": true,
+  "fact_id": "1e520273b871eb01",
+  "undefined_symbols": [
+    "A>=100",
+    "B+",
+    "F_loc",
+    "F_loc+F_rem",
+    "F_rem",
+    "F_rem(X,t)",
+    "H<=1000",
+    "L+",
+    "L>=1",
+    "O_alpha(1)",
+    "O_{A,C3}(L^{-3/2})",
+    "T+",
+    "W_P",
+    "W_{2n}",
+    "W_{n0}",
+    "X+",
+    "Z_{n0}",
+    "a_{2n}",
+    "a_{8n}",
+    "a_{8n}(j)",
+    "c_alpha",
+    "dQ_m(Y,s)"
+  ]
+}

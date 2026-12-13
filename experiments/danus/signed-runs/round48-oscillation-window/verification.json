@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The global charge bound follows from the stipulated rotated coercivity; the slab version is supplied by the initial argument of fact 449d671454bf72b4 independently of its curvature assumptions. Step 1 obtains weak cancellation of both axial columns from the logarithmic Fourier singularity and the O(L) work bound, with the stated variation estimate justifying moving cutoffs. Step 2 derives the local charge bound using only capacities inside the shielded interval, and controls remote fields by weak cancellation at bounded multiples of sqrt(L) and the unweighted window estimates in the proof of 213f83c682c8731a at larger radii. Step 3 retains relative control at small scales: the remote remainder O(n/L), combined with its uniform o(1) bound, is negligible relative to the carrier lower bound. The local weighted estimates consequently support the cited barrier and continuation argument. Step 4 supplies the complementary incidence case, and the remote second-angular-derivative bound justifies the required first-derivative control. The four cited facts were read and their relevant hypotheses and proof-level estimates checked; none of their statements contains a prohibited conditional premise. The statement is self-contained, no external-paper citation requires verification, and no hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

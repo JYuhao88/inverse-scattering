@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The four functions in F are linearly independent, so the specified reading inner product is legitimate and rank B=4. Hermiticity of D_j and the displayed sum of squares establish both covariance and flux identities for X=I_5. The tangential derivative identity has the correct sign and normalization. The invisible column agrees with the full boundary Cauchy data of the smooth, nonzero interior Helmholtz eigenfunction h; the consistent remaining first traces admit smooth collar realizations. The stated blocks of M and K_j are correct. The slack has positive first block and a positive definite remaining block with determinant 2/3, proving M>0 and making the constructed 20-by-20 Gram certificate strictly positive with the required block identities. The completed-square identity and Cauchy-Schwarz inequality exclude every nonzero matching column for real unit d. Finally, Green's identity with sin(r)/r forces a compatibility integral that is nonzero for the fourth visible column's constant boundary value, proving failure of interior realization. Fact 70f0a8c1c9bcfd53 was checked: the cited equations match and its statement contains no prohibited conditional premise. Its physical conclusions are not improperly applied to these prescribed traces. No external-paper citations require verification, and no hard-prohibition violations were found. The conclusion is valid within its explicitly stated first-order wall-data scope.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

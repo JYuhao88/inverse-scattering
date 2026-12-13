@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially under the stated hypotheses. The tubular cutoffs and fixed scaled separation give uniformly bounded H¹ evaluation tests, including tests for physical first derivatives. Their inner products reduce to oscillatory integrals with uniformly convergent amplitudes; C² convergence of the distance phases justifies the nonstationary-phase argument after discarding a set of arbitrarily small measure. The distance-jet formulas correctly place each jet fiber over an affine line or point. The non-atomic jet argument, Fubini, and the zero-set derivative observation therefore establish the required almost-everywhere pairwise orthogonality. The finite Gram-matrix estimate and H⁻¹ duality contradict arbitrarily many evaluations bounded below, proving the projection claim. Equality of the projections of bounded closures and boundaries, together with the boundary-free-ball argument, establishes convergence of the scaled closures to E and empty interior. For the arc assertion, the source separation permits a fixed cutoff away from the observation neighborhood. Nonzero curvature ensures that arclength on the arc charges no affine line. Diagonal Hausdorff extraction of the compact superlevel sets, selection among the four evaluation components, and the same Gram-matrix estimate give null exceptional sets; their countable union yields the stated shrinking-neighborhood limit. No external-paper or fact_id citations require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

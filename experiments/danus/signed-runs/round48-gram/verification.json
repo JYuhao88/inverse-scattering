@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The descending chain stabilizes in at most m steps, and its terminal space is invariant under the commuting Helmholtz derivatives. The argument identifying every triangular diagonal triple with a common eigenvalue is valid. Real triples give actual matching plane waves by the assembly implication in aa5b8f07c45e8026; every nonreal triple has squared Hermitian norm strictly greater than one. Rescaling the triangular basis therefore produces the required positive derivative difference on the terminal space. Joint injectivity on V identifies the kernel of each added projection form exactly with U_{n+1}, so the Schur-complement argument extends positivity through every descending step while preserving H >= 0. Injectivity of the assembly coordinates, supplied by aa5b8f07c45e8026, converts positivity on U into positive definiteness on C^m. The spectral bound for R_s has the correct sign, and sufficiently small positive s makes it positive definite. The final Gram matrix plus the repeated R_s/4 diagonal blocks is strictly positive definite and has exactly the prescribed diagonal sum and symmetrized first row. Non-Dirichlet frequencies give joint injectivity because all fields in V solve Helmholtz and the exterior far map is injective. The scaled slab bound in the stated class gives lambda_1(D) >= k^2*pi^2/w^2 > k^2, and 7daa5a2ef30546b6 supplies the asserted no-match result. Both cited facts were read and their hypotheses and uses checked; neither cited statement contains a prohibited conditional premise. No hard-prohibition violation, critical error, or gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

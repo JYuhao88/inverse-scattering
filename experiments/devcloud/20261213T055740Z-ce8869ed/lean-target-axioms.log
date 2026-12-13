@@ -1,0 +1,4 @@
+'InverseScattering.slabWork_rotated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.slabWork_collar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.slabWork_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.slabWork_axial' depends on axioms: [propext, Classical.choice, Quot.sound]

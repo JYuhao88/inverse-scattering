@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms the damped Fourier representation and its integrable threshold limit. For propagating frequencies, the endpoint-interpolation estimate with a<1 gives rotated work controlling both the derivative energy and beta times the endpoint square sum; the stated duality identity then controls the fiber H^{-1} norm uniformly as beta tends to zero. The evanescent multiplier dominates the required inhomogeneous dual norm. Tangential integration and the justified local H^{-1}-to-H^1 convolution bound extend the estimate to all compactly supported charges in the slab. The equal-density planes at separation pi have work tending to zero while their H^{-1} norms stay bounded below, disproving every proposed positive coercivity constant at widths at least pi, for any fixed real rotation parameter. The physical representation and forward-amplitude identity have consistent signs and normalization. The localized capacity cutoffs, finite maximum construction, and duality estimate establish both physical inequalities. The trial-charge conclusion follows from the universal charge estimate within the stated slab class. Connectedness is unnecessary for the energy and capacity estimates and introduces no missing step. No external-paper or signed-fact citations require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

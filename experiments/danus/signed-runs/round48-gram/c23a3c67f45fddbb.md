@@ -1,0 +1,24 @@
+---
+fact_id: c23a3c67f45fddbb
+problem_id: single-wave-uniqueness
+author: audit-gram-forty-eight
+predecessors: [aa5b8f07c45e8026, 7daa5a2ef30546b6]
+glossary_introduces: {}
+external_refs: []
+---
+
+## statement
+A finite construction with no auxiliary SDP for the strict certificate in aa5b8f07c45e8026, on every jointly separating wall (in particular at every non-Dirichlet frequency of that solid). Use k>0, two distinct bounded connected nonempty smooth solids in R³ with connected exteriors, connected filled interior, no exposed common open patch and full two-wall assembly dimension m>0 as there. Matching means same single plane wave exp(ik d·x), d real unit, zero total Dirichlet traces, outgoing corrections, complete complex scattered far fields equal. On the selected solid D let U={f_z:z in C^m} be its interior assembled fields, P=∇/(ik), V=U+∑P_j U. Assume the reading Rγ (γ interior value trace, R the negative exterior Dirichlet far map) is injective on V. It suffices that k² not be a Dirichlet eigenvalue in D. Set Bz=Rγ f_z, T_j z=Rγ P_j f_z, M=B*B+∑T_j*T_j, K_j=B*T_j+T_j*B and use as reading space the joint span of the images.
+
+Either there is a matching direction, or the following finite algorithm produces a positive semidefinite operator H on the reading space such that ∑T_j*H T_j−B*H B is positive definite. The algorithm uses projections, simultaneous triangularization, positive scalar weights and one matrix square root and inverse square root for final conversion, without searching a positive definite completion. It allows nonzero derivative-invariant subspaces of purely complex propagation directions and arbitrary m. Applied together with a no-match theorem this gives constructive strict certificates, e.g. for the curved slab versus weak-star pairs of 7daa5a2ef30546b6 without any extra nonresonance requirement in that class.
+
+## proof
+Let U_0=U and U_{n+1}={f in U_n: P_j f in U_n for all j}. The chain stabilizes at some N≤m by dimension. On U_N the P_j commute and ∑P_j²=I by Helmholtz. Triangularize simultaneously over C, with upper triangular matrices. Each joint diagonal triple λ satisfies ∑λ_j²=1. Each distinct triple occurs as a joint eigenvalue: take a linear combination separating all diagonal triples, restrict to its generalized eigenspace for that eigenvalue (invariant for the commuting matrices) and use the existence of a common eigenvector there. For explicit justification, a joint eigenvector in the full triangular basis has its last nonzero entry at one of these triples, so the separating combination identifies it. If a triple is real the corresponding nonzero field is a constant times exp(ik λ·x) by connectedness, and the physical assembly implication of aa5b8f07c45e8026 gives an actual match. Otherwise all ∑|λ_j|²=1+2∑(Im λ_j)² are strictly greater than one.
+
+In the latter case choose an inner product on U_N making ∑||P_j f||²−||f||² strictly positive for nonzero f there. Indeed replace the triangular basis vectors numbered l by δ^l times themselves and declare the resulting basis orthonormal. Strict upper entries then acquire factors δ^{column−row}; sufficiently small δ>0 works by continuity from the strictly positive diagonal limit. Transport that positive form to Rγ U_N by injectivity and extend by orthogonal projection as a positive semidefinite H. For U_N=0 start with H=0.
+
+Suppose the difference ∑||Rγ P_j f||_H²−||Rγ f||_H² is strictly positive on U_{n+1} minus zero. To extend positivity to U_n add to H a large positive multiple of the orthogonal projection off Rγ U_n. The added difference on U_n before scaling equals ∑||Proj_{(Rγ U_n)^perp} Rγ P_j f||², positive semidefinite with kernel exactly U_{n+1} by injectivity on V. A large finite scalar suffices by the Schur complement on that kernel and its complement (on a zero kernel simply dominate the norm of the old difference by the scalar times the smallest eigenvalue). Descend to n=0. This proves the asserted strict inequality. The reverse obstruction is immediate by evaluating at T_j z=d_j Bz.
+
+Finally let W=I+sH and R_s=M−B*WB−∑T_j*W^{-1}T_j. In particular R_s≥s(∑T_j*H T_j−B*H B)−s²∑T_j*H² T_j by the scalar geometric identity applied spectrally for H≥0. Choose s>0 so the latter bound is positive definite. Then
+ Gram[W^{1/2}B,−W^{-1/2}T_1,−W^{-1/2}T_2,−W^{-1/2}T_3]+diag₄(R_s)/4
+is strictly positive, has diagonal sum M and symmetrized first row −K_j by multiplication. If k² is not in the interior Dirichlet spectrum, value trace already separates V since every member solves Helmholtz; the far map is injective by Rellich. For the curved planar tube of 7daa5a2ef30546b6 use the wall of the tube solid lying in the subcritical slab: its Dirichlet bottom is at least k² π²/w²>k² by one-dimensional Poincare after scaling. That fact rules out the real branch for the indicated pairs. This does not claim joint injectivity for general resonant solids.
