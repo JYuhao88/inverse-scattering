@@ -1,0 +1,24 @@
+{
+  "accepted": true,
+  "fact_id": "d246af31a9588bf2",
+  "undefined_symbols": [
+    "A_{I0}",
+    "A_{O0}",
+    "C+",
+    "F_O(omega)",
+    "N>=1",
+    "O_g(||alpha||+||beta||)",
+    "T_{I0}(v_g)",
+    "T_{O0}(v_g)",
+    "U_I",
+    "U_O",
+    "dS_u",
+    "e_R+1",
+    "o_R(1)",
+    "q_I",
+    "q_O",
+    "s_D",
+    "s_D(v)",
+    "s_{O0}(v_g)"
+  ]
+}

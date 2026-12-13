@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 correctly applies the approximate eigenvector lemma and field-bound argument in db6118f035249638 independently of that fact's access and shrinking-volume hypotheses. The spectral multiplicity assumption permits one fixed real projection orthogonal to the remaining window and gives uniform local H1 bounds for both projected fields. Step 2 establishes uniform nonvanishing of a finite jet by compactness and the nondecaying incident projection. Its distributional convolution, kernel separation, and local test cutoffs justify the holomorphic extension and the bounded function F. Step 3 correctly localizes the convolution at scale r and applies the disc Green function and subharmonic maximum principle to obtain m >= exp(-C/r). Step 4 applies 5025961ead58459e at radius r/5 with all hypotheses satisfied; N <= C/r gives the hidden-field lower bound exp(-C/r^3). Uniform L6 bounds and Holder's inequality yield the stated volume estimate after adjusting C. Both cited fact texts were checked for applicability and unproven conditional premises; neither introduces a chain defect. The statement is self-contained, the constants have the asserted parameter dependence, and no hard-prohibition violations or external-paper citations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

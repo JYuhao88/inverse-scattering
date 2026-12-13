@@ -1,0 +1,14 @@
+{
+  "accepted": true,
+  "fact_id": "223c419e03c4d197",
+  "undefined_symbols": [
+    "(u,z)",
+    "f_u(u,Z(u)",
+    "f_uu",
+    "f_uu+f_uz",
+    "f_uz",
+    "f_z",
+    "f_zz",
+    "f_{z^p}"
+  ]
+}

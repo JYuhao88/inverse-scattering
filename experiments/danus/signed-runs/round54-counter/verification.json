@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained and the proof passes sequential verification. Step 1 establishes positivity and separation of the balls, controls the preconditioned block errors, and proves small interaction norm for all finitely many layer pairs, including the closely spaced radii. The analytic phase argument and weighted quadrature estimates justify B = Id + o(1), also after an affine-parameter derivative. Step 2 correctly obtains the local incident-field limit, its parameter derivatives, and the O(R) far-amplitude derivative bound. Step 3 solves the coupled background problem and obtains the density increment with o(1/R) remainder. The paired constant terms cancel to O(R^-2), while the remaining angular oscillations give o(1/R), proving the asserted return suppression in every fixed spatial order. Step 4 has the correct signs and normalization; surface Fourier decay removes the constant term, and Fourier decay together with paired-radius cancellation removes the conjugate-density term uniformly, including directions approaching d. The surviving term is exactly formula (3). Compact parameter uniformity and smooth background pullbacks are supported by the stated estimates. The cited fact 8baf0ceada62b7a8 was read and supports the invoked preconditioner, packing, quadrature, and exterior-solution bounds; its statement contains no prohibited conditional premise. No external-paper references or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

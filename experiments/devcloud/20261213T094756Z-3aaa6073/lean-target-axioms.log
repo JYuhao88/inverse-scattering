@@ -1,0 +1,4 @@
+'InverseScattering.hidden_error_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.hidden_coupled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.hidden_volume_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.hidden_extinction' depends on axioms: [propext, Classical.choice, Quot.sound]

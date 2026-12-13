@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes verification in textual order. The statement lists the required geometric and scattering hypotheses. The cited fact f4b48bd2516a15a8 matches those hypotheses, supplies the stated shell, A, D and V estimates with the needed uniform constants, and contains no unproven conditional narrowing in its statement. Backward iteration from H_N=1 has a polylogarithmic multiplicative cost and yields uniform local charge bounds; summing the potential tails proves (b). At the terminal scale, the regular charges have squared norms summing to O(eta L), while sparsity makes the grouped contribution o(eta L) for fixed eta. Bounded overlap therefore gives the asserted global H^{-1} charge bound. The real-kernel estimate follows from localization and the logarithmic axial kernel sum. The imaginary-kernel estimate follows from the spherical extension representation, axial Plancherel and duality, uniformly in axial length. The zero Dirichlet trace permits the cutoff energy estimate for the real quadrature, which controls its source in H^{-1} by its L2 norm on E. The rotated representation and the uniform incident cosine lower bound then prove (a) after choosing eta small. Finally, (b) bounds the removed mass by O(L^{1/16+gamma} polylog L), negligible relative to L/log^2 L for gamma<15/16; averaging the remaining slabs and the stated ball containment prove (c). No external-paper citations require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

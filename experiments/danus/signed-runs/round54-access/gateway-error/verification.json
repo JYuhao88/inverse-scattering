@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained and the proof passes sequential verification. Step 1 establishes compactness of the zero extensions, vanishing of mass and gradients on positive-clearance regions, and a field-independent smooth cutoff. The exterior Dirichlet approximation gives H^1_0 membership on P_eps, and the L^2 commutator residual gives membership in the Dirichlet operator domain. Spectral expansion then excludes approximate eigenvectors orthogonal to the open window, including when eigenvalues occur at its endpoints. Step 2 correctly obtains boundedness of the accessible obstacle's field using outgoing representation, the zero imaginary flux, and its empty window. Step 3 uses the one-sided clearance to locate a nontrivial limiting quadrature near x; the cited local lower bound then forces every phase projection of the other field to diverge in norm. Step 4 uses the real, at-most-one-dimensional window eigenspace to choose an orthogonal phase and obtains the required contradiction from Step 1. The support-plane displacement supplies the claimed clearance for either obstacle. Both cited facts were read: the compactness arguments of 0372f5b5a2c60368 apply independently of its stronger spectral hypothesis, and bd5c8e955c901fbb applies with the stated radius and uniform doubling bound. Neither cited statement contains a prohibited conditional premise. No external-paper citation or hard-prohibition violation was found. The proof requires no bound on the number of eigenvalues below the window.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The five cited internal facts were checked against their statements and the relevant proof passages; their hypotheses match, and no prohibited conditional premise is inherited. The cutoff argument in a9974c87eeed61c4 is independent of its missed-core assumption and applies to both hidden real projections. Together with ff9f13f2f376a73d and transverse confinement, it gives (1) uniformly in phase and incidence. Fact e0aa9a97975a37dc supplies the distant observation slab and both norm bounds. Connectedness of D ensures that K meets the required ball, so 5025961ead58459e applies with N bounded by a constant times 1+log log(3+L), giving the stated seed mass. Iteration stays away from all marks and amplifies squared mass by (P/2) to the stated depth. Bounded support and (1) with P=4 locate every positive global maximum within H(4) of a mark. The reference field U has only polylogarithmic norm there, excluding U as the amplified hidden part. Taking square roots gives a leading logarithmic growth coefficient log(P/2)/4; choosing this strictly greater than A proves the requested bound. All thresholds are phase independent, and C_* can be fixed as an integer at least H(4), independently of A and gamma. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

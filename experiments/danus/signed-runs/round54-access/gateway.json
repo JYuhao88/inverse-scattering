@@ -1,0 +1,19 @@
+{
+  "accepted": true,
+  "fact_id": "db6118f035249638",
+  "undefined_symbols": [
+    "B_{2r/5}(x)",
+    "B_{2r/5}(x_*)",
+    "B_{4r/5}(x)",
+    "B_{S+1}",
+    "B_{S+2}",
+    "B_{S-1}",
+    "B_{eps/32}",
+    "B_{r/3}(x)",
+    "P_eps",
+    "P_eps(A)",
+    "P_eps(E)",
+    "S+",
+    "U_limit"
+  ]
+}

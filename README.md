@@ -2,7 +2,11 @@
 
 The research goal is to determine whether the full complex far field of one plane wave at one fixed positive wavenumber and incident direction uniquely identifies a bounded smooth sound-soft obstacle in three dimensions with connected exterior. A proof must include both strict nesting and mutually noncontained pairs. An exact counterexample in this class would also resolve the question. [AIM #054](https://github.com/MColbrook/AIM/blob/main/problems/054-single-wave-obstacle.md) · [Clopen OP-00559](https://clopen.solutions/OP-00559/) · [Left to Solve proposal #139165](https://github.com/lefttosolve2/open-math-agents/pull/139165)
 
-**Current focus, 13 December 2026** · [第五十三轮中文研究报告](notes/audit-20261212/round-fifty-three.md) · [多实体唯一性](notes/audit-20261212/round-fifty-three-cores.md) · [退化薄屏与谱窗](notes/audit-20261212/round-fifty-three-screen.md) · [双壁有限点反例](notes/audit-20261212/round-fifty-three-counter.md)
+**Current focus, 13 December 2026** · [第五十四轮中文研究报告](notes/audit-20261212/round-fifty-four.md) · [任意几何的双壁下界](notes/audit-20261212/round-fifty-four-local.md) · [两实相与谱窗](notes/audit-20261212/round-fifty-four-array.md) · [全角远场一致逼近](notes/audit-20261212/round-fifty-four-counter.md)
+
+[Round fifty-four](notes/audit-20261212/round-fifty-four.md) gives a local lower bound for every real quadrature of a putative match. It leads to a spectral exclusion for protrusions and forces two near-resonant modes for sparse arrays. The new approximate matching pairs have arbitrarily small uniform far-field difference. Their far fields are still distinct.
+
+[第五十三轮中文研究报告](notes/audit-20261212/round-fifty-three.md) · [多实体唯一性](notes/audit-20261212/round-fifty-three-cores.md) · [退化薄屏与谱窗](notes/audit-20261212/round-fifty-three-screen.md) · [双壁有限点反例](notes/audit-20261212/round-fifty-three-counter.md)
 
 [Round fifty-three](notes/audit-20261212/round-fifty-three.md) permits arbitrarily many large cores in a sparse straight tube. It gives conditional uniqueness for arbitrary competitors, excludes star-shaped competitors for two or more cores without a genericity hypothesis, and localizes the spectral cost of missing a core. General single-wave uniqueness remains open.
 

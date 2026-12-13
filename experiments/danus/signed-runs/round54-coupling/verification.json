@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and the proof passes sequential verification. The cited facts b3820e52fadd4512 and 6ac7ba347b725ff3 supply the accessibility and wall-path arguments and the precise variable-radius trace estimate used here; their statements contain no prohibited conditional premises. The supporting fact 12d29493436ebd7c supplies the low-frequency exclusion and reference-field bounds. Rescaling and the L^p-to-tail reduction are valid. The Neumann-problem and area-formula argument establishes the surface inequality, and the subsequent covering and first-variation arguments establish noncollapse, radial transversality, and the required local area bounds. The squared normal estimate, its reversal by Fubini, and the dyadic-bin chain bound justify selection of a compact radial graph with uniformly positive projected area. Its reciprocal physical radii satisfy the cited trace estimate for sufficiently large R, yielding the claimed frequency-independent confinement. All constants used in the new geometric argument depend only on the prescribed tail function. No external-paper citations require checking, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Fact bd5c8e955c901fbb supplies the applicable real-quadrature Kato estimate, cutoff energy identity, and local iteration framework; its statement contains no prohibited conditional narrowing. After rescaling, t <= N makes the initial source and convolution bounds uniform. The harmonic lift and fixed-length three-ball propagation give exponential local norm bounds, which justify a derivative order p = O(N). The Taylor-tail argument, derivative estimates, finite cover, and divided-difference slicing yield the stated sublevel bound. The volume estimate and cutoff Sobolev estimate give the asserted nonlinear recurrence. The separated-source derivative estimate closes the closeness induction: sufficiently large absolute C_* absorbs the losses because N^3/p is bounded below by an absolute multiple of N^2. The chosen B satisfies both B/(6p) > 3 and B/(2p) > 4, ensuring mass decay and vanishing volumes, contrary to the fixed nonempty open intersection. The zero-mass case and complex-component reduction are valid. The statement is self-contained; no hard-prohibition violations or external-paper citations requiring retrieval were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

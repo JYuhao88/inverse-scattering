@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement explicitly supplies its geometric, scattering and spectral hypotheses. The clearance function is Lipschitz and its sublevel pocket is bounded; the positive-clearance path argument correctly transfers accessibility through Hausdorff convergence. The cutoff identity, exterior representation and outgoing flux argument provide the compactness and vanishing needed for concentration in the clearance pockets. The direct-sum hypothesis permits the stated relabeling, and the first-eigenvalue contradiction bounds the D fields. The supporting-plane condition supplies a nonempty open portion of the limiting exterior in the smaller observation ball, where every unit real projection is nonzero, giving the required uniform doubling bound. Fact bd5c8e955c901fbb was read: its hypotheses and conclusion match the application at radius r/5, and its statement contains no prohibited conditional premise. Its hidden-mass bound and local Sobolev control imply divergence of every phase norm for V. Exterior agreement with U then supplies compactness for the normalized real projections without requiring those projections to be outgoing. The clearance cutoffs yield a two-dimensional real trial space with uniformly convergent Rayleigh quotients, contradicting the second-eigenvalue bound. Finally, Faber-Krahn applied to separate components or the two sign parts of a second eigenfunction gives the stated direct-sum volume bound and the asserted choice of delta. No external-paper citation requires retrieval, and no hard-prohibition violation, critical error or gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

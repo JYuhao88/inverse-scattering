@@ -1,0 +1,30 @@
+{
+  "accepted": true,
+  "fact_id": "ad21ad582ce09ace",
+  "undefined_symbols": [
+    "A_{F0}(0)",
+    "M+",
+    "M_O",
+    "R_D+cof",
+    "R_O",
+    "T+",
+    "U_E",
+    "U_O",
+    "U_S",
+    "f_S(u,z)",
+    "f_{D0}",
+    "f_{S,z}(0,-h)",
+    "m_D",
+    "nu_O",
+    "nu_S",
+    "nu_u",
+    "p_S",
+    "p_{F0}",
+    "q_O",
+    "r_z",
+    "v_E",
+    "w_O",
+    "y_D",
+    "y_O"
+  ]
+}

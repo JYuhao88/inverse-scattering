@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The statement is self-contained, and the proof was checked in textual order. The geometry-independent hidden-field argument in step 1 of fact 99d900c19a6aa052 applies here; its additional cylindrical and capacity hypotheses are not used in that step. Fact 2bc0f7aeb864fa20 applies to the common unbounded exterior and excludes common tangential contacts for distinct obstacles. Both cited statements were read and pass the conditional-premise chain check. Together with the zero traces and equality of the exterior fields, these facts justify the cutoff identities and the real-quadrature measure domination. The restricted-source potentials have the asserted local L2 bounds and separated-support derivative bounds, uniformly for bounded rescaled frequency. Compactness yields a nonzero analytic limit, and the directional-derivative argument supplies the uniform sublevel estimate on the nested balls. The resulting volume estimate, Sobolev inequality and cutoff identities give the stated superlinear recurrence. The choices of B and b close both the mass-decay and derivative-closeness inductions; they also force the displayed volumes to tend to zero. For each fixed sufficiently late sequence member, this contradicts the positive measure of the nonempty open set K intersect B_1, without requiring any uniform geometric lower bound. Zero local norm is trivial, and a zero iterate is excluded by the same sublevel estimate. The complex-field reduction and interchange of obstacles are valid. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Finite axial order gives an even order with negative leading coefficient and the required local implicit graph. The countable chart construction, exclusion of critical values and nondifferentiability parameters, and closed-set Baire argument validly select an interval with fixed order and a unique first support. Smoothness of the support function gives the common horizontal projection of all contacts. Differentiating along the selected branch gives F''<0, and Taylor expansion gives the asserted boundary form. The bound x<=F(u) is understood in the stated coordinates: every point of the closure whose u-coordinate belongs to the selected interval satisfies this inequality. It follows by applying the supporting plane at that same u-coordinate. The Hessian estimates establish local concavity and positive curvature off the contact curve. The comparison of tilted maximizers with the unperturbed first support excludes later contacts in the upstream limit; compactness and local concavity then give global uniqueness and a strict quadratic support gap. Finally, analyticity would extend any infinite-order axial contact along the entire vertical line, contradicting boundedness. No external-paper references or signed fact citations occur, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

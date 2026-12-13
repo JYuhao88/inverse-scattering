@@ -1,0 +1,12 @@
+{
+  "accepted": true,
+  "fact_id": "3f3b7b3a6c207220",
+  "undefined_symbols": [
+    "B+",
+    "J>=10",
+    "P>=4",
+    "T>=2",
+    "a_{l+1}",
+    "a_{l-1}"
+  ]
+}

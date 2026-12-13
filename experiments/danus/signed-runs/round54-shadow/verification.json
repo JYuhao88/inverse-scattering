@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The hypotheses are explicit and match the cited facts bbb93e8b4604004f, 6984e29c3a22de59, e0aa9a97975a37dc, b54a4d60d1ba89c6, and 39ee519d51e8aeb8; their statements contain no prohibited residual-narrowing premises. Sequentially, convolution produces the required smooth cutoff with uniformly bounded derivatives and derivative support separated from the inaccessible set. A single real phase eliminates the possible one-dimensional window space. The cited normalization and escape-path compactness argument give local H1 bounds, vanishing accessible mass, and central cutoff norm with liminf at least one. The physical cutoff identity upgrades accessible mass vanishing to gradient vanishing on the cutoff derivative supports. For fixed P, the slab recurrence can be iterated to depth floor(H/8) throughout the axial transition region once H is sufficiently large and rho sufficiently small. Together with local cutoff energy estimates, this yields the stated L2 residual bound with constants independent of H. Choosing log(P/2)/16 greater than A makes this bound smaller than exp(-AH)/2 for every sufficiently large fixed H. The test lies in H1_0(P_h), and its distributional Dirichlet Laplacian is in L2, so it belongs to the operator domain even if the artificial boundary is irregular. Spectral orthogonality then gives the contradictory lower bound exp(-AH) times its norm. The order of choices is respected, no bound on eigenvalues below the window is used, and reflection and the cited zero-quadratic certificate justify the final consequence. No external-paper citations require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

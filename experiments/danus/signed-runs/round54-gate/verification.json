@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Transverse confinement gives the asserted properties of g and boundedness of the open sets P_h. If the direct sum has fewer than two eigenvalues below 1+delta, its low spectral space has dimension at most one; choosing a real phase imposes the required single orthogonality condition. The smooth Dirichlet trace and separation from artificial boundaries justify H^1_0 membership and the cutoff energy identity. Fact 6984e29c3a22de59 applies uniformly to the chosen phase, and e0aa9a97975a37dc makes the normalized field outside K vanish locally. The resulting slab bounds and local energy estimates give the stated compactness and retain unit central mass. Positive-clearance paths persist under local convergence of distance functions; the limiting field solves Helmholtz along these paths and vanishes there by unique continuation from outside the confining cylinder. Strong local L^2 convergence therefore removes the accessibility-cutoff error. The remaining axial-cutoff error is O(1/H), contradicting the spectral lower bound for sufficiently large fixed H. Faber-Krahn, applied to separate components or the two nodal parts, gives the stated one- and two-eigenvalue volume bounds and hence the local volume exclusion. Uniformity in direction, with reflection, permits application of 39ee519d51e8aeb8 with the zero quadratic. All four directly cited fact statements were checked against the required hypotheses; none contains a prohibited residual-narrowing premise. The statement supplies its geometric and scattering hypotheses, and no hard-prohibition violation or external-paper citation requiring verification was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
