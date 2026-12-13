@@ -104,6 +104,7 @@ public import InverseScattering.CylindricalQuarticGraph
 public import InverseScattering.CylindricalTangentFilter
 public import InverseScattering.DataSymmetry
 public import InverseScattering.DescendingOrdinateExample
+public import InverseScattering.DiagonalRigidity
 public import InverseScattering.DifferentialCore
 public import InverseScattering.DilatedNeumannDistance
 public import InverseScattering.DiskContactOrder

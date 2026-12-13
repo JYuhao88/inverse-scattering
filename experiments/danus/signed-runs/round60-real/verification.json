@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The three cited fact statements were read and their hypotheses match their uses; none contains a prohibited unproven conditional premise. Connectedness of K and the assembly injection justify complex independence on B and continuation of a local plane wave to a physical match. The cited facts handle positive definite real parts and rank-one real parts with nonzero constant. For the remaining zero-constant case, the derivative estimates give the asserted entire extension of R_1. The H_1=0 branch yields a contradiction through boundary continuity and positivity of the sine-layer pairing. In the other branch, the quotient equation forces vanishing at regular zeros; harmonic orthogonality, square-freeness, lifting of regular tangent-cone zeros, and analytic division justify extension across singular zeros as well. The spherical-harmonic coefficient estimates and uniform polynomial bound on the radial integrals justify the averaging limit even for unbounded global Helmholtz fields. Reciprocity then gives the required contradiction. Finite-dimensional separation proves the positive real symmetric certificate, and a basis of the difference span gives the four-point bound with a fixed base point. Finally, the positive-definite-real-part result and the rank-one face property establish the claimed line of constant-diagonal matrices and uniqueness of direction. The same arguments apply to any two independent real assembly columns, with matching restricted to their complex span. No external-paper citations require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

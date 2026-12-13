@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Normalization of the nonisotropic direction and differentiation of the outgoing field give the stated filtered amplitude. Fact 37990f19b56be12a supplies the finite multipole representation and excludes its quadratic divisors from the exterior and wall. The additional transverse divisors have real codimension two, allowing the prescribed exterior paths and cones. The two-stage terminal-height construction supplies holomorphic initial jets over all required projections. The integration-by-parts identity and the convergent primitive expansion reduce the possible local obstructions to finite-order poles and logarithms of affine linear factors. Smoothness, homogeneous Taylor comparison, and individual hyperplane monodromy eliminate the logarithmic coefficients; formal divisibility by the remaining linear factors yields a convergent holomorphic quotient. This proves continuation across each wall point, including repeated roots and cancellations. The layer decomposition, nonvanishing incident-axis asymptotics, and the cited analytic graph argument establish the single-body exclusion. The physical tuple spanning result establishes the two-dimensional assembly consequence. In strict nesting, the shell representation, regularity of the outer layer near the inner wall, and connectedness of the shell establish the inner-wall conclusion for every nonzero Dirichlet mode. Both cited fact statements were checked for applicability and prohibited conditional premises; no such defect was found. There are no external-paper citations requiring retrieval and no hard-prohibition violations.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

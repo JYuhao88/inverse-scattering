@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms the entire continuation of the quotient, the expanded polynomial identity, and separation of its oscillatory frequencies for 0<|d·omega|<1. Descending through the asymptotic powers remains valid when deg P exceeds deg(d cross P). The two isolated coefficients force the leading homogeneous part of d cross P to be tangent to the azimuthal direction and to annihilate |A| squared; analyticity then gives rotational invariance of the intensity. Fact 29ff3ac1273ac691 supplies the stated obstacle symmetry. In the nonsymmetric case, fact 0d0b18be690d0c67 gives exactly the alternative involving dependence of A and A#. In the symmetric case, rotational invariance, nonvanishing of J, and polynomial coprimality give precisely P=f d+g(x-o). The degree bound and invariance under a constant complex change of basis follow. For the matched pair, the two-dimensional real assembly, its physical basis, and analytic continuation on connected K give a common polynomial module; the common far field fixes the common axis. All three cited fact statements were checked against their uses and contain no prohibited unproven conditional premises. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

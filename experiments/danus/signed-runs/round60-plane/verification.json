@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. In paragraph 1, the integrability hypothesis gives uniform local L2 bounds for u, and interior elliptic estimates give the claimed derivative bounds. Uniform Lipschitz continuity and L2 integrability imply that |u|^2-1 tends to zero at infinity. The distributional Fourier support argument is valid: the Helmholtz equation confines the support of the transform of u to the frequency sphere, and convolution confines the transform of |u|^2-1 to the ball of radius 2k. Plancherel therefore gives its gradient in L2. In paragraph 2, the nonvanishing exterior solution admits a smooth phase because the exterior of a ball in R^3 is simply connected. The amplitude and phase estimates justify V being in L2. The Fourier projection preserves curl and yields zero divergence, so j-Pi V is distributionally harmonic and hence smooth. Its ball averages are uniformly bounded, which establishes the boundedness needed for harmonic Liouville and yields a real constant vector b. The resulting L2 amplitude and phase errors imply that every component of grad u-i b u is an L2 Helmholtz solution. Fourier support on a measure-zero sphere forces these components to vanish. Integration, the limiting modulus, and the Helmholtz equation give the asserted plane wave with unit amplitude and |b|=k. No external-paper or fact-graph citations require checking, and no hard prohibition is violated.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

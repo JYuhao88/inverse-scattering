@@ -1,0 +1,21 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Remove the assertion that arbitrary full-assembly columns satisfy the two-body hypothesis. Retain the two-body conclusion explicitly conditional on separate representations by smooth real densities on each body's own wall. Any application to assembly columns must independently establish those representations; a real-density layer representation on the union of the walls is insufficient.",
+  "verification_report": {
+    "summary": "The single-solid classification and the two-body deduction under the stated separate-wall real-density representation hypothesis pass the sequential check. However, the additional assertion that this hypothesis includes the columns of a full physical assembly is false in general. Consequently the complete statement is not verified. There are no external-paper or fact_id citations requiring reference checks.",
+    "critical_errors": [
+      {
+        "location": "Statement, two-body paragraph: 'This includes real columns of the full physical assembly when restricted to the interiors'; proof, final paragraph",
+        "issue": "The real-density columns for scattering by the assembly D1 union D2 are layers supported on the union of both walls. Restricting them to Di does not give a representation by real densities supported solely on its own wall, as the two-body hypothesis requires. This claimed inclusion is contradicted by two disjoint translated congruent balls D2=D1+a with a nonzero. The assembly columns have entire Helmholtz continuations obtained from F1+iF2=p and F1-iF2=conjugate(p)+h_assembly, so they satisfy the connected-domain and incident-span conditions. If they also had the claimed separate-wall real-density representations, the proof's valid final argument would imply equality of the isolated balls' far fields. But translation gives A2(omega)=exp(ik(d-omega) dot a) A1(omega). Since A1 is nonzero and analytic, equality would force this exponential to equal one on an open subset of the sphere, which is impossible for a nonzero. Thus assembly columns do not generally belong to the asserted class, and the proof does not justify this part of the statement."
+      }
+    ],
+    "gaps": []
+  },
+  "undefined_symbols": [
+    "C+",
+    "L_{m+1}",
+    "S+",
+    "c_R+i"
+  ]
+}

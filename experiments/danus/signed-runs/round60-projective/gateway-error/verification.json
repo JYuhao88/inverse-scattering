@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The layer representation, independence of the physical columns, far-field rank equivalence, and resonance implication are valid. The entire continuation and phase-level argument establish d^perp contained in L. Separating the oscillatory far-field coefficients correctly gives the angular differential equation; the analytic pole expansion and Fourier-degree argument justify the global angular form, including zeros at the pole. The antipodal conjugation identity makes its transverse exponential a real translation, and exterior continuation and boundary Cauchy uniqueness establish rotational invariance. Both converse implications hold. On connected K, the real coefficient change produces the physical pairs, and continuation of their entire companion fields together with Fourier uniqueness proves equality of the complete far fields. In the independent-amplitude case their common amplitude determines the same rotation axis. The cited fact d2bdc43b5f38550b supplies the separate distributional layer representations required by the particular application, with compatible hypotheses and no prohibited conditional premise in its statement. No external-paper citations or hard-prohibition violations were found. All conclusions follow under the stated assumptions.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

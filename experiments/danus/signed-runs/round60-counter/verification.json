@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The positive coefficient formula for H_n, the turning-region estimates, and the phase identity justify the selected radii, their separation, the global incident-field bound, and the stated local limits with derivatives. The angular density has the claimed total variation; the explicit integration-by-parts argument establishes the Lipschitz-test estimate, while uniform boundedness excludes weak-star convergence on all continuous tests. The spherical scattering projections and the neighboring-degree phase increments give the stated uniform plane-wave far-field lower bound. The moment construction from 30e39b61c16269fe applies to the distinct radii and modified radial factors used here. Its moment constraints and block determinants, together with the supplied compactness and Green-identity argument, leave exactly two shell modes. Avoiding the countable set of ball resonances and then using domain compactness preserves zero individual-solid nullity. The combined-potential argument establishes continuity sufficient to preserve the lower bounds uniformly in incident direction. The small density perturbations preserve all illumination estimates. Finally, the construction and injection in d2bdc43b5f38550b give assembly dimension two; the two independent outgoing angular factors give radiation rank two; vanishing on the common axis excludes a nonzero joint partial-derivative stable subspace. Both cited fact statements were checked and contain no prohibited conditional narrowing. No external-paper citation requires verification, and no hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

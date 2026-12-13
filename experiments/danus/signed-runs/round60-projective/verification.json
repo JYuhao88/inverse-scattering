@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially under the stated smoothness, boundedness, connectivity, reality and radiation assumptions. The representation signs, independence of the physical quadratures, far-field rank equivalence and Dirichlet-resonance implication are valid. The entire continuation through the sine kernel, projective derivative identity, recombination invariance and analytic propagation correctly identify the Jacobian condition. The phase-level argument excludes every plane not perpendicular to d, proving d-perp is contained in L. In the remaining transverse case, separation of the outgoing, mixed and incoming asymptotic frequencies justifies both coefficient identities. The resulting angular differential equation, pole expansion and Fourier-degree argument correctly yield either amplitude dependence or an axisymmetric amplitude after a real transverse translation. Exterior uniqueness and boundary Cauchy uniqueness then establish rotational invariance of the solid; both converses are valid. For the two-body assertion, the real change of columns is invertible, connected continuation identifies the entire sine-kernel fields, and Fourier uniqueness gives equality of the complete complex amplitudes. The amplitude determines the same transverse translation for both solids in the independent case. Checked fact d2bdc43b5f38550b directly: its separate layer representations supply precisely the stated application's hypotheses, and its statement contains no prohibited unproven narrowing premise. There are no external-paper citations requiring retrieval, no hard-prohibition violations, and no unresolved errors or gaps.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

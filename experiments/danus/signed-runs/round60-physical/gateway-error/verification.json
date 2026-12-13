@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Equality of far fields gives a bounded zero-boundary region for one body's field; independence of its real quadratures produces two nonempty sign sets with Dirichlet quotient one. Faber-Krahn and the normalized isocapacitary inequality then give the strict bound cap(K)>2^(1/3) pi. The angular identity, Sobolev and area bounds, cutoff estimates, multiplier divergence identity, Hardy estimate, and boundary square completion are consistent. The unrestricted core contributes nonpositive upper-bound flux, and all error estimates are uniform in the body's maximum radius, Lipschitz constant, and curvature. The filled capacity trial is admissible and yields cap(K)<=J+C sqrt(a). For a positive smooth radial body, sending a to zero gives cap(K)<=J, excluding distinct competitors even at equality. The named classical inequalities apply in the stated settings; there are no external-paper or fact_id citations requiring retrieval. No hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

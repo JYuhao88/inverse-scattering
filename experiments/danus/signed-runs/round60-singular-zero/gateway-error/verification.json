@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and the proof passes sequential verification. The real congruence preserves the kernel-function dimension condition and transforms the range-annihilation conclusion correctly; the Hermitian expansion has the stated sign. In Step 1, the iterated product identity, sine-kernel derivative bounds, and local analytic estimates yield the claimed square-root-factorial bounds and global Helmholtz extensions. In Step 2, the quotient equation forces vanishing on regular zeros. Harmonic orthogonality excludes sign-definite factors of the leading homogeneous polynomial, giving square-freeness and sign-changing irreducible factors. The smooth-patch and resultant arguments establish divisibility of successive homogeneous terms, and Weierstrass division justifies convergence to an analytic quotient across singular zeros. In Step 3, spherical-harmonic normalization gives exactly 1/(2k); geometric coefficient decay and the polynomial radial bound justify dominated convergence without a growth assumption on W. In Step 4, Fourier uniqueness, outgoing uniqueness in the connected exterior, and continuity of single-layer traces justify restoring omitted boundary pairings. Cosine-kernel symmetry and skew symmetry cancel the full pairing. Nonnegative spherical-harmonic contributions then force all selected real and imaginary fields to vanish. The independence conclusion and the conditional application follow by analytic continuation on the stated connected region. The additional scattering assumptions are unnecessary for this layer-based implication, as the statement explicitly notes. Named theorem applications have the required hypotheses; there are no external-paper citations or fact_id citations requiring retrieval. No hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

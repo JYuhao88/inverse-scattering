@@ -1,0 +1,4 @@
+'InverseScattering.diagonal_signed_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.diagonal_lift_skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.diagonal_flat_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.diagonal_planar_moments' depends on axioms: [propext, Classical.choice, Quot.sound]

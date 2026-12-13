@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Checked sequentially, the real congruence preserves the hypotheses and yields equation (1) with the stated mixed-term sign. Iterating the product identity gives the derivative bounds needed for the global real Helmholtz extension of U. The h=0 case excludes both signs of a nonzero constant. For h nonzero, equation (2) follows by differentiation and contraction, and extends globally without extending V. The spherical representation ensures a nonvanishing far-field amplitude on a suitable angular patch. Its uniform expansion excludes negative c and establishes (3) for positive c. The nodal graphs, their flux densities, and the common constant term in (4) are valid. The weighted divergence identity first forces agreement of endpoint signs, then bounds the nonnegative radial deficit by O(1/n), yielding an O(n^(-1/2)) endpoint flux difference. Equation (4) instead gives a difference bounded away from zero, completing the contradiction. No linear independence is used. The stated single-layer application follows by interpreting each real smooth wall density as a finite real compactly supported measure; the additional scattering context supplies no unproved premise. There are no external-paper or fact-graph citations to check, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

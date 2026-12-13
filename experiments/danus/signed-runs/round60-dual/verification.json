@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Reduction modulo the Helmholtz operator and conjugate pairing on the projective null conic give the asserted finite real directions. The exterior cone construction covers both noncharacteristic normals and locally strictly supporting points. The integral-system derivative bound, together with the time-simplex factorial, establishes holomorphic convergence and continuation, including when the transverse convex hull has empty interior. The physical layer decomposition, polynomial filtering, nonvanishing of the physical quadrature, and elimination in case (ii) justify the single-body conclusions. Facts 37990f19b56be12a and d2bdc43b5f38550b were read: their localization, smooth-graph, layer, and assembly arguments apply, and their statements contain no prohibited unproven conditional premise. The dimension-two conclusion is valid in the stated actual-match context. In the nested case, the distributional layer signs, analyticity of the outer layer near the inner wall, and shell connectedness justify applying the same continuation and graph arguments to a nonzero shell mode without a match. No external-paper citations require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

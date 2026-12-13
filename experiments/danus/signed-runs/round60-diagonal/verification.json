@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Real congruence preserves the real-density layer structure and reduces the matrix to I+i a J. The completed-square identity and its ordered-derivative identities are valid for arbitrary real a. The sine-kernel bounds give uniform exponential derivative bounds for W, so its Taylor extensions are entire and preserve the Helmholtz equation and quadratic identity. Decay of H then implies c>=0. For c>0, the normalized complex field has squared-modulus defect O(|x|^-2), which belongs to L^2(R^3). The statement of cited fact e7f040852cf45b88 matches these hypotheses and contains no prohibited conditional premise. It yields the asserted plane wave and forces either a^2=1 or H=0. The latter alternative contradicts outgoing exterior uniqueness, connectedness of the exterior, and continuity of the layer trace. For a^2=1 the displayed factorization and plane-wave identity are correct; undoing the congruence gives the claimed rank-one positive semidefinite original matrix and factor. For c=0, the entire extensions of R and H decay as O(|x|^-1). The translated-ball estimate and Helmholtz spherical mean establish the mixed-integral limit with coefficient 1/(2k). Symmetry of the cosine kernel makes the two cross limits equal, so the normalized integral of the sum of squares tends to zero. The spherical-mean lower bound then forces every component to vanish, contradicting complex linear independence. Fact 269311682d1a300c supplies the stated positive-case comparison and has no prohibited residual-narrowing premise. The candidate statement is self-contained; no external-paper citation or hard-prohibition violation occurs.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

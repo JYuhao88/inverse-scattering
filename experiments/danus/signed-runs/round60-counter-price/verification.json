@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Rellich uniqueness, connectedness and rotational projection reduce the total and incident fields to the stated azimuthal doublet. The coefficientwise antilinear symmetry and the outgoing/incoming single-layer identity have the correct normalization and yield the required radiation estimate. The written phase-integral argument establishes the Bessel bounds, including the stronger integrated bound for bounded angular order. The local plane-wave comparison supplies the nonzero symmetry defect needed for both radiation lower bounds. Axis vanishing and uniform boundedness justify the conclusions about local uniform and weak-star convergence. The internal fact 8b4cafa31a3331c9 was read, together with the moment and kernel-splitting argument in 30e39b61c16269fe used by its construction; their statements contain no prohibited conditional narrowing. The proposed large-tau modification preserves simple successive roots, transition-window estimates, avoidance of solid resonances, and the pure-plane-wave separation bounds. Choosing the perturbation sufficiently small for each fixed angular order preserves those bounds and the exact doublet while leaving the nonzero outgoing field unchanged; its displayed coefficient gives radiation tending to zero. The cited angular-measure estimates give the asserted bounded-Lipschitz convergence, uniform incident bounds, and sharp total-variation order. No external-paper citation requires verification, and no hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

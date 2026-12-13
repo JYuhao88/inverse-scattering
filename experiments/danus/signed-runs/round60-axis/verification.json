@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms the nonvanishing and holomorphic exponential-type extension of the far field, the continuation of the intensity identity to f f# = a(t), and the Laurent-coefficient argument. The uniform bound on the positive linear coefficient justifies removable singularities and Liouville's theorem, yielding a fixed real transverse translation and a single rotation character. Rellich uniqueness and analytic continuation correctly transfer that character to the scattered field throughout the connected exterior. The transverse-flow argument would force constant scattered-field modulus on an open exterior set, contradicting analyticity and radiation decay; consequently the rotation field is tangent to the boundary and preserves the obstacle. A nontrivial boundary circle exists, and the Dirichlet trace on it forces the character index to vanish and the incident direction to be axial. Uniqueness of the exterior Dirichlet scattering problem proves the converse. Comparing translation phases on a nonpolar circle where the amplitude is nonzero establishes uniqueness of the transverse vector and the common axis for identical complex far fields. The statement is self-contained, no hard prohibition is violated, and there are no external-paper or fact_id citations requiring retrieval.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
