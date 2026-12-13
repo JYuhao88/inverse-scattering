@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct under the explicitly stated fixed-reference propagation hypothesis. The cited facts were read and their hypotheses and uses checked in textual order; none introduces a prohibited conditional premise. Step 1 obtains the required local energy, pressure and source estimates using only the assumed L2 bound outside J and the fixed-reference estimates. Step 2 adapts the oriented-line argument to the convex shadow through true illuminated obstacle graphs; its angular errors still vanish with the stated polynomial energy growth. Step 3 establishes the weighted geometric estimates for every alpha sufficiently close to, and below, 4/11 and accounts for the k^(2 beta) pressure loss. In Step 4 the dominant normalized error has exponent beta + 3 delta/2 + 1/6 - alpha/2, which is negative for the chosen parameters precisely within the claimed range beta < 1/66. The remaining transport and geometric errors are also o(A), so the positive flux lower bound contradicts the upper bound. The two additional geometric cases follow from 5ef60a10c77d86b8 with constants depending only on D. No estimate inside the shadow or uniform competitor curvature, thickness or size bound is used. The propagation law is an explicit hypothesis, not an unverified external citation.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,22 @@
+{
+  "accepted": true,
+  "fact_id": "a1fd31e40a7718f5",
+  "undefined_symbols": [
+    "B_{R+1}",
+    "B_{R+2}",
+    "B_{R+3}",
+    "C_ball",
+    "Dg_s",
+    "O+",
+    "P+",
+    "R_s+(x-source)",
+    "S_ij",
+    "U_O",
+    "Y_s",
+    "Y_s(v)",
+    "b_{-1}",
+    "b_{l-1}",
+    "e_i",
+    "w_O"
+  ]
+}

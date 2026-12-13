@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification under the explicitly assumed fixed-reference propagation law. The cited fact statements and relevant proofs support the exterior estimates, front recovery, weighted pressure argument, and geometric special cases; the adaptations use only the controlled exterior of the convex shadow and its actual illuminated wall. The additional power losses are compatible with beta < 1/66: one can choose 1/3 < alpha < 4/11 and sufficiently small positive delta so that every closing error is o(A). No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

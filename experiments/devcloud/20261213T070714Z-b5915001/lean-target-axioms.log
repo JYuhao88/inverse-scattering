@@ -1,0 +1,4 @@
+'InverseScattering.aperture_optical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.aperture_saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.aperture_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.aperture_shift' depends on axioms: [propext, Classical.choice, Quot.sound]

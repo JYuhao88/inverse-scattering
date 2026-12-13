@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct, using signed fact 12d29493436ebd7c. Its hypotheses match the fixed reference and convex comparisons, its statement contains no prohibited conditional premise, and its proof supplies the cited low-frequency exclusion and uniform Cauchy bounds on a fixed enclosing sphere. Sequentially, the Green representation amplitudes have the asserted variation bounds; orthogonality gives the stated phase derivative estimates; and integration by parts yields R|e-d| bounded whenever R|e-d| exceeds the fixed threshold. The complementary case is immediate, while low frequencies and bounded R are covered by the initial exclusion and |e-d|<=2. For comparisons, separation and outgoing uniqueness establish intersection with the fixed ball, and the supporting-plane ray establishes visibility of distant boundary points. The cited local volume bound applies to the truncated convex body. Contracted projection fibers give bounded projection area, and the diameter-triangle argument gives a uniformly bounded transverse width. The resulting planar upper boundary is smooth and concave on the middle interval, with the required height, slope, and integrated second-derivative bounds. It therefore supplies the zero curve needed for the auxiliary estimate. Finally, Rd lies on the downstream ray, so the endpoint estimate proves the claimed confinement, with bounded-distance points absorbed into the constant. No convexity of I, nesting assumption, external-paper citation, or prohibited justification is used.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

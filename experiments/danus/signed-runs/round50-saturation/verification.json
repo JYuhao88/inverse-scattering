@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially under the stated hypotheses. The initial elliptic estimates and outgoing representation supply the polynomial bounds required by the cited facts. Step 1 correctly localizes the exact Helmholtz tests and transfers observations through the common exterior, using only the stipulated energy bounds outside the convex shadows. Step 2 establishes the local reflection measure at strict quadratic supports, with the stated flux normalization. Step 3 supplies nonescape, the convex local limit, and inclusion of the reference projection through separating near-transverse support directions. Step 4 justifies convergence of the concave tops, applicability of the local wall tests, and domination of the reflected area measure. Injectivity on oriented lines and the aperture budget then force equality of the projections and measures, including convexity of the reference projection. Step 5 obtains continuous unique support selections, derives the support-height differential identity, and handles potentially degenerate support derivatives using the area inequality before concluding equality of determinants and vanishing displacement. This also proves local agreement near each strict quadratic support. The statements and proofs of f521b3bcfa436c87 and a1fd31e40a7718f5 were read; their hypotheses fit the applications and their statements contain no prohibited conditional premises. No external-paper citations require retrieval. No hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

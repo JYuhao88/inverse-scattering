@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and all five proof steps pass sequential verification. The first proof step of cited fact c60379cf6e6bc180 supplies the required exponential normal-trace estimate under the stated hypotheses; its statement passes the conditional-premise chain check. In Step 1, the optical identity, harmonic cutoff, and outgoing radial estimates give all three uniform bounds in (1), with the low-frequency case handled separately. Step 2 correctly places every comparison's added region inside W up to the fixed analytic zero set and justifies the weak current and integration-by-parts identities despite the potentially irregular boundary of W. The polar and equatorial multiplier estimates close: in particular, the equatorial B error is bounded by C R/k^2, and the remaining radial interference term is controlled by the displayed radial identity and integration by parts away from t=1. Step 5 correctly covers displaced balls using O(L) polar intervals and O(L) equatorial intervals in at most two dyadic shells. The containment, total-volume, inradius, and convex projection-area conclusions follow with constants depending only on I. No prohibited justification, critical error, or unresolved gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

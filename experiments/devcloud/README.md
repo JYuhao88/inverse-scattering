@@ -2,6 +2,8 @@
 
 ## 13 December 2026 (Shanghai)
 
+The [round fifty build](20261213T070714Z-b5915001/run.log) passed 4,159 jobs with the existing TwistingRimPeriod deprecation warning. [Source hashes](20261213T070714Z-b5915001/source-sha256) cover ApertureSupport and the umbrella. Its [four axiom checks](20261213T070714Z-b5915001/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound.
+
 The [round forty-nine build](20261213T063317Z-7b1dc21f/run.log) passed 4,158 jobs with the existing TwistingRimPeriod deprecation warning. [Source hashes](20261213T063317Z-7b1dc21f/source-sha256) cover WallOrbit and the umbrella. Its [four axiom checks](20261213T063317Z-7b1dc21f/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound.
 
 The [round forty-eight build](20261213T055740Z-ce8869ed/run.log) passed 4,157 jobs. The [source hashes](20261213T055740Z-ce8869ed/source-sha256) match SlabWork and the umbrella. Its [four axiom checks](20261213T055740Z-ce8869ed/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound. The existing TwistingRimPeriod deprecation warning remains.

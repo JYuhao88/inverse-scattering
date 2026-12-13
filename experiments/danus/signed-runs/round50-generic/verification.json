@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct under the explicitly assumed fixed-reference propagation law for (ii). Sequential checking validates the contradiction sequence, downstream confinement, intersection of the two closures, and the diameter-independent local energy estimate. In particular, the multiplier has the stated divergence and nonpositive obstacle flux; every fluid point on the chosen outer sphere lies in the unbounded common exterior, so the cited reference-field estimates control its flux uniformly. These bounds imply the exterior-of-shadow bounds required by 7b51d4cb734134c5 and f8db1274cdd57b6e. The bounded intersection points ensure subsequential local limits of the convex shadows. The cited conclusions then establish (i), (ii), the open full-area support-direction assertion, and compact-set uniformity. The proof of 61a3dbb0edd2975b supplies the field bound for weakly star-shaped references. All six directly cited facts were checked for the needed statements or proof estimates and for prohibited conditional premises; none introduced a defect. The propagation law is an explicit hypothesis, not an unverified literature claim. No errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

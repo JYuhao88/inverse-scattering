@@ -1,0 +1,23 @@
+{
+  "accepted": true,
+  "fact_id": "f8db1274cdd57b6e",
+  "undefined_symbols": [
+    "C_ball",
+    "I+",
+    "L_y",
+    "O+",
+    "Q_O",
+    "S_ij",
+    "U_E",
+    "U_O",
+    "b_k",
+    "h_J",
+    "nu_E",
+    "nu_O",
+    "q_O",
+    "v_horiz(0)",
+    "v_horiz(y)",
+    "w_E",
+    "{J}"
+  ]
+}
