@@ -1,0 +1,26 @@
+{
+  "accepted": true,
+  "fact_id": "e110753df8d1ec1e",
+  "undefined_symbols": [
+    "A_{I_n}",
+    "A_{J_n}",
+    "C_{-1}",
+    "C_{-2}",
+    "F_j+G_j",
+    "G_2",
+    "H_{11}",
+    "H_{12}",
+    "H_{22}",
+    "I+",
+    "U_{I_n}",
+    "U_{J_n}",
+    "V_X",
+    "f_{a_j}",
+    "ik_n",
+    "mu_D",
+    "mu_X",
+    "mu_{I_n}",
+    "q_{I_n}",
+    "v_j+O(sqrt(chi_j)"
+  ]
+}

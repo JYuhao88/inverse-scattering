@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement supplies explicit hypotheses. The cited facts d55c355bb676aa0f and b766c7bb1d6fc476 were read and their hypotheses match the applications; neither cited statement contains an unproven conditional narrowing premise. The predecessor supplies the spectral limit, strong H1 compactness, positivity and convergence of h_n, and the exponential bound for H_n/S_2n. Sign truncation and the two fixed linear combinations correctly give local exponential control of both signs of the outer pressure. The outgoing representation bounds the real field by C(1+S_1+B), independently of the other quadrature. The small-support iteration supplies an interior seed, and the local potential subtraction and harmonic lift propagate exponential smallness to exterior annuli. The spherical expansion, radial Wronskian and degree-dependent bounds yield the stated coefficient formula uniformly through degrees of order N/log N. Summing one parity gives the lower bound for B, and the final subsequence argument proves the unconditional alternative. No external-paper references require checking, and no hard-prohibition violations, critical errors or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

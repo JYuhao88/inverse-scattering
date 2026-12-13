@@ -1,0 +1,22 @@
+{
+  "accepted": true,
+  "fact_id": "80e493dedd6a67ce",
+  "undefined_symbols": [
+    "L+",
+    "P_y",
+    "P_y(v)",
+    "V_X",
+    "V_X(Tx)",
+    "V_{X_1}",
+    "V_{X_i}",
+    "X_i",
+    "Y_i",
+    "f_{0,n}",
+    "f_{1,n}",
+    "f_{2,n}",
+    "mu_X",
+    "mu_X(total)",
+    "mu_i",
+    "mu_{X_i}"
+  ]
+}

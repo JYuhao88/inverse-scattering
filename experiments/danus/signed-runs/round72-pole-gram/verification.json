@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms that the four cited internal facts apply under the stated hypotheses; their statements contain no prohibited unproven conditional premises. The pole estimates and the two far-field readings imply the claimed additive o(1) outer-product approximation, including the change from projection normalization to ball normalization. Bilinear symmetry and the bounded divided difference of the outgoing DtN map establish the cross-pole orthogonality estimate without frequency separation. At a simple rank-two pole the bilinear form is nondegenerate, so the stipulated orthogonal pair exists. At an order-two pole the Laurent coefficient equation gives the required approximate bilinear self-orthogonality of the eigenstate. The subsequent two-dimensional algebra and weighted error bounds establish the joint Gram identity uniformly without a conditioning assumption. Its imaginary part gives the signed intensity constraint. Since the least eigenvalue of H equals M_n squared and tends to infinity, the additive matrix error is negligible relatively in the determinant, proving the asserted order-two asymmetry and divergence. Finally, differentiating the exterior difference at the matching energy produces a homogeneous outgoing field; shell Green identities and the cited exterior flux calculation give both derivative formulas with the stated signs and constants. No external-paper citations require retrieval, and no errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

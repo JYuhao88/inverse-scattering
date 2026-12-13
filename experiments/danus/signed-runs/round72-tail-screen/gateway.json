@@ -1,0 +1,21 @@
+{
+  "accepted": true,
+  "fact_id": "568791887f5ff00d",
+  "undefined_symbols": [
+    "A_{a/2}",
+    "A_{a/4}",
+    "U_I",
+    "U_J",
+    "U_X",
+    "W<=0",
+    "c_l+integral_Gamma",
+    "m_i",
+    "m_{i-1}",
+    "q_d",
+    "q_d+Lambda",
+    "q_{-d}",
+    "q_{-w}",
+    "v_{i-1}",
+    "v_{n-1}"
+  ]
+}

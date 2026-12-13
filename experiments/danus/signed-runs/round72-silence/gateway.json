@@ -1,0 +1,23 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Expand the opening reference into explicit hypotheses: describe D, L, T, lambda, the nonalignment condition, the nested smooth obstacles I_n and J_n, Q_n, the one-sided volume limit, the frequency bound, convergence of incident directions, and equality of the complex scattered far fields with the Dirichlet and radiation conditions. Define the zero-extended physical fields, singular values and directions, normalized shell modes, P_D, and h_n. Retain b766c7bb1d6fc476 as the proof citation supplying compactness and the larger-gain estimate. The present rejection requires this statement-level repair; no separate mathematical defect was identified in the submitted argument.",
+  "verification_report": {
+    "summary": "The sequential mathematical check found no additional error in the measure estimates, local suppression, propagation, spherical-harmonic calculation, or final alternative. Both cited facts were read and contain no prohibited conditional narrowing in their statements. However, the candidate statement imports its hypotheses and essential definitions instead of stating them, violating the mandatory self-contained-statement requirement.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement: 'Use all assumptions and notation of b766c7bb1d6fc476'",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The reference replaces the actual geometric, spectral, nonalignment, and scattering hypotheses. It also supplies essential definitions of h_n, S_1, z_1, and the physical fields. Although the identified fact is available and its hypotheses can be recovered, this does not satisfy the explicit requirement to list the hypotheses in the candidate statement."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "A_lm",
+    "S_1+B",
+    "U_I",
+    "f_1+M",
+    "j_l+i",
+    "q_I"
+  ]
+}

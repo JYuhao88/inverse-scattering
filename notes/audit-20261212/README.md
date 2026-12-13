@@ -1,6 +1,8 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[第七十一轮报告](round-seventy-one.md)汇集[真实有限角阶精确匹配](round-seventy-one-tail.md)、[符号失配与局部通道](round-seventy-one-amplify.md)、[相位分离与二重计数](round-seventy-one-phase.md)、[真实散射极点](round-seventy-one-poles.md)和[光滑仿射收缩](round-seventy-one-cross.md)。[依赖图](index.html#3a83e58ffa58a529)标明接受记录，未入图的解析前提另在报告中列明。全角唯一性未决。
+**后续进展**　[第七十二轮报告](round-seventy-two.md)汇集[双体谱窗与角谱检验](round-seventy-two-window.md)、[有序实功及有限角阶构造](round-seventy-two-tail.md)、[二重极点位移与宽度](round-seventy-two-pole.md)、[横交与真实双孔近同测](round-seventy-two-cross.md)。[证明图](index.html#1d137e470e793203)可查签收级别。任意几何的全角唯一性未决。
+
+[第七十一轮报告](round-seventy-one.md)汇集[真实有限角阶精确匹配](round-seventy-one-tail.md)、[符号失配与局部通道](round-seventy-one-amplify.md)、[相位分离与二重计数](round-seventy-one-phase.md)、[真实散射极点](round-seventy-one-poles.md)和[光滑仿射收缩](round-seventy-one-cross.md)。[依赖图](index.html#3a83e58ffa58a529)标明接受记录，未入图的解析前提另在报告中列明。全角唯一性未决。
 
 [第七十轮报告](round-seventy.md)汇集[临界谱与静态收缩、远场实投影](round-seventy-critical.md)、[漏掉壁片的谱代价与回转刚性](round-seventy-cauchy.md)、[真实近同测和双相激发](round-seventy-pressure.md)、[固定外壁的证书裕量坍缩](round-seventy-counter.md)。[证明图](index.html#fa72337437eacbb6)可查分支依赖。尚无精确反例或一般证明。
 

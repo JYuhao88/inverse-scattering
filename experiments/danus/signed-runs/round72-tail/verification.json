@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and the proof passes sequential verification. The truncated-domain argument supplies smooth dependence and the stated shape derivative with the correct sign and normalization. The spherical-wave coefficients, conjugation identity, and reduction of the constraint derivatives to the listed real kernels are consistent. The Hankel bounds justify the compact-uniform small-x limits, including the rescaled tail of H_x. The limiting exponential-polynomial kernels are linearly independent; the analytic determinants therefore give an at-most-countable exceptional set depending only on x. Analytic continuation establishes independence on every nonempty open patch, and testing or polynomial density supplies finite controls to which the inverse function theorem applies. This realizes all constraints exactly. Equal volume and the nonzero prescribed moment imply both protrusions. The optical theorem gives the claimed positive imaginary forward difference, and the moment bound and smooth dependence give the two-sided quadratic estimates. Finally, sufficiently small polynomial samples, disjoint parameter bumps, and scalar volume normalization produce the asserted smooth compact family, flat at its limiting parameter, with uniform positive curvature and uniformly bounded holomorphic radial graphs on a common neighborhood. There are no external-paper or fact_id citations to check, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

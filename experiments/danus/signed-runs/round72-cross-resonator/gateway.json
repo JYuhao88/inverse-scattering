@@ -1,0 +1,27 @@
+{
+  "accepted": true,
+  "fact_id": "cdc14369d68781aa",
+  "undefined_symbols": [
+    "(u,v)",
+    "A_{I_n}",
+    "A_{J_n}",
+    "B_10",
+    "B_12",
+    "B_13",
+    "B_6",
+    "B_7",
+    "B_8",
+    "B_9",
+    "P_e",
+    "SO(3)",
+    "U_I",
+    "U_J",
+    "U_X",
+    "U_{I_n}",
+    "U_{J_n}",
+    "c_P",
+    "d_e",
+    "k_e",
+    "w_e"
+  ]
+}

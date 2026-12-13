@@ -1,5 +1,7 @@
 # Lean 4 formalization plan
 
+[Round seventy-two](audit-20261212/round-seventy-two.md) adds [AngularSaturation](../InverseScattering/AngularSaturation.lean). The [five axiom reports](../experiments/devcloud/20261213T211632Z-d34dd7ca/lean-target-axioms.log) cover the two radial readings, parity, growth of a block sum, paired sign bounds and optical tail absorption. The boundary estimates, angular expansion and spectral exclusion still rely on written proofs.
+
 [Round seventy-one](audit-20261212/round-seventy-one.md) adds [PolarTransmission](../InverseScattering/PolarTransmission.lean). The [four axiom reports](../experiments/devcloud/20261213T204645Z-c2de9d1a/lean-target-axioms.log) cover the sign-depth bound, discrete iteration over good layers, a polynomial denominator estimate and the obstruction to a one-dimensional polar range. The elliptic estimates, analytic continuation, and construction of obstacles remain paper proofs.
 
 [Round seventy](audit-20261212/round-seventy.md) adds [CriticalShell](../InverseScattering/CriticalShell.lean). The [three axiom reports](../experiments/devcloud/20261213T200832Z-1157b9dd/lean-target-axioms.log) cover the common pressure attenuation from projection inequalities, the simultaneous phase lower bound and the two-column gradient defect identity. Boundary measure convergence, the spectral gap, the dilation argument and the resonator constructions remain paper proofs.

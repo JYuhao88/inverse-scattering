@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The pocket boundary and phase arguments give two independent Dirichlet modes on each nonempty component. The one-sided outer-volume bound suffices for compactness of the orthonormal triple; the ground-gap argument then gives strong convergence to two independent second modes and convergence of the pocket to D in measure. The potential estimates, weak-strong pairings, and affine-defect argument correctly establish the limiting support properties. When that support lies in the closure of D, the normalization and sphere-flux argument bound the actual field and produce a nonempty smooth-wall jump supported there. The affine expansion obstruction proves (A). For (B), the no-common-sheet hypothesis gives capacity-zero interior joint zeros, so the positive H^{-1} limit measure has support outside D; forward invariance then contradicts the finite-step entrance condition. The simply connected sufficient condition is supported by the cited sign-cover argument. All five cited fact files and the relevant proof sections were checked; their use here does not assume nesting or envelope shape convergence, and their statements contain no prohibited unproven conditional premises. No external-paper citations require retrieval. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

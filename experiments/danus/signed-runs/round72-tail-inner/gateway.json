@@ -1,0 +1,17 @@
+{
+  "accepted": true,
+  "fact_id": "1a837f178d64d766",
+  "undefined_symbols": [
+    "Q_x(conjugate(t)",
+    "Q_x(t)",
+    "U_I",
+    "U_J",
+    "U_X",
+    "V_J",
+    "a_{j+1}",
+    "q_{-omega}",
+    "q_{-omega}(y)",
+    "w_{k,d}",
+    "w_{k,d}(omega)"
+  ]
+}

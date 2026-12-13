@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and the proof passes sequential verification. Weak convergence of the screened equilibrium measures gives strong H^1 convergence of their potentials through the distributional equation and the mass-energy identity. The interior testing argument and the potential-based exterior test functions force every normalized field difference to have zero weak limit in both stated configurations. Outgoing continuation and elliptic compactness justify strong convergence of the outer traces, giving the asserted uniform approximation of the variational form by the H^1 inner product. Restriction to X_J and orthogonal projection then prove the full field-norm identity, including fixed-reference crossings. The zero-extension Green identities, reciprocity, and time reversal have consistent signs and normalization; the appropriate boundary term vanishes for each ordering, including touching walls. Nonvanishing follows from an open solid difference and unique continuation. Compactness of the incidence parameters and metrizability of weak measure convergence justify the uniform neighborhood assertion. Both cited internal facts were checked: 14fd3d1739058b0b supplies the Hankel expansion, and 568791887f5ff00d supplies the time-reversal argument, which already operates on total fields. Neither cited statement contains a prohibited conditional premise. No external-paper citations require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

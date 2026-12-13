@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially and checked all four cited fact files. Their hypotheses match the candidate statement, and their statements contain no prohibited conditional premises. The resonant-state estimates apply to every normalized eigenstate under consideration. The singular-value argument gives P squared at least 2 M_n squared. The exact shell Green identities, strong convergence of the boundary distributions, and the cited limiting trace property establish chi P squared tending to zero. The exterior Green identity has the stated signs, including the incoming conjugate contribution, and the replacement of the complex-frequency sphere map incurs the claimed O(chi^(3/2)) error. The Hankel expansion supports the uniform harmonic tail estimate; the chosen logarithmic cutoff makes that tail negligible and yields the asserted lower bound for the far-field norm. Finally, the imaginary-part identity and the negligible change of far field between the two real frequencies establish the width law. Monotonicity gives the obstruction expressed using M_n. The argument uses eigenstates only and does not extend its conclusion to arbitrary generalized vectors. No critical errors, gaps, or hard-prohibition violations were found. No external-paper citations required checking.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

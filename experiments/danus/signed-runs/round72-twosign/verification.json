@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequentially, the annular mean bound and the smaller-sign estimate control both real quadratures locally. The spherical Hankel decay and harmonic addition theorem give the stated cutoff estimate for A(d); the optical theorem and a cutoff proportional to B then yield the logarithmic bound and exponential growth of both sign norms for one fixed quadrature. After normalization, local compactness and vanishing spherical coefficients give smooth decay outside B_L, with outgoing Green representation supplying control across radius T. Testing with positive parts gives obstacle-independent H1 bounds. Strong L2 convergence preserves unit norms and disjointness, and the measure hypothesis forces vanishing in D. The cutoff energy identity and weak lower semicontinuity give the energy bounds. Convex truncation with zero derivative at zero justifies the distributional inequalities through the obstacle walls and in the limit. Smooth traces place the limits in H1_0(B_L minus cl D); their disjointness gives orthogonality of both functions and gradients, so min-max proves the second-eigenvalue bound. No uniform wall regularity is used. The statement is self-contained, no hard prohibition is triggered, and no external-paper or fact-id citations require checking.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

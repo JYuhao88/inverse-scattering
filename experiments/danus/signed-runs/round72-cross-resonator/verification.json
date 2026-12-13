@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Checked sequentially, Part 1 establishes strong convergence of the constraint projections, compact operator convergence, nearby scattering resonances, and real-frequency blow-up coupled to plane waves in any fixed directional cap. The flux identity and analytic continuation estimate supply the required quantitative coupling without assuming a simple resonance. Part 2 supplies smooth nested connected solids with connected exteriors and connected difference regions, satisfying the geometric hypotheses of both applications. Part 3 uses a fixed finite target norm to obtain strong H1 compactness and a limit consisting of the outer-obstacle total field plus a complex second Dirichlet eigenfunction on D; the auxiliary ball is nonresonant. Frequency perturbation, dilation, rotation, and sufficiently small openings preserve the conclusions and give the absolute H1 error, the exterior-response and relative-gain bounds, and the C^n far-field estimate. Nonresonance and unique continuation exclude exact far-field equality. The volume lower bound implies the asserted comparison with exp(C/sqrt(|Q_n minus D|)) for every fixed C. The statement is self-contained, no hard prohibition is triggered, and there are no external-paper or fact_id citations requiring reference retrieval. No critical errors or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

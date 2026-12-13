@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms independence of the shell phases, spectral compactness under the one-sided volume hypothesis, the strict ground-state gap, strong H1 convergence, shell filling, and eventual positivity of h_n. Under the contradiction hypothesis, applying the thin-sign-region estimate to both phases suppresses the normalized outer-wall sources away from D. Cutoff energy estimates and the outgoing representation give the required compactness; exterior uniqueness and the normalization exclude a zero limiting incident multiplier. The final nonalignment and collar argument then contradict the assumed subexponential relative gain. The four cited fact statements were checked for applicability and prohibited conditional premises. The ball and finite-exception assertions follow from the cited latitude and phase-gap results, with the simple-eigenvalue case vacuous. No errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

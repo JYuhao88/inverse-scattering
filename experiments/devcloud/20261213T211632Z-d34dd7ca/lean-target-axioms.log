@@ -1,0 +1,5 @@
+'InverseScattering.angular_recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.angular_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.angular_block_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.angular_paired_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.angular_tail_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
