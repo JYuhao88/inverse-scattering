@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Checked sequentially: the identities for the ordered derivative tensors establish the global extension and justify the equality-case induction giving one-point saturation. In the escape argument, the divergence and trace identities, planar Liouville argument, compactness of translates, and positive-semidefinite Schur complement establish rank one for the original differential. For the layer fields, injectivity and analytic continuation justify normalization of every nonzero PSD annihilator; saturation and complex linear independence give the rank bound and the stated plane-wave alternatives. Finite-dimensional separation gives the positive-definite certificate. The symmetry argument correctly extends equivariant derivative and evaluation maps from the entire-field subspace using an invariant complement, including when the center lies outside the domain. The real-density imaginary-part decay and exterior uniqueness justify both multiplicity requirements. The finite-rotation representation assertion is valid, including its separate order-two condition. Finally, the shell correspondence uses consistent normal-jump signs, injectivity of the outer Cauchy data, Rellich uniqueness, and matching values and normal derivatives to establish both directions of the equal-far-field equivalence. The statement is self-contained; no hard-prohibition violations, external-paper citations, or fact-ID citations occur.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

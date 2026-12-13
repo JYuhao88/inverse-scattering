@@ -1,6 +1,8 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[第六十六轮报告](round-sixty-six.md)汇集[空腔节域与严格证书](round-sixty-six-cavity.md)、[双壁反驳](round-sixty-six-counter.md)、[可变相位与分散容量](round-sixty-six-positive.md)、[单侧谱距](round-sixty-six-index.md)和[切片零迹](round-sixty-six-cauchy.md)。[证明图](index.html#4d79727ca4b287e4)已更新。一般唯一性未决。
+**后续进展**　[第六十七轮报告](round-sixty-seven.md)汇集[三项检验](round-sixty-seven-mixed.md)、[角谱](round-sixty-seven-cauchy.md)、[单点刚性](round-sixty-seven-point.md)、[双壁赤道排除](round-sixty-seven-equator.md)、[确定性小簇](round-sixty-seven-positive.md)、[随机容量](round-sixty-seven-random.md)和[共振反例搜索](round-sixty-seven-counter.md)。[证明图](index.html#fb36223f73d79684)已更新。一般唯一性未决。
+
+[第六十六轮报告](round-sixty-six.md)汇集[空腔节域与严格证书](round-sixty-six-cavity.md)、[双壁反驳](round-sixty-six-counter.md)、[可变相位与分散容量](round-sixty-six-positive.md)、[单侧谱距](round-sixty-six-index.md)和[切片零迹](round-sixty-six-cauchy.md)。[证明图](index.html#4d79727ca4b287e4)已更新。一般唯一性未决。
 
 [第六十五轮报告](round-sixty-five.md)汇集[第 41 轮严格矩阵的直接构造](round-sixty-five-lift.md)、[相位流](round-sixty-five-positive.md)、[真实有限阶反模型](round-sixty-five-counter.md)、[牛顿势稳定性](round-sixty-five-newton.md)和[实测数据邻域](round-sixty-five-cauchy.md)。[证明图](index.html#93940b01a3f2019b)已更新。一般唯一性未决。
 

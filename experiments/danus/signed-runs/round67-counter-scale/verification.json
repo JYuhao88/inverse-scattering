@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The cited facts were read and their relevant constructions, estimates, conventions, and hypotheses checked; no inherited unproven conditional premise was found. At each fixed nonzero t and positive s, the outer annulus retains a spectral gap, and the shell construction preserves the isolated multiplicity-two branch. The cavity nonresonance argument correctly separates the shell eigenvalue derivative from the ball and perturbed-ball spectra. The truncated-domain compactness argument establishes physical-field and uniform far-field convergence, while the angular pressure bound and shrinking wall areas justify vanishing of the derivative-trace correction on both walls. The layer jump formula then gives the asserted limiting eight-column row. Its azimuthal decomposition proves complex linear independence and hence a positive definite limiting Gram matrix with both bounds of order t squared. The explicit spherical average gives a uniform discrepancy lower bound of order s; the differentiated partial-wave expansion supplies the matching upper bound. Choosing the drill radius separately for each prescribed pair (t_n,s_n) makes all errors sufficiently small without requiring a lower bound on s_n or uniform intermediate resolvent estimates. The final dilation, normalization factors, volume bound, and limiting geometric and spectral conditions are consistent. No critical errors, gaps, or hard-prohibition violations were identified.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Fact d0383dfc0cb174b3 supplies the one-point rank rigidity used to exclude rank loss, making the equatorial level set regular. Connectedness of each boundary and separation reduce intersecting distinct domains to strict nesting. The compact regular level set has finitely many components, and the stated horizontal lifts give each closed sign region a product structure over the disk with a connected compact one-dimensional fiber. Its boundary is therefore connected, excluding an interior zero component inside the outer domain. For the application, the derivative bounds justify the entire constant-norm extension. Fact d2bdc43b5f38550b supplies the common interior field, its layer representations, and equality of exterior amplitudes. Nonradiation, real densities, continuity, and analytic continuation produce a nonzero real coordinate vanishing on both walls. Regularity excludes boundary contact between distinct domains, and the collar argument excludes disjoint closures when the open filling is connected. Thus the first conclusion applies. Both cited fact statements were checked for applicability and prohibited conditional premises; no inherited defect or other hard-prohibition violation was found. No external-paper citation requires verification.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

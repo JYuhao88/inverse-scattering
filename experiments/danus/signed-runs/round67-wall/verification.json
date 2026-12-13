@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms that d0383dfc0cb174b3 excludes real differential rank at most one, forcing each wall trace to be a circle submersion. Compactness, lifting, and the surface Euler characteristic argument establish surjectivity, nonzero winding, and torus topology. A regular perpendicular coordinate makes intersecting walls locally identical; connectedness and separation then give strict nesting for distinct domains with intersecting closures. The value-span argument and dce5193c4245e2e0 exclude real ranks two and three, and analytic continuation preserves independence of the perpendicular Dirichlet modes on both domains and the shell. For the application, the derivative bounds justify entire extension; the layer representation in d2bdc43b5f38550b and exterior uniqueness turn the common far-field kernel into zero traces on both walls. Rank zero is impossible, and rank one supplies the same fixed trace line. The collar argument excludes positively separated solids when the filling is connected. All three cited fact statements were checked for applicability and prohibited conditional premises. No external-paper citations require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

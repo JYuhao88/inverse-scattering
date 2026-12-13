@@ -1,5 +1,7 @@
 # Lean 4 formalization plan
 
+[Round sixty-seven](audit-20261212/round-sixty-seven.md) adds [MixedStress](../InverseScattering/MixedStress.lean). The [six axiom reports](../experiments/devcloud/20261213T182421Z-035872ed/lean-target-axioms.log) cover the singular Gram circle identity, recovery of its center, the two possible axial entries, the complete-line and bounded-drift arguments, and saturation of the next ordered derivative budget in a real Hilbert space. Passing from Helmholtz solutions to the hypotheses, the submersion argument and the probabilistic estimates remain paper proofs.
+
 [Round sixty-six](audit-20261212/round-sixty-six-index.md) adds [ResonantCore](../InverseScattering/ResonantCore.lean). The [six axiom reports](../experiments/devcloud/20261213T175322Z-0d2516ac/lean-target-axioms.log) cover the signed energy split, leakage of a cutoff into the low projection, quantitative and limiting spectral inequalities, absorption of the weighted cutoff and the oscillation witness. Strong convergence, the nodal limit and the far-field transfer remain paper proofs.
 
 [Round sixty-five](audit-20261212/round-sixty-five-newton.md) adds [NewtonTail](../InverseScattering/NewtonTail.lean). The [six axiom reports](../experiments/devcloud/20261213T171636Z-423799b4/lean-target-axioms.log) cover the scalar deficit and correction bound, maximum contradiction, strict contraction threshold and two steps of the tail argument. The PDE and strict matrix constructions remain paper arguments.

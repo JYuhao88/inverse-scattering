@@ -1,0 +1,6 @@
+'InverseScattering.mixed_stress_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.mixed_stress_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.mixed_stress_axial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.mixed_stress_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.mixed_stress_no_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.axial_jet_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,20 @@
+{
+  "accepted": false,
+  "verdict": "error",
+  "error": "HTTP Error 500: Internal Server Error",
+  "undefined_symbols": [
+    "B_{1/16}",
+    "B_{1/8}",
+    "B_{2L}",
+    "B_{R-1}",
+    "B_{R-2}",
+    "B_{R-3}",
+    "B_{R-4}",
+    "C_beta",
+    "L>=20",
+    "R>=1",
+    "U_I",
+    "U_O",
+    "b_{i-n}"
+  ]
+}

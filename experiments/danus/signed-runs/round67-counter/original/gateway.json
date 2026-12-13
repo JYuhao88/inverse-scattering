@@ -1,0 +1,19 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Replace the last paragraph's layer scaling factor by k^(-3/2). State that the squared-value oscillation and optimal least-eigenvalue certificate consequently scale by k^(-3). Since k tends to one, these corrected factors preserve the asserted orders |t| and t² and the strict positivity of the finite-geometry certificates.",
+  "verification_report": {
+    "summary": "The sequential check supports the construction, spectral isolation, quantitative layer comparison, quadratic separation and two-difference optimization. Both cited facts were inspected and neither statement contains a prohibited conditional premise. However, the final paragraph gives an incorrect scaling law for the normalized single layers. Under the required zero-error rule, the proof as written is wrong, although correcting this identity preserves its asymptotic conclusions.",
+    "critical_errors": [
+      {
+        "location": "Final paragraph: dilation to frequency one",
+        "issue": "The assertion that F rescales by k^(-1/2) is false with the stated L² normalization. For x'=kx, the normalized mode is w'(x')=k^(-3/2)w(x'/k), so its solid-outward normal derivative is q'(ky)=k^(-5/2)q(y). Also dS(ky)=k² dS(y) and exp(i|kx-ky|)/(4π|kx-ky|)=k^(-1)exp(ik|x-y|)/(4π|x-y|). Consequently the frequency-one layer satisfies F'(kx)=k^(-3/2)F(x), rather than k^(-1/2)F(x)."
+      }
+    ],
+    "gaps": []
+  },
+  "undefined_symbols": [
+    "B_{b+1}",
+    "S_{−h}"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Rellich uniqueness and unique continuation transfer equality to G. The chamber boundary argument gives zero boundary values, and the Lipschitz extension and boundary-strip cutoffs establish H^1_0(L) membership without assuming regularity of L. Boundedness gives finite-dimensional eigenspaces, and distinct smooth obstacles ensure a nonempty chamber on at least one side. A real dependence produces a nonzero real finite plane-wave sum supported on complete antipodal pairs; the real outgoing remainder vanishes by the Sommerfeld condition and Rellich uniqueness. Coplanar support is excluded by projection and analyticity. For three independent frequency pairs, the cosine-coordinate construction gives a nonvanishing path to infinity from any nonzero interior point, contradicting vanishing on the bounded obstacle wall. The pair-count and latitude consequences follow. Orthogonal equivariance gives two independent permutation representations; the cyclic orbit decomposition gives the asserted regular multiplicities, while axial incidence gives two invariant vectors. These necessary conditions justify exclusion using different chambers. Arbitrarily large finite cyclic orbits contradict finite chamber eigenspace dimension under continuous axial symmetry. There are no external-paper or fact_id citations requiring retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

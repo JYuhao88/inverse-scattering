@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The shell Fourier estimates, including the frequency averaging needed for distant translated shells, establish the stated lattice bounds. The Fourier-measure sequence estimates justify the layer-potential inversion and the uniform nonvanishing estimate away from the centers. The cutoff representation and zero capacity of the segments justify convergence for arbitrary thin smooth neighborhoods without uniform boundary regularity. Compactness and the Dirichlet eigenvalue bound exclude bounded components of the nonzero set and establish lambda_1(I)>1. The last-exit argument excludes comparison obstacles extending outside I; the Rayleigh-quotient argument excludes proper contained obstacles. The smooth and analytic neighborhood constructions and the global and local capacity estimates support the remaining assertions. No external-paper or fact-ID citations require reference checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

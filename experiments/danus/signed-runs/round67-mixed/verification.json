@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification establishes the bounded analytic Gram decomposition D(t,y)=D0(y)+H(t). In the fixed-direction reduction, the displayed recurrence is valid; boundedness and Liouville give a constant planar metric, whose rank cannot be two because a flat metric cannot be locally isometric to the unit sphere. The remaining one-variable equation gives the stated great-circle wave with frequency k. For nonconstant H, the common-circle argument forces A and D0 to be constant, and boundedness of g_t forces the planar null direction to remain fixed. For constant H and B=0, the divergence equations and analytic continuation of the line identity rule out nonzero h and yield a fixed null direction. For B nonzero, the rank-one case is immediate; in the rank-two case, translation preserves the pullback metric and its fibers, giving local spherical isometries and a fixed skew generator. The mixed-stress identity then supplies a fixed transverse direction annihilating g. All cases reduce to the verified planar argument. The statement is self-contained, all necessary hypotheses are used, and neither periodicity nor a spectral assumption is introduced. There are no external-paper or fact-ID citations to check and no hard-prohibition violations.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -247,6 +247,7 @@ public import InverseScattering.MirrorMeridianResonance
 public import InverseScattering.MirrorShellModes
 public import InverseScattering.MirrorVariationalModes
 public import InverseScattering.MixedParityJet
+public import InverseScattering.MixedStress
 public import InverseScattering.MovingBallEstimate
 public import InverseScattering.NativeWeakShellActualInner
 public import InverseScattering.NestedFoldOrder

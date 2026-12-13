@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The Baire selection, distributional Laplace-transform bounds, Fourier-inversion support test, and half-disk subharmonic estimate establish the convolution convex-hull identity without a measure assumption. Strict convexity of the frequency sphere then establishes common support for all nonzero real projections, and localization at an isolated frequency contradicts real linear independence. For the physical consequence, the rank calculation identifies the real coefficient line; nonradiation, exterior uniqueness, and continuation make its interior field real with zero boundary trace. The derivative identities justify a bounded entire extension, and the constant-modulus argument together with the boundary geometry excludes a two-dimensional real span. The resulting independent real triple satisfies the first part. The named standard theorems are applied with their required hypotheses; there are no external-paper or fact-graph citations to check and no hard-prohibition violations.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
