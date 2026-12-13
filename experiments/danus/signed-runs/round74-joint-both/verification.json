@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. All four cited fact statements match the hypotheses and uses here, and none introduces a prohibited conditional premise; no external-paper reference requires checking. The chamber estimates apply to normalized phases independently of their physical amplitudes. Local Sobolev regularity of F/W, its zero-one values, connectedness, and nonzero limiting modes justify F=W. The cited localized defect inequality extends to the stated strongly convergent sources, and its simultaneous application to finite rational combinations yields one measurable potential 0<=b_i<=q for all columns. Dense-source convergence and collective compactness then establish the claimed subsequential operator-norm limits. Strict eigenvalue monotonicity gives the stated index interval and both locking criteria, including the second-eigenvalue case. Finally, norm convergence of the isolated spectral projections proves the cluster and double-phase-plane assertions. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

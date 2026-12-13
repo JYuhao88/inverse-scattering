@@ -1,6 +1,8 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[第七十三轮报告](round-seventy-three.md)汇集[任意同中心邻域内的双体唯一性](round-seventy-three-inject.md)、[全外域余项](round-seventy-three-transfer.md)、[横交实功](round-seventy-three-energy.md)、[一般屏蔽极限](round-seventy-three-fine.md)和[四孔二重谱近同测](round-seventy-three-counter.md)。[证明图](index.html#e3875e8143e5c343)列出签收记录。任意分离几何仍未解决。
+**后续进展**　[第七十四轮报告](round-seventy-four.md)汇集[有限片相位及路径下界](round-seventy-four-travel.md)、[准解析壁](round-seventy-four-quasi.md)、[整室谱代价](round-seventy-four-work.md)、[二重谱严格余量](round-seventy-four-sharp.md)、[共同弱极限](round-seventy-four-joint.md)和[真实双相强激发](round-seventy-four-excite.md)。[证明图](index.html#a8e7f372d84c645e)可查各项签收和上游依赖。长而窄的通道仍可能满足必要条件。
+
+[第七十三轮报告](round-seventy-three.md)汇集[任意同中心邻域内的双体唯一性](round-seventy-three-inject.md)、[全外域余项](round-seventy-three-transfer.md)、[横交实功](round-seventy-three-energy.md)、[一般屏蔽极限](round-seventy-three-fine.md)和[四孔二重谱近同测](round-seventy-three-counter.md)。[证明图](index.html#e3875e8143e5c343)列出签收记录。任意分离几何仍未解决。
 
 [第七十二轮报告](round-seventy-two.md)汇集[双体谱窗与角谱检验](round-seventy-two-window.md)、[有序实功及有限角阶构造](round-seventy-two-tail.md)、[二重极点位移与宽度](round-seventy-two-pole.md)、[横交与真实双孔近同测](round-seventy-two-cross.md)。[证明图](index.html#1d137e470e793203)可查签收级别。任意几何的全角唯一性未决。
 

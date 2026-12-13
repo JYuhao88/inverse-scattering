@@ -2,6 +2,8 @@
 
 ## 14 December 2026 (Shanghai)
 
+The [round seventy-four build](20261213T221331Z-7bfba769/run.log) passed 4,183 jobs with the existing TwistingRimPeriod import warning. The [three CollarPressure axiom reports](20261213T221331Z-7bfba769/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound. [Source digests](20261213T221331Z-7bfba769/source-sha256) identify the checked files.
+
 The [round seventy-three build](20261213T213355Z-d6eff7d5/run.log) passed 4,182 jobs with the existing TwistingRimPeriod import warning. The [five ChamberSeparation axiom reports](20261213T213355Z-d6eff7d5/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound. [Source digests](20261213T213355Z-d6eff7d5/source-sha256) identify the checked source.
 
 The [round seventy-two build](20261213T211632Z-d34dd7ca/run.log) passed 4,181 jobs with the existing TwistingRimPeriod import warning. The [five AngularSaturation axiom reports](20261213T211632Z-d34dd7ca/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound. [Source digests](20261213T211632Z-d34dd7ca/source-sha256) identify the checked source.

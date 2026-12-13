@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The cited facts 2bc0f7aeb864fa20 and bc4270826eed634a supply the exposed-contact transversality, 95bc9592cc13d788 supplies the screened-measure and normalized-pressure limits, and 8c3ec38fd0644b5f supplies the positive transmission kernel and integrated remote-flux estimate under the established collar hypotheses. Their statements contain no prohibited conditional narrowing. The zero-trace eigenfunction argument, thin-tube exclusion, and compactness of the two normalized real phases establish core inclusion and a multiple limiting Dirichlet eigenvalue. The uniform eigenfunction bound, distance barrier, and Poisson decomposition justify the moving-depth trace asymptotic. The exact Cauchy relation and the determinant hypothesis then exclude local transmission on sets of positive limiting screened mass. Finally, integrating the remote-flux estimate against surface area gives the stated contradiction when delta_n log(2+S_1) tends to zero, proving an exponential lower bound for the smaller singular value without controlling the larger one. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

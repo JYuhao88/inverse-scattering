@@ -1,0 +1,17 @@
+{
+  "accepted": true,
+  "fact_id": "a23dbd63f9a8f858",
+  "undefined_symbols": [
+    "B_12",
+    "P_i",
+    "P_i(d)",
+    "U_{K_n}",
+    "U_{K_n}(d)",
+    "V_X",
+    "X_{1,n}",
+    "X_{2,n}",
+    "X_{i,n}",
+    "dS_{boundary D}",
+    "k_e"
+  ]
+}

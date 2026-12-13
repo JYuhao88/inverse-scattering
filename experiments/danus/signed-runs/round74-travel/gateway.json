@@ -1,0 +1,18 @@
+{
+  "accepted": true,
+  "fact_id": "9eb70cb4326a025e",
+  "undefined_symbols": [
+    "C_{i,n}",
+    "P_{i,n}",
+    "Q_{i,n}",
+    "U_{i,n}",
+    "X_{1,n}",
+    "X_{2,n}",
+    "X_{i,n}",
+    "a_{j,n}",
+    "dM_n",
+    "dT_y(x)",
+    "m_D",
+    "m_D(x)"
+  ]
+}

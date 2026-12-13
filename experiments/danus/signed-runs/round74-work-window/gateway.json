@@ -1,0 +1,18 @@
+{
+  "accepted": true,
+  "fact_id": "eaf599e0d2317dd3",
+  "undefined_symbols": [
+    "(f,t)",
+    "(h,t)",
+    "G_11",
+    "G_12",
+    "G_22",
+    "G_ii",
+    "G_jj",
+    "R_P",
+    "R_Q",
+    "e_i",
+    "nu_i",
+    "r_2"
+  ]
+}

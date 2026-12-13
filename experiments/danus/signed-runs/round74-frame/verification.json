@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Both cited facts were read: their hypotheses match the present setting, and neither statement contains an unproven conditional narrowing. Fact 9eb70cb4326a025e supplies core inclusion and the vanishing-mass criterion for uniformly small average transmission distance; the energy argument in 8c3ec38fd0644b5f supplies the required local exponential decay. The chosen t satisfies all three scale conditions. The frame assumptions give uniform scaled boundary estimates for v and permit the strip barrier, Harnack chains, and tangent-ball barrier establishing the lower bound for H. Their ratio is exponentially small because t(|log h|+l/h) tends to zero. The localized positive-part argument justifies comparison on the cut region despite unrestricted interior walls. Port differentiation then bounds the average distance uniformly over every patch, without summing over patches, and the cited mass criterion yields the conclusion. The stated specialization h/delta² tending to infinity implies the required scale condition when l=2 delta. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

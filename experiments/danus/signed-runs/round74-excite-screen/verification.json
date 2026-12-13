@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes verification in textual order. Step 1 correctly derives the ball pressure coefficients and uses their odd-degree phases to obtain a rank-two real pressure readout on a fixed cap. Step 2 supplies the required cavity geometry, transverse spectral splitting, equivariant frames, and positive first-order dilation. Step 3 validly extends the cited finite-family pressure law to converging directional derivatives: remainder compactness and the bounded-projection implication apply to these incident fields, and the reference right inverse gives a single real normalization uniformly in direction. Step 4 preserves the exact double eigenvalue under scaling, produces disjoint rotated apertures and the asserted shell union, and permits the simultaneous diagonal choices for amplification, absolute remainder bounds, mixed far-field derivatives, and relative projected-mode convergence. The equatorial band gives the stated excess-volume lower bound. The screened trace and energy argument yields the specified strong H^{-1} and weak measure limits, whose absence of a volume term excludes every nonempty smooth solid. Step 5 correctly rules out far-field equality for every direction by chamber restriction, vanishing quarter-turn average in the transverse eigenspace, unique continuation, and the nondecaying averaged incident field along the symmetry axis. The statements and relevant proofs of facts 5f44c5b22214c24e, 8138877ddfb609c6, and 49625c70705e5425 were checked, together with the channel argument in ee53c6ae1619e775. Their uses fit the present hypotheses; no prohibited conditional premise was found. No external-paper citation requires retrieval, and no hard-prohibition violation, critical error, or proof gap was identified.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially. The statement specifies its hypotheses and definitions. The cited facts e6e01e2a6ec1d16e and 06eb2beed77db183 support the geometric, strict domain comparison, matching-field, and smooth-wall approximation arguments; neither cited statement contains a prohibited unproven narrowing premise. The opening argument establishes two independent eigenfunctions at eigenvalue 1 on each chamber component under matching, finiteness of the component count, and availability of sign-changing modes. Step 1 correctly establishes resolvent positivity, the energy identity for T, and the screened-potential upper bound, with admissible Sobolev tests and justified cutoff limits. Step 2 combines heat domination, positivity preservation, and the spectral variational inequality to bound the entire low-spectrum sum with the stated constant. Step 3 correctly derives the rearrangement differential inequality and its comparison with sin(r)/r, yielding both sharp sign-part norm bounds. Step 4 correctly applies orthogonal projections and the positive resolvent difference to obtain both nodal prices, including their positive-part conventions and the empty-P specialization. No external-paper citations require retrieval. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

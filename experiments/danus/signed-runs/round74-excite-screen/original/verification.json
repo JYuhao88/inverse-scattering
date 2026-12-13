@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "Checked Steps 1–5 sequentially and read the statements and proofs of cited facts 5f44c5b22214c24e, 8138877ddfb609c6, and 49625c70705e5425. Their hypotheses fit the uses made here, and their statements contain no prohibited conditional narrowing. No external-paper citations require checking. The rank-two readout, spectral splitting, directional extension, diagonal construction, and screened limit pass. Step 5 contains a false assertion for general incident directions, so the proof fails the strict acceptance rule as written; the error has a local repair and does not refute the claimed construction.",
+    "critical_errors": [
+      {
+        "location": "Step 5, final symmetry-axis contradiction",
+        "issue": "The quarter-turn average of the incident plane waves does not equal one along the symmetry axis for every direction d. In the construction's coordinates, at x=t e_3 each of the four incident terms equals exp(i k t d_3), so their average is exp(i k t d_3). It is identically one only when d_3=0. Step 5 asserts nonmatching for EVERY direction, including d=e_3, and therefore uses a false equality outside the transverse incidence set. The correct property needed here is unit modulus, not equality to one."
+      }
+    ],
+    "gaps": []
+  },
+  "verdict": "wrong",
+  "repair_hints": "Replace the last incident-wave assertion in Step 5 by the explicit identity (1/4) sum_{j=0}^3 exp(i k d·R^{-j}(t e_3)) = exp(i k t d_3), where R is the quarter turn. This has modulus one for every real unit d. If continuation made the averaged total vanish throughout the connected exterior, then along the axis for t tending to infinity its outgoing scattered average would equal -exp(i k t d_3), contradicting its O(1/t) decay. After the final rotation, use the rotated symmetry axis in the same argument."
+}

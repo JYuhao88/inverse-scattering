@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 establishes spectral convergence, convergence of equivariant frames, and exact double multiplicity by symmetry. Step 2 correctly cancels the projected eigenmodes in the energy identity; compactness, orthogonality, and exterior uniqueness then give boundedness and strong H1 convergence of the remainders, together with the asserted far-field convergence. Step 3 correctly extends the local channel argument to independently signed mouths: the negative-part estimates and cylinder comparison give positivity across each entire open mouth, and the signed distributional pairing contradicts bounded projection coefficients whenever the limiting pressure vector is nonzero. The cited fact ee53c6ae1619e775 was read; its local geometry and sign-propagation proof support this use, and its statement contains no prohibited unproven conditional premise. Step 4 correctly uses dihedral equivariance and the bounded-projection implication to obtain the exact scalar identity, divergence of its scalar, and convergence of the normalized projection matrix. Restriction to a rank-two pair of pressure columns yields divergence of both physical singular values. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

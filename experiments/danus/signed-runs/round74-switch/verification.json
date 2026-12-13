@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The statement supplies the needed hypotheses. Fact 6bd9767f74e71dd8 was read and checked: its statement contains no prohibited conditional premise, its boundary finite-order argument applies to D with the harmonic lift exp(sqrt(lambda) s), and its exterior estimates and holomorphic dependence apply at frequency k. The same local argument establishes nonflatness of both exterior normal derivatives. Connectedness of the wall and the finite closed cover give the connected intersection graph used in the proof. At its edges, elimination and the integral-domain property of formal Taylor series yield equality of product jets; compactness supplies the uniform jet bounds and hence the coefficient inequalities. Their propagation gives a uniformly nonzero coefficient group at every retained vertex. The uniform sublevel estimate then makes the discarded cap mass negligible, contradicting the opposite field's rapid decay and proving boundedness for each fixed J. The tensor flattening equations characterize decomposable nonzero tensors, and the homogeneous coefficient-matrix minors characterize existence of a common projective solution by the Nullstellensatz, including with infinitely many generators. These minors are holomorphic. The local curve-branch argument and maximum principle therefore turn compactness into finiteness. The final conjugate-coefficient substitution and continuity establish the claimed consequence for real directions and covers up to surface-null sets. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

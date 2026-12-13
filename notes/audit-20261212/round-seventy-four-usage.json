@@ -1,0 +1,145 @@
+{
+  "goal_snapshot": {
+    "tokensUsed": 44598799,
+    "timeUsedSeconds": 151225,
+    "status": "active",
+    "updatedAt": 1797200795
+  },
+  "native_verifiers": [
+    {
+      "receipt": "experiments/danus/signed-runs/round74-excite/receipt.json",
+      "run_id": "20261213T215128Z_c0554c4594ee",
+      "verdict": "correct",
+      "tokens_used": 53416,
+      "log_sha256": "d59b281e9b790c54455022fc3941665b29727b661d742d3bd650acafe4bb9d9d"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round74-excite-angles/receipt.json",
+      "run_id": "20261213T215835Z_54a71943f007",
+      "verdict": "correct",
+      "tokens_used": 55608,
+      "log_sha256": "72576bba3c66d527d7bb2952df43a377ffd97af66e0e299511e669ef0181e57b"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round74-excite-screen/original/receipt.json",
+      "run_id": "20261213T215332Z_9d0182a38017",
+      "verdict": "wrong",
+      "tokens_used": 60510,
+      "log_sha256": "3f39a0a83c80906921288211ed2618bf80531988dba63043f5bf872acae1f631"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round74-excite-screen/receipt.json",
+      "run_id": "20261213T215618Z_9d0182a38017",
+      "verdict": "correct",
+      "tokens_used": 59291,
+      "log_sha256": "167f43d4ef82342e8795725d31139e654975d34cc7b178886ff92173d7e88d5a"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round74-excite-transverse/receipt.json",
+      "run_id": "20261213T220216Z_8633e075c480",
+      "verdict": "correct",
+      "tokens_used": 57301,
+      "log_sha256": "2689076a76b72894b9218b8c8e0fd71f90d5784ef50415f8bba3d016c5c44900"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round74-frame/receipt.json",
+      "run_id": "20261213T220917Z_5e2ccacca010",
+      "verdict": "error",
+      "tokens_used": 52264,
+      "log_sha256": "54fae8cd37f503a33c0068a42100a21ec13220866aaf1a62ce2018ee87b66e3c"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round74-joint/receipt.json",
+      "run_id": "20261213T215249Z_820b4adcd2c7",
+      "verdict": "correct",
+      "tokens_used": 53621,
+      "log_sha256": "980a76ea69606a7113984874fada1fffc36b39947755c343865536b9f8277d82"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round74-joint-base/receipt.json",
+      "run_id": "20261213T215533Z_4804df360af7",
+      "verdict": "correct",
+      "tokens_used": 57436,
+      "log_sha256": "402976ef965d477d1b84d3fd3e4fc45160c4e8cdf45fc0c8bc277d78d530e58e"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round74-joint-both/gateway-error/receipt.json",
+      "run_id": "20261213T215845Z_43f54b36777c",
+      "verdict": "error",
+      "tokens_used": 54675,
+      "log_sha256": "a2321d6c0dce34b8afde8d03574220c209b49842681c82a6aa0a3408376c0e95"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round74-joint-both/receipt.json",
+      "run_id": "20261213T220106Z_43f54b36777c",
+      "verdict": "correct",
+      "tokens_used": 54730,
+      "log_sha256": "ef58ceb25585f461ebff320d674c5d9c2eb76d5617f6740e8f4c62ac09b846a0"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round74-kernel/receipt.json",
+      "run_id": "20261213T220036Z_8ebc90bc5e35",
+      "verdict": "correct",
+      "tokens_used": 36397,
+      "log_sha256": "b7d278f1e2baecb7ffa89f371f825515200a0e525527cea5e8859af89705cd03"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round74-paths/receipt.json",
+      "run_id": "20261213T221955Z_d553ad212358",
+      "verdict": "correct",
+      "tokens_used": 58284,
+      "log_sha256": "a3a217278ea03e8f2d455500433cc3aca94eafb96c698afddcfec28bbcf5bf96"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round74-pressure/receipt.json",
+      "run_id": "20261213T215959Z_e3eac2256531",
+      "verdict": "correct",
+      "tokens_used": 36669,
+      "log_sha256": "fb41c6b6834a4297b2205b49efb6a9ed77dd4433a5543d1e676b7ff3b6554686"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round74-quasi/receipt.json",
+      "run_id": "20261213T221702Z_cdbcd48db0f1",
+      "verdict": "correct",
+      "tokens_used": 59696,
+      "log_sha256": "6bc55d89558c47726a34a8d6a80c272f603d0e910012d4f868031a4772a205f9"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round74-sharp/receipt.json",
+      "run_id": "20261213T221643Z_213abb3d2d2b",
+      "verdict": "correct",
+      "tokens_used": 52952,
+      "log_sha256": "6ff67a78f584f02da3a75b02c0f74a14a7bd6df73c9ec311daae8836c5e12665"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round74-switch/receipt.json",
+      "run_id": "20261213T221550Z_efc3a392e457",
+      "verdict": "correct",
+      "tokens_used": 50740,
+      "log_sha256": "1f9dfa1c88985ed5eab5b011c9351a8345d422cb783e7eb6b77b5cbf2885bac2"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round74-travel/receipt.json",
+      "run_id": "20261213T220431Z_56ce8ac43d7b",
+      "verdict": "correct",
+      "tokens_used": 55480,
+      "log_sha256": "02fd01e52cff23eaaad20305590c324d00092352c25f2e008c4109fe7fc6b199"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round74-work/receipt.json",
+      "run_id": "20261213T215609Z_c52dad4e7e13",
+      "verdict": "correct",
+      "tokens_used": 51724,
+      "log_sha256": "1600c112ae0f26526539a6eb68bec7f234d82feb14b65a56e05d795e3651be1c"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round74-work-window/receipt.json",
+      "run_id": "20261213T220030Z_810c9b3cc356",
+      "verdict": "correct",
+      "tokens_used": 35661,
+      "log_sha256": "3d624f604b79cee13f0977c3c242970b121fbd0730d8ec61ee245a8c8b61ef5f"
+    }
+  ],
+  "verifier_cli_total": 996455,
+  "verifier_cli_rounds_4_to_74": 66036387
+}

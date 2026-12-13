@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms that fact a6247b687b954fa5 supplies the matching-field chamber reduction, finiteness and multiplicity, and the upper bound on T under the stated hypotheses. Its statement contains no prohibited conditional premise. Its sign-part rearrangement argument applies to arbitrary bounded connected open G without boundary regularity. The equal-mass concave comparison, endpoint regularity and derivative inequalities for g, admissible Sobolev tests, and torsion variational identity establish the stated quantitative deficit inequality. The two-mode projection estimates and matrix rank argument are valid with the displayed constants: for e <= 1/10 they imply e >= 49/13500 > 1/300; the complementary case already gives the required excess. Additivity over components and the resolvent estimate for P yield the claimed chamber bound. The ball computation gives exactly L for the single-sign comparison. The statement is self-contained, no external-paper citations require checking, and no critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

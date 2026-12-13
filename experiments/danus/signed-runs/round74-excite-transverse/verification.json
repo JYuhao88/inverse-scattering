@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Checked sequentially, its seed construction satisfies the hypotheses of aec6fa9802eadb18: the cavity is spherical near both disjoint aperture arrays, its transverse doublet is isolated, and the congruent chambers have the required common exact double eigenvalue for sufficiently small openings. The construction in f2335d3d4dbbfc9c permits the additional aperture threshold and strict quantitative slack before fixing the dilation. The geometric perturbation fact then supplies the asserted topology, transverse rational angles, absence of rigid symmetries, and preservation of the exact chamber spectra. For each fixed seed, the pullback argument establishes continuity of the physical totals and envelope totals, including incident derivatives; exterior representation supplies joint angular continuity of the far amplitudes. Strong convergence of the chamber projections and their uniform L2-to-H1 bound justify convergence on the compact families of actual inputs. Consequently the singular-value bounds, bounded ratios, common normalized limit, and absolute approximation estimates persist. Compactness of the incident sphere turns seed nonmatching in every direction into a positive seed-dependent minimum, so sufficiently small perturbations preserve strict nonmatching. The final geometric and screened-potential tolerances preserve the volume lower bound and all remaining limits; positivity and common compact support justify weak measure convergence. Both directly cited fact statements were checked and contain no prohibited unproven narrowing premise. No external-paper references require retrieval, and no hard-prohibition violations or unresolved gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

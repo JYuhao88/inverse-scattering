@@ -1,0 +1,17 @@
+{
+  "accepted": false,
+  "verdict": "error",
+  "error": "HTTP Error 500: Internal Server Error",
+  "undefined_symbols": [
+    "N_A(t)",
+    "N_{H^+}(lambda)",
+    "Q_{i,n}",
+    "V_{1,n}",
+    "V_{2,n}",
+    "V_{i,n}",
+    "b_i+1",
+    "ik_n",
+    "v_{j,n}",
+    "w_{i,n}"
+  ]
+}

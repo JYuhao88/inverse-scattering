@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. All five cited facts were read, their relevant hypotheses checked, and their statements checked for prohibited conditional premises; no such defects were found. Compactness and the thin-tube Poincare bound justify core containment and a positive limiting frequency with two independent Dirichlet modes. The full-eigenspace, J=2 exceptional-direction result supplies a common open patch of nonalignment for every active side, without spatial analyticity or a multiplicity restriction. Weak convergence of the screened boundary measures and normalized pressures then selects one side with positive retained mass. The cited moving-depth argument adapts to t=A delta with error O(1/A)+o(1), and the exact flux identity and remote-transmission estimate yield exponential growth of the smaller singular value and an exponentially small transmission-to-screened-pressure ratio on a set of positive mass. The tangent-ball upper bound for screened pressure and the lower bound obtained by strip comparison, Harnack chains, and an annular barrier cancel the radius dependence and establish the required path-cost bound for every admissible ball and path. Both conclusions hold on the same side. The contradiction sequence gives the asserted uniform constants, and rotation invariance proves the exceptional set is empty for balls. No external-paper references required retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

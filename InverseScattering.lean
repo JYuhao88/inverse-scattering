@@ -66,6 +66,7 @@ public import InverseScattering.ClearLineKernel
 public import InverseScattering.ClearLineShellTest
 public import InverseScattering.CollarAveragedGap
 public import InverseScattering.CollarModeTraceGap
+public import InverseScattering.CollarPressure
 public import InverseScattering.ComplexCylindricalRadius
 public import InverseScattering.ComplexEscape
 public import InverseScattering.ComplexDirectionGap

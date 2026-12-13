@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The cited fact a6247b687b954fa5 has matching geometric and scattering hypotheses, supplies m >= 2 and the torsion identity, and contains no prohibited conditional narrowing in its statement. Sequential verification confirms the resolvent representation, the negative-part comparison and torsion interpolation estimate, and the bounded coercive operator L. The spectral-gap hypothesis excludes eigenvalue 1 in P and justifies the off-window elimination. The injective resonance map gives n >= m; comparison with L yields the claimed eigenvalue interval, full matrix bounds when n = m, and normalized correlation bound. The interface Green identity has the stated sign and scaling. Compactly supported tests encounter only smooth portions of the Y wall inside Q; positivity extends by H^1_0(Q) density without seam estimates. The resulting Gram inequality contradicts the correlation bound under the stated strict threshold when n = 2. The abstract resonance conclusions follow from the same operator argument without a physical sufficiency assumption. No external-paper citations or hard-prohibition violations occur.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

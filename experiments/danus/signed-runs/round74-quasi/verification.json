@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 correctly extends the fixed-wall argument of c955d22a63f4493a and 6bd9767f74e71dd8 to arbitrary interior eigenspaces: boundary finite-order nonvanishing, uniform sublevel estimates, opposing-cap separation, and the compact holomorphic exceptional-set argument yield finitely many exceptional directions. The determinant is correctly reduced to the resulting phase test. Step 2 establishes (Q) for the weighted normal traces through tangential reparametrization, analytic variational inversion, the augmented resonant interior problem, and localized Sobolev estimates; only finitely many derivatives of the smooth cutoffs are needed. Step 3 correctly proves quasianalytic propagation using the divergent sum of 1/(n log(e+n)); a positive-measure zero set would force global vanishing on the connected wall. This supplies precisely the determinant hypothesis of 9eb70cb4326a025e, retaining its other hypotheses. Step 4 establishes the series bounds and dense failure of analyticity, and its axisymmetric perturbation splits the ball's second cluster into a lower transverse doublet and a higher axial eigenvalue. All four cited fact statements were checked for applicability and prohibited conditional premises; none introduces such a defect. No external-paper citation requires retrieval. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
