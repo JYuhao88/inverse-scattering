@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The local capacity cutoff, C¹ testing, square-sum localization, and mixed Sobolev tensor estimates are supported by the checked proof of fact 57a9a90a435d6692 and extend to the bounded lattice boxes used here. The curve hypotheses give bounded index multiplicity, O(1+L) occupied cells, and the cross-arc Hilbert-matrix bounds, including the circle case. The Gaussian comparison kernel is positive semidefinite, and its near-range remainder has uniformly bounded row and column sums at H=L^(2/3) on curved arcs and H=L on straight arcs. On curved arcs, the C³ bounds and positive curvature lower bound justify the mixed phase derivative estimates. The amplitude Fourier expansion accommodates arbitrary bounded source offsets, and the discrete phase-increment argument yields the stated adjoint-product bound and a summable dyadic operator norm. Missing indices can be handled by restriction of the full matrices, and bounded index multiplicity by finitely many groups. The measure representation and integration of sample-point estimates agree with the checked argument in fact cd625f80d94cc492. Reassembly yields the claimed coercivity after decreasing η; plane-wave testing then gives the global charge bound. Both cited fact statements pass the conditional-premise chain check. No external-paper citations require verification, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

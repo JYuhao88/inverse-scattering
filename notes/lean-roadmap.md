@@ -1,5 +1,7 @@
 # Lean 4 formalization plan
 
+[Round forty-seven](audit-20261212/round-forty-seven.md) adds [PhaseExit](../InverseScattering/PhaseExit.lean). The [three kernel checks](../experiments/devcloud/20261213T051558Z-631a26fe/lean-target-axioms.log) cover weighted comparison for a nonsymmetric nonnegative matrix, the quantitative gap from local field and trace bounds, and the axial frequency gap. Capacity estimates, layer potentials, the partial differential equation and SDP extraction remain analytic inputs.
+
 [Round forty-six](audit-20261212/round-forty-six.md) adds [SparseChannel](../InverseScattering/SparseChannel.lean). The [four checks](../experiments/devcloud/20261213T043221Z-351466fd/lean-target-axioms.log) cover dyadic growth, absorption of the transverse component even at axial incidence, the unit-slab iteration and a two-room mass estimate. The integral kernel estimates, Sobolev traces, spectral comparison, microlocal arguments and physical realization remain on paper.
 
 [Round forty-five](audit-20261212/round-forty-five.md) adds [OpticalCapacity](../InverseScattering/OpticalCapacity.lean). The [five checks](../experiments/devcloud/20261213T040009Z-b6c607be/lean-target-axioms.log) cover a centered square, cancellation against radiated energy, a single-body capacity threshold, the pocket bound and the final mass split. The PDE, integral estimates and integer enclosures are separate from these Lean proofs.

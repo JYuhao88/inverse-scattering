@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The nested shell representation and normalization are supported by b69bba59e4d966d6 and the full assembly of aa5b8f07c45e8026. The capacity cutoff estimate gives 96π a_i M_i, hence the asserted 100π bound. Both exit-kernel bounds hold with the stated constants, including variable exit signs and nontransverse exits. The four-dimensional mean inequality yields M_i ≤ 18ε + ∑_j A_ij M_j, and the weighted contraction gives max_i M_i ≤ 18ε/[μ(1−θ)]. Testing against the equilibrium probability of a maximal-capacity cell establishes 3/4 ≤ 450Sε/[μ(1−θ)], excluding physical matching and giving r ≥ μ(1−θ)/(600JS). The fitting constant uses finite-dimensional norm control and internal paths on the nested domains; the present argument requires no tube extension estimate. For all directions, a377b5bb929136e1 supplies precisely the claimed strict quantitative SDP certificate. All three cited facts were checked for applicability and prohibited conditional premises; none were found. There are no external-paper citations to verify and no hard-prohibition violations.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

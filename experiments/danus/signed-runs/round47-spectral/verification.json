@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Fact 2af67e51e1910738 supplies the hidden-field lower bound under the stated geometry and incidence assumptions without burial. The bounded-length argument specifically cited from the proof of d75b81280486a08b does not require burial or noncollinearity. Fact 2e40eb4562fb4856 supplies the localized charge and test estimates with the required uniform constants. None of these cited statements contains a prohibited unproven conditional narrowing. The distant-field estimates and vanishing trace on the boundary of K establish containment; the cutoff then gives a Dirichlet-domain vector with residual O(sqrt(L)), proving the spectral-distance bound uniformly for every permitted H. The local convolution estimate and summation justify the polynomial bound for the D field and the far-amplitude bound. The combined-layer argument justifies frequency differentiation for each fixed smooth obstacle. Green's identity has the stated sign: subtraction gives the clipped squared-norm difference, while the plane-wave and scattered-wave fluxes are respectively 4pi h(d) and -2i times the integral of h conjugate(f). Thus the expression is real. In the restricted length regime, choosing the final constant sufficiently smaller than the amplification constant makes the hidden norm dominate the D-field norm and yields the signed lower bound and the sup-norm estimate. The spectral projection error and the norm outside K are both small relative to the cutoff norm, establishing the claimed localized unit vector. The statement is self-contained, and no external-paper citation or hard-prohibition violation occurs.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

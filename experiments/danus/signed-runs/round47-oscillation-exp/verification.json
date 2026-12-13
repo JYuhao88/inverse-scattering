@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially and checked the statements and relevant proofs of facts 523a9441043e344e, 71edb566229508f6, d12671694664cff1, and 77f7c6b9e1c963ac. The statement is self-contained, and the cited setup applies to both permitted scores under the stated enclosure, scattering, and capacity hypotheses. The integer sampling and run counts are valid. Endpoint estimate (a) is uniform in the locations and separations of the runs. In (b), the small-scale endpoint contributions sum geometrically, the intermediate scales number O(1+log K), and the large-scale contributions decay geometrically; the cited measure estimate permits all rows at a fixed scale simultaneously. The harmonic coefficient bounds and the cited local charge estimate apply with constants independent of K. The groups with s<=8L are controlled together without a multiplicity loss, while for s>8L the exponential decay absorbs the run multiplicity and leaves a uniformly convergent dyadic sum. Thus T/4<=C eta T(1+log K), yielding K>=exp(c1/eta) after decreasing eta0 and c1. The alternative T<=6K also gives the required bound. No external-paper references require checking, and no hard-prohibition or inherited conditional-premise defects were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

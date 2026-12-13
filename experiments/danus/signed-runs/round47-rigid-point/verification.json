@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct under the explicitly stipulated homogeneous Dirichlet propagation hypothesis. Checked sequentially: failure of uniform separation produces the stated high-frequency sequence; the first bullet of 0f22026231117439(ii) applies to the fixed reference and supplies both analyticity and the exclusion distance. The holomorphic support bound and positive radius bound give uniform actual support charts. Rescaling yields O(b) graph deviations and O(b²) physical inward depths, so b073eba513bac328 gives the claimed exp(Ckb³) continuation cost without a comparator field bound. The common exterior bands and reference-field source representation justify the scattered-field comparison. The analytic trial, transport, and integration-by-parts constructions cited from efa003605945fdfc and 077ab09cf355521d apply with uniform rescaled chart bounds. Choosing beta, then L0, then b, and finally k makes the exponential errors dominate the continuation loss. Stationary phase for the constant and two coordinate profiles yields the determinant and projected-offset estimates; the positive cofactor identity then gives the full O_b(1/k) support-point estimate, contradicting the exclusion distance. The convex and assumed one-sided cases give the signed height conclusion by compactness and vanishing gradient at a limiting local maximum. All six cited fact statements were checked for applicability and prohibited conditional premises; no such defect was found. There are no external-paper citations requiring retrieval, and no comparator field or global comparator size bound is introduced.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

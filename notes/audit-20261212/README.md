@@ -1,6 +1,8 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[第四十六轮报告](round-forty-six.md)以[两壁同相传输](round-forty-six-transfer.md)证明分段容量条件下的出射强制性。另有[严格裕量](round-forty-six-margin.md)、[入射角界](round-forty-six-angle.md)、[近轴与隐藏场](round-forty-six-coupling.md)、[空腔谱窗](round-forty-six-cut.md)、[高频反射](round-forty-six-rigidity.md)和[双壁反模型](round-forty-six-model.md)。
+**后续进展**　[第四十七轮报告](round-forty-seven.md)以[长弦相位](round-forty-seven-chord.md)和[变尺度截面](round-forty-seven-oscillation.md)排除稀疏直管对弱星形体的全部方向。[弯曲通道](round-forty-seven-bend.md)给出非共线条件下对任意严格包围体的排除。另见[逐格矩阵](round-forty-seven-matrix.md)、[横交与隐藏谱](round-forty-seven-coupling.md)和[高频支撑点](round-forty-seven-rigidity.md)。
+
+[第四十六轮报告](round-forty-six.md)以[两壁同相传输](round-forty-six-transfer.md)证明分段容量条件下的出射强制性。另有[严格裕量](round-forty-six-margin.md)、[入射角界](round-forty-six-angle.md)、[近轴与隐藏场](round-forty-six-coupling.md)、[空腔谱窗](round-forty-six-cut.md)、[高频反射](round-forty-six-rigidity.md)和[双壁反模型](round-forty-six-model.md)。
 
 [第四十五轮报告](round-forty-five.md)把[单体无量纲容量界](round-forty-five-optical.md)提高到 117/200，给出[严格证书裕量](round-forty-five-margin.md)与[解析反射深度](round-forty-five-rigidity.md)。[共同复零向量的真实构造](round-forty-five-model.md)仍有严格证书，[高阶矩阵](round-forty-five-coupling.md)则必须满足新的秩与符号下界。
 

@@ -1,0 +1,28 @@
+{
+  "accepted": true,
+  "fact_id": "efa003605945fdfc",
+  "undefined_symbols": [
+    "B_{j-1}",
+    "E_test",
+    "N+",
+    "R_O",
+    "U_E",
+    "U_O",
+    "Y+",
+    "Y_E(z)",
+    "Y_E+v",
+    "a_{-1}",
+    "a_{j-1}",
+    "d_tan",
+    "g_D",
+    "g_O",
+    "h_E",
+    "h_E(m)",
+    "h_E+h_E",
+    "y_D(m)",
+    "y_E",
+    "y_E+v",
+    "y_O(m0)",
+    "z_O"
+  ]
+}

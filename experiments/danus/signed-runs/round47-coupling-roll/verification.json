@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 transports the giant components along paths in Y_a and obtains a single continuous H^1 capacity majorant, uniformly over all witnessing balls and arbitrary unions of admissible radii. The closure passage in (2) is justified by openness of Omega and continuity of that majorant. Step 2 establishes the O(eta) resolvent bound through local cutoff estimates, free-resolvent domination, and the positive quadratic form of the orthogonal projection error. Step 3 correctly decomposes the cut domains and compares their resolvents on data supported in Omega; the spectral projection argument then preserves the full window dimension, including multiplicities. Step 4 supplies two independent real Dirichlet eigenfunctions under matching scattering data. The rolling-ball argument proves that the admissible choice a=K eta gives V_a=X, after reducing eta_0 so that a<=1. The statements and relevant proofs of facts 49b7c32f6fc8f5ab, 2bc0f7aeb864fa20, and 3f09d4f924f22693 support their cited uses, including the long-tube highest-point consequence. Their statements contain no prohibited residual-narrowing premises. No external-paper citations requiring retrieval or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

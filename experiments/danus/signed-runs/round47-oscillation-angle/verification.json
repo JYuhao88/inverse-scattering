@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The slab capacity hypothesis supplies the large-ball hypothesis of 49b7c32f6fc8f5ab, giving strict enclosure in the weakly star-shaped case; 916408474953c17b then excludes the stated near-axis range. The representation and distributional modulus inequality from 7faa96de0fae9d48 apply to the enclosed layer. The superharmonic multiplier estimate and localized energy identity justify (1), including the small square-root capacity factor. The transverse integration and separated-source kernel estimates justify (2) without convexity or axial coverage. Summing outside the ten-cell enlargement of A gives the claimed absorption, and coercivity and localization from 57a9a90a435d6692 establish nonemptiness of A and both asserted sequence bounds. The general measure operator estimate in 71edb566229508f6 permits the stated bounded source offsets and additional derivatives, so its extension to arbitrary fixed B and the dyadic summations are valid. The two transverse maximizations yield the required tangential derivative lower bound, including at critical heights. Combining the estimates gives |d'| <= C eta E^(-1/4) = C eta exp(-c/eta). All five cited fact statements were checked for applicability and prohibited conditional premises; none introduces such a defect. No external-paper citation requires retrieval, and no hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

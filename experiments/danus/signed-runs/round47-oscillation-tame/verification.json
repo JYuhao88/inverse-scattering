@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The five cited internal facts were read and their applications checked; their statements contain no prohibited unproven conditional premises. Strict enclosure supplies the physical layer representation and incidence bound, and the strip absorption argument gives the stated charge and counting estimates for both scores. The interval hypothesis controls the number of constant-scale runs and harmonic summation intervals. The sampling error, high-source contribution, and localized charge estimates retain at most a linear factor in K, independently of axial span and gaps between runs. Dyadic summation therefore yields T/4 <= C K eta T and the asserted lower bound. The signed-score reduction, uniform semialgebraic component bound, and convex-piece consequence are valid. No external-paper citations require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

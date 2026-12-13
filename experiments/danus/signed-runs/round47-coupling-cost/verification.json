@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and the proof passes sequential verification. The cited facts 2e40eb4562fb4856, d75b81280486a08b, 99d900c19a6aa052, and caf09b22e19965a0 were read and their uses checked; the common-contact exclusion underlying the two-field source inequality was also checked against 2bc0f7aeb864fa20. The portions borrowed from the burial-dependent proof are used independently of its burial assumption, while the two-field modulus inequality supplies the required replacement for its local charge domination. The capacity argument gives the length separation needed for the contradiction sequence. The distant-source approximation has absolute vanishing error despite potentially unbounded axial coefficients. The localized coercivity argument absorbs its interaction terms after fixing a large cutoff radius and using eta log E tending to zero, yielding the required W-dependent local estimates. The bounded- and unbounded-W cases establish uniformly vanishing local K volume, including the cancellation bands through uniform sublevel-measure control. Submean iteration then turns the failed amplification bound into local smallness of both hidden fields. Testing their modulus inequality with localized Newton kernels controls the near-wall potential without burial, and the connected-path phase argument gives the contradiction. Parameter integration yields the global lower bound, and the finite interval selection gives uniformity in the incident direction for noncollinear curves. No external-paper citations required retrieval, and no hard-prohibition violations or inherited conditional-premise defects were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

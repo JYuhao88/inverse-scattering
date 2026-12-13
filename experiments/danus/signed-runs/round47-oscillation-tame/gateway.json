@@ -1,0 +1,17 @@
+{
+  "accepted": true,
+  "fact_id": "523a9441043e344e",
+  "undefined_symbols": [
+    "B+",
+    "D<=100",
+    "K>=1",
+    "T+",
+    "T<=6",
+    "X_i",
+    "X_{i+1}",
+    "Y_i",
+    "dQ_m(y)",
+    "t_y",
+    "u_S"
+  ]
+}

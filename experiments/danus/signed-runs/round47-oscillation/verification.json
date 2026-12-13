@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Checked sequentially, Rellich uniqueness and continuation justify the field identification, zero-extension identities, outgoing representation, and positivity of M. The modulus argument and truncations establish the distributional inequality including both boundary variations. The capacitary construction supplies a nonnegative test function equal to one near the selected wall segment, with the required bound on the total variation of its Helmholtz operator; this proves the uniform flux estimate. The three potential estimates follow from the stated integrable local kernels and summable axial tails. The cylinder contradiction and the two rotated transverse support directions correctly yield the bound on the transverse incident direction, including at critical slice heights. The transverse Poincare estimate and four-dimensional submean inequality give a positive lower bound for the maximum of w. Its distributional differential inequality then propagates that bound across a closed interval of length pi-eps. Finally, the logarithmic potential comparison and incident-wave estimate give the claimed lower bound throughout each prescribed transverse set. These sets are connected and contain the selected annular point, so the zero outer trace forces them entirely into O. The choices of constants and smallness threshold have the stated dependence only on B and eps, with C_B depending only on B. No external-paper or fact-ID citations require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,29 @@
+{
+  "accepted": true,
+  "fact_id": "195cbfb6e8f9f971",
+  "undefined_symbols": [
+    "(z,t)",
+    "Dg_E(z_E)",
+    "K+",
+    "N+",
+    "R_O",
+    "R_O(m0)",
+    "Y_E",
+    "Y_E(z)",
+    "Y_E(z_E)",
+    "Y_lin",
+    "a_{-1}",
+    "a_{l-1}",
+    "g_lin(z)",
+    "h_E",
+    "h_E(m)",
+    "h_E+h_E",
+    "m_tan",
+    "y_D(m)",
+    "y_E",
+    "y_O(m)",
+    "y_O(m0)",
+    "z_E",
+    "z_O"
+  ]
+}

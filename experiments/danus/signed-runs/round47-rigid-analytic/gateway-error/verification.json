@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct under the explicitly assumed homogeneous Dirichlet propagation input. Checked sequentially, normal-family compactness and strict quadratic support produce uniformly analytic actual support charts with positive radius matrices. The continuation estimate in b073eba513bac328 supplies the required subexponential local comparator-field bound through equality with the reference continuation. The exact incident trials have the asserted central polynomial profiles and exponentially small lateral tails; the contour argument, Fourier inversion, factorial transport estimates and finite-order cutoff bounds justify the stated error budgets. The common plate comparison and stationary phase yield uniform O(k^{-1}) bounds for the radius determinants and projected support-point offsets. The weighted cofactor identity then controls the remaining support-height component and gives an O(k^{-1}) support-point displacement. Part (ii), first bullet, of 0f22026231117439 applies with D as the fixed reference and contradicts this displacement. The cited internal facts were checked for the required statements and contextual applicability, including the construction steps cited from 077ab09cf355521d and 19e8a94c3fb0dbbd. No prohibited conditional premise, inherited chain defect, or external-paper citation requiring retrieval was found. No comparator field, size, or global regularity bound is introduced.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

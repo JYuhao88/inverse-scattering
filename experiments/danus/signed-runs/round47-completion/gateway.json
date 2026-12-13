@@ -1,0 +1,25 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Replace the opening incorporation by reference with the explicit hypotheses of 2af67e51e1910738: distinct bounded nonempty connected smooth domains D and O with connected exteriors; sound-soft scattering of the same unit-amplitude plane wave with equal complete complex far fields; the fixed unit-speed embedded bi-Lipschitz, piecewise straight or C^3 curve and its curvature assumptions; Gamma_L(s)=L gamma(s/L), L>=1; Hausdorff distance at most fixed B and Newtonian capacity at most eta in every closed unit lattice cube; and a fixed positive-length interior interval I with |d dot gamma'(u)|<=1-kappa, kappa>0. State that the smallness threshold and positive constants depend only on B, gamma, I, and kappa. Retain the fact citation as justification for the amplification estimate in the proof.",
+  "verification_report": {
+    "summary": "The sequential mathematical checks support the containment, cutoff spectral estimate, signed discrepancy identity, and final bounds under the hypotheses of the cited facts. All three directly cited facts were read; their statements contain no prohibited residual-narrowing premise. No external-paper citation requires verification. However, the candidate statement fails the required self-containedness check, so the strict verdict is wrong.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement, opening assumptions: 'Take the assumptions of 2af67e51e1910738 including physical matching and its nonaxial interval'",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The reference replaces the actual domain and scattering assumptions, the definition and regularity of the scaled curve, the Hausdorff-distance and local-capacity bounds, and the quantified nonaxial interval condition. In particular, L, eta, B, gamma, I, and kappa and the fixed parameters governing the constants are not specified within this statement. Reading the cited fact resolves these omissions for checking the proof, but does not satisfy the explicit self-contained statement requirement."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "B_{2L}",
+    "B_{4L}",
+    "B_{7L}",
+    "U_O",
+    "U_O+(Δχ)",
+    "V_O",
+    "f_O",
+    "iS_k"
+  ]
+}

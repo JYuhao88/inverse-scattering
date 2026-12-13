@@ -2,6 +2,8 @@
 
 ## 13 December 2026 (Shanghai)
 
+The [round forty-seven build](20261213T051558Z-631a26fe/run.log) passed 4,156 jobs. The [source hashes](20261213T051558Z-631a26fe/source-sha256) match the umbrella and PhaseExit. The [axiom checks](20261213T051558Z-631a26fe/lean-target-axioms.log) cover two weighted comparison statements and an axial phase estimate. An [initial build](20261213T051245Z-56f51f95/run.log) also passed but used a deprecated Real import in the new module. The final snapshot replaces Mathlib.Data.Real.Basic by Mathlib.Basic.Real.Basic in PhaseExit. The existing TwistingRimPeriod warning remains.
+
 The [round forty-six build](20261213T043221Z-351466fd/run.log) passed 4,155 jobs. The [source hashes](20261213T043221Z-351466fd/source-sha256) cover SparseChannel and the umbrella. The [four axiom checks](20261213T043221Z-351466fd/lean-target-axioms.log) concern the dyadic iteration, transverse absorption, room decay and the tip charge cost. The PDE inputs remain external. The existing TwistingRimPeriod import warning remains.
 
 The [round forty-five build](20261213T040009Z-b6c607be/run.log) passed 4,154 jobs. [Source hashes](20261213T040009Z-b6c607be/source-sha256) cover OpticalCapacity and the umbrella. The [five axiom checks](20261213T040009Z-b6c607be/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. The prior TwistingRimPeriod import warning remains. [Discrete shells](20261213T035328Z-05155176/run.log) and [bounded radial density](20261213T035831Z-d7698666/run.log) passed their exact rational checks on separate snapshots.

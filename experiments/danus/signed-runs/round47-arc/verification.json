@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The zero extensions and phase truncations give the stated distributional inequalities, including domination of the buried wall charge. The bounded-length case is excluded by the capacitary estimate and the submean inequality. For unbounded lengths, the charge bounds, maximal selection, and local curve geometry justify the transverse derivative estimate and the section-maximization argument confining K locally. Integration in a transverse direction perpendicular to the incident direction gives local smallness of V; testing the charge domination with localized Newton kernels then controls the nearby layer potential uniformly. The remaining sources satisfy the stated transverse and axial residual bounds, yielding the two-mode approximation. Connectedness and Hausdorff closeness supply the required path in D, and the incidence gap makes its phase variation incompatible with that approximation. Noncollinearity supplies finitely many intervals covering all incident directions. The occupied-cell count supplies the large-ball capacity hypothesis for the weakly star-shaped conclusion. Facts 2e40eb4562fb4856, b69bba59e4d966d6, and 49b7c32f6fc8f5ab were read and checked against their uses; their statements contain no prohibited conditional narrowing premises. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
