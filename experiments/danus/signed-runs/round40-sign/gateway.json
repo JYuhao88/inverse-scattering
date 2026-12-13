@@ -1,0 +1,20 @@
+{
+  "accepted": true,
+  "fact_id": "0cc3b76f43fea55b",
+  "undefined_symbols": [
+    "FM_W",
+    "M_W",
+    "M_{bar W}",
+    "N+",
+    "Q_N+Q_N",
+    "S_N+S_N",
+    "U_i+bar",
+    "X_i",
+    "b_w",
+    "b_w(omega)",
+    "b_{Jw}",
+    "q_d",
+    "q_{j+1}",
+    "q_{j-1}"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified all five proof steps in textual order. The single-obstacle energy identity and finite-codimensional coercivity have the stated signs. The dual approximation argument uses propagation only on fixed compact subsets of a connected source complement. The radial estimates, translated density bound, and polynomial right inverse for multiplication by W establish the required norm costs and preserve the approximation. The finite linear constraints, dimension count, and variational arguments prove both lower bounds and the factorial upper bounds, including the mean-zero restrictions and full L2 space. The singular-value consequence and plane-incidence weight examples follow as stated. The three cited fact files contain the specific auxiliary arguments used; their statements contain no prohibited conditional premises. No external-paper citations require checking. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

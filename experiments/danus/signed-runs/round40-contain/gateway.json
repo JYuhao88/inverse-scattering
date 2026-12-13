@@ -1,0 +1,21 @@
+{
+  "accepted": true,
+  "fact_id": "b57b0dbd7c24705a",
+  "undefined_symbols": [
+    "(v,v)",
+    "(v,w)",
+    "(w,v)",
+    "E+",
+    "F_1g",
+    "F_2g",
+    "I+",
+    "J_U",
+    "J_Ug",
+    "J_V",
+    "P_{-1}",
+    "P_{n-1}",
+    "X_i",
+    "s_{n^2+r+1}",
+    "w_infty"
+  ]
+}

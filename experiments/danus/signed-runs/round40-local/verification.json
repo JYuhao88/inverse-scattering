@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The real annihilating factor removes the incidence and leaves a nonzero outgoing field: its far field is the product of a nonzero analytic far field and a polynomial that is not identically zero on the characteristic sphere. The distributional Hahn–Banach reduction and the compact-support fundamental-solution argument correctly reduce approximation to vanishing of the individual exponential transforms. The latitude separation argument gives a support-size threshold independent of the annihilating distributions, and the analytic Wronskian argument supplies a nonzero minor with at most 2M rows. Cofactor convolution enlarges supports to at most 2M epsilon and eliminates all other centers, including omitted columns. Consequently only the selected center needs a clear continuation path. Outgoing/incoming radial separation then contradicts the nonzero minor. Coefficient conjugation gives real operators, and finite-dimensionality gives exact compatible jet interpolation. The complex-exponential variant has a real incidence-annihilating factor with the same required properties. Exterior equality, independence of the real and imaginary total fields, and the constant real change of shell basis justify the nested-obstacle conclusions. The cited fact 3f477745d1a3504d was checked for context and inherited conditional-premise defects; none affects this proof. No external-paper citation requires verification, and no hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

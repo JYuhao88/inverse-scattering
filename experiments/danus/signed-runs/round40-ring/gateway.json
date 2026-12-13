@@ -1,0 +1,31 @@
+{
+  "accepted": true,
+  "fact_id": "a88eafbf1f767c09",
+  "undefined_symbols": [
+    "B_{i,n}",
+    "D_3",
+    "F_{ij}",
+    "F_{tau tau}",
+    "J_i",
+    "N+",
+    "P_i",
+    "P_i(X,partial)",
+    "P_{i,s}",
+    "P_{i,s}(X,zeta)",
+    "S_X",
+    "S_X(Z)",
+    "S_X(zeta)",
+    "T+",
+    "X_lambda",
+    "bH_0",
+    "c_first",
+    "f_{m-1}",
+    "h_0+h_r",
+    "h_y",
+    "h_{y_j}",
+    "r_{i,n}",
+    "t_i+h_0",
+    "t_i+s_j",
+    "w_m+sum_{i<m}"
+  ]
+}

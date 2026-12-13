@@ -1,0 +1,6 @@
+'InverseScattering.local_jet_isolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.local_angular_length' depends on axioms: [propext]
+'InverseScattering.local_two_angular_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.fixed_direction_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.fixed_direction_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.wall_transfer_companion' depends on axioms: [propext, Classical.choice, Quot.sound]

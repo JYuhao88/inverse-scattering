@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The listed Cartesian derivatives give (b+1)^2 independent complex Helmholtz jet coordinates. The point-distribution argument establishes independence across centers, and the angular derivative rank argument yields the stated rotation-word length bound and a polynomial determinant nonzero on the characteristic sphere. Reversing rotation words correctly identifies the point-evaluation symbols. Failure of the band bound produces normalized real annihilators with a nonzero subsequential limit. In the spherical expansion, the leading coefficient of angular degree l is the degree-l harmonic projection of the homogeneous Taylor term P_l, so its norm is bounded by the norm used in the proof. The Taylor-band estimates and analytic tail therefore give the claimed exponentially accurate entire approximants, with growth exponential in N on each fixed ball. Polynomial cofactors isolate each center and jet coefficient; interior estimates preserve the approximation under their derivatives. Harmonic lifting and finitely many three-ball steps then give convergence of Cauchy data on an enclosing sphere. Regular-mode Wronskians force the outgoing plus reflected incoming pattern to vanish, including at Dirichlet nodes. Independence of B and C contradicts the nonzero limiting functional. The singular-value bound consequently gives exact real interpolation, and factorial derivative estimates and fixed rotation lengths give the stated far-field and compact-set bounds. Both cited facts were read and their hypotheses and uses checked; neither cited statement has a prohibited residual-narrowing premise. The shell conclusion follows from their real basis identification and layer representation. No external-paper citation requires retrieval, and no hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified all seven sections in textual order. The sign-changing test functionals, positive dependence, and unisolvent jet columns establish surjectivity of the finite control map. The separated-ball layer estimates justify its uniform approximation, with the stated order of parameter choices preserving all strict size bounds. The thin-tree spectral enclosure and capacity-zero removal argument justify uniform convergence under connection; analytic boundary approximation and Brouwer then give exact cancellations on a connected analytic obstacle. Odd product moments vanish by antipodal parity, completing the tests for every real spherical polynomial of the specified degree. The exterior nonvanishing argument confines every matching comparator to the spectral enclosure, and the discrepancy-domain argument supplies a nonzero H1_0 eigenfunction if the obstacles differ, contradicting its first eigenvalue bound without requiring regularity of the discrepancy boundary. The physical layer, Gram, calibration, Green-pairing, and pressure identities have consistent signs and constants. Vanishing backward jets make every specified odd-word matrix scalar; translations provide a nonzero such matrix and the asserted pressure identity for every coefficient vector. Rotation and scaling preserve all required cancellations and dimensionless bounds. Read all three cited internal facts and checked the relevant construction and pairing arguments; their use here does not import an unproved residual narrowing or require a second wall. There are no external-paper citations requiring retrieval, no applicable hard-prohibition violations, and no detected errors or gaps.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

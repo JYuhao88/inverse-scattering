@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The fixed real basis change correctly transfers the value constraints and boundary norms to the complex physical field. Subtracting p(ikd)U produces an outgoing field, and the auxiliary outgoing Dirichlet map controls its inner boundary norm without requiring coefficient bounds on p. The spherical-wave estimate in b8b1e8cc80e15934 and the fixed-chain propagation argument in c34616ef418ef913 yield the claimed uniform exponential lower bound. The one-point, value-only specialization of c34616ef418ef913 uses only the empty rotation word and supplies real divisible polynomials of the required degree, factorially small radiation, and the required compact-set cost bound. The phase-trace conversion and dependent-case Herglotz identity in 7e78e92dd4bd3f57 apply as claimed; its layer calculation also applies to the selected physical phase plane without requiring full shell multiplicity two. The lower bound at I uses the zero trace of U, while the upper bound there is justified by the explicitly assumed Helmholtz extension. All three cited facts were inspected, and their statements contain no prohibited unproven narrowing premise. No external-paper references or other hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

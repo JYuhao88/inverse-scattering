@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification under the stated hypotheses, including m=0. Green's identities give the compatibility relation and cancellation with the specified shell-normal signs. The source operator L has kernel X and induces the asserted bounded quotient isomorphism; this establishes the norm equivalence and, with the patchwise Cauchy uniqueness argument, both density claims. The outgoing flux identity has the stated sign and yields the energy formula and injectivity of B on compatible data. The localized energy estimate and compact remainder establish coercivity after finitely many constraints. Spherical polynomial approximation of the far field, together with the smoothing dual adjoint A*, proves the relative factorial bound using at most (N+1)^2 complex constraints, independently of the coercivity restrictions. The quotient lower bound excludes a vanishing relative estimate for the full correction. Both cited facts were read: d8cd081e213bc6e6 supplies precisely the required infinite-rank statement, and 0dc654d69ca030ca supports the outgoing source construction with the indicated normal conversion. Neither cited statement contains a prohibited conditional premise. Finite-dimensional cancellation transfers infinite rank to the second map, including after finite real restrictions. No external-paper citations require checking, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

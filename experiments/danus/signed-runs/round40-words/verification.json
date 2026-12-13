@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. In Section 1, normal ordering, plane-wave testing, and the saturation argument identify the associated graded relation ideal as (t.t,t.r). The regular-sequence Hilbert series gives the stated D_N. The statement of cited fact a88eafbf1f767c09 was checked: its ambient analytic coefficient theorem supplies the required local trace-kernel conclusion, and its statement contains no prohibited unproven narrowing premise. Plane-wave preservation forces the multiplication remainders to be constants; polynomial normal forms extend that conclusion globally. This proves the joint trace rank, including restriction to open subpatches and equality of real and complex ranks for real generators. In Section 2, two-sided decay eliminates the incident exponential polynomial combination. Separation of outgoing and incoming radial oscillations followed by Rellich uniqueness eliminates both scattered combinations. Analytic uniqueness on the arc-free patch then proves independence of the totals and their conjugates. In Section 3, denominator clearing and the translation/rotation amplitude rules give spatial lifts of the angular operators. Replacing the incoming layer kernel by the outgoing kernel changes the field by an entire analytic solution and produces precisely the reflected conjugate amplitude. The cited trace theorem, scalar reduction, field independence, and multipole test therefore force every angular operator to vanish. The final incident-derivative argument correctly establishes independence using highest-degree tangent factors and distinct exponential phases. No external-paper citation in the submitted proof requires a separate paper lookup, and no hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

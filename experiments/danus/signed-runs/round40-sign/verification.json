@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 correctly identifies B=2 conjugate(alpha) W, derives the auxiliary far-field identities, and establishes finite-cutoff injectivity and recovery of differentiated wall traces. The cited facts 4b43e4e09a35fd61 and 3a2e72cdfe97417f were checked against their statements and relevant proofs; their hypotheses apply, and neither statement contains an unproven residual-narrowing premise. Step 2 correctly obtains the rank-one defect, proves b(-d)=0 by reciprocity, and combines compact-source polynomial approximation with the evaluation norm to bound its trace factorially. Step 3 correctly uses the common codimension-one restriction to compare spectral counts and transfers both signed eigenvalue bounds with the stated index shifts. The reverse-incidence equivalence, four-mode room multiplicity, defect norm asymptotic, and two leading signed eigenvalue asymptotics follow from the cited identities and the orthogonal rank-one decomposition. Noncontainment supplies the two-sided spectral bounds. No external-paper citations require checking, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

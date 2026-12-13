@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms that subtracting p(ikd)U produces an outgoing field with far-field norm controlled by the symbol bound and boundary norm controlled by m+a. The smooth exterior Dirichlet kernel supplies the required bounds on separated compact sets, including when J=D. The annulus estimate and harmonic-lift propagation in fact 1654e9d95eade2c7 apply to this outgoing field independently of that fact's matching and rank hypotheses; the underlying Hankel estimate and finite-chain argument were also checked in its cited facts. The two-case argument yields the claimed exponential loss with a factorial-scale remainder. Splitting complex coefficients preserves the symbol and trace bounds because w is real. Choosing n proportional to N makes the normalized remainder negligible and gives a sequence-independent q in (0,1) for each fixed s0>0. The power-series root test yields the stated extended-radius inequality, and bounded-direction differential monomials satisfy the required symbol growth. Finally, Rellich uniqueness supplies the matching outer trace, continuation and the incident-wave asymptotics establish independence of the two phases, and shell multiplicity two identifies every real eigenbasis with their invertible real transform. The statement is self-contained, the cited statements contain no prohibited residual-narrowing premise, and no external-paper reference requires verification. No critical errors or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

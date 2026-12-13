@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The sequential mathematical argument is valid when read with the full hypotheses and definitions of 1654e9d95eade2c7. The three cited facts were checked: the unrestricted lower bound and Herglotz identity apply, and the proof supplies a valid scalar adaptation of the high-order band argument for the dependent case. No inherited unproven conditional premise was found. However, the candidate statement fails the mandatory self-contained-statement requirement, so the strict verdict is wrong.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement, opening setup: 'Use the same k ... of that fact'",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. Essential setup is imported from 1654e9d95eade2c7 rather than explicitly stated. In particular, the statement must specify k>0, the ambient space R³, boundedness and connectedness of the solids and their exteriors, and what 'matching' means: equal full complex scattered far fields for the same incident wave, the sound-soft zero total traces, and the outgoing radiation conditions. It must also explicitly give the admissible placement and exterior connectedness of J and define the outgoing Dirichlet far-field map used in the cost. These conditions supply the exterior uniqueness, boundary identity U(x)=0, and applicability of the cited cost bound. An exact fact citation allows checking the intended setup but does not make the candidate statement self-contained under P6."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "Restate the complete setup and cost definition from 1654e9d95eade2c7 directly in the candidate statement, including the geometry, k>0, common incident wave, full far-field matching, zero total boundary traces, radiation conditions, real phase-frame identification, admissible J, and outgoing Dirichlet far-field map. Keep the fact citations as justifications for the lower bound and supporting identities. The supplied rank-one proof needs no further mathematical repair once those hypotheses and definitions are explicit."
+}

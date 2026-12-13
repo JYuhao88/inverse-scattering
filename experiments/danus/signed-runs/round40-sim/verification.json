@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially and checked the statement and supporting argument of cited fact a7a07e8659adae79. The cofactor isolation argument remains valid with the added entire Helmholtz terms; the outgoing and reflected incoming amplitudes give the stated rank obstruction. The remaining far-field annihilators vanish, and conjugation averaging and finite-dimensional correction establish real simultaneous approximation and exact jets. The dependent-case identity has the correct Herglotz normalization and signs. The single-layer argument establishes the shell rank equivalence, small auxiliary far fields, and interior eigenvalue necessity for both solids. No prohibited premises, incorrect reference applications, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

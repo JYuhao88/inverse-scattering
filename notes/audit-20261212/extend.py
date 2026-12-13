@@ -4,7 +4,7 @@ import re
 
 from rebuild import HERE, LAST, PROJECT, REPO, ID, sha, proof_node, stable, structural_checks
 
-END = "e952903048f39d8c"
+END = "997909900f0a1733"
 RUNS = REPO / "experiments/danus/signed-runs"
 
 
@@ -32,7 +32,8 @@ def main():
                     "round32-*/**/receipt.json", "round33-*/**/receipt.json",
                     "round34-*/**/receipt.json", "round35-*/**/receipt.json",
                     "round36-*/**/receipt.json", "round37-*/**/receipt.json",
-                    "round38-*/**/receipt.json", "round39-*/**/receipt.json"):
+                    "round38-*/**/receipt.json", "round39-*/**/receipt.json",
+                    "round40-*/**/receipt.json"):
         for receipt in RUNS.glob(pattern):
             detail = json.loads(receipt.read_text())
             if detail.get("verification_id") is None:
@@ -89,7 +90,8 @@ def main():
               "AngularTraceJets", "CircularConeResidue", "AngularFilter", "BalancedCapacity", "PocketNodalCost",
               "AperturePolarization", "SpecularPhase", "RelativeSpectralFloor", "ApertureJetScale",
               "ConcentratedWall", "ExcavationMoments", "OneWallRigidity", "WallTransferKernel",
-              "RadiationSkew", "TransverseRadiation", "SupportCapTransport", "AffineLayerRank", "ShellRankVariation")]
+              "RadiationSkew", "TransverseRadiation", "SupportCapTransport", "AffineLayerRank", "ShellRankVariation",
+              "LocalJetIsolation")]
     files += [REPO/"experiments"/name for name in (
         "check_nine_fifths.py", "check_radius_two.py", "certify_window_axis.py",
         "certify_window_axis_integer.py", "certify_window_poles_near.py", "near_axis_table.py",

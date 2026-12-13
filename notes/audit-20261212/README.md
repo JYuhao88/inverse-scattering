@@ -1,6 +1,8 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[第三十九轮报告](round-thirty-nine.md)给出[内壁形变的无限秩定理与保二重的全阶排除](round-thirty-nine-lift.md)、[两列一阶秩判据](round-thirty-nine-rank.md)、[子式理想与远场取样](round-thirty-nine-ideal.md)、[复轴的二阶矩确定与真实双壁检验](round-thirty-nine-physical.md)、[单壁全阶迹秩](round-thirty-nine-jets.md)、[跨室奇异值下界](round-thirty-nine-room.md)及[局部刚体矩的适用范围](round-thirty-nine-motion.md)。实轴排除尚未解决。
+**后续进展**　[第四十轮报告](round-forty.md)给出[固定单波的局部同时插值](round-forty-local.md)、[高阶导数带与两类辐射的整壁代价](round-forty-gap.md)、[固定双壁的抵消和真实单壁反驳](round-forty-nested.md)、[非解析片的迹秩](round-forty-attack.md)、[横交正负谱和配对定向](round-forty-room.md)。仍需排除固定几何上的实方向指数。
+
+[第三十九轮报告](round-thirty-nine.md)给出[内壁形变的无限秩定理与保二重的全阶排除](round-thirty-nine-lift.md)、[两列一阶秩判据](round-thirty-nine-rank.md)、[子式理想与远场取样](round-thirty-nine-ideal.md)、[复轴的二阶矩确定与真实双壁检验](round-thirty-nine-physical.md)、[单壁全阶迹秩](round-thirty-nine-jets.md)、[跨室奇异值下界](round-thirty-nine-room.md)及[局部刚体矩的适用范围](round-thirty-nine-motion.md)。实轴排除尚未解决。
 
 [第三十八轮报告](round-thirty-eight.md)给出[任意接触的两壁拼接和高重数界](round-thirty-eight-assembly.md)、[整簇不辐射邻域](round-thirty-eight-transverse.md)、[动量切点](round-thirty-eight-physical.md)、[真实二重构造与壁迹秩八](round-thirty-eight-attack.md)和[跨室频率方向限制](round-thirty-eight-room.md)。单波唯一性仍未解决。
 

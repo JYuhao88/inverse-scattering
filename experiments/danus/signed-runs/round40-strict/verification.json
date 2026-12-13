@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 establishes the single-wall formulas with the stated normalization and first-slot-linear convention; unitarity gives the optical identity with coefficient k/(4pi), and polarization gives (1). Infinite rank and the dense range of multiplication by the nonzero analytic amplitude justify recovery of J at a finite cutoff. Step 2 correctly computes the exact inertia by a Schur complement: the constant coupling annihilates the kernel of the positive block. Its measure argument identifies vanishing of a at every cutoff with the reverse match. Step 3 correctly limits direction ambiguity to a real affine line and excludes a persistent second direction using the distinct atomic supports. Step 4 uses the resonance factorization at full shell multiplicity, with coercivity on the complement of all shell traces; it yields the asserted inertia for every sufficiently large fixed sigma. Step 5 supplies uniform upper bounds on a subspace of codimension at most 1+L^2. The translated angular moment estimate, cap bound, factorial approximation, and two-atom band estimate give the lower bound modulo the two physical modes. Removing at most m-2 further dimensions handles arbitrary multiplicity. The cutoff and factorial shifts preserve (2), and independence of the four modes under a reverse match establishes the final multiplicity-two conclusions. All six directly cited fact files were checked for the statements and arguments used; the general-multiplicity factorization is supported by e5ed33f332f147fb, without importing the multiplicity-two restriction of d0979cb07a0a71c8. No prohibited conditional premise or other hard-prohibition violation was found. No external-paper citation required retrieval. Verification used written mathematical reasoning without computational testing.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

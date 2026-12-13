@@ -2,6 +2,8 @@
 
 ## 13 December 2026 (Shanghai)
 
+The [round forty build](20261213T013348Z-04d784ba/run.log) passed 4,148 jobs. [Source hashes](20261213T013348Z-04d784ba/source-sha256) match LocalJetIsolation and the umbrella. The [six checks](20261213T013348Z-04d784ba/lean-target-axioms.log) use only subsets of propext, Classical.choice and Quot.sound. Earlier umbrella hashes refer to earlier import lists.
+
 The [combined round thirty-nine build](20261213T010821Z-5e9b6114/run.log) passed 4,147 jobs. [Source hashes](20261213T010821Z-5e9b6114/source-sha256) match ShellRankVariation, AffineLayerRank and the umbrella. The [seven axiom checks](20261213T010821Z-5e9b6114/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound. The earlier umbrella checksum below predates the second import.
 
 The [initial round thirty-nine build](20261213T005535Z-ca46c26a/run.log) passed 4,146 jobs. [Source hashes](20261213T005535Z-ca46c26a/source-sha256) cover AffineLayerRank and the umbrella. The [five axiom checks](20261213T005535Z-ca46c26a/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. The first run 20261213T005106Z-336abb5e checked three lemmas. The combined run 20261213T005427Z-fc899d90 passed before correcting a deprecated import. The existing TwistingRimPeriod import warning remains.
