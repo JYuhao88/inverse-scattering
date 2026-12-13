@@ -1,0 +1,4 @@
+'InverseScattering.channel_dyadic_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.channel_transverse_absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.channel_room_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.channel_tip_cost' depends on axioms: [propext, Classical.choice, Quot.sound]

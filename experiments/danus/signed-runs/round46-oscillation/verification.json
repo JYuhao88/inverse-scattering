@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof in textual order. The small-N Schur estimate respects the separation requirement for differentiated kernels. The normalized phase has the claimed uniform derivative nondegeneracy and bounded number of monotonicity intervals, giving the stated oscillatory integral and TT* estimates. The averaging error, Fourier coefficient bounds for all stated kernels, and contraction of the averaged input justify passage to general source measures. The capacity testing estimate and Hahn-Banach representation yield the required measure inputs for the wall. The dyadic axial estimates, diagonal contribution, transverse annulus summation, and finite-row approximate maximization establish the maximal transverse derivative bound. Fact 57a9a90a435d6692 was inspected: its cutoff estimate, partition localization inequality, and global physical-charge estimate support the cited uses, and its statement contains no prohibited conditional narrowing. The physical-charge conclusion follows with constants independent of axial span. No external-paper citations require checking, and no critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

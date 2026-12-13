@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The analytic argument verifies the claimed coercivity for smooth compact walls: the cited localization and Yukawa decomposition apply, the positive scale truncation is valid, the symmetric far-region cancellation is justified, and the discrete oscillatory estimate and radius summations give the required uniform error bound. The scattering consequence then follows under its stated boundedness and regularity hypotheses. However, the first assertion omits the global admissibility hypotheses needed to define its quantities and apply the cited fact. The proof therefore does not establish the statement in its full written scope. The cited fact has no prohibited conditional premise, and there are no external-paper citations to check.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement, first coercivity assertion; proof opening invocation of 57a9a90a435d6692",
+        "issue": "Fact 57a9a90a435d6692 assumes a smooth compact wall. The first assertion here assumes only that Gamma = boundary D lies in the tube and satisfies local capacity bounds; boundedness of D is imposed only in the subsequent scattering consequence. It also quantifies over every smooth surface charge without requiring compact support, finite energy, or convergence of the potential and pairings. Local capacity bounds do not imply these global properties. On an unbounded wall, smoothness alone does not even ensure that Phi*Q or the displayed quadratic form is defined. The proof neither supplies the missing compactness/admissibility assumption nor gives an extension argument with a specified domain and convergence convention for these expressions. Thus the initial citation and the final global inequality are justified only in a narrower setting than the statement explicitly specifies."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "State in the first assertion that Gamma is a smooth compact wall (for example, that D is bounded with smooth boundary). This makes every smooth surface density admissible and matches the cited fact; the supplied analytic argument then applies. Alternatively, explicitly restrict charges to compact support, or formulate a finite-energy extension and prove convergence of the potentials, pairings, and truncations in that domain."
+}

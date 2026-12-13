@@ -1,0 +1,27 @@
+{
+  "run_id": "20261213T042435Z_299b35922093",
+  "project_id": "single-wave-uniqueness",
+  "danus_revision": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "entry_point": "experiments/danus/submit.py",
+  "route": "direct",
+  "model": "gpt-6-astra",
+  "effort": "high",
+  "predecessors": [
+    "c159a0148f7abb4a",
+    "0f22026231117439",
+    "72e97ac795ed59b4",
+    "8a7fa21779c5cbb8",
+    "844fb7309cb90b48",
+    "61a3dbb0edd2975b"
+  ],
+  "exit_status": 2,
+  "fact_id": null,
+  "verification_id": null,
+  "verdict": "error",
+  "reviewer_verdict": "correct",
+  "gateway_error": "HTTP Error 500: Internal Server Error",
+  "codex_exec_error_excerpt": "ERROR: Invalid prompt",
+  "verification_sha256": "7a6089747af0b6ef5796d3b3a9d8fe099d4adae11d3442ce86ef0dbad2ae288d",
+  "proposal_sha256": "8e7eb14c707560250b7cef8275ca8f9f8cf3be486752b4cc29d7cbc14cd384ac",
+  "native_gateway_sha256": "ebf4a42810e567507995fc1fc251b5ca406b6f8dc5f3ca75ff81a3de01e4ab09"
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially under the stated capacity, geometry, incidence, and radiation hypotheses. Fact 57a9a90a435d6692 supplies the stated slab testing, local recurrence, and global bounds. The short-length estimate and the weighted long-length argument establish the local approximation uniformly over the enlarged exponential range; the absorption and amplitude lower bound are consistent with the specified constant choices. Rescaling the H1 error at ell=K eta gives the required O(K^(-1/2)) error, and the harmonic-measure argument from 916408474953c17b uses only the asserted local half-space condition. The supporting-plane paths remain within the enlarged range and establish nonzero access to infinity, while the boundary limit gives the normal-derivative estimate. Equality in the unbounded common exterior excludes comparator intersections along these paths without a comparator size bound. Part (i) of 52e51b14fe7f6931 applies to the regular boundary points and yields the continuation needed for local wall analyticity. All three cited facts were checked for applicability and prohibited conditional premises; none were found. The statement is self-contained, and no external-paper citations require verification.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

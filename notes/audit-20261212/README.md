@@ -1,6 +1,8 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[第四十五轮报告](round-forty-five.md)把[单体无量纲容量界](round-forty-five-optical.md)提高到 117/200，给出[严格证书裕量](round-forty-five-margin.md)与[解析反射深度](round-forty-five-rigidity.md)。[共同复零向量的真实构造](round-forty-five-model.md)仍有严格证书，[高阶矩阵](round-forty-five-coupling.md)则必须满足新的秩与符号下界。
+**后续进展**　[第四十六轮报告](round-forty-six.md)以[两壁同相传输](round-forty-six-transfer.md)证明分段容量条件下的出射强制性。另有[严格裕量](round-forty-six-margin.md)、[入射角界](round-forty-six-angle.md)、[近轴与隐藏场](round-forty-six-coupling.md)、[空腔谱窗](round-forty-six-cut.md)、[高频反射](round-forty-six-rigidity.md)和[双壁反模型](round-forty-six-model.md)。
+
+[第四十五轮报告](round-forty-five.md)把[单体无量纲容量界](round-forty-five-optical.md)提高到 117/200，给出[严格证书裕量](round-forty-five-margin.md)与[解析反射深度](round-forty-five-rigidity.md)。[共同复零向量的真实构造](round-forty-five-model.md)仍有严格证书，[高阶矩阵](round-forty-five-coupling.md)则必须满足新的秩与符号下界。
 
 [第四十四轮报告](round-forty-four.md)给出[迎波面定量分离](round-forty-four-rigidity.md)与[出射极点相容条件](round-forty-four-poles.md)。[真实二重夹层](round-forty-four-balance.md)否定了只靠平移惯性取得一般证书的策略。[全阶双壁标量检验](round-forty-four-measure.md)可以提取实方向，一般不可行性仍待证。
 

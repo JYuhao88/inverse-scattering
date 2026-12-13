@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof in textual order. The capacity cutoffs and localization bounds justify the slab testing estimates. The kernel decomposition has a positive semidefinite axial term, and the mixed Sobolev estimate controls its remainder, yielding uniform coercivity. The endpoint Hilbert-matrix estimate and averaging argument establish local control; the far-field annular estimate, global energy bound, and backward iteration give the asserted density bounds. The physical single-layer representation and the source-kernel estimates establish the stated exterior field bounds. Finally, the slab Poincare argument applies to the bounded difference region via the indicated level truncations, and the exposed boundary point gives the transverse-derivative contradiction required for obstacle uniqueness. The statement is self-contained, no prohibited premises occur, and there are no external-paper or fact-id citations requiring retrieval. No critical errors or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

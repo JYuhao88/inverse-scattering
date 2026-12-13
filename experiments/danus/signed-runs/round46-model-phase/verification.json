@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The four cited facts, 83b80e067ce97974, 6c2b255c88018376, 59feac7f9543218f and f61e7c063d121eae, were read and support the constructions and identities used; their statements introduce no prohibited unproven reduction premises. There are no external-paper citations requiring literature retrieval. The radius selection follows from oscillation and continuity of j_9, with sufficiently small perturbations avoiding the discrete inner Dirichlet spectrum. The cited successive perturbations permit the additional accuracy requirements at each fixed radius while preserving the robust determinant zero, full multiplicity, radiation rank and diffuse-source estimates. The spherical layer formula has the correct derivative jump and far-field sign. Its interior squared norm is |z_1|^2(a/2+O(1)), and its exterior norm on the bounded-width shell is O(1/a). The shell jump identity, modal norms tending to pi/2 and shell volume 8pi^2 a^2+o(a^2) give n_O^2/n_I^2=(1+2pi/a+o(1/a))/(1+6pi/a+o(1/a)), hence the claimed rms expansion. Normalizing n_I gives |c_a| tending to sqrt(4pi) beta. The assumptions 0<beta<1 ensure that continuity supplies a direction with |A|=t/(4pi); rotation and a unit phase then impose the exact forward identity. Approximation by the real odd harmonic forces the resulting leading coefficient to be imaginary up to exponentially small error, yielding the stated backward residual. T-invariance forces both vector integrals P and M to vanish, so the necessary physical momentum identity has residual norm 2t tending to 8pi beta^2 at k=1. Dilation preserves rms norms and P, scales A by 1/k and t by 1/k^2, and gives all asserted formulas with R=a/k. No physical plane-wave identification is assumed. No critical errors, gaps or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

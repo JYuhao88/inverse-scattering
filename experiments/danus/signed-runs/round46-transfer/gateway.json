@@ -1,0 +1,9 @@
+{
+  "accepted": true,
+  "fact_id": "cd625f80d94cc492",
+  "undefined_symbols": [
+    "P_ij",
+    "P_ij(x,y)",
+    "dQ_i"
+  ]
+}

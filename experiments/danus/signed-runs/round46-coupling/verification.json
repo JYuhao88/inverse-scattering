@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and the proof passes sequential verification. Scaling, the real Gram matrix, its minimizing phase, and the antipodal rank-one equivalence are consistent with the specified amplitude and probability-measure conventions. The finite-dimensional bound follows because the radiation kernel lies in the kernel of the wall value-and-tangential-derivative map. The nested-pair shell argument accommodates the full real eigenspace and arbitrary multiplicity. Fact 55b4ac26c9341611 was checked: its proof supplies the outgoing representation used here, without additional geometric hypotheses, and its statement contains no prohibited conditional narrowing. The standing-field identity, wall jet bound, evaluation-operator kernel estimate, and integrated measure inequality are valid. The slice constructions provide the required perpendicular and axial samples, yielding the stated W/(2 log W) asymptotic bound. The line Plancherel estimate, unit-ball lower bound, and disjoint-ball counts establish the cylinder inequality in both incidence regimes. The final absorption is valid because 4R+2pi+1 <= (2pi+1)(1+R)^2 and 4pi^2+2pi+1 < 47. The rank-one and small-scattering consequences follow. No external-paper citations require retrieval, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

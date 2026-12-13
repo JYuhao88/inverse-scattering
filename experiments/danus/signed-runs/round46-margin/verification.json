@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The slab Dirichlet estimate forces transverse width greater than 5/2 when the assembly is nonzero. Since D has transverse radius at most 1/4, the selected support point belongs to O, lies beyond radius 5/4, is exposed to the unbounded common exterior, and has the required transverse and axial tangent directions. Finite-dimensional continuation on connected K gives a uniform bound for the residual components, which belong to the span of the common fields and their first derivatives. Path integration, normalization by the nonzero initial ratio, and the extension operator give the stated C1 and pointwise tangent-error budgets with J=100 J0 R B. The global assembly identity identifies the two layers on G and their tangential traces on the exposed patch. Thus e1e504bc896405f2 applies; sufficiently small absolute c1 ensures its radial and logarithmic smallness conditions. It yields the stated uniform residual lower bound, including the complementary case r>=1/J after decreasing c2. The certificate and exclusion of matching directions then follow exactly from a377b5bb929136e1. All five cited internal facts were checked for the required statements and inherited conditional-premise defects; none were found. No external-paper citations or hard-prohibition violations occur.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

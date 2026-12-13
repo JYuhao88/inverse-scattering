@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Capacity supplies the stated localized H¹ cutoffs and testing bounds. The kernel splitting has a positive semidefinite axial term, and the mixed-derivative tensor estimate controls the remainder by Cη times the squared H^{-1} norm, establishing coercivity. The separate full-kernel estimate, the cross-boundary Hilbert matrix estimate, and averaging over the localization boundary yield the claimed local inequality. Dyadic summation gives the far-field bound. Testing the whole equation establishes the global energy estimate, and the terminal tail estimate and backward recurrence establish the pointwise slab bound. The distributional sign and outgoing uniqueness argument correctly identify the physical single layer and its interior value. The statement is self-contained; no prohibited justification, external-paper citation, or fact-graph citation occurs. No critical errors or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

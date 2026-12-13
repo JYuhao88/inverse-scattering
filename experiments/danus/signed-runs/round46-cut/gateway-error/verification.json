@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The definition of V, agreement on the unbounded common exterior, and continuity at the obstacle boundaries establish boundedness of each selected component and the zero Dirichlet condition in H¹_0. Continuation and the incident plane wave establish independence of the two real quadratures. Heat domination and the cutoff identity give the stated upper spectral bound; the dimension argument correctly accounts for eigenvalues below and at 1 and proves the strict-window count. Unique continuation establishes both assertions concerning r. The localized capacity construction gives uniformly bounded overlap and Gaussian convolution estimates, yielding H≤1+Cη with absolute constants for sufficiently small η. The final pocket conclusion follows under the stated condition a<1. No external-paper or fact_id citations require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

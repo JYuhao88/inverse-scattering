@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The definition of V excludes the unbounded common exterior and gives the claimed pocket decomposition. Continuity and the Dirichlet conditions give zero boundary values on each selected component; level truncations justify H^1_0 membership without boundary regularity. Continuation and the incident plane wave establish independence of the two real quadratures, hence multiplicity at least two. Free heat domination gives the stated mass and gradient bounds. The compression argument correctly handles noncommutation and yields exactly the stated H. The min-max argument and the orthogonality argument establish the closed and strict window counts, respectively. Unique continuation proves the assertions about r, including the interface and solid cuts. For the capacity consequence, choosing t=1 and a sufficiently small positive capacity upper bound gives the claimed local mass and energy estimates, uniform Gaussian convolution bounds, and H at most 1+C eta. Finally, the pocket multiplicity condition forces two distinct contributing pockets; otherwise the positive and negative parts of a second eigenfunction give the same two-ball volume bound by Faber-Krahn. The standard named theorems are applied with appropriate hypotheses. There are no external-paper or fact_id citations to retrieve, and none of the hard prohibitions is triggered.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

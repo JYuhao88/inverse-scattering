@@ -1,0 +1,15 @@
+{
+  "accepted": true,
+  "fact_id": "71edb566229508f6",
+  "undefined_symbols": [
+    "(h,b)",
+    "(o,s)",
+    "(o,x)",
+    "(s,y)",
+    "N+",
+    "N>=1",
+    "O_A(1)",
+    "O_A(1+N)",
+    "R>=10"
+  ]
+}

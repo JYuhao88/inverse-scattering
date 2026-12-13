@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement is self-contained. Internal fact 57a9a90a435d6692 was read: its hypotheses match, it supplies the local estimate, slab testing bounds and global estimates used here, and its statement contains no prohibited conditional premise. No external-paper citations require checking. The axial predictor reproduces both signed axial waves; its plane-wave error is bounded by C h w_R. Slab testing and the near-shell sums give the asserted logarithmic bound, while the far-shell kernel cancellation gives the summable N/D^2 bound, including the required derivatives. Choosing R_0 first and then the smallness constants permits absorption and proves M <= C sqrt(eta)(epsilon+h). The transverse derivative sum proves the claimed b inequality. When b=epsilon=0, the same argument uses only the value and axial derivative data and forces Q=0, contradicting the external value. For the residual bound, the global estimates restrict the axial shell range and give rho <= C eta^2(2+L). Together with eta rho <= c, this bounds rho log(2+rho) by C sqrt(2+L), removing the logarithmic loss and yielding the stated lower bound. Constants remain independent of wall geometry and channel length. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

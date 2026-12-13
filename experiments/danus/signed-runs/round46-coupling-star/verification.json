@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The capacity component lemma, localized low-energy test, contraction invariance of the weakly star-shaped comparator, and dilation argument establish the claimed variational lower bound, including bounded common-exterior pockets. The scattering consequence correctly uses the boundary approximation argument in Step 1 of 99d900c19a6aa052 and the contact theorem 2bc0f7aeb864fa20. Slab subadditivity supplies the capacity hypothesis. For the final conclusion, a highest point of D satisfies the supporting-hull condition in 3f09d4f924f22693; choosing eta small enough depending on B also ensures its transverse-range condition. That fact excludes strict enclosure. The cited statements match these uses and contain no prohibited unproven conditional premises. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

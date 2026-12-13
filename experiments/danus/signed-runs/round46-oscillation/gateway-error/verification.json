@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and the proof passes verification in textual order. The bounded-N case follows from the unit-interval mass bounds, the support restriction, and Schur's test. In the Lebesgue-source argument, the rescaling is correct; the uniform derivative bounds imply |D'|+|D''| is bounded below by a constant times Delta, and the nonidentity quadratic controls the number of monotonicity intervals. The resulting oscillatory integral estimate remains valid with BV amplitudes. Summing the TT* kernel against the target measure gives the claimed lambda^(-1/4) operator bound. The averaging error has the stated Schur bounds, including for atomic sources, because ordinary total variation controls pointwise amplitude differences. The Fourier expansion has uniformly summable coefficient bounds, its row amplitudes retain the required BV estimates, and the unit-interval source mass hypothesis gives the asserted L2 bounds for the functions g_n. The outgoing-kernel multipliers satisfy the required bounds by separation in the bounded-N case and axial comparability in the large-N case. Finally, the sharpness example satisfies all hypotheses and yields a norm lower bound of order lambda^(-1/4). There are no external-paper or fact_id citations to check, and none of the hard prohibitions is triggered.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

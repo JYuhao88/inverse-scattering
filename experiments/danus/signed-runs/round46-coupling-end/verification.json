@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Fact 57a9a90a435d6692 supplies the stated slab testing, global energy, and local estimates under the candidate's capacity assumptions. The downstream kernel comparison, weighted dyadic absorption, and small-incidence estimates establish the nonzero normalization and its uniform polynomial lower bound, including exact axial incidence. The localized convolution estimate justifies the zero-extension L2 approximation. The harmonic exit-measure argument proves both the relative density bound and the survival lower bound needed to obtain the distance factor arbitrarily close to the wall. Smoothness then gives the asserted nonzero outward derivative at every top point. The highest-intersection argument excludes the comparator from the downstream cylinder; the regular top-point collars belong to the unbounded nonzero component, so part (i) of fact 52e51b14fe7f6931 applies and yields strict exterior membership and analytic continuation. The analytic implicit function theorem gives the stated necessary wall analyticity for a different match. Both cited fact statements were checked for applicability and prohibited conditional premises; no hard-prohibition violations or external-paper references requiring retrieval were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

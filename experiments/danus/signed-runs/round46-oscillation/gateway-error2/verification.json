@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and the proof passes sequential verification. The bounded-N Schur estimate is valid. For the Lebesgue-source estimate, the uniform derivative bounds imply the asserted nondegeneracy, the quadratic equation bounds the number of monotonicity intervals, and the first- and second-derivative arguments give the stated oscillatory integral estimate with BV amplitudes. The target measure hypothesis then yields the required TT* Schur bound. The averaging error is controlled by ordinary total variation, including jumps, and the Fourier expansion transfers the estimate to displaced and atomic source measures with summable coefficient bounds. The outgoing-kernel multipliers satisfy the claimed derivative estimates on the relevant separated regions. The final example satisfies all hypotheses and gives the matching lambda^(-1/4) lower bound. No external-paper or fact-graph citations require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

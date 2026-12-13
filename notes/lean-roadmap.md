@@ -1,5 +1,7 @@
 # Lean 4 formalization plan
 
+[Round forty-six](audit-20261212/round-forty-six.md) adds [SparseChannel](../InverseScattering/SparseChannel.lean). The [four checks](../experiments/devcloud/20261213T043221Z-351466fd/lean-target-axioms.log) cover dyadic growth, absorption of the transverse component even at axial incidence, the unit-slab iteration and a two-room mass estimate. The integral kernel estimates, Sobolev traces, spectral comparison, microlocal arguments and physical realization remain on paper.
+
 [Round forty-five](audit-20261212/round-forty-five.md) adds [OpticalCapacity](../InverseScattering/OpticalCapacity.lean). The [five checks](../experiments/devcloud/20261213T040009Z-b6c607be/lean-target-axioms.log) cover a centered square, cancellation against radiated energy, a single-body capacity threshold, the pocket bound and the final mass split. The PDE, integral estimates and integer enclosures are separate from these Lean proofs.
 
 [Round forty-four](audit-20261212/round-forty-four.md) adds [WallMeasure](../InverseScattering/WallMeasure.lean). The [four checks](../experiments/devcloud/20261213T032643Z-9af43f63/lean-target-axioms.log) cover the two-filter support implication, atom injection, a rank bound and injectivity of the two-mode block. The section identity, essential span, nonvanishing rows, analytic continuation and scattering geometry remain inputs or written arguments.

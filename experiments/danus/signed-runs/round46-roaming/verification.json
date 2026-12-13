@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct under the explicitly assumed homogeneous Dirichlet energy b-wavefront propagation input. Sequential verification confirms that the diagonal counterexamples give subpower bounds at every fixed derivative order; quadratic maximization and the overlapping-graph argument produce actual unique support points on admissibly shrinking normal disks. The detector construction uses global support to avoid other boundary sheets, polynomial field bounds to control residuals, and subpower chart and cutoff bounds to obtain the stated stationary-phase error. The fixed-reference reflection expansion justifies both stages of line localization. The two detector comparisons then give the determinant and projected-position estimates; the integrated cofactor identity yields a support difference O(k^{-1+o(1)}), contradicting the uniform illuminated support gap. All five cited fact files were checked: their hypotheses and the specific conclusions used agree with this application, and their statements contain no prohibited unproven residual-narrowing premises. The weakly star-shaped extension follows from the uniform field estimate in the proof of 61a3dbb0edd2975b. No external-paper citations require separate lookup, and no critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

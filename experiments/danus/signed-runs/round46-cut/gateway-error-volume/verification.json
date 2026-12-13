@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The construction of V gives bounded components with zero Dirichlet traces, and continuation and plane-wave asymptotics give two independent real eigenfunctions at eigenvalue 1. Heat domination, the cutoff identity and the variational principle establish the claimed window and strict multiplicity count, including the restriction bound for r. The local capacity construction gives uniform Gaussian-weighted cutoff estimates for sufficiently small positive eta. The solid-cut pocket conclusions and the combined volume bound follow from the spectral counts and Faber-Krahn applied either to distinct pockets or to the positive and negative parts of a second eigenfunction. The named standard results are used with appropriate hypotheses; there are no external-paper or fact-id citations requiring retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
