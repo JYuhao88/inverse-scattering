@@ -1,5 +1,7 @@
 # Lean 4 formalization plan
 
+[Round forty-nine](audit-20261212/round-forty-nine.md) adds [WallOrbit](../InverseScattering/WallOrbit.lean). Its [four checked results](../experiments/devcloud/20261213T063317Z-7b1dc21f/lean-target-axioms.log) use commutation on a single vector to obtain real second and third moments, separation by testing and preservation of real orbit coordinates. They serve the [four-column geometric proof](audit-20261212/round-forty-nine-normal.md). The arbitrary-rank polynomial argument and propagation estimates remain paper proofs.
+
 [Round forty-eight](audit-20261212/round-forty-eight.md) adds [SlabWork](../InverseScattering/SlabWork.lean). Its [four checked lemmas](../experiments/devcloud/20261213T055740Z-ce8869ed/lean-target-axioms.log) cover the scalar rotated work inequality up to grazing, contraction from a spectral gap and two algebraic steps for distance derivatives. Fourier limits, compactness, geometry and the general scattering problem remain outside the formalization.
 
 [Round forty-seven](audit-20261212/round-forty-seven.md) adds [PhaseExit](../InverseScattering/PhaseExit.lean). The [three kernel checks](../experiments/devcloud/20261213T051558Z-631a26fe/lean-target-axioms.log) cover weighted comparison for a nonsymmetric nonnegative matrix, the quantitative gap from local field and trace bounds, and the axial frequency gap. Capacity estimates, layer potentials, the partial differential equation and SDP extraction remain analytic inputs.

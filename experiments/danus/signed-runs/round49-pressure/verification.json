@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification, conditional on the explicitly stated fixed-reference propagation law. The statements of dff6ffe589d82940, e280888e00bc0b10, 3d53f5d8fd86abcb and 72e97ac795ed59b4 were checked against their uses; no prohibited conditional narrowing was found. The first fact supplies the moving-frame graph convergence, unique central support, gap, local field and pressure bounds, and mixed identity. The fixed-reference expansion supplies the stated normalized boundary derivative. Compact buffered sublevels and the convexity bounds on G justify boundedness of W, A=o(1), and the positive lower bound for A. The semiconvex half-disk arguments and the radial weighted Cauchy-Schwarz estimate cover all cases for H. In the radial case, 0.36<4/11 absorbs the logarithmic loss; the forward-step argument then gives the claimed weighted gradient estimate. The stress tensor has the stated boundary orientations, and integration by parts bounds its scalar remainder by O(1/k). The first multiplier controls the weighted normal energy. For the vertical multiplier, monotonicity of chi and completion of the square give the required lower bound without positive curvature. The mixed identity, Taylor expansion of the surface density, integration by parts in its linear term, and Young's inequality establish the pressure estimate after absorption. The lower bound for A absorbs the O(1/k) errors, and comparable surface and horizontal areas give the stated measure. The proof uses the tensor calculation from 3d53f5d8fd86abcb, not its stronger geometric hypotheses or conclusion. No external-paper theorem is asserted beyond the explicitly assumed propagation input, and no hard-prohibition violation or missing hypothesis was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

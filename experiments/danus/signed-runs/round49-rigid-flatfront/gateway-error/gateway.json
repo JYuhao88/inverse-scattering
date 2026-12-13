@@ -1,0 +1,28 @@
+{
+  "accepted": false,
+  "verdict": "error",
+  "error": "HTTP Error 500: Internal Server Error",
+  "undefined_symbols": [
+    "DJ(u)",
+    "DY(u)",
+    "I_E(omega)",
+    "I_O",
+    "P_d",
+    "P_d0",
+    "P_{v_Y}",
+    "U_E",
+    "U_O",
+    "U_O+U_O",
+    "X+",
+    "dS_Y",
+    "h_E(n')",
+    "h_K",
+    "h_K(n0)",
+    "ik_j",
+    "mu_D",
+    "nu_O",
+    "q_O",
+    "w_E",
+    "w_O"
+  ]
+}

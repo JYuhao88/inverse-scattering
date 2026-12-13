@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct under the stated fixed-reference propagation input. Verification followed the proof in textual order. The four cited facts were read and their uses checked: 0f22026231117439 supplies the illuminated support separation with the reference and comparison labels interchanged; e280888e00bc0b10 supplies the fixed-reference reflected expansion; baa3956727f7d143 is used only for that fixed-reference construction, without importing a curvature assumption on O; and the multiplier argument in 61a3dbb0edd2975b supplies uniform exterior volume bounds for convex obstacles in a fixed ball. None of their statements introduces a prohibited unproven residual premise. The local vertical stress identity gives the pressure bound without a lower thickness bound. Semiconvexity and the cutoff estimates justify both geometric supremum bounds, with the stated exponents. The two gap stress identities have the correct wall orientations, controlled scalar remainders, and the required positive tangential quadratic form from the curvature of D. Removing the normal dot product and changing surface measures incur errors of order A^0.4. The final bilinear Green identity has the correct sign and normalization; differentiation of its smooth amplitude contributes only an O(1) wall error. The outgoing volume representation and vertical nonstationary phase control the high cutoff band uniformly without differentiating comparison normals. Expanding the nonnegative square gives the claimed weighted pressure estimate. No critical errors, gaps, or hard-prohibition violations were found. No external-paper citations required retrieval.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

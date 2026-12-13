@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The hypotheses specify the geometry, capacity normalization, incidence, physical fields, and matching condition sufficiently. The coercivity and partition estimates in 57a9a90a435d6692, together with the kernel comparison in step 1 of 1e520273b871eb01, justify (1). The latter comparison does not require that fact's additional shielding or slab hypotheses. Fourier duality and the separate capacity bound give (2); the shifted Fourier estimate and controlled incident-wave remainder then yield the claimed unconditional charge bound. The improved global bound permits simultaneous maximal selection and the positive-density tail-amplitude selection. Averaging the crossing terms justifies (3), while testing the signed shells of Y(2n) gives (4) with the asserted normalization. The weighted supremum absorbs the local and remote error terms, and the dyadic product and summable additive errors give (5). The selected rows retain the hypotheses of the relative estimates in da74bca6005d6842. Its Case A therefore uses the improved normalization M >= c H^{-C}; Case B and incidence bounded away from the axis require no further improvement. Summation incurs only the stated absorbable overlap loss. Finally, the far-field charge estimate confines the matching obstacle, and the reconstructed cutoff argument from d6b9f00cb021abd1 produces a Dirichlet trial function with residual O(sqrt(L)), giving the claimed spectral distance. All four directly cited fact statements were checked for applicability and inherited conditional-premise defects. No external-paper citations require retrieval, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

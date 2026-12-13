@@ -1,0 +1,20 @@
+{
+  "accepted": true,
+  "fact_id": "7d3d97ac9c5bf19c",
+  "undefined_symbols": [
+    "DF(u)",
+    "DY(u)",
+    "I_O",
+    "I_O(omega)",
+    "U_O",
+    "dS_X",
+    "h_K(n')",
+    "ik_j",
+    "mu_D",
+    "q_O",
+    "v_X",
+    "y_D(-d_j)",
+    "y_D(n')",
+    "y_D(n)"
+  ]
+}

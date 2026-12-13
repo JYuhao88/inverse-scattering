@@ -1,0 +1,26 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Restate the precise propagation hypothesis from 72e97ac795ed59b4 in the candidate statement, explicitly restricting its application to the fixed reference D, and identify that fact in the proof. Alternatively, establish the required propagation law from a precisely verified theorem with matching definitions and assumptions. The subsequent weighted estimates and contradiction require no additional competitor curvature bound.",
+  "verification_report": {
+    "summary": "The sequential argument, weighted error estimates, and final divergence contradiction close conditional on the propagation hypothesis assumed in the predecessors. However, the submitted statement does not specify that hypothesis, so the required self-contained-statement check fails.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement: 'Use the fixed-reference homogeneous Dirichlet boundary propagation input in the predecessors, only for fixed D.'",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The propagation input is neither stated nor identified by a specific predecessor in this sentence. Facts e280888e00bc0b10 and 72e97ac795ed59b4 explicitly assume a microlocal propagation law rather than establish it. That law includes local H1 and smooth-forcing conditions, two-way propagation along generalized broken bicharacteristics, specified glancing behavior, and a derivative-regularity consequence. The cited front-recovery and weighted-pressure facts depend on this input. Describing it merely as homogeneous Dirichlet boundary propagation does not specify the hypothesis under which the uniqueness conclusion is proved."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "I+",
+    "L_y",
+    "Q_O",
+    "nu_E",
+    "nu_O",
+    "q_O",
+    "v_horiz(0)",
+    "v_horiz(y)",
+    "y_D(-d)"
+  ]
+}

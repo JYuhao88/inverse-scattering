@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Tubular coordinates, localized distribution representations, and the local kernel comparison justify the H^{-1} estimates, including diagonal interactions. The near-part comparison has the stated O(epsilon^3) limiting error. Fact 4f9e7f9f3e8ca25d supplies precisely the straight-cylinder coercivity, logarithmic grazing control, and sharpness used here; its statement has no prohibited conditional premise. Window averaging preserves coercivity, and bounded logarithmic energy suppresses the middle-range low frequencies while integration by parts controls the high frequencies. The auxiliary remote estimate is justified by nonvanishing curvature near the diagonal and analytic nondegeneracy away from it, with a summable dyadic operator bound. These estimates close the interval contradiction and the circle localization argument. The compact ground-state packets establish failure when the disk eigenvalue is at most one. No external-paper citations require checking, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -467,6 +467,7 @@ public import InverseScattering.WallPointProbe
 public import InverseScattering.WallResidue
 public import InverseScattering.WallCertificateTransfer
 public import InverseScattering.WallMeasure
+public import InverseScattering.WallOrbit
 public import InverseScattering.WallTransferKernel
 public import InverseScattering.WeakShellActualInner
 public import InverseScattering.WeakShellGluing

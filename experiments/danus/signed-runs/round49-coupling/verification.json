@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Reading injectivity justifies the interior identities modulo the full Dirichlet nullspace. The full-visible-rank argument correctly removes the nullspace remainders. Under (a), gradient injectivity establishes the required concatenated rank and Hermitian commuting derivative matrices, yielding the stated plane-wave decomposition. On a ball, the spherical Bessel recurrence and the explicitly stated Hermite-Lindemann theorem establish the single-degree property; the highest-angular-degree argument then excludes dark columns under containment alone. The antipodal argument correctly contradicts Green compatibility for the four-column surface system. The statements and relevant proofs of facts 70f0a8c1c9bcfd53, aa5b8f07c45e8026, and 632bb06a58bf9cba support their uses and contain no prohibited conditional premises. The assembly identification and real Hermitian separation give precisely the final physical equivalence. No critical errors or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The statement specifies its support, regularity, normalization, and spectral hypotheses. Sequential verification confirms the damped fiber representation, the Fourier derivative bounds for disk-supported H^{-1} distributions, and the limiting real and imaginary forms. The logarithmic subtraction has the stated coefficient, and its remainder is jointly compact under weak convergence and parameter convergence, including at grazing. The two compactness arguments establish uniform grazing coercivity and a uniform rotation away from grazing. On the radiation nullspace, division by the characteristic multiplier gives an H^1 solution; the exterior angular-mode argument gives disk support, allowing the strict Dirichlet gap to establish positivity. Integration yields both requested terms with constants depending only on the radius. The truncated-kernel mapping property and mollification justify extension to compactly supported H^{-1} sources. The sharpness construction is valid, choosing a real-valued smooth cutoff: its work is real and O(T^{-2}), while its source norm stays bounded below, including at the critical radius. No surface-capacity assumption is used. There are no external-paper or fact_id citations requiring reference checks, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,14 @@
+{
+  "accepted": true,
+  "fact_id": "0b4167ee31db9f9a",
+  "undefined_symbols": [
+    "(s,t)",
+    "(u,v)",
+    "O_{δ,A,ε}(1)",
+    "O_{δ,A,ε}(1/H²)",
+    "O_{δ,A}(1)",
+    "O_{δ,A}(H/L+1/H)",
+    "l_T",
+    "l_T(ξ)"
+  ]
+}

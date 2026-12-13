@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The bounded transverse domain permits reduction to uniformly bounded one-dimensional operators. Bi-Lipschitz chord comparability and smooth frame bounds justify the phase-removed amplitude estimates, including the permitted source and target derivatives. At macroscopic separation, analyticity and the positive near-diagonal mixed derivative imply that the mixed derivative vanishes only on a set of measure zero. Removing a set of small area and using finitely many rectangles therefore gives the asserted decay by integration by parts and Schur's test. Near the diagonal, nonzero curvature gives the stated mixed-derivative bounds; intersecting the sharp dyadic windows preserves comparable separation and contributes only controlled endpoint terms. The resulting norm bound sqrt(log(1+lambda)/lambda), with lambda=N^3/L^2, is summable over dyadic scales and its sum tends to zero as A tends to infinity. Circular lifts and fixed physical endpoint extensions preserve these estimates. The statement is self-contained, all necessary hypotheses are accounted for, and no prohibited justification or external-paper or fact-ID citation occurs.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

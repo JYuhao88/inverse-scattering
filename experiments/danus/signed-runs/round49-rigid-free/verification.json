@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially and checked all seven directly cited fact statements and their relevant proofs. The statement explicitly supplies the fixed-reference propagation hypothesis. Step 1 establishes intersection of the closures, equality in the common exterior, polynomial competitor extent and source mass, and uniform energy bounds on every fixed region by the real Rellich identity with nonpositive obstacle flux. These bounds justify the stated extensions of the local pressure, short-trial and incident cross-term arguments. Step 2 correctly uses the unrestricted transverse confinement and illuminated support estimates; its two-plate angular test excludes a strict projection deficit using only a fixed segment disjoint from the locally convergent competitors. Step 3 supplies local height and slope bounds, continuity of illuminated support functions, and the hypotheses needed for the cited alignment and angular measure arguments. Its integrability and conjugate bounds justify convex-gradient uniqueness even when the limiting front is unbounded below. This yields the required local C1 convergence, including in moving frames. Step 4 then applies the cited local weighted estimates with uniform constants: both the normalized trial error and the k^(-3/4) divergence remainder are o(A) under A >= c(log k/k)^(2/3), giving the contradiction. No unsupported residual-narrowing premise or other hard-prohibition violation was found in the candidate or the directly cited statements. No external-paper theorem is invoked for independent verification; the propagation law is an explicit hypothesis. No errors or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

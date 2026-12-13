@@ -1,0 +1,31 @@
+{
+  "accepted": true,
+  "fact_id": "5fde575f7c4e2622",
+  "undefined_symbols": [
+    "D_x+iD_y",
+    "D_z",
+    "M+",
+    "P_+",
+    "P_+P",
+    "P_+v",
+    "P_i(Vu)",
+    "P_x+iP_y",
+    "X>=0",
+    "d_a",
+    "f_z",
+    "f_{z_a}",
+    "iD_y",
+    "iP_y",
+    "u_rho",
+    "u_z",
+    "w_rho",
+    "w_z",
+    "w_{rho rho}",
+    "w_{z rho}",
+    "w_{zz}",
+    "xi_x",
+    "xi_x+i",
+    "xi_y",
+    "xi_z"
+  ]
+}

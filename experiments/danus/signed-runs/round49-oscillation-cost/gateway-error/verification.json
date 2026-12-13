@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The capacity argument supplies the required separation between L and powers of E. The enlarged height windows retain summable decay in the weighted carrier estimate, and the local recurrence yields the relative lower bound with exponent C eta. The two incidence cases establish uniformly vanishing local volume of K and the stated normalization, including exactly axial incidence. The angular continuation applications satisfy the cited fact's relative variation, analyticity, and decay hypotheses. The distributional charge bound and submean iteration then upgrade local approximations to uniform wall estimates, giving the final contradictions and the claimed local and global amplification bounds. All eight directly cited fact records were checked for applicability and prohibited conditional premises. Uses of arguments from enclosure or shielding results are restricted to steps whose hypotheses are supplied here. No external-paper citations require retrieval, and no hard-prohibition violations, critical errors, or unresolved gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified all six numbered steps and the physical consequence in textual order. The column reduction and Green orthogonality justify the solenoidal Dirichlet remainder. The Hermitian pencil argument produces a polynomial kernel vector if that remainder is nonzero. The commuting-operator division is valid, including preservation of its induction hypotheses. The boundary polynomial identities and the nonumbilic elliptic patch argument then force the remainder to vanish on every nonball domain; the ball case is supplied by fb27acecc1648715. The quotient and curl-divergence arguments correctly complete the derivative blocks and establish their Hermiticity. Simultaneous unitary diagonalization gives exactly rank X nonzero plane-wave columns with distinct real unit directions, and the converse follows by substitution. The statements and relevant proofs of fb27acecc1648715, aa5b8f07c45e8026, and 70f0a8c1c9bcfd53 were checked: they supply the cited ball result, physical interior injection and matching interpretation, and unrestricted real linear separation argument with compatible hypotheses. Their statements contain no prohibited unproven conditional narrowing. The candidate states the required hypotheses, makes no unsupported visible-rank identification, and contains no hard-prohibition violation. No external-paper citation requires retrieval. No mathematical computation was executed.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

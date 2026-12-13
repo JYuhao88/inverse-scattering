@@ -1,0 +1,33 @@
+{
+  "accepted": true,
+  "fact_id": "da74bca6005d6842",
+  "undefined_symbols": [
+    "B+",
+    "B_{4E}((0,j)",
+    "D_l+g(N)",
+    "D_l+min",
+    "E+",
+    "L<=64",
+    "N<=8",
+    "P>=2",
+    "T_n+C(sqrt(eta)",
+    "U_O",
+    "V_O",
+    "W_P",
+    "W_{2n}",
+    "W_{2n}(j)",
+    "W_{n_*}(j)",
+    "W_{n_*}(l)",
+    "X+",
+    "Z_S",
+    "Z_S(j,t)",
+    "Z_{n_*}(l,t)",
+    "a_m+eta",
+    "a_{2m}",
+    "a_{2n}",
+    "a_{8N}",
+    "a_{8n}",
+    "c_{n_*}",
+    "dQ_m(Y,s)"
+  ]
+}

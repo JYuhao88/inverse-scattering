@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The Morawetz argument in 61a3dbb0edd2975b supplies uniform local field energy without an inradius bound, and the localized stress-tensor identity supplies the required pressure bound on the upper graph. Concavity and the even-mollifier Taylor estimates establish the stated integral and supremum bounds for B. The adaptations of 476c9d74773a4296 and step 2 of 16ed8ba5fce90109 correctly control reflected coordinates, transport amplitudes, weighted boundary errors, and angular derivatives using small fixed slopes. Restriction to the supported epigraph avoids any need for uniform solid thickness. The volume-source representation and supporting-plane separation justify the nonstationary cutoff estimates independently of global pressure control. Bilinear Green pairing gives the stated identity and error signs. The angular kernel estimate, local pressure bound, and L2 bound on B give O(L^4 sqrt(s)) = O(k^(-91/200)), so the asserted scalar product tends to zero. All three cited fact statements were checked; no prohibited conditional premise was inherited, and no external-paper reference required verification. The candidate statement is self-contained, and no critical errors or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

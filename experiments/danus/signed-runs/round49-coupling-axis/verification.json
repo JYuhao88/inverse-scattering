@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential checking validates the reducing-subspace construction and finite azimuthal expansion, the highest-order trace argument, and the orthogonality argument recovering the exact interior derivative without excluding any Dirichlet resonances. The resulting boundary differential identities force an ellipsoid of revolution; the written Fourier-transform argument then forces a ball. Fact fb27acecc1648715 supplies both the full-visible decomposition and the all-rank ball obstruction, establishing the claimed rank equality and distinct plane-wave decomposition. Facts aa5b8f07c45e8026 and 70f0a8c1c9bcfd53 supply the applicable assembly identification and Hermitian separation argument, respectively, proving the stated physical equivalence. All three cited fact statements were checked against their uses and contain no prohibited conditional narrowing. No external-paper citations require retrieval, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

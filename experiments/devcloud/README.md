@@ -2,6 +2,8 @@
 
 ## 13 December 2026 (Shanghai)
 
+The [round forty-nine build](20261213T063317Z-7b1dc21f/run.log) passed 4,158 jobs with the existing TwistingRimPeriod deprecation warning. [Source hashes](20261213T063317Z-7b1dc21f/source-sha256) cover WallOrbit and the umbrella. Its [four axiom checks](20261213T063317Z-7b1dc21f/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound.
+
 The [round forty-eight build](20261213T055740Z-ce8869ed/run.log) passed 4,157 jobs. The [source hashes](20261213T055740Z-ce8869ed/source-sha256) match SlabWork and the umbrella. Its [four axiom checks](20261213T055740Z-ce8869ed/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound. The existing TwistingRimPeriod deprecation warning remains.
 
 The [round forty-seven build](20261213T051558Z-631a26fe/run.log) passed 4,156 jobs. The [source hashes](20261213T051558Z-631a26fe/source-sha256) match the umbrella and PhaseExit. The [axiom checks](20261213T051558Z-631a26fe/lean-target-axioms.log) cover two weighted comparison statements and an axial phase estimate. An [initial build](20261213T051245Z-56f51f95/run.log) also passed but used a deprecated Real import in the new module. The final snapshot replaces Mathlib.Data.Real.Basic by Mathlib.Basic.Real.Basic in PhaseExit. The existing TwistingRimPeriod warning remains.
