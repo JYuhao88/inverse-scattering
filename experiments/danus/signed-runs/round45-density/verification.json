@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification and inspection of facts 7eca3fedcb77add3 and 18e9bdec87f04184 confirm the required source support, finite energy, mass bound, and optical identities; neither cited statement contains a prohibited conditional premise. Integrating the shell identities extends them to the assumed radial measure. The nonnegative angular kernel gives the pointwise Schur bound, while optical cancellation gives the stronger averaged bound. Isocapacity and the density cap yield R <= c and pocket mass delta <= 0.05 without assumptions on pocket regularity. Combining the two pointwise inequalities correctly eliminates Q and gives M < 1.27, which implies the pocket correction is less than 1.1. The subsequent capacity-energy and Cauchy inequalities are valid. After increasing the parameters to their stated bounds, a*s^2 + m*s < 0.272 and the final expression increases with delta on [0,0.05]. At delta = 0.05 it is less than 1.095 + sqrt(1.637*0.272) < 1.763 < 30/17, contradicting c <= 17/30. No preliminary balanced-shell bound or agreement inside retained pockets is needed. No errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

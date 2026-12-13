@@ -4,7 +4,7 @@ import re
 
 from rebuild import HERE, LAST, PROJECT, REPO, ID, sha, proof_node, stable, structural_checks
 
-END = "2e7519ed0365cd4f"
+END = "84fcf135e5232ca2"
 RUNS = REPO / "experiments/danus/signed-runs"
 
 
@@ -34,7 +34,8 @@ def main():
                     "round36-*/**/receipt.json", "round37-*/**/receipt.json",
                     "round38-*/**/receipt.json", "round39-*/**/receipt.json",
                     "round40-*/**/receipt.json", "round41-*/**/receipt.json",
-                    "round42-*/**/receipt.json", "round43-*/**/receipt.json", "round44-*/**/receipt.json"):
+                    "round42-*/**/receipt.json", "round43-*/**/receipt.json", "round44-*/**/receipt.json",
+                    "round45-*/**/receipt.json"):
         for receipt in RUNS.glob(pattern):
             detail = json.loads(receipt.read_text())
             if detail.get("verification_id") is None:
@@ -92,7 +93,7 @@ def main():
               "AperturePolarization", "SpecularPhase", "RelativeSpectralFloor", "ApertureJetScale",
               "ConcentratedWall", "ExcavationMoments", "OneWallRigidity", "WallTransferKernel",
               "RadiationSkew", "TransverseRadiation", "SupportCapTransport", "AffineLayerRank", "ShellRankVariation",
-              "LocalJetIsolation", "WaveMoment", "RadiationCertificate", "WallCertificateTransfer", "StressInertia", "WallMeasure")]
+              "LocalJetIsolation", "WaveMoment", "RadiationCertificate", "WallCertificateTransfer", "StressInertia", "WallMeasure", "OpticalCapacity")]
     files += [REPO/"experiments"/name for name in (
         "check_nine_fifths.py", "check_radius_two.py", "certify_window_axis.py",
         "certify_window_axis_integer.py", "certify_window_poles_near.py", "near_axis_table.py",
@@ -100,7 +101,7 @@ def main():
         "check_ball_199.py", "check_ball_bernstein.py", "check_ball_design.py",
         "check_window_triangle.py", "certify_window_measure.py", "search_window_lift.py",
         "round21_gap.py", "round21_radius.py", "round21_radius_integer.py", "round21_radius_ledger.py",
-        "check_transverse_cone.py",
+        "check_transverse_cone.py", "optical_capacity.py", "optical_density.py",
         "certify_measure_screen.py", "certify_measure_cells.py", "certify_measure_forward.py")]
     files += [REPO/"InverseScattering.lean", REPO/"notes"/"lean-roadmap.md", REPO/"README.md"]
     files += sorted(HERE.glob("*.md"))

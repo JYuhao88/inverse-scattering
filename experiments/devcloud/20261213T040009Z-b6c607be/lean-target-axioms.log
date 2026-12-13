@@ -1,0 +1,5 @@
+'InverseScattering.optical_center_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.optical_radiation_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.optical_capacity_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.optical_pocket_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.optical_capacity_pockets' depends on axioms: [propext, Classical.choice, Quot.sound]

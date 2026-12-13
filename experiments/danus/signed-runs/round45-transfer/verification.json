@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The local hypotheses are self-contained, and the argument uses analyticity, the exact Helmholtz equation, and homogeneous Dirichlet data without requiring the additional scattering assumptions mentioned as context. The analytic boundary argument in step 2 of fact e280888e00bc0b10 was checked and supports the variable-radius tangential derivative estimate as adapted here; its use introduces no prohibited conditional premise. The conjugation, reflection identity, triangular kernel recursion, and finite-sum residual identity are valid. The shrinking-polydisc estimates account for differentiated coefficients and noncommutation. The factorial denominators give a summable tail for n greater than k on a fixed sufficiently small collar; the remaining terms give the claimed exponential bound, since h squared is bounded by a constant times h to the three-halves power there. Uniform convergence of the finite extensions and decay of their residuals, together with their matching Cauchy data, establish a distributional Helmholtz extension across the wall. Interior regularity and uniqueness give the claimed analytic continuation. At h = B(log(k)/k)^(2/3), the exponential loss is polynomial in k for every fixed B, and interior estimates give rapid decay of all fixed-order derivatives. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

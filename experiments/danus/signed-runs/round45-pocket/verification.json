@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially by text-only reasoning. The radial comparison and endpoint variation isolate the degree-1 pocket resonance. The angular decomposition excludes that resonance from the original boundary solutions, and the fluid-normal convention gives negative real diagonal entries while the outgoing flux identities give opposite nonzero imaginary signs. The complementary Green kernel and scaled single-layer estimates justify the uniform capacity expansion and its t derivative. T symmetry gives the scalar triplet blocks, and Green's identity and finite-rank inversion yield the stated correction Delta = D + E - 3vv^T/(lambda+m), with the perforated pocket nonresonant at the chosen parameters. The four distinct symmetry orbits allow continuous, uniformly positive radii prescribing the limiting residue vector (1,s). The implicit width tuning keeps both required denominators nonzero. The determinant identity then gives the claimed opposite strict edge signs, a zero, and stability under sufficiently small uniform continuous perturbations. The imaginary part remains indefinite throughout. The cited fact ae5886f163a6a24d was read and supports the seed, normalization estimates, and clamped rectangle argument used here; its statement contains no prohibited conditional premise. No external-paper citations require checking. The statement supplies the necessary hypotheses, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The geometric, spectral, and physical matching hypotheses agree with those of the cited facts 28e86db4540e3afb, e94927a9a859ca6d, and d0979cb07a0a71c8; their statements contain no prohibited conditional narrowing. Step 1 correctly obtains the matched basis, the bilinear moment formula with the stated single-layer sign convention, and the rectangular realification with doubled singular values. Step 2 legitimately uses the cited trace-distance estimate and subtracts a shell-generated radical element to obtain the square-root improvement in the generating-field norm. Step 3 supplies factorial polynomial approximation and a justified analytic sublevel estimate, yielding polynomial control of multiplication by W. Step 4 correctly handles constant rows and projects away the point-evaluation representer; the stipulated excess row degree gives the required uniform lower bound. Step 5 correctly uses compression, the cited discrepancy estimates, and the two leading-branch alternatives to establish the full singular-value bounds. Fixed real basis changes preserve these bounds uniformly in phase. Injectivity gives the stated complex kernel, and summing the paired logarithms gives the Gram determinant coefficient -16/3 and the subsequence obstruction. No external-paper citations require separate retrieval, and no critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

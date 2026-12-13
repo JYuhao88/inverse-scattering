@@ -1,0 +1,13 @@
+{
+  "accepted": true,
+  "fact_id": "18e9bdec87f04184",
+  "undefined_symbols": [
+    "C+",
+    "H_v",
+    "H_v(y)",
+    "H_v(y+u)",
+    "S+",
+    "iH_v",
+    "iH_v(y+u)"
+  ]
+}

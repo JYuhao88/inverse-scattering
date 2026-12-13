@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially and checked all three cited facts against their statements and proofs. Fact 7eca3fedcb77add3 supplies the distinct-germ construction, source support, finite energy, mass lower bound, and pocket inequality for the stated finite family, including the permitted omission of compatible components. The balanced estimate from 9d64e543f9821633 applies to this construction; combining it with f-Q <= 1+Tf yields the displayed bound and M<1.25. Radial disintegration extends the shell identities of 18e9bdec87f04184 to the assumed measure: normalization gives the delta coefficient, and the radius bound below pi makes g nonnegative. Its optical square estimate depends only on the actual far amplitude, the source representation, and the nonnegative angular kernel, so it remains valid with distinct local branches. The separate pocket bound is less than 1.1, and the density assumption gives delta<0.05. Averaging the Kato inequality, using finite-energy capacity duality, and applying Cauchy-Schwarz on the complement of the pockets gives the claimed scalar inequality. Its upper bound increases with delta on the stated interval. At the enlarged parameters and delta=0.05, the radicand is 0.445144798571<0.668 squared, so the right side is less than 1.763<30/17. This contradicts c<=17/30. The cited statements contain no prohibited conditional narrowing; no external-paper citations or other hard-prohibition violations were found. The radial construction and bounds are explicitly assumed inputs, not additional conclusions requiring proof here.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

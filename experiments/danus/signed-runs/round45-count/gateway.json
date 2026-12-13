@@ -1,0 +1,32 @@
+{
+  "accepted": true,
+  "fact_id": "457a38c57f00d04e",
+  "undefined_symbols": [
+    "C_{K,N}",
+    "E_F",
+    "F_x+iF_y",
+    "K+",
+    "K<=2",
+    "M_{K,K}",
+    "M_{K,N}",
+    "N+",
+    "P_{N+L}",
+    "Q_O",
+    "Q_O(g-a_beta)",
+    "S_O",
+    "e_d",
+    "e_d(X)",
+    "e_{-d}",
+    "iF_y",
+    "n_sign(M_{K,K})",
+    "p_I(P,w)",
+    "p_I(R,v)",
+    "p_i(P,w)",
+    "q_O",
+    "q_O(w)",
+    "q_O(x)",
+    "q_O(y)",
+    "s_I(R,v)",
+    "s_{2(h_N-m+2)}"
+  ]
+}

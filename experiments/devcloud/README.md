@@ -2,6 +2,8 @@
 
 ## 13 December 2026 (Shanghai)
 
+The [round forty-five build](20261213T040009Z-b6c607be/run.log) passed 4,154 jobs. [Source hashes](20261213T040009Z-b6c607be/source-sha256) cover OpticalCapacity and the umbrella. The [five axiom checks](20261213T040009Z-b6c607be/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. The prior TwistingRimPeriod import warning remains. [Discrete shells](20261213T035328Z-05155176/run.log) and [bounded radial density](20261213T035831Z-d7698666/run.log) passed their exact rational checks on separate snapshots.
+
 The [round forty-four build](20261213T032643Z-9af43f63/run.log) passed 4,153 jobs. [Source hashes](20261213T032643Z-9af43f63/source-sha256) cover WallMeasure and the umbrella. The [four axiom checks](20261213T032643Z-9af43f63/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. The build retains a pre-existing TwistingRimPeriod import warning.
 
 The [round forty-three build](20261213T030119Z-fe501132/run.log) passed 4,152 jobs. [Source hashes](20261213T030119Z-fe501132/source-sha256) cover StressInertia and the umbrella. The [four axiom checks](20261213T030119Z-fe501132/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. The existing TwistingRimPeriod import warning remains.

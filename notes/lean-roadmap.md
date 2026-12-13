@@ -1,5 +1,7 @@
 # Lean 4 formalization plan
 
+[Round forty-five](audit-20261212/round-forty-five.md) adds [OpticalCapacity](../InverseScattering/OpticalCapacity.lean). The [five checks](../experiments/devcloud/20261213T040009Z-b6c607be/lean-target-axioms.log) cover a centered square, cancellation against radiated energy, a single-body capacity threshold, the pocket bound and the final mass split. The PDE, integral estimates and integer enclosures are separate from these Lean proofs.
+
 [Round forty-four](audit-20261212/round-forty-four.md) adds [WallMeasure](../InverseScattering/WallMeasure.lean). The [four checks](../experiments/devcloud/20261213T032643Z-9af43f63/lean-target-axioms.log) cover the two-filter support implication, atom injection, a rank bound and injectivity of the two-mode block. The section identity, essential span, nonvanishing rows, analytic continuation and scattering geometry remain inputs or written arguments.
 
 [Round forty-three](audit-20261212/round-forty-three.md) adds [StressInertia](../InverseScattering/StressInertia.lean). The [four checks](../experiments/devcloud/20261213T030119Z-fe501132/lean-target-axioms.log) prove the paired-kernel inclusion, its dimension inequality, a six-dimensional obstruction with at most one invisible and two uncontrolled dimensions, and scalar weighted-energy absorption. The sign reversal, visibility bound for actual trace maps, analytic propagation and geometric conclusions still depend on paper proofs.

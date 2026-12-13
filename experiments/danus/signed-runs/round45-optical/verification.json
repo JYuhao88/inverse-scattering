@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statements and relevant arguments of facts 7eca3fedcb77add3 and 9d64e543f9821633 support the glued construction and mass bound; neither cited statement contains a prohibited conditional premise. For an individual obstacle, zero extension supplies the required charge and positive modulus inequality, and agreement on the unbounded common exterior gives vanishing on the boundary of the filled union even when pockets exist. The representation, continuous Newtonian potential, finite energy, and volume-capacity argument justify S >= 2^(1/3) pi > 3.958. The optical theorem has the correct sign and probability-sphere normalization, giving ||A||_2^2 <= S. The shell distributional identity and capacity averaging yield the first inequality. Under the stated transform positivity, the angular kernel has row integral m; the weighted Cauchy estimate and centered b_y identity give the claimed cancellation and second inequality. The numerical conclusion is conditional on the separate radial inputs, as stated: 1.61/3.958^2 < 0.103 and 0.667/3.958 < 0.169 imply the square-root term is less than 0.662, so the upper bound is less than 1.709 < 200/117. No errors, gaps, or hard-prohibition violations were found. Verification used text-only reasoning.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

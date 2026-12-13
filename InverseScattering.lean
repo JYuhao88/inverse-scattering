@@ -267,6 +267,7 @@ public import InverseScattering.OrdinateReflectionSupport
 public import InverseScattering.OrdinateRootPassage
 public import InverseScattering.OscillatoryBeltPairing
 public import InverseScattering.OuterSphereContinuation
+public import InverseScattering.OpticalCapacity
 public import InverseScattering.OutgoingPencil
 public import InverseScattering.ParabolicFocalChart
 public import InverseScattering.ParityGeneratorMatch

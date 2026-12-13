@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement supplies the geometric, spectral, normal-orientation and far-field conventions needed for its conclusions. Section I correctly isolates and retunes the two character eigenvalues while preserving the separated rectangle's strict inequalities. Section II preserves the two-mode spectral window and justifies convergence with the fixed perforated, nonresonant pocket. Section III supplies independent inner-wall controls and uniform local perturbation bounds to restore an exact double eigenvalue after attaching the auxiliary balls. Section IV supplies the additional estimates needed without mirror vanishing: the endpoint exponent 3/4 makes the curvature errors and squared H1 lift costs decay with positive exponent 1/2, and the exterior uniqueness argument then yields convergence of the full complex DtN pairings. Section V consequently preserves the determinant-zero argument. T symmetry makes every translation block scalar; the resulting rank-one symmetric mode matrix with indefinite imaginary part has the stated real-congruence normal form, common complex kernel, and nonsingular real pencils of inertia (3,3). The layer uniqueness argument establishes rank two of B. The symmetry argument verifies the strict one-wall certificates, excludes nonzero derivative-stable fields, and rules out equal plane-wave scattered far fields. Dilation and real basis normalization give every prescribed k>0. The cited facts 6c2b255c88018376, ae5886f163a6a24d, 1fcdca391a4cf41d and 51bb18523272d2b3 were checked against their fact-graph texts; their uses are consistent and their statements introduce no prohibited unproven conditional premises. No external-paper citations require retrieval. No hard-prohibition violations, critical errors or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
