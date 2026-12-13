@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement specifies its hypotheses and notation. The cited facts 9d71444d41fcc25a and 6bc78663d829f49a were inspected: their spectral-frame, reduced-lift, and exterior shape-differentiation methods support the uses here, and neither statement contains a prohibited unproven conditional premise. The proof supplies the extension to an arbitrary finite interior cluster and justifies local analytic parameter dependence, including the outgoing spherical boundary operator. Green's identity gives the stated reduced source and cluster-matrix derivative. The wall derivative formula has the correct signs; curvature terms vanish when F=0, and frame changes contribute only finite rank. Cauchy uniqueness and the nondecaying incident wave justify the nonzero phase-gradient patch. The scaled lift bounds, half-space uniqueness, and Green pairings establish the localized limits with opposite normal-derivative signs. Reciprocity and the remote-sphere bounds justify the O(e^4) imaginary pairing estimate. In the relative-phase derivative the two real contributions add with the displayed coefficient. Separated profiles give nonzero diagonal limits, while pairings between distinct points vanish after normalization, proving arbitrarily large rank. Finite-rank perturbations and restriction to any finite-codimensional speed space preserve infinite rank. No external-paper citations require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

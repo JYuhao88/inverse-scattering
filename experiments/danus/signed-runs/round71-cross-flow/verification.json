@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequentially, local tangency gives vanishing traces of all iterated flow derivatives on the closure of the nonzero-jump set, while matching Cauchy data give harmonic gluing on its complement. These facts justify the H1 regularity and cancellation of all wall terms without an assumption on the edge of that set. The transformed coefficient matrix and differentiated flux equations are correct for arbitrary real B. The energy estimate and shrinking-ball induction yield the asserted factorial bounds; the pullback integral identities then establish real analyticity in H1 on compact parameter intervals. The distributional Laplacian has precisely the stated jump support, and its transformed support, together with analytic continuation of test pairings, proves invariance for every real flow parameter. Applying this result to translations rules out nonempty planar support. Compact invariance confines support to the fixed space in the stated expansion case, which is contained in an affine plane. The statement is self-contained. Cited fact 11e4343a1cdfa640 was checked: it supplies methodological context, has no prohibited conditional premise, and its additional radiation hypotheses are not imported into this independent proof. No external-paper references require checking, no hard prohibition is triggered, and no radiation assumption is used.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

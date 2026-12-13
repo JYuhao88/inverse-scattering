@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 correctly applies 1e1d22365b4cf6f6 and the smooth-center arguments of 8199038135a27bfb to obtain the limiting second modes, the support restrictions, and a nonempty normal jump supported on Y; ea57f388cd156bf8 then gives affine spanning. Step 2 correctly derives power boundedness, a fixed point, and the neutral/stable decomposition. The boundary nonflatness argument cited from Step 1 of 6bd9767f74e71dd8 applies to the smooth Dirichlet boundary here. Step 3's weighted Taylor expansion accounts for the polynomial growth of the unipotent factor and the recurrent neutral rotations. Its derivative argument supplies regular tangency subpatches, and continuity followed by ea57f388cd156bf8 excludes every stable block. Recurrence then proves T(Y)=Y and the asserted spectral conditions. Step 4 establishes the required connectivity using the second-eigenvalue variational principle, justifies the outgoing comparison by the vanishing source pairing, and excludes both unequal overlapping domains and disjoint interiors; the latter uses the common factor beta in [0,1] from 1e1d22365b4cf6f6. Step 5 establishes local strong potential convergence off Y, converts vanishing defects into T(Y) contained in Y, and obtains the uniform statements by compactness. The directly cited fact statements were checked for applicability and prohibited conditional premises; none were found. The comparison with b632fc89e54f968d is accurate. No external-paper citations require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

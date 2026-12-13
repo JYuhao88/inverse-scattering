@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified all five proof steps in textual order. The statement is self-contained. The cited facts 1e1d22365b4cf6f6, 8199038135a27bfb, ea57f388cd156bf8, and the local boundary argument in 6bd9767f74e71dd8 supply the limiting fields, support and jump identities, affine-flow obstruction, and boundary nonflatness in the required smooth setting. Their statements contain no prohibited unproven conditional premises. The comparison with b632fc89e54f968d is accurate. Power boundedness supplies the fixed point and neutral spectral structure; the weighted Taylor argument, including unipotent factors and neutral coordinates, establishes tangency and excludes every stable block. The isometry argument correctly handles full-wall support, overlapping interiors, and disjoint interiors meeting along a jump patch. Local strong convergence away from the limiting support justifies the defect-to-invariance implication and the compact-family uniform conclusions. No external-paper citations require checking, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

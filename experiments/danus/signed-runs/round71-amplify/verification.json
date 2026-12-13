@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Checked sequentially, all four cited facts have applicable hypotheses and contain no prohibited conditional premises. For a ball, fa72337437eacbb6 supplies eventual strict containment and the limiting frequency; the rank-two linear normal derivatives and rotational invariance give the asserted nonparallelism for every nonzero coefficient pair. Facts 1e1d22365b4cf6f6 and 9b94add94ea1cd6c yield subsequential strong H1 convergence, bounded phase coefficients, and convergence of the outer potentials and physical fields. Finite-dimensional projection and the fixed trace theorem then imply h_n tends to zero. Nonparallelism supplies a fixed combination with positive limiting outer pressure and positive inward eigenfunction slope. The normal-segment estimate, integrated with bounded collar Jacobians, bounds its local negative-region volume by C h_n. The normalized combination satisfies every hypothesis of d55c355bb676aa0f, giving exponential suppression of the positive outward boundary derivative measure. Distributional convergence of the outer-field boundary sources gives a strictly positive limit after division by s_n, proving the exponential upper bound for s_n and excluding infinitely many zero h_n. The stated subsequence contradiction makes the constants uniform. Finally, injectivity of the physical-phase coefficient map and Cauchy-Schwarz give the required lower bound for every unit complex phase. No errors, gaps, or hard-prohibition violations were found; no external-paper citations require retrieval.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

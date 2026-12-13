@@ -1,0 +1,19 @@
+{
+  "accepted": true,
+  "fact_id": "ea57f388cd156bf8",
+  "undefined_symbols": [
+    "(m,i)",
+    "B_u",
+    "B_{2R}",
+    "G_m(r)",
+    "G_m(r_m)",
+    "G_{m-1}(u)",
+    "G_{m-i}(u)",
+    "H_m+R_m",
+    "H_{m+1}",
+    "H_{m-i}",
+    "N+",
+    "N>=1",
+    "r_{m-1}"
+  ]
+}

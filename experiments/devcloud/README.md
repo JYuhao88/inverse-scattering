@@ -2,6 +2,8 @@
 
 ## 14 December 2026 (Shanghai)
 
+The [round seventy-one build](20261213T204645Z-c2de9d1a/run.log) passed 4,180 jobs with the existing TwistingRimPeriod import warning. The [four PolarTransmission axiom reports](20261213T204645Z-c2de9d1a/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound. [Source digests](20261213T204645Z-c2de9d1a/source-sha256) identify the checked source.
+
 The [round seventy build](20261213T200832Z-1157b9dd/run.log) passed 4,179 jobs with the existing TwistingRimPeriod import warning. The [three CriticalShell axiom reports](20261213T200832Z-1157b9dd/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound. [Source digests](20261213T200832Z-1157b9dd/source-sha256) identify the checked source.
 
 The [round sixty-nine build](20261213T193105Z-739202d8/run.log) passed 4,178 jobs with the existing TwistingRimPeriod import warning. The [five NodalTransfer axiom reports](20261213T193105Z-739202d8/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound. [Source digests](20261213T193105Z-739202d8/source-sha256) identify the checked source.

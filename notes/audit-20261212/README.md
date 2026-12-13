@@ -1,6 +1,8 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[第七十轮报告](round-seventy.md)汇集[临界谱与静态收缩、远场实投影](round-seventy-critical.md)、[漏掉壁片的谱代价与回转刚性](round-seventy-cauchy.md)、[真实近同测和双相激发](round-seventy-pressure.md)、[固定外壁的证书裕量坍缩](round-seventy-counter.md)。[证明图](index.html#fa72337437eacbb6)可查分支依赖。尚无精确反例或一般证明。
+**后续进展**　[第七十一轮报告](round-seventy-one.md)汇集[真实有限角阶精确匹配](round-seventy-one-tail.md)、[符号失配与局部通道](round-seventy-one-amplify.md)、[相位分离与二重计数](round-seventy-one-phase.md)、[真实散射极点](round-seventy-one-poles.md)和[光滑仿射收缩](round-seventy-one-cross.md)。[依赖图](index.html#3a83e58ffa58a529)标明接受记录，未入图的解析前提另在报告中列明。全角唯一性未决。
+
+[第七十轮报告](round-seventy.md)汇集[临界谱与静态收缩、远场实投影](round-seventy-critical.md)、[漏掉壁片的谱代价与回转刚性](round-seventy-cauchy.md)、[真实近同测和双相激发](round-seventy-pressure.md)、[固定外壁的证书裕量坍缩](round-seventy-counter.md)。[证明图](index.html#fa72337437eacbb6)可查分支依赖。尚无精确反例或一般证明。
 
 [第六十九轮报告](round-sixty-nine.md)汇集[正问题估计与三次容差](round-sixty-nine-energy.md)、[有效势传递](round-sixty-nine-transfer.md)、[弱闭包与几何构造](round-sixty-nine-realize.md)和[未入图的有效势秩论证](round-sixty-nine-potential.md)。[证明图](index.html#7f185863ab2ca083)中的稠密性为条件性节点。一般唯一性未决。
 

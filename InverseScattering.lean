@@ -316,6 +316,7 @@ public import InverseScattering.PolarOpticalBound
 public import InverseScattering.PolarReceiverGap
 public import InverseScattering.PolarSpikeReflection
 public import InverseScattering.PolarSpikeTip
+public import InverseScattering.PolarTransmission
 public import InverseScattering.PolynomialMeridianSupport
 public import InverseScattering.PolynomialMeridians
 public import InverseScattering.PolynomialRadiusNodal

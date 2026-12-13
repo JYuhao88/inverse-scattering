@@ -1,0 +1,4 @@
+'InverseScattering.sign_depth_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.sign_layer_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.polar_quotient_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.polar_one_direction_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]

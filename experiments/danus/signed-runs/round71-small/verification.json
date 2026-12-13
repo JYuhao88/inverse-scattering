@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained and the proof is correct. Checked sequentially: the convex approximations give (Delta+t)v >= 0 and (Delta+t)v >= (partial_nu f)dS; positivity then gives domination of the positive boundary measure. The cited fact 1e1d22365b4cf6f6 contains this truncation argument, and its statement has no prohibited conditional narrowing. Testing the weak eigenfunction equation with chi^2 v gives the stated cutoff identity. The whole-space Sobolev inequality bounds the potential term by C K^2 h^(2/3) times the cutoff energy, allowing uniform absorption. Normalization bounds E(b'). With D=b'-a'', the number of good layers is at least (D-2/A^2)/l-2, so choosing A sufficiently large gives a positive multiple of 1/sqrt(h). Every small cube in a good layer has a zero set of at least half its volume, making the stated Poincare estimate applicable. Together with absorption, this yields a uniform strict energy contraction on each good layer; monotonicity handles all other layers. Iteration gives the claimed exponential energy decay. The same zero-set Poincare estimate on C_a'' gives local L2 decay. The distributional identity (Delta+2t)v^2=2|grad v|^2 makes the four-dimensional lift subharmonic, and its mean-value estimate gives the supremum bound on C_a' after adjusting the exponent. Finally, a nonnegative smooth cutoff equal to one on C_a bounds mu(C_a) by the local L2 norm through the distributional equation. All quantitative constants depend only on a, b, K. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

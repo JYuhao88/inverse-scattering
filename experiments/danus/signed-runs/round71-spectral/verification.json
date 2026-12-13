@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The uniform ground-state gap follows from compactness of three orthonormal modes, the vanishing gradient-defect identity, and the two-nodal-domain property proved by restriction and unique continuation. The coercivity argument correctly removes the ground state and the entire second eigenspace; the exterior-volume penalty is absorbed using the three-dimensional Sobolev inequality. Exterior normal integration yields the stated trace estimate without uniform regularity assumptions on Q. Green's formula, this trace estimate, and the ground-state gap give the quantitative projection bound and the one-sided lower bound for t. The final normal-segment inequality gives the collar-volume estimate by Young's inequality and integration with bounded collar Jacobians. The statement is self-contained, and no prohibited justification occurs. Fact 1e1d22365b4cf6f6 was checked: its statement contains no prohibited conditional narrowing, and the present proof independently establishes the compactness argument without importing its scattering hypotheses. No external-paper citation requires verification. No critical errors or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

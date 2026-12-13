@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified all five proof steps in textual order. The statement is self-contained. Checked the statements and relevant proofs of f5358db687d47097, 89eb9402a59817d6, and 62ff943d2e948480; their hypotheses and conclusions support the uses made here, with no prohibited conditional premise in their statements. The collar system and finite-order transmission lift justify the required field and Cauchy-data control. The geometric realization supplies exact full multiplicity two, the topology, and uniform convergence on the auxiliary zero sets. The projection identities, bounded jump coefficients, full core eigenspace orthogonality, and limiting energy equality establish strong H^1 convergence and the actual excitation coefficients. Fixed-stage scattering continuity justifies the continuous observables. The cutoff construction preserves all face signs, so Poincare-Miranda gives every sufficiently small target exactly at arbitrarily late stages. An additional independent weight ensures distinct complete far fields, and orthogonal projection gives the asserted lower bounds for both phase singular values. The fixed collar supplies the uniform positive boundary separation. No external-paper citations requiring retrieval or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

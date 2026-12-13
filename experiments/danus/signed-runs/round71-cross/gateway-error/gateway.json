@@ -1,0 +1,27 @@
+{
+  "accepted": false,
+  "verdict": "error",
+  "error": "HTTP Error 500: Internal Server Error",
+  "undefined_symbols": [
+    "(y,v)",
+    "D_{−n}",
+    "F_1+i",
+    "P_y",
+    "P_y(v)",
+    "P_{h,R_0^n y}",
+    "P_{h,y}(v)",
+    "P_{i,y}(v)",
+    "V<=1",
+    "V_J(Tx)",
+    "V_X",
+    "V_{I_n}",
+    "V_{J_n}",
+    "c_i",
+    "mu_D",
+    "mu_I",
+    "mu_X",
+    "mu_X(total)",
+    "mu_{I_n}",
+    "mu_{J_n}"
+  ]
+}

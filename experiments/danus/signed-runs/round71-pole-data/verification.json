@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Checked sequentially: bilinear resolvent symmetry and annihilation of W legitimately transfer the assumed projected estimate to the full forced field. The flux identity has the stated sign and gives the far-field L2 bound. Since the forcing and obstacle lie inside B_S, interior estimates on a fixed exterior annulus give a uniform trace bound; the spherical Hankel coefficient relation, addition formula, and factorial decay of the inverse Hankel weights yield the claimed pointwise bound with the stated logarithmic truncation. Both bilinear Green identities have the correct evaluation directions, constants, and incoming-wave sign, and the assumed bound on A controls their remaining pairing. The definition of M bounds below every complex combination of Re U and Im U with unit coefficient vector. If the restricted polar-output span has dimension at most one, the chosen orthogonal combination produces an admissible annihilating source and forces M <= C' r^(-1/2) log(1/r)/log log(1/r). At the proposed radius the right-hand side is (2C'/sqrt(C0) + o(1))M, giving a contradiction for sufficiently large fixed C0 and then sufficiently large M. All estimates use only fixed exterior annuli, the stated far-field bound, and the uniform resolvent hypothesis, so no obstacle shape or pole multiplicity assumptions are introduced. The statement is self-contained, no hard prohibition is triggered, and there are no external-paper or fact-graph citations requiring reference checks.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

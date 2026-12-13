@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified all six proof steps in textual order. The statements of facts 1e1d22365b4cf6f6, c955d22a63f4493a, 9b94add94ea1cd6c, and the relevant spherical DtN argument in e2a17f5d80e69bb7 support their uses; no cited statement contains a prohibited conditional premise. Step 1 establishes spectral convergence, the ground-state gap, phase-frame compactness, and coefficient bounds. Steps 2–3 correctly identify the actual outgoing resolvent and obtain uniform form estimates and O(M_n^{-1}) coupling without moving-wall trace constants. Step 4 proves uniform invertibility on the complement using potential-based test approximations, outgoing flux, and the second-eigenvalue variational bound. Step 5 yields exactly two determinant zeros counted with multiplicity, within O(M_n^{-2}) of k_n², with genuine poles strictly below the real axis. Step 6 correctly converts this count into residue ranks: the left and right resolvent identities ensure rank two for the residue at an order-two pole and containment of the highest-coefficient range. The contour integral establishes that the sum of residues spans the entire two-dimensional principal range and gives the asserted O(M_n^{-1}) graph bound. No external-paper citations require retrieval, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
