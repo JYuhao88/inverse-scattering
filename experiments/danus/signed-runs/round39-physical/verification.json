@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially using text-only reasoning. The layer representation, one-sided regularity argument, Green identities, and parity signs establish wall independence, the pressure symmetry component, and equations (1) and (2). The quadratic uniqueness argument is valid: the span of the two complex rank-one tensors contains no positive definite matrix, yielding an annihilating quadratic with nonzero radiation moment; one nonzero row then determines the real complex structure. Nonvanishing of N and injectivity on its complex-structure plane require only W nonzero and positive semidefinite, so rank-one W is covered. The momentum identity selects the sign of z, and equation (2) fixes the remaining complex scale. The polynomial sequences establish independence of evaluation from the angular moment constraints, giving the stated exact ranks and truncation bounds. The final bilinear identity and congruence argument establish the conditional definiteness and conjugate-null-line conclusions. Checked both cited facts, f61e7c063d121eae and 2b841f2bb4883df0: their relevant identities and sign conventions apply, and neither statement contains a prohibited residual-narrowing premise. The momentum identities restrict to the specified two-dimensional span; its being the full eigenspace is unnecessary, including for conjugate variations. No external-paper references require retrieval, and no hard-prohibition violations were found. All conclusions remain necessary tests, as stated.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

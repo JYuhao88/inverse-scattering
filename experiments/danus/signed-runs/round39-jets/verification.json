@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially by text-only reasoning. Step 1 correctly removes the incident terms, obtains R_N(p,q)=Ap+S(Wq), and establishes factorial smoothing on the selected azimuthal frequencies. The incident-removal calculation in cited fact f48a5fbdf1c77df3 was checked directly; that calculation requires only one wall, and the fact's statement contains no prohibited residual-narrowing premise. Step 2 correctly identifies each Hankel rank with the corresponding rational degree, proves joint rationality when both ranks are finite, and excludes separate-degree sum one using the antipodal identity. Step 3 constructs disjoint trial families, respects the quotient by constants, and gives the stated dimension and frequency bounds. Step 4 obtains exponential coefficient control from local complex estimates; the N/log N margin accommodates the fixed poles of the inverse minors and removes contamination from the other family. Factorial approximation errors can be absorbed, and choosing B after the extraction constant makes the scattering correction sufficiently small. Min-max then gives the claimed singular-value indices for R_N, and boundedness of the boundary-to-far-field map transfers the bound to J_N. Arbitrary fixed l in the nonrational case implies the asserted rank limit. Fixed invertible column changes preserve the estimates up to constants. At a nested match, continuation identifies the physical totals, while independence of their real phases and shell multiplicity two justify the assertion for any real shell eigenbasis on each wall. The statement is self-contained, no external-paper references require lookup, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

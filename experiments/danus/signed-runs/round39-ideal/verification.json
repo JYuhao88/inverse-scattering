@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Degree reduction and duality identify the cokernel with V*, and analyticity on connected K makes evaluation at every interior point cyclic. The determinant argument then identifies the maximal-minor ideal with the annihilator, giving the Helmholtz relation and colength r, including the zero-dimensional cases. The finite Taylor-functional argument correctly identifies the far-field, interior-residual, and local minor ideals: the assembly construction extends to entire Helmholtz incidences, polynomial multipliers capture all finite jets, and the exponential twist correctly aligns derivatives at the chosen interior point. Characteristic-polynomial relations and Nakayama's lemma justify passage from truncated ideals to actual germ ideals. The joint generalized-eigenspace decomposition establishes the local length formula. All three cited facts were read and checked; none contains an unproven residual-narrowing premise. The reference to 6e74cf564a641b3b is explanatory and does not import its additional geometric hypotheses. Fact 6f7c0cfc0fd83ef8 supplies the frequency-increment inclusion needed for equality with the full frequency-angle length at real matches. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

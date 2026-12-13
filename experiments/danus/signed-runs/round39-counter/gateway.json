@@ -1,0 +1,28 @@
+{
+  "accepted": true,
+  "fact_id": "d2377f7bf4583cf4",
+  "undefined_symbols": [
+    "A_A",
+    "R_ij",
+    "U_A",
+    "W_ij",
+    "Y_A",
+    "Y_C",
+    "Y_D",
+    "Y_E",
+    "Y_i",
+    "Y_iY_j",
+    "Z_nY_i",
+    "dS_x",
+    "gY_i",
+    "hY_i",
+    "j_{l'}",
+    "kt_c",
+    "rj_l",
+    "rj_{l'}",
+    "sY_A",
+    "sY_B",
+    "sY_j",
+    "t_c"
+  ]
+}

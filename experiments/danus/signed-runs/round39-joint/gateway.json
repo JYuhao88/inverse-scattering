@@ -1,0 +1,22 @@
+{
+  "accepted": true,
+  "fact_id": "808381ae3660da35",
+  "undefined_symbols": [
+    "G_2",
+    "G_i",
+    "N>=1",
+    "P_+(T)",
+    "P_i",
+    "U_i+Q(T)",
+    "U_i+bar(alpha)",
+    "V_{i,Q}",
+    "V_{i,p}",
+    "X_i",
+    "Y+",
+    "Y_{i,Q}",
+    "Y_{i,p}",
+    "Y_{i,r}",
+    "g_{i,p}",
+    "m_L"
+  ]
+}

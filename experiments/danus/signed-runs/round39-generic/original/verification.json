@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The mathematical argument checks out under the hypotheses imported from e81a033e2a8219dd. In textual order, finite local length supplies the lower bound needed for compactness of normalized families; the polynomial-ratio argument covers their limits by complex families of dimension at most two; induction on complex dimension and Fubini justify generic triples; and the leading-monomial argument proves b(b-1)/2 <= l, giving the stated number of ideal generators through analytic evaluation determinants and Nakayama. The two cited facts were read and support their uses, with no P3 chain defect in their statements. No external-paper references require verification. However, the candidate statement fails the mandatory self-containedness requirement P6, so the strict verdict is wrong.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement, sentence beginning 'Use the fixed k>0 connected-K no-exposed-common-patch assembly and hypotheses of e81a033e2a8219dd'",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The statement imports the obstacle assumptions and assembly geometry from another fact without listing them. In particular, it does not specify the distinct bounded nonempty connected smooth sound-soft domains with connected exteriors or define K and the exposed common wall set. Reading the cited facts resolves these omissions for checking the proof, but does not satisfy the required self-contained statement contract."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "Expand the statement's opening setup: specify distinct bounded nonempty connected smooth sound-soft domains D1,D2 in R^3, their connected exteriors Xi=R^3\\overline{Di}, fixed k>0, the unbounded component G of X1 intersect X2, and connected K=R^3\\overline{G}. Require that boundary(D1) intersect boundary(D2) intersect closure(G) contain no relative open patch of either wall. Define A using the outgoing Dirichlet scattering solutions, define J_zeta as the ideal of all observation germs in O_{Z,zeta}, and define each local length as dim_C(O_{Z,zeta}/J_zeta). Keep e81a033e2a8219dd as the supporting citation for finite support and finite lengths. No change to the sampling or generator-count argument is otherwise needed."
+}

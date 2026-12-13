@@ -1,0 +1,14 @@
+{
+  "accepted": true,
+  "fact_id": "d58b0e1fdba89e6a",
+  "undefined_symbols": [
+    "D_N+1",
+    "D_N+c",
+    "L+",
+    "M+",
+    "N+",
+    "h_{r+j}",
+    "h_{r+j}(u)",
+    "s_{floor(n+l N-C N/log N)}"
+  ]
+}

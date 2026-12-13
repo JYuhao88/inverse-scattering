@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification establishes the upper bound by min-max, the local lower bound by the radiating column's polynomial-annihilator property and the trace-free commutator estimate, and uniform comparison on compact parameter sets by compactness. For m=2, frame invariance and uniform four-column independence establish comparison with the distance to the exponential parameter. Both cited facts were checked in the fact graph; their hypotheses apply and their statements contain no prohibited conditional premises. No external-paper citations require verification, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

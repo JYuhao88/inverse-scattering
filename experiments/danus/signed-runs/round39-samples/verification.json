@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms that fact 6f7c0cfc0fd83ef8 supplies isolated matching parameters and the local power lower bound under the stated obstacle assumptions. The Taylor approximation then proves compactness of the normalized family, including its limits at singular matches, and analyticity and nonvanishing of every limit. The polynomial relations among projective Taylor coordinates and the explicit analytic hypersurface covering argument give countably many analytic families of dimension at most the parameter dimension. The observation-derivative argument covers their common-zero incidence sets by manifolds of strictly smaller dimension than the observation-tuple space. Their projections have measure zero, and compactness supplies the uniform positive sampling constant. The countable intersection over frequency bands establishes the quadruple assertion. For the additional connected-K assembly, the kernel bound and exterior-power identity compare maximal minors with the smallest singular value uniformly on the direction sphere. The germ-ideal equality in e81a033e2a8219dd gives both norm inequalities using finitely many observations locally; compactness globalizes them. Fact b275ef9881d58be2 supplies the comparison with rho. The cited fact statements and assembly definitions were checked for applicability and conditional-premise defects. No external-paper citations or hard-prohibition violations occur, and no computation is required.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

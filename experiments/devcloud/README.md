@@ -2,6 +2,10 @@
 
 ## 13 December 2026 (Shanghai)
 
+The [combined round thirty-nine build](20261213T010821Z-5e9b6114/run.log) passed 4,147 jobs. [Source hashes](20261213T010821Z-5e9b6114/source-sha256) match ShellRankVariation, AffineLayerRank and the umbrella. The [seven axiom checks](20261213T010821Z-5e9b6114/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound. The earlier umbrella checksum below predates the second import.
+
+The [initial round thirty-nine build](20261213T005535Z-ca46c26a/run.log) passed 4,146 jobs. [Source hashes](20261213T005535Z-ca46c26a/source-sha256) cover AffineLayerRank and the umbrella. The [five axiom checks](20261213T005535Z-ca46c26a/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. The first run 20261213T005106Z-336abb5e checked three lemmas. The combined run 20261213T005427Z-fc899d90 passed before correcting a deprecated import. The existing TwistingRimPeriod import warning remains.
+
 The [combined round thirty-eight build](20261213T002953Z-e8207d49/run.log) passed 4,145 jobs. [Source hashes](20261213T002953Z-e8207d49/source-sha256) cover TransverseRadiation, SupportCapTransport and the umbrella. The [eight axiom checks](20261213T002953Z-e8207d49/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. The [first build](20261213T002153Z-45706f50/run.log) covered only the first new module and has its own [five checks](20261213T002153Z-45706f50/lean-target-axioms.log). Its umbrella hash predates the second import. The existing TwistingRimPeriod import warning remains.
 
 The [round thirty-seven build](20261212T235926Z-3d63b532/run.log) passed 4,143 jobs. [Source hashes](20261212T235926Z-3d63b532/source-sha256) cover RadiationSkew and the umbrella. The [five checks](20261212T235926Z-3d63b532/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. The existing TwistingRimPeriod import warning remains.

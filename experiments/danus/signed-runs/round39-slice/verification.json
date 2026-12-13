@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained and the proof passes sequential verification. The point-trace matrices belong to the finite-dimensional image of the shape derivative, and their signed sum has the required inertia and two-dimensional kernel. Independence of the three quadratic products on that kernel justifies the correcting controls and analytic implicit-function construction. The compatible Eulerian derivatives yield the stated column variation modulo all old columns. Fact d8cd081e213bc6e6 supplies infinite rank for every nonzero polynomial pair, including after the finite-codimension restriction and finite-dimensional quotient used here. The maximal-rank argument, openness, polynomial-minor density and Baire intersection justify simultaneous choices at every order. The finite-span construction accommodates arbitrary finitely many real linear constraints, and compactness gives the uniform directional lower bounds for several parameters. Block elimination establishes linear growth of all initially vanishing singular values. Analytic Gram determinants give the countable exceptional set, and the shifted first derivatives exclude every matching complex exponential. The cited facts 80a771e1a8611494, f455d6abcfcc4b74 and d8cd081e213bc6e6 were checked against their uses; their statements contain no prohibited conditional premises. There are no external-paper citations requiring retrieval and no hard-prohibition violations.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

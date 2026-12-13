@@ -1,0 +1,5 @@
+'InverseScattering.affine_three_minors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.affine_nonsingular_minor' depends on axioms: [propext, Quot.sound]
+'InverseScattering.shifted_wedge_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.physical_frame_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.physical_frame_column' depends on axioms: [propext, Classical.choice, Quot.sound]

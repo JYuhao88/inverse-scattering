@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained and the proof passes sequential verification. The opening geometry identifies the exposed second-wall boundary of the chosen room without imposing conditions on hidden contacts or cavities. Step 1 correctly derives the boundary interpolation estimate from the harmonic lift, the nonnegative side term in the frequency identity, and submean estimates; its wall estimate and shrinking-scale iteration are valid. Step 2 establishes the exterior bounds and room normalization, and the Lipschitz boundary compactness argument proves the boundary lower bound under orthogonality to the full Dirichlet eigenspace, including the zero-dimensional case. Step 3 correctly performs separate iterations for the two physical fields and produces a mismatch at polynomially small distance from the common-exterior boundary. Step 4 uses the Lipschitz geometry to obtain logarithmically many propagation steps and the explicit Hankel expansion to convert the shell lower bound into (1). Step 5 supplies the required spherical Bessel estimates and correctly applies the codimension bound and singular-value variational principle to both finite polynomial spaces and the full compact operator. The cited facts ca0fab4b1afd114f, 1cc3efa01013b6d9, and 399cdf7cc282d580 were checked: their proofs contain the methods and estimates invoked, and their statements introduce no prohibited conditional premises. No external-paper citation requires checking. No hard-prohibition violation, critical error, or gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

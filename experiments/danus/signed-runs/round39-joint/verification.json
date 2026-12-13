@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement specifies its hypotheses and operators. Fact fc89a6590b1c0f9b applies to the same-data kernel on every stated room and supplies its injective realization in the Dirichlet eigenspace and h_L <= m_L - 2. The spherical-symbol quotient, incident-term subtraction, and differentiated radiation formulas are valid; the relevant formulas are justified in 7448d74a6d0b2930 without requiring its separate Lipschitz-room hypothesis. Cancellation of the outgoing contributions proves independence from alpha. The aperture argument places the constructed fields and their conjugates in the room's decaying kernel, and continuation together with the nonzero far field proves injectivity. The mixed trace kernel maps complex-linearly and injectively into Y intersect conjugate(Y). Conversely, equality of the two representations extends to both exteriors; uniqueness of the incoming/outgoing decomposition gives the mixed pair (r^sharp,p), with the signs and incident-subtraction constants as stated. This proves surjectivity and b_N = dim(Y intersect conjugate(Y)). Consequently dim(Y + conjugate(Y)) = 2t_N - b_N <= h_L, and b_N <= t_N. The real-dimension interpretation and the m_L = 3 and m_L = 2 conclusions follow, including exhaustion by a conjugation-invariant line in the former case. The physical-density assertion is supported by d2bdc43b5f38550b and the smooth-wall normal recursion described in 7448d74a6d0b2930. All three cited facts were read; their statements contain no prohibited residual-narrowing premises. No external-paper citations require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
