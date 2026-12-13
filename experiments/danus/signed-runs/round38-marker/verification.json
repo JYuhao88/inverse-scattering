@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The P7 perturbation preserves the first-order tuning constraints and cannot cancel the nonzero even radiation response. The central-moment derivatives and fourth angular harmonics establish the asserted exact isometry groups separately for both solids. At fixed nonzero epsilon, the selected eigenvalues are simple within their respective quarter-turn sign subspaces, so the second implicit-function argument applies despite their equality across subspaces. Quarter-turn covariance suffices for the force, alternating, optical, and exponential-exclusion conclusions after reflection symmetry is removed. On each seed wall the radiation energy is positive definite on the five-dimensional modal space, whereas the layer far-field norm vanishes there. The supplied continuity argument therefore gives the uniform strict energy separation for any prescribed L, including all complex combinations of the final modes. The genuine-match energy identity and frequency scaling are consistent. The cited facts 7e55f86d2d668e5d, 1328372b99243997, and 7398b71451c19f37 were checked, together with the supporting gluing fact 0dc654d69ca030ca; their relevant hypotheses and conclusions fit these uses. No prohibited conditional premises, substantive problem-statement citations, or unsupported external-paper references were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

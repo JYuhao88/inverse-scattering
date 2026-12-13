@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Rellich uniqueness, a support-point normal patch, and boundary Cauchy uniqueness establish positivity of sigma; single-layer injectivity and finite-dimensional compactness establish the positive interior norm minimum. The jump identity for S_v minus the directional derivative of S_w has the stated boundary value and far field, yielding sigma <= (B+k) tau for every normalized complex returning direction. The gluing implication excludes common complex exponential matches. Uniform elliptic estimates on pulled-back shells give subsequential smooth convergence of normalized modes without requiring a continuous eigenbasis or constant multiplicity. Consequently tau tends to zero and B stays bounded; absence of reference modes is handled by the same compactness argument. The supplied spherical Hankel series estimates justify operator-norm continuity and the compact remainder of the outgoing spherical Dirichlet-to-Neumann map. The coercive-form/Fredholm argument then establishes continuity of exterior solutions and far fields, giving a uniform positive lower bound for sigma. Together these bounds prove the neighborhood conclusion. The cited facts 7583b82b5a275269 and e452c334e7049cdf have the required meanings and no prohibited conditional premises. The proof of 7e55f86d2d668e5d supplies the degree-two spherical seed and its vanishing radiation. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct and was checked in textual order. Zero Cauchy data on an open boundary patch permits local zero extension; regularity and unique continuation for the constant-coefficient Helmholtz equation then establish density of the nonzero normal derivative, on either side and for complex fields. The boundary Hessian decomposition and tangential divergence formula give (1) with the stated signs. The cap tests imply that b is orthogonal to the largest-eigenvalue eigenspace. The exponential test then has a nonnegative integrand, strictly positive in its bracket throughout the cap, forcing all cap normals into that eigenspace. If the eigenspace were proper, a nonzero constant orthogonal vector would generate an unbounded straight line in the compact maximum-height subset of the wall, a contradiction. Thus H is scalar and b is zero. The real rank, the complex rank for constant-phase real solutions, and the derivative-stable-space dimension bounds follow as stated; the argument extends to every n >= 2. No external-paper or fact-graph citations require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

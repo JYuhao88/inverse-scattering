@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct under the explicitly incorporated assembly hypotheses of d2bdc43b5f38550b. All three cited facts were read and checked for applicability and unproven conditional premises; none was found. In paragraph 1, exterior uniqueness and common amplitude equality identify the amplitude kernel V with the simultaneous wall-trace kernel. Consequently N=V intersect conjugate(V). The continuation and radiation argument in e96cf95dd55f35f2 places the intersection of the two room images in the injective image of N, yielding m_R >= 2r-p. Its bound 2s+b(s) <= r also implies 2p+b(p) <= r because p <= s and b is nondecreasing. In paragraph 2, conjugation invariance supplies a nonzero real F in N. The rank-eight theorem 80bc58128ff98bc0 gives r-s >= 8, hence p <= r-8. The cyclic derivative space contains nine independent functions and is conjugation invariant. The Helmholtz identity excludes entirely real joint derivative eigenvalues; a real linear combination avoiding their finitely many imaginary-part hyperplanes has no real eigenvalues. Conjugate pairing therefore makes this cyclic dimension even, proving r >= 10 and full doubling for r <= 9. In paragraph 3, independence of distinct exponential frequencies restricts real elements of N to paired axes. The rank-eight theorem makes projection onto the axes where a^T H a is nonzero injective on the real form of N, proving p <= 2n_H. Five homogeneous linear constraints on the six-dimensional space of real symmetric matrices give p <= 2max(l-5,0). Since 2l <= r, this proves full doubling for r <= 11; a conic containing all axes gives n_H=0 and the same conclusion. No external-paper citations require retrieval, and no hard-prohibition violations were identified.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

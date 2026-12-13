@@ -1,6 +1,8 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[第三十七轮报告](round-thirty-seven.md)给出[单壁交替型](round-thirty-seven-skew.md)、[三阶形变及同时满秩](round-thirty-seven-control.md)、[平移检验的共同核](round-thirty-seven-directions.md)、[单实模态与角密度代价](round-thirty-seven-cost.md)、[跨室维数与非平面入射反例](round-thirty-seven-room.md)、[抽象传递反驳](round-thirty-seven-fighter.md)。真实稳定线是否可能仍未解决。
+**后续进展**　[第三十八轮报告](round-thirty-eight.md)给出[任意接触的两壁拼接和高重数界](round-thirty-eight-assembly.md)、[整簇不辐射邻域](round-thirty-eight-transverse.md)、[动量切点](round-thirty-eight-physical.md)、[真实二重构造与壁迹秩八](round-thirty-eight-attack.md)和[跨室频率方向限制](round-thirty-eight-room.md)。单波唯一性仍未解决。
+
+[第三十七轮报告](round-thirty-seven.md)给出[单壁交替型](round-thirty-seven-skew.md)、[三阶形变及同时满秩](round-thirty-seven-control.md)、[平移检验的共同核](round-thirty-seven-directions.md)、[单实模态与角密度代价](round-thirty-seven-cost.md)、[跨室维数与非平面入射反例](round-thirty-seven-room.md)、[抽象传递反驳](round-thirty-seven-fighter.md)。真实稳定线是否可能仍未解决。
 
 [第三十六轮报告](round-thirty-six.md)以[同一出射传递算子](round-thirty-six-inverse.md)检验平移和实旋转轴，得到[精确二重共振排除例](round-thirty-six-dual.md)、[严格正核界](round-thirty-six-strict.md)、[单壁刚性](round-thirty-six-wall.md)和[保谱反驳](round-thirty-six-attack.md)。[薄层双向返回](round-thirty-six-return.md)给出[开放稠密的排除条件](round-thirty-six-generic.md)。一般唯一性和实稳定线问题仍未解决。
 

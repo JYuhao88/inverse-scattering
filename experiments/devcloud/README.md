@@ -2,6 +2,8 @@
 
 ## 13 December 2026 (Shanghai)
 
+The [combined round thirty-eight build](20261213T002953Z-e8207d49/run.log) passed 4,145 jobs. [Source hashes](20261213T002953Z-e8207d49/source-sha256) cover TransverseRadiation, SupportCapTransport and the umbrella. The [eight axiom checks](20261213T002953Z-e8207d49/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. The [first build](20261213T002153Z-45706f50/run.log) covered only the first new module and has its own [five checks](20261213T002153Z-45706f50/lean-target-axioms.log). Its umbrella hash predates the second import. The existing TwistingRimPeriod import warning remains.
+
 The [round thirty-seven build](20261212T235926Z-3d63b532/run.log) passed 4,143 jobs. [Source hashes](20261212T235926Z-3d63b532/source-sha256) cover RadiationSkew and the umbrella. The [five checks](20261212T235926Z-3d63b532/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. The existing TwistingRimPeriod import warning remains.
 
 The [round thirty-six build](20261212T234159Z-afa98d7b/run.log) passed 4,142 jobs. [Source hashes](20261212T234159Z-afa98d7b/source-sha256) cover OneWallRigidity, WallTransferKernel and the umbrella. The [six checks](20261212T234159Z-afa98d7b/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. The existing TwistingRimPeriod import warning remains. The first build 20261212T233411Z-853b2434 checked the first module. The combined build 20261212T234057Z-221fd0d0 passed with a haveI style suggestion, fixed before the linked run.

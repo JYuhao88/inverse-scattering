@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 justifies smooth parameter dependence on fixed exterior windows, including the spatial regularity needed for extensions and distributional tests. Regular openness supplies the converse zero-trace implication, and the cited physical-room argument yields the linear volume-error distribution estimate without room boundary regularity. Step 2 establishes independence of finite angular jets through their incident exponential polynomials. The cited local wall arguments apply to the real Helmholtz combinations used here, including partial sums and bounded common components, and give the required direct-sum dimension bound in cases (b) and (c); case (a) needs only single-exterior independence. Compactness of the bounded-domain Dirichlet embedding then gives finitely many target frequencies, and the dimension bound gives finitely many target axes and finite positive target exponents. Step 3 correctly obtains the linear frequency estimate from the cited spectral obstruction. Annihilating all lower-order distribution images makes the Taylor argument valid along an arbitrary convergent sequence of directions. Failure of the angular rate would yield r+1 independent zero-trace angular-jet fields at a target of dimension r, a contradiction. All five directly cited fact files were inspected; their statements contain no prohibited unproven conditional narrowing, and the proof portions invoked support the applications made here. No direct external-paper citation requires additional retrieval, and no hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

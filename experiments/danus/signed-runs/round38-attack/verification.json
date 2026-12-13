@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially using text-only reasoning. The radial variational comparisons establish the isolated five-dimensional seed eigenspace. The symmetry decomposition, shape derivatives, and four independent controls justify the implicit-function construction with full multiplicity exactly two. The additional even zonal perturbation ensures nonzero forward amplitude, and the harmonic multiplier argument establishes positive radiation norms for both surviving modes. Green identities and the quarter-turn and half-turn symmetries establish equality across the walls, zero momentum, and the force identities for every complex shell mode. The exterior-square representation argument makes the actual exterior DtN alternating forms vanish; the bracket integrals vanish independently by symmetry. Complex rescaling gives the forward-optical equality while preserving independence of the real and imaginary parts. Half-turn invariance restricts any matching complex direction to the two real axial directions, and quarter-turn invariance then contradicts the necessary independence of the matching total field's real phases. The same gluing argument excludes every nonzero derivative-stable subspace. Frequency scaling and rotation preserve all conclusions. Both cited facts, 1328372b99243997 and 0dc654d69ca030ca, were read and checked for applicability and prohibited conditional premises; neither introduces a defect in the uses made here. No external-paper citations require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

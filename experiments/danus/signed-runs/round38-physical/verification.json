@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The layer representation and Green identities establish wall independence, identify the physical amplitude, and give the stated complex-incidence momentum identity and real-incidence perturbation formula with consistent signs and constants. Reciprocity identifies the backward kernel of S_D squared minus the identity with kappa squared times Z. In multiplicity two, normalization by the real positive-definite Gram matrix gives the affine sphere representation; the perturbation formula proves the dimension obstruction, radial supporting-line tangency, exterior position of zero, unique boundary preimages, and strict norm crossings. The cited fact 1328372b99243997 was read and checked: its differentiated outgoing fields and real-match rigid-motion identity apply on both walls without its separate stable-line hypothesis, and no prohibited conditional-premise dependency is used. These identities give the matrix constraint, radiation equality, orthogonal-decomposition identity, and invariance under changes of rotation origin. The determinant bound and strict first-moment inequality also justify the uniform strict upper bound. The statement supplies the necessary hypotheses, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

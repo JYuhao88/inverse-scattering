@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The prescribed smooth even profile gives a bounded connected obstacle with regular boundary and connected exterior. A sufficiently small normal graph preserves smoothness and connectedness of the second obstacle and its exterior, and its two regular zero circles give precisely the claimed transverse wall intersections. The collar homeomorphism for the positive part of the graph establishes that the common exterior is connected and that K minus cl(D) consists exactly of the two positive layers. Their explicit heights and cylindrical reference walls make these rooms translates by 8e_1 and exchange them under reflection in t=0. Both rooms have corresponding open hidden faces on the reference wall. The translated room lies in X intersect (X+8e_1), and the cylinder's end disks and lateral boundary lie in the excluded closed solids, proving that its component is bounded. The statements of cited facts 844d7f51671d21bd and f5a885a9b69f8538 were checked in the fact graph; neither contains a prohibited unproven narrowing premise. The access-independent reflection clause of the first fact applies separately to both rooms for either tested direction and gives h_- and h_+ at least two. The two-index hidden-face bound of the second fact has automatic branching condition and requires no common access, so it yields common ordinary complex H^1_0 multiplicity at least 4+h_-+h_+, hence at least eight on each room. No external-paper citation requires separate retrieval, and no hard-prohibition violation or mathematical gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified all four proof sections sequentially by text-only reasoning. In section 1, the cited matching identities apply with the stated solid-normal and amplitude conventions; the optical flux calculation has the correct sign and constants. Combining optical equality with Z=0 gives the stated symmetric matrix equation, hence invertibility of D0, the complete real-parameter family, the forward real-part identity, and the formula for rho. The whitening calculation also establishes the scalar-U projective degeneracy. In section 2, the bilinear pressure identity and force balance yield the full matrix calibration. Its normalized matrix is definite, with determinant one; the rotation stabilizer argument gives the asserted uniqueness for nonscalar U, while the scalar case already has a fixed projective line. In section 3, the actual outgoing derivative fields and radiation pairing give the stated real symmetric Q matrices on both walls. Clearing the positive denominator produces quadratic polynomials, and the independent constant, cosine, and sine components prove the identity criterion and root bound. In section 4, the cited constructions have positive W, the required force data, and opposite quarter-turn characters; the negative character forces one forward amplitude to vanish, making D0 singular and giving the claimed exclusion. Read the statements and proofs of f61e7c063d121eae, 1328372b99243997, 7e55f86d2d668e5d, and 140ba10b332affd0; their cited conclusions and conventions match these uses. No prohibited conditional premise was inherited. The statement supplies its hypotheses, and no external-paper citation requires retrieval. No critical errors or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

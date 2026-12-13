@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 establishes independence of the 2N real quadratures: individual independence follows from continuation and the incident asymptotics; case (b) satisfies the hypotheses of 2bc0f7aeb864fa20; and case (c) correctly adapts the local no-splitting and direct-sum propagation arguments in f5a885a9b69f8538. Neither application requires an unbounded common component. The positive-frequency truncation argument from 1cc3efa01013b6d9 applies to the fixed smooth obstacle, and the supplied boundary estimates and extension construction justify the required C2 compactness. Step 2 correctly applies the physical-room argument in fc89a6590b1c0f9b. After cutoff, the symmetric-difference bound gives strong H1 convergence of the zero extensions. Their limit has bounded weak gradient; regular openness then supplies continuous zero boundary values and the stated truncation argument proves ordinary H1_0 membership. Independence yields complex Dirichlet multiplicity at least 2N. In Step 3, the extended limiting field has bounded residual vanishing on Omega, so its pairing with the room restriction costs O(epsilon_n). Replacing the room integrals by Omega integrals has the same bound. The remaining scalar pairing tends to a positive squared norm, proving the linear rate and contradicting the selected sequence, also when epsilon_n is zero. The closed-band consequence follows from the same limiting argument. All four cited fact texts were checked for applicability and prohibited conditional premises; none were found. The statement is self-contained, and no hard prohibition, critical error, or gap was identified.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
