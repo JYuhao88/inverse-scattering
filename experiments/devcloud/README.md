@@ -2,6 +2,8 @@
 
 ## 14 December 2026 (Shanghai)
 
+The [round sixty-eight build](20261213T191210Z-d3e191b2/run.log) passed 4,177 jobs with the existing TwistingRimPeriod import warning. The [five QuadraticProbes axiom reports](20261213T191210Z-d3e191b2/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound. [Source digests](20261213T191210Z-d3e191b2/source-sha256) identify the checked source. The first build 20261213T191052Z-103cd9fd failed on a norm inequality called with three arguments. The checked version uses the metric triangle inequality.
+
 The [round sixty-seven build](20261213T182421Z-035872ed/run.log) passed 4,176 jobs, with the existing TwistingRimPeriod import warning. The [six MixedStress axiom reports](20261213T182421Z-035872ed/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound. [Source digests](20261213T182421Z-035872ed/source-sha256) bind the module and main import file to the checked snapshot. The preceding exploratory build 20261213T182200Z-c36e9783 preceded the last lemma and removal of the new module's deprecated import.
 
 The [round sixty-six build](20261213T175322Z-0d2516ac/run.log) passed 4,175 jobs. The [six axiom reports](20261213T175322Z-0d2516ac/lean-target-axioms.log) for ResonantCore list only propext, Classical.choice and Quot.sound. Both [source hashes](20261213T175322Z-0d2516ac/source-sha256) matched. The existing TwistingRimPeriod import warning remains.

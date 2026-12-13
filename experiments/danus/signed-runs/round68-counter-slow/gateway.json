@@ -1,0 +1,24 @@
+{
+  "accepted": true,
+  "fact_id": "b8ca1f1117a3a57a",
+  "undefined_symbols": [
+    "B_6",
+    "B_7",
+    "B_{(5/2)L}",
+    "B_{2L+3}",
+    "B_{2L}",
+    "B_{3/4}",
+    "B_{3L/4}",
+    "B_{3L}",
+    "B_{5L}",
+    "O_f",
+    "O_f(1/L)",
+    "O_f(h)",
+    "O_f(h^2)",
+    "O_f(h^3)",
+    "O_f(h^N)",
+    "V_j+4",
+    "mu_hat",
+    "n_h+y"
+  ]
+}

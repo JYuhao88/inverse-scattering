@@ -380,6 +380,7 @@ public import InverseScattering.RingFrequencySplit
 public import InverseScattering.RingTraceObservation
 public import InverseScattering.ScaleFiniteness
 public import InverseScattering.QuarticContact
+public import InverseScattering.QuadraticProbes
 public import InverseScattering.QuadraticTraceMoments
 public import InverseScattering.ScatteringPathLength
 public import InverseScattering.ScatteringPathWork

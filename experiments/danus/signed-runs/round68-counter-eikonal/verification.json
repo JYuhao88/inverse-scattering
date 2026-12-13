@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The multiplier identity gives the required outgoing resolvent estimate. The characteristic construction and transport expansion provide a nonvanishing effective field on the specified ball and upstream ray; the cutoff-source estimate uses nonstationarity only in these regions and makes no downstream-tail assertion. The screened-potential compactness, normalized field compactness, and flux identity yield the claimed effective equation. The subsequent energy and indicator-compactness arguments exclude bounded nonzero components inside the comparison sphere, and the last-contact and Dirichlet-eigenvalue arguments establish uniqueness against all comparison bodies in the statement. The cited zero-extension identities in 3f412b973193feef and the fixed-L realization construction in the proof of a303c6041738e139 match their uses. The Fourier lower bound establishes separation from the small-integral hypothesis of ab63ae20e9b1a35c. All three cited fact statements were checked and contain no prohibited conditional premise. The statement is self-contained, and no hard-prohibition violations or external-paper citations requiring retrieval were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

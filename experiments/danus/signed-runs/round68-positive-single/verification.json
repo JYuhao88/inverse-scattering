@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement specifies its geometric, spectral and scattering hypotheses. The threshold decomposition of mu_hat gives delta <= c + sqrt(c). The bandlimited majorant and local Sobolev sampling bounds justify the cube-mass decomposition, its stated sequence norms, and the L2 Fourier estimate for bounded multiples of mu1. The localized screened and flux estimates give the asserted exponentially weighted pressure bounds. In the cancellation pairing, cancellation removes the near-pair singularity, while summable convolutions control distant pairs and the remainder; the resulting ell4 estimate gives both the stated Fourier bound for Delta and its far-pole bound. Capping the cube masses of mu0 supplies the restriction, operator and row bounds required for inversion. The residual identity correctly includes both mu1 terms, and its L2 bound yields the claimed estimates for s-s0 without requiring the removed local-mass hypothesis. The far-field terms are controlled by the mixed Fourier estimates, the total-mass bound and Cauchy-Schwarz on the remaining cube masses. The resulting global estimate closes the inequality for M when delta is sufficiently small. Local screened energy is then sufficiently small for the cited translated Poincare, Rayleigh and last-exit arguments, proving both conclusions and comparison-domain uniqueness. Both internal references, 3f412b973193feef and a303c6041738e139, were read and their relevant estimates checked against their uses here; neither statement contains an unproven residual-narrowing premise. No external-paper citation requires retrieval, and no hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

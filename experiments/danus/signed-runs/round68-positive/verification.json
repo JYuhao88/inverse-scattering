@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof was verified sequentially under the stated hypotheses. Positivity and the bandlimited majorant give the asserted local and total equilibrium-measure bounds. The distributional modulus inequality, screened-potential tests, and comparison yield the boundary-flux estimates without uniform geometric constants. The Fourier cutoff estimates, cancellation identity for Delta, restriction estimate, and both operator inversions have consistent hypotheses and powers of L and eta. The separate far-distance argument supplies the required uniform estimate, and the local L2 bounds close the absorption argument for M. The screened energy estimate and continuous volume-fraction argument exclude bounded nonzero components; the modulus cutoffs justify zero extension and the Rayleigh identity even at singular nodal boundaries. The same support estimate gives the strict eigenvalue bound. Finally, the last-exit path lies in the common unbounded exterior after its exit, so Rellich uniqueness excludes a comparison obstacle extending outside I; the eigenvalue bound excludes a proper contained obstacle. The statement is self-contained, and no hard-prohibition violations were found. There are no external-paper or fact-ID citations requiring retrieval; the named foundational results are applied with appropriate hypotheses.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

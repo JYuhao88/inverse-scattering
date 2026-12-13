@@ -1,0 +1,25 @@
+{
+  "accepted": true,
+  "fact_id": "a303c6041738e139",
+  "undefined_symbols": [
+    "B_6",
+    "B_{1/3}",
+    "B_{2/3}",
+    "B_{3L/4}",
+    "B_{L/2}",
+    "B_{L/3}",
+    "H_x_hat",
+    "L>=20",
+    "O_{f0,L}(ell^3)",
+    "O_{f0}(ell^3)",
+    "O_{f0}(t^2)",
+    "P_hat",
+    "P_hat(xi)",
+    "T_g",
+    "V<=1",
+    "c_alpha",
+    "m_i",
+    "mu_hat",
+    "x_i"
+  ]
+}

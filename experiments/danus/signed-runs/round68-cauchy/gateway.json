@@ -1,0 +1,12 @@
+{
+  "accepted": true,
+  "fact_id": "a4514a0d489c5f77",
+  "undefined_symbols": [
+    "F_tt(y,0)",
+    "F_yy(0,h)",
+    "M_2+6c",
+    "U+",
+    "U_t+Delta_t",
+    "U_tt+H_t"
+  ]
+}

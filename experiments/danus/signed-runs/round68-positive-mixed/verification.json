@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement supplies its hypotheses explicitly. The cited fact 3f412b973193feef was read: its statement contains no unproven conditional narrowing, and its proof supplies the local estimates, kernel bounds, nodal-component argument and uniqueness argument used here. Replacing its Fourier-derived local mass estimate by the assumed eta is valid. The local Sobolev argument establishes the required restriction bound independently of Fourier L1 control. The modified frequency-measure inversion uses only g, while convolution with its representing measure controls the h residual in L2. The resulting near-field and far-field bounds close under the stated smallness condition and yield the scattering and eigenvalue conclusions. For realizability, the particle radii, boundary comparison and local L1 convergence justify weak convergence of the screened measures. The neighborhood construction and vanishing H1 cost of the connecting segments preserve that convergence while allowing connected solids, connected exteriors, analytic walls and arbitrarily small volume. The positive background ensures the requested density. The random-sign moment argument gives the Fourier L1 lower bound, while disjoint supports give the required L2 upper bound. Uniform Fourier approximation and enlarged-ball bounds transfer the spectral and local-mass estimates to the analytic solids. Finally, the screened near-diagonal energy bound and weak approximation for the truncated Newton kernel establish capacity comparable to L. No external-paper citations require lookup, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

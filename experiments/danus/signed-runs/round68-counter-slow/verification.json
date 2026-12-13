@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The multiplier identity gives the claimed outgoing estimate for sufficiently large L depending on f, and the transport construction yields the required effective-field bounds uniformly in the incident direction. The normalized compactness argument and flux identity correctly identify the effective limit. The wall estimates, local screened-energy bounds, and translated volume-fraction argument establish the eigenvalue bound and exclude nonzero components confined to B_{2L}. The zero-free sphere and upstream ray then justify uniqueness against comparison obstacles without a ball restriction, without requiring control of all far-tail components. The cited facts 3f412b973193feef, a303c6041738e139, and ab63ae20e9b1a35c were checked against their fact-graph texts; their uses are supported and their statements contain no prohibited conditional premises. The realization argument applies to the stated profiles, and the Fourier lower bound proves that the earlier smallness quantity can be arbitrarily large across the examples. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

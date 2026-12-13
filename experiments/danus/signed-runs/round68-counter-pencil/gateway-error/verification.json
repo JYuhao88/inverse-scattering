@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The far-field expansion and distinct-frequency argument establish a nontrivial real-analytic scalar T. Finite rational-ball chains and regular zero loci of derivatives of T yield the claimed countable exceptional set, including chains on which only a proper pencil subspace continues. The mutual zero property compares continuations along the same chain and does not require branch identification elsewhere. The signed-defining-function argument correctly reduces a convergent sequence of competitors to nearby normal graphs with connected common exterior. Zero boundary values give H^1_0 restrictions even on irregular difference sets; the Sobolev volume bound then proves isolation and countability. Linearity supplies the final coefficient exclusions. The cited fact d8352ab801b2abc0 was read: its finite-ambiguity statement matches the obstacle class and data here and contains no unproven conditional premise. The final bounded discrepancy set supports a finite-dimensional Dirichlet eigenspace, while distinct incident directions give independent restrictions, proving the finite direction exception. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

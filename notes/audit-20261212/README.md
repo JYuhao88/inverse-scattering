@@ -1,6 +1,8 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[第六十七轮报告](round-sixty-seven.md)汇集[三项检验](round-sixty-seven-mixed.md)、[角谱](round-sixty-seven-cauchy.md)、[单点刚性](round-sixty-seven-point.md)、[双壁赤道排除](round-sixty-seven-equator.md)、[确定性小簇](round-sixty-seven-positive.md)、[随机容量](round-sixty-seven-random.md)和[共振反例搜索](round-sixty-seven-counter.md)。[证明图](index.html#fb36223f73d79684)已更新。一般唯一性未决。
+**后续进展**　[第六十八轮报告](round-sixty-eight.md)汇集[缓变屏蔽密度](round-sixty-eight-slow.md)、[低频积分](round-sixty-eight-positive.md)、[两相五阶消失](round-sixty-eight-cauchy.md)、[脐点与零弧](round-sixty-eight-cone.md)、[秩一分类](round-sixty-eight-rank.md)、[保谱形变与二次宽度](round-sixty-eight-probes.md)及[双束反驳](round-sixty-eight-counter.md)。[证明图](index.html#797074206354d1de)已更新。一般唯一性未决。
+
+[第六十七轮报告](round-sixty-seven.md)汇集[三项检验](round-sixty-seven-mixed.md)、[角谱](round-sixty-seven-cauchy.md)、[单点刚性](round-sixty-seven-point.md)、[双壁赤道排除](round-sixty-seven-equator.md)、[确定性小簇](round-sixty-seven-positive.md)、[随机容量](round-sixty-seven-random.md)和[共振反例搜索](round-sixty-seven-counter.md)。[证明图](index.html#fb36223f73d79684)已更新。一般唯一性未决。
 
 [第六十六轮报告](round-sixty-six.md)汇集[空腔节域与严格证书](round-sixty-six-cavity.md)、[双壁反驳](round-sixty-six-counter.md)、[可变相位与分散容量](round-sixty-six-positive.md)、[单侧谱距](round-sixty-six-index.md)和[切片零迹](round-sixty-six-cauchy.md)。[证明图](index.html#4d79727ca4b287e4)已更新。一般唯一性未决。
 

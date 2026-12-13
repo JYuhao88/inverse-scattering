@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms that efbcf718f2e7a3f1 supplies finite, separated observation paths and a positive frequency cutoff, including detection for sufficiently small sandwiches around D. Fact 6bc78663d829f49a applies to the resulting compact configuration sets and supplies a common finite-dimensional space with the required gradient-or-Hessian alternative, uniformly under small C^1 offsets and adjustments. Neither cited statement contains an unproven conditional premise. The finite cover permits a fixed witness for each configuration and output direction throughout the small actuation ball. In the Hessian case, closeness to one invertible matrix controls chord-averaged Hessians even when indefinite; the differencing and integration-by-parts argument gives decay of order R/2=m+1. The gradient case gives at least the same decay at scale rho*t^2. Gaussian Fourier integration consequently gives C*t^(-2m)*s^m at fixed parameters. The parameter mesh has dimension at most n+3+J, yielding C*t^(-4n)*s^(n-3-J). Compactness and continuity justify the minimum and the zero-threshold conclusion. For the sandwich assertion, adjoining t=0 gives a compact smooth family of centers; the cited uniform O(s) observation estimate places every failure event inside the measurable event Psi<=C's, also proving the outer-probability bound. Enlarging the actuation space preserves the witnesses after shrinking the allowed amplitudes. No external-paper citations or hard-prohibition violations occur in the submitted proof.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The far-field expansion and distinct positive oscillation frequencies establish a nonzero real-analytic component of iW cross conjugate(W). Finite rational-ball chains account for continuation of individual pencil members without assuming branch independence; proper continuation subspaces exclude at most one coefficient each. The minimum-vanishing-order argument and countable dense subsets of regular derivative zero loci correctly give countably many further exceptional coefficients. The mutual zero property follows by continuation along a common-exterior path and application of these exclusions on the terminal wall patch. In each containing ball, C1 convergence of signed defining functions yields nearby normal graphs with connected common exterior and vanishing difference volume. The mutual boundary zeros, Lipschitz zero extensions, and boundary-strip cutoffs justify H1_0 membership on the difference regions; the Helmholtz energy identity and Sobolev inequality then give a uniform positive volume lower bound, proving discreteness and hence countability. Linearity removes at most one additional coefficient per obstacle unless both individual plane-wave data already match. The cited fact d8352ab801b2abc0 was read: its finite-ambiguity statement applies to precisely the stated smooth obstacle class and contains no prohibited conditional premise. Finally, the bounded nonempty region Q supports the matching total fields in a finite-dimensional Dirichlet eigenspace, while unique continuation and independence of distinct incident planes make every finite collection of their restrictions independent. This proves the finite exceptional-direction conclusion. No external-paper citations require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
