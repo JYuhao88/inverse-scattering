@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The quarter-turn decomposition and conjugation give a persistent double eigenvalue, while the stated shape derivative separates it from the invariant eigenvalue on either side of zero. Spectral compactness justifies the first crossing and its convergence to zero. The amplification statement in fact ee53c6ae1619e775 applies at that crossing: the fixed outer radius, channel geometry, incidence, limiting parameters, and invariant real chamber eigenfunction satisfy its hypotheses. Symmetry excludes excitation of the double eigenspace, and the compactness and energy arguments justify the bounded-response limit and strong H1 convergence. Continuity therefore supplies the prescribed large finite response strictly before the crossing, where the double eigenvalue has exactly indices two and three. Rotation preserves the experiment and produces disjoint openings and the claimed common pocket; dilation fixes the frequency and preserves the spectral ordering. Diagonal selection yields the stated field, trace, far-field, and geometric estimates. The screened trace and energy argument cited from fact 49625c70705e5425 applies to these shrinking shells and gives both the strong potential convergence and the stated surface-measure limit. Finally, exact far-field equality would produce a nonzero invariant chamber eigenfunction at an eigenvalue whose eigenspace has only the two nontrivial characters, a contradiction. Both cited fact statements were checked for applicability and inherited conditional-premise defects; none were found. No external-paper citations require checking, and no hard prohibition is triggered.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

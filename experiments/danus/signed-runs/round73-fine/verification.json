@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification establishes the chamber eigenfunctions, uniform comparison with the screened deficits, compactness of the three independent modes, and the nontrivial disjoint Sobolev splitting. The weighted energy argument correctly retains the limiting measure contribution without assuming strong H^1 convergence of the potentials; the quotient has the asserted H^1 regularity. The strict supremum bound, uniform positive pocket volume, eventual exclusion of containment, and common weak-neighborhood exclusion follow. Fact 80e493dedd6a67ce was checked for the expressly limited chamber construction and contains no prohibited conditional premise in its statement. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

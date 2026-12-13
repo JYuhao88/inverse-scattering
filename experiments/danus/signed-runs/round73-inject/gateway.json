@@ -1,0 +1,18 @@
+{
+  "accepted": true,
+  "fact_id": "e3875e8143e5c343",
+  "undefined_symbols": [
+    "K>=1",
+    "V_X",
+    "V_{B_L}",
+    "a_X",
+    "b_X+b_Y",
+    "mu_D",
+    "mu_D(R³)",
+    "mu_X",
+    "mu_i",
+    "u_X",
+    "u_Y",
+    "w_X+rho"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct under the stated hypotheses. Checked sequentially: positivity of S, the zero-extension Green identity, strong unnormalized field and potential convergence, construction of common admissible exterior tests, the bilinear distribution identity, recovery of zero boundary trace, exterior uniqueness, annular regularity and far-field convergence, and the final orthogonal-projection argument. The bilinear identity passes to the limit because one factor converges strongly in H^1 and the other weakly; its first limiting term vanishes by the established exterior variational equation. Step 1 of fact 6bd9767f74e71dd8 supplies a local boundary finite-order argument that applies to the nontrivial real part of the exterior total field, establishing q_D nonzero almost everywhere and hence zero trace of z0. The final uniform estimate on X_J follows from the screened-potential characterization of weak limits of admissible tests, without requiring z0 to vanish inside D. Facts 32e37a6bb7c4731a and 9b94add94ea1cd6c support the specific auxiliary results invoked; the restricted ordering hypotheses of the former's main conclusion are not imported into this proof. All three cited fact statements were checked for conditional-premise defects; none were found. No external-paper citations or hard-prohibition violations occur. Parameter subsequences establish the asserted uniformity, and Pythagoras gives the stated multiplicative norm splitting.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

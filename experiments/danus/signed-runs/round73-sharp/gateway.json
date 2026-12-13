@@ -1,0 +1,19 @@
+{
+  "accepted": true,
+  "fact_id": "634de7295b2e6add",
+  "undefined_symbols": [
+    "V_D+chi(1−V_D)",
+    "V_X",
+    "V_Y",
+    "V_ann",
+    "V_{X_j}",
+    "V_{Y_0}",
+    "a_X",
+    "a_{X_j}",
+    "b_X+b_Y",
+    "b_{Y_0}",
+    "mu_D",
+    "mu_D(R³)",
+    "mu_X"
+  ]
+}

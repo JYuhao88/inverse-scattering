@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and the proof passes sequential verification. The cited facts 32e37a6bb7c4731a and 348db8446d16d062 supply the bounded outgoing variational form, the boundary-source identity, and the required uniform field estimate. Strong screened-potential proximity implies the weak measure proximity needed for that estimate. The minimum construction and Sobolev multiplication give the normalized simultaneous-zero-test estimate without division of the error by S. The collar division argument supplies the required H2 extensions. The distributional product identity then yields the H(-2) bound for q_D Tr(z), and interpolation yields its L2 bound of order epsilon^(1/5). Step 1 of 6bd9767f74e71dd8 applies locally on the exterior side: the nontrivial real total field has finite boundary vanishing order. Compactness in boundary point, frequency, and direction gives the uniform sublevel exponent. The sublevel decomposition yields exactly alpha = 1/[5(4m+1)]. The fixed-obstacle source problem, bilinear Green identity, and harmonic-lift averaging establish the exterior dual estimate, outer-sphere trace estimate, and every fixed far-field derivative estimate. The weighted screened-potential inequality controls the interior pairing on X_J by O(sqrt(epsilon)); this is sufficient for the claimed rate. Finally, the boundary-source identity and H1 orthogonal projection give the asserted squared-norm estimate. All constants involving wall regularity concern the fixed wall D; no moving-wall regularity bound or epsilon/S loss is introduced. The smallness threshold can be chosen independently of r. All three directly cited fact statements were checked for the prohibited conditional-premise defect; none has it. No external-paper citation or other hard-prohibition violation occurs.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,5 +1,7 @@
 # Lean 4 formalization plan
 
+[Round seventy-three](audit-20261212/round-seventy-three.md) adds [ChamberSeparation](../InverseScattering/ChamberSeparation.lean). The [five axiom reports](../experiments/devcloud/20261213T213355Z-d6eff7d5/lean-target-axioms.log) cover the two potential costs, square completion, the two frequency scalings and a quantitative mass contradiction. Exterior Sobolev estimates, trace arguments, the passage to physical fields and the global problem remain outside this module.
+
 [Round seventy-two](audit-20261212/round-seventy-two.md) adds [AngularSaturation](../InverseScattering/AngularSaturation.lean). The [five axiom reports](../experiments/devcloud/20261213T211632Z-d34dd7ca/lean-target-axioms.log) cover the two radial readings, parity, growth of a block sum, paired sign bounds and optical tail absorption. The boundary estimates, angular expansion and spectral exclusion still rely on written proofs.
 
 [Round seventy-one](audit-20261212/round-seventy-one.md) adds [PolarTransmission](../InverseScattering/PolarTransmission.lean). The [four axiom reports](../experiments/devcloud/20261213T204645Z-c2de9d1a/lean-target-axioms.log) cover the sign-depth bound, discrete iteration over good layers, a polynomial denominator estimate and the obstruction to a one-dimensional polar range. The elliptic estimates, analytic continuation, and construction of obstacles remain paper proofs.

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statements and relevant proofs of internal facts 32e37a6bb7c4731a and 07eea511eb53a420 were checked: their conventions and hypotheses match, and neither cited statement contains an unproven conditional narrowing. They supply the Green identities, the relative form estimate on tests vanishing in J, the outer-sphere trace estimate, the weighted inequality, and the division estimate used here. Restriction to M bounds P w and proves the second assertion by orthogonality. On the union, h has modulus |w|; the positive-part test establishes |h| <= (1-P)|w| without requiring regularity of the union. This gives the required L2 bound, and the fixed outer-collar equation with homogeneous Neumann data gives the H^{1/2} trace bound. Consequently the mass replacement and outgoing sphere pairing each have error O(e^alpha S^2), proving the first assertion. For a normalized nonzero a_X, the weighted inequality and interpolation give L2(D) norm O(e^{2/5}) and boundary L2 norm O(e^{1/5}). The fixed-domain mixed problem, division estimate, and simultaneous-zero replacement then give exterior L2 norm O(e^{1/5}), proving the final cost bounds. The minimum replacement has H1 error O(e) because its difference from 1-V_D is expressed using the two potential differences and their absolute difference. Thus all constants can be independent of moving-wall regularity and of the ratio of the individual costs to S^2. The exclusion follows when the absolute cost difference exceeds the error, since then W is nonzero. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

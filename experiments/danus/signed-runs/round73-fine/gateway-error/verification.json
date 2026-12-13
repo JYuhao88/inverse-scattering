@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms the potential bounds and compactness, the chamber construction and three independent real modes, the uniform comparison with the screened potentials, and the nontrivial disjoint Sobolev splitting. These establish the eventual exclusion of containment and the uniform positive lower bound on pocket volume. The weighted energy argument correctly retains the measure contribution under weak H^1 convergence. The domination by w justifies strong H^1 convergence of the regularized quotient and its use in H^{-1},H^1 duality. The equality argument proves the strict essential-supremum bound, and the sequential compactness argument gives the common weak neighborhood uniformly in frequency and direction. Fact 80e493dedd6a67ce was checked for the explicitly limited chamber construction; its statement has no prohibited unproven conditional premise. No external-paper citations require verification. The statement is self-contained, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

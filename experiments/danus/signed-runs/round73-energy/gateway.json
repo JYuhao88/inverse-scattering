@@ -1,0 +1,23 @@
+{
+  "accepted": true,
+  "fact_id": "e550687c9f242f43",
+  "undefined_symbols": [
+    "B_{k_*}(z0,psi)",
+    "L_{k_*}",
+    "P_J",
+    "U_I",
+    "U_J",
+    "U_X",
+    "V_I",
+    "V_J",
+    "V_X",
+    "X_J",
+    "dS_{partial X}",
+    "mu_D",
+    "mu_I",
+    "mu_J",
+    "mu_X",
+    "q_I",
+    "q_X"
+  ]
+}

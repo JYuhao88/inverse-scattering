@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential checking validates the weighted interior estimate, the collar estimate, and the homogeneous exterior Sobolev inequality for each fixed smooth reference solid. For convex reference solids, supporting-plane comparison gives an absolute potential bound, the six-direction line argument gives an absolute collar bound, and the finite-frame ray argument gives an absolute exterior Sobolev constant. The latter argument correctly integrates the three line bounds by successive Cauchy-Schwarz inequalities and extends to H1 functions by density. The cutoff G has the asserted Sobolev regularity and gradient bound because its defining factor vanishes on the common exterior boundary; 1-G is square integrable by decay. These estimates yield the claimed K^5 A_1 and K^3 B_1 separation after the stated parameter choices. The cited fact e3875e8143e5c343 was read: its weighted estimate and bounded-region real-phase construction support the uses made here, and its statement contains no prohibited conditional premise. Noncontainment supplies a nonzero phase, whose zero extension has Rayleigh quotient k^2. Dilation gives K=1 and transforms the costs into k A_k and k B_k; the absolute convex constant therefore proves the frequency-scaled and symmetric conclusions. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

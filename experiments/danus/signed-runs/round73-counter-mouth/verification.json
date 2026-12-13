@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement specifies its hypotheses, and no hard prohibition is triggered. Compactness of the normalized eigenfunctions, domain convergence, and quarter-turn invariance correctly identify the limiting axial ball eigenmode. Under the assumed boundedness of the scattering fields, the cutoff energy estimate and exterior uniqueness give the required convergence to the field of the solid ball. Boundary regularity supplies the signed crosscut data. Small-volume coercivity justifies the negative-part tests, and transverse Poincare iteration gives exponential suppression of negative data through the fixed-length channels. The subharmonic lift, exterior barrier, and Harnack argument establish a positive central lower bound. The cylinder comparison then extends positivity to the entire interior section, including points arbitrarily close to its rim; terminal connectedness and another negative-part test give positivity on every open mouth. Finally, the truncation argument establishes a positive boundary distribution near the mouths, with strictly positive density on their interiors. Its pairing with the physical field is strictly positive there and vanishes on the remaining physical wall, whereas the weak field equation forces the total pairing to vanish. This contradiction proves the claimed divergence. The fixed radius and the stated symmetry and geometric assumptions support the estimates; multiplicity in other symmetry sectors is immaterial. There are no external-paper or fact-graph citations requiring retrieval.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

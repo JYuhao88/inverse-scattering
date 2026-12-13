@@ -1,0 +1,25 @@
+{
+  "accepted": true,
+  "fact_id": "0f096c474ac15a94",
+  "undefined_symbols": [
+    "O_r(e^(1/5)",
+    "R_I",
+    "R_J",
+    "R_X+rho",
+    "Tr_{partial B_T}",
+    "Tr_{partial D}",
+    "U_I",
+    "U_J",
+    "U_X",
+    "V_I",
+    "V_J",
+    "V_X",
+    "X_I",
+    "X_J",
+    "X_X",
+    "d_I",
+    "d_J",
+    "d_X",
+    "q_X"
+  ]
+}

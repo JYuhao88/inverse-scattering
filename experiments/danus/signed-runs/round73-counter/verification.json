@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement specifies its hypotheses and conventions. Part 1 of the cited fact cdc14369d68781aa supplies the narrow-opening result with the required multiple-frequency and real-incidence conclusions; its hypotheses fit this geometry, and its statement contains no prohibited conditional premise. Frequency interpolation and the bounded-response compactness argument yield a large complex second mode with strong local H1 convergence and smooth far-field convergence. The small rotation preserves the incidence, separates the openings, and gives the exact shell union, overlapping chambers, and non-containment. Subsequent dilation and rotation correctly fix the prescribed frequency and direction. The diagonal choices provide all simultaneous approximation and growth bounds. Chamber nonresonance, Rellich uniqueness, and the zero-boundary restriction argument establish strict inequality of the far fields. Domain inclusions give convergence of every fixed chamber eigenvalue. The screened-energy comparison and radial trace estimate establish strong H1 convergence; the derivative jump is 1+coth(1), giving the stated strong H^{-1} and weak measure limits. The positive volume term of any nonempty smooth solid excludes realization of the limiting surface measure. No external-paper citations require retrieval, and no hard-prohibition violations, critical errors, or substantive gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

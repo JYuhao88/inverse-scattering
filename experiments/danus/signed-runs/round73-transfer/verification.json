@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms the Hardy-cutoff approximation and component decomposition, positivity of the resolvent-difference functional, the obstacle-potential comparison, and the extension to signed data. The eigenfunction substitution identifies the full exterior dual norm, and the four-dimensional subharmonic mean-value argument gives the stated absolute L-infinity bound. Under matching, continuity and the zero boundary values justify H¹_0(O) membership despite wall intersections and exterior pockets; unique continuation and the incident wave give two independent real components. The Dirichlet spectral expansion then proves the two-eigenvalue conclusion, counting multiplicity, for every indicated ball. The statement is self-contained, no hard prohibition is triggered, and no external-paper or fact-graph citations require checking.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

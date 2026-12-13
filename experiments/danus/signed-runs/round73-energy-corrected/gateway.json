@@ -1,0 +1,20 @@
+{
+  "accepted": true,
+  "fact_id": "6b6884a963a2f0ea",
+  "undefined_symbols": [
+    "C_X",
+    "Tr_{partial B_T}",
+    "Tr_{partial D}",
+    "U_I",
+    "U_J",
+    "U_X",
+    "V_I",
+    "V_J",
+    "V_X",
+    "V_X+rho",
+    "a_I",
+    "a_I+a_J",
+    "a_X",
+    "q_X"
+  ]
+}

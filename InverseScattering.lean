@@ -58,6 +58,7 @@ public import InverseScattering.CavityFarZoneError
 public import InverseScattering.ChamberConductance
 public import InverseScattering.ChamberCovariance
 public import InverseScattering.ChamberScatteredMass
+public import InverseScattering.ChamberSeparation
 public import InverseScattering.ChamberThin
 public import InverseScattering.CharacteristicFoldJet
 public import InverseScattering.ChebyshevProjectionTail

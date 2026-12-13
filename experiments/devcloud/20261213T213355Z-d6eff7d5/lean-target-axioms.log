@@ -1,0 +1,5 @@
+'InverseScattering.chamber_screen_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.chamber_picones_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.chamber_scale_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.chamber_scale_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.chamber_mass_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
