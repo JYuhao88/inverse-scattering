@@ -1,0 +1,110 @@
+{
+  "goal_snapshot": {
+    "tokensUsed": 42025078,
+    "timeUsedSeconds": 141221,
+    "status": "active",
+    "updatedAt": 1797190791
+  },
+  "native_verifiers": [
+    {
+      "receipt": "experiments/danus/signed-runs/round69-center/receipt.json",
+      "run_id": "20261213T192532Z_b188ef8f05c3",
+      "verdict": "correct",
+      "tokens_used": 61377,
+      "log_sha256": "94e0f32fc0c823b1f0c8a9acd2c295f846762e7c388a24dfa325204dbec017a7"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round69-connectivity/receipt.json",
+      "run_id": "20261213T192842Z_e88109fa4de1",
+      "verdict": "correct",
+      "tokens_used": 35327,
+      "log_sha256": "f03272414b750f6d86135e95858ee3b8a1a23436e5609fbdacacd78b5c251d7c"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round69-cubic/receipt.json",
+      "run_id": "20261213T193437Z_d734f404a633",
+      "verdict": "correct",
+      "tokens_used": 67364,
+      "log_sha256": "aa271a3354d5f6709f2b55a340aeaae1a7b7b53a2fae6d6602ee031320a64c85"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round69-interior/receipt.json",
+      "run_id": "20261213T193156Z_706a511b83ad",
+      "verdict": "wrong",
+      "tokens_used": 58086,
+      "log_sha256": "76ad243662cbaa0f2653060b57d1053498b671853c99722a22a7858ce2293209"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round69-interior-hypotheses/receipt.json",
+      "run_id": "20261213T193352Z_f84fd9917d95",
+      "verdict": "correct",
+      "tokens_used": 65785,
+      "log_sha256": "4c9a6afc7bea0bd3897d0a4a9c7cf54834185d942d377b2c8aa085e5812a9e69"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round69-overlap/receipt.json",
+      "run_id": "20261213T193008Z_25fcacc975a6",
+      "verdict": "correct",
+      "tokens_used": 60785,
+      "log_sha256": "60d82e3c621227899c90d89938ba6400b6a2dd621592e963e79c68dcb7d48a77"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round69-potential/gateway-error/receipt.json",
+      "run_id": "20261213T192240Z_ffab626a09f0",
+      "verdict": "error",
+      "tokens_used": 46224,
+      "log_sha256": "6ca56d6e50aee353f6222dde14811b2785ea094341ff2e15d0fa9ef46c7bcfc0"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round69-potential/gateway-error-2/receipt.json",
+      "run_id": "20261213T192522Z_ffab626a09f0",
+      "verdict": "error",
+      "tokens_used": 39599,
+      "log_sha256": "18ca90b881ed769407e451f57f195db83250f1aa928a973840895c76a9e440c9"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round69-realize/gateway-error/receipt.json",
+      "run_id": "20261213T192251Z_b9b6009687b7",
+      "verdict": "error",
+      "tokens_used": 40050,
+      "log_sha256": "f287a96cbc5bb6ccc3ca2f604642d10b2339a3b2adeba7e8dcc6842afa80bbcc"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round69-realize/receipt.json",
+      "run_id": "20261213T192519Z_b9b6009687b7",
+      "verdict": "correct",
+      "tokens_used": 41022,
+      "log_sha256": "908a2c0d8880ae38d869ab6d192bbcd936f404dc22e505ed61e70cac252209f0"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round69-transfer/gateway-error/receipt.json",
+      "run_id": "20261213T192548Z_5128e530a0e9",
+      "verdict": "error",
+      "tokens_used": 59720,
+      "log_sha256": "fca646c9ce91dc5664b7e4952324068f2d900825e31b1ebfde2ad44701a48a54"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round69-transfer/original/receipt.json",
+      "run_id": "20261213T192251Z_4994b3ef936a",
+      "verdict": "wrong",
+      "tokens_used": 57901,
+      "log_sha256": "71b61c659e2f544c4a81201fdfd02311085c067e92636b3929068042adebf318"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round69-transfer/receipt.json",
+      "run_id": "20261213T192821Z_5128e530a0e9",
+      "verdict": "correct",
+      "tokens_used": 57332,
+      "log_sha256": "940cc2e53ab0c50b3f6c7efe8dcd216f29a1caa63ec4f1a186ee6e665636a8bb"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round69-transfer-tv/receipt.json",
+      "run_id": "20261213T193118Z_2b59e7110b54",
+      "verdict": "correct",
+      "tokens_used": 53162,
+      "log_sha256": "f5a6657e3f7d7821da36404147e164d6af77edbae6393c8a3917faace43e71cc"
+    }
+  ],
+  "verifier_cli_total": 743734,
+  "verifier_cli_rounds_4_to_69": 61550699
+}

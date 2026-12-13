@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The sequential mathematical argument is supported by the five cited facts: compactness and density of effective centers, conditional generic connectivity, uniform transfer to physical references, the strict alternative, and interior approximation with physical-center stability. The cited statements contain no unproven residual-narrowing premise, and no external-paper references require checking. However, the candidate statement fails the required self-containedness check because its substantive response assumptions and effective equation are supplied only by reference. Under the strict verdict rule, this gap prevents acceptance.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement: 'Assume the response hypotheses of d7b8d6e9f29e8e1a for the effective equation there'",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The statement does not display the effective scattering equation or specify the response hypotheses on which the conditional conclusion depends. In the cited fact these include joint smoothness and perturbation continuity, the alternative between a nonzero perturbation gradient and perturbation Hessian rank at least 15 for every nonzero real combination of eight observations at four distinct points, finite witnesses on compact configuration and parameter sets at admissible perturbations, and a locally uniform far region contained in the nonzero set. Referring to that fact identifies the intended assumptions for verification but does not list them as required by P6. The explicit conditional framing is legitimate; the defect is the omission of the actual hypotheses from the statement."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "Expand the statement to display (Delta+k^2-q-h)u=0 with incident exp(ik d.x) and outgoing correction, define the supported real perturbations h and their admissibility, and explicitly reproduce the regularity, finite-witness gradient/Hessian-rank alternative, and uniform far-region assumptions from d7b8d6e9f29e8e1a with their configuration and parameter quantifiers. State their scope on every finite positive frequency band to cover the diagonal G_j conclusion. Retain the fact ID as the citation for the conditional connectivity implication. The transfer and approximation argument can then remain unchanged."
+}

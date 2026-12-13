@@ -263,6 +263,7 @@ public import InverseScattering.NodalContactClearance
 public import InverseScattering.NodalCutoff
 public import InverseScattering.NodalPersistence
 public import InverseScattering.NodalSpatialVariance
+public import InverseScattering.NodalTransfer
 public import InverseScattering.NonanalyticWallExposure
 public import InverseScattering.NonmonotoneGoursat
 public import InverseScattering.NormalPatchMismatch

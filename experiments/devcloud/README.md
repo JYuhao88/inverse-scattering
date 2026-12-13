@@ -2,6 +2,8 @@
 
 ## 14 December 2026 (Shanghai)
 
+The [round sixty-nine build](20261213T193105Z-739202d8/run.log) passed 4,178 jobs with the existing TwistingRimPeriod import warning. The [five NodalTransfer axiom reports](20261213T193105Z-739202d8/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound. [Source digests](20261213T193105Z-739202d8/source-sha256) identify the checked source.
+
 The [round sixty-eight build](20261213T191210Z-d3e191b2/run.log) passed 4,177 jobs with the existing TwistingRimPeriod import warning. The [five QuadraticProbes axiom reports](20261213T191210Z-d3e191b2/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound. [Source digests](20261213T191210Z-d3e191b2/source-sha256) identify the checked source. The first build 20261213T191052Z-103cd9fd failed on a norm inequality called with three arguments. The checked version uses the metric triangle inequality.
 
 The [round sixty-seven build](20261213T182421Z-035872ed/run.log) passed 4,176 jobs, with the existing TwistingRimPeriod import warning. The [six MixedStress axiom reports](20261213T182421Z-035872ed/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound. [Source digests](20261213T182421Z-035872ed/source-sha256) bind the module and main import file to the checked snapshot. The preceding exploratory build 20261213T182200Z-c36e9783 preceded the last lemma and removal of the new module's deprecated import.

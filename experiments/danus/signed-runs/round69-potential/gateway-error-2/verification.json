@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. All four numbered parts were checked in textual order. Part 1 establishes continuation using the stated weighted estimate, outgoing uniqueness and Fredholm invertibility, reciprocity of the Green kernel, continuity of its correction to the free kernel, smoothness of its imaginary part, and joint smooth parameter dependence. Part 2 correctly converts a vanishing real first variation into W=b conjugate(u) on a ball avoiding the observation points. Continuation and the point-source singularities rule out local constancy of b; the incident plane-wave asymptotics rule out locally constant phase of u. Part 3 correctly derives the symmetric Hessian kernel and its nonzero absolute-value corner along the chosen direction. Distinct corner locations imply independent kernel sections, and approximation by disjoint smooth bumps yields mixed matrices of arbitrarily large rank. Part 4 correctly uses compactness and continuity to obtain finitely many controls, the uniform positive lower bound, and persistence under small coefficient perturbations. Compact containment of the control supports in {q>0} ensures preservation of nonnegativity. Observation points inside the potential or P cause no difficulty because the rank argument uses a smaller ball avoiding them. The statement is self-contained, its hypotheses are sufficient, and no hard-prohibition violations were found. There are no external-paper or fact-ID citations requiring reference checks.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

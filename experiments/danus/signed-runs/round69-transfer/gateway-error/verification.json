@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and the proof passes sequential verification. The positivity and lower bound for w, the written continuation argument, and the Fredholm construction establish the effective fields uniformly through k=0. The screened energy identity, pressure modulus inequality, normalization argument, and flux identity justify compactness, identify the effective limit, and give the asserted uniform pressure and far-field convergence. The corrector equation has the stated signs; its Newton-potential estimates and energy estimate yield global uniform and local strong H1 convergence without uniform obstacle regularity. The component restrictions admit the stated H1_0 approximation. Their volume lower bounds, together with the effective zero set having measure zero, justify the limiting indicator argument and the component-count bound. Compactness of the parameter set gives one weak neighborhood. At strictly positive frequency, the last-contact argument and the Dirichlet Rayleigh-quotient contradiction establish uniqueness against comparison obstacles of unrestricted size and placement. The internal references 797074206354d1de and 3f412b973193feef were checked: the cited compactness method and pressure inequality match their uses, and neither statement contains a prohibited conditional premise. No external-paper reference requires retrieval, and no hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

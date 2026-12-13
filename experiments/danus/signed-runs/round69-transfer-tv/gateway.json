@@ -1,0 +1,19 @@
+{
+  "accepted": true,
+  "fact_id": "29981fc902580abc",
+  "undefined_symbols": [
+    "B_{j,alpha}",
+    "B_{j,beta}",
+    "U_H",
+    "U_{I_j,k,d}",
+    "V_I",
+    "V_{I_j}",
+    "c_i",
+    "k_i",
+    "mu_I",
+    "mu_{I_j}",
+    "u_alpha",
+    "u_beta",
+    "u_{k,d}"
+  ]
+}

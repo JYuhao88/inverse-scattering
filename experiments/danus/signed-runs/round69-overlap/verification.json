@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms the distributional jump formula and the exact nonnegative overlap identity, including the volume part of the screened measures. Physical-center stability supplies uniform local field bounds; the subharmonic lift and screened maximum-principle comparison then give uniform field and surface-source domination without uniform geometric regularity. The overlap identity controls both the energy pairing and the varying test-function residuals. In the contradiction argument, strong convergence of the screened potentials forces the weak normalized-field limit to vanish in D, while the limiting truncated equation, density, and outgoing uniqueness force it to vanish everywhere. Compact perturbation of the coercive static form then contradicts normalization. Finally, the symmetric layer-potential cancellation and reciprocity give the claimed quadratic far-field bound, including for intersecting or touching walls. The cited facts 9b94add94ea1cd6c and 8aa7ee5edd537d51 were checked in the fact graph and support the uses made of them, including the static limit; neither introduces a prohibited conditional premise. The statement specifies its hypotheses and referenced potentials adequately. No external-paper citation requires verification, and no hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

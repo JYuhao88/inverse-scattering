@@ -1,0 +1,20 @@
+{
+  "accepted": true,
+  "fact_id": "348db8446d16d062",
+  "undefined_symbols": [
+    "B_{T+1}",
+    "B_{T+2}",
+    "O_phi(d²/a)",
+    "U_I",
+    "U_J",
+    "U_X",
+    "V_I",
+    "V_J",
+    "V_X",
+    "mu_D",
+    "mu_I",
+    "mu_J",
+    "mu_X",
+    "w_J"
+  ]
+}

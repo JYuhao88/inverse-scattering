@@ -1,0 +1,22 @@
+{
+  "accepted": true,
+  "fact_id": "7f185863ab2ca083",
+  "undefined_symbols": [
+    "B_R0",
+    "G_{k_j}",
+    "L+",
+    "N+",
+    "U_{I,k,d}",
+    "U_{I_j,k,d}",
+    "V+",
+    "V>=0",
+    "V_I",
+    "V_{I_j}",
+    "ik_j",
+    "mu_I",
+    "mu_{I_j}",
+    "mu_{I_j}(total)",
+    "u_{k,d}",
+    "u_{k_j,d_j}"
+  ]
+}

@@ -1,0 +1,5 @@
+'InverseScattering.screened_overlap_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.screened_reciprocal_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.screened_energy_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.screened_moving_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.nodal_transfer_count' depends on axioms: [propext, Classical.choice, Quot.sound]

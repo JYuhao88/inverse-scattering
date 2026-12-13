@@ -1,0 +1,18 @@
+{
+  "verification_report": {
+    "summary": "The proof does not pass verification. The zero-frequency uniqueness conclusion, included by the stated parameter range without an explicit exclusion, is false for the prescribed decaying-coefficient data. There is also an incorrect intermediate inequality in the modulus regularization. The two cited internal facts were checked; neither statement contains an unproven conditional narrowing, and neither supplies zero-frequency far-field uniqueness.",
+    "critical_errors": [
+      {
+        "location": "Pressure inequality paragraph: regularization by sqrt(|U_j|^2+epsilon^2)-epsilon",
+        "issue": "The assertion that this regularization has nonnegative (Delta+k_j^2) in the exterior is incorrect for positive k_j. For a real Helmholtz solution U at a point where U=s is nonzero and grad U=0, its Helmholtz operator equals k_j^2(epsilon^2/sqrt(s^2+epsilon^2)-epsilon), which is strictly negative. The local solution U(x)=cos(k_j x_1) supplies such a point. The desired limiting modulus inequality is valid, but the claimed finite-epsilon inequality is not."
+      },
+      {
+        "location": "Statement's single-incident uniqueness conclusion and final paragraph's use of Rellich equality",
+        "issue": "The experiment range includes k=0, but equality of the stipulated decaying coefficient at zero does not imply equality of exterior harmonic fields. Consequently Rellich equality cannot be used there, and uniqueness at zero is false. Take q=0, so mu=0 and u_{k,d}=exp(ik d.x) has connected nonzero set for every parameter. Balls I=B_a(0) have screened-measure mass a+a^2+a^3/3 tending to zero, so every weak neighborhood of mu contains such obstacles. At k=0 their exterior total is 1-a/|x| and their scattered decaying coefficient is -a. A translated ball O=B_a(c), c nonzero, has exterior total 1-a/|x-c| and the identical coefficient -a, although O differs from I. Both obstacles meet the comparison class requirements. Thus the neighborhood cannot provide the asserted uniqueness if 'each ONE such incident plane' includes zero, as the overall parameter range permits."
+      }
+    ],
+    "gaps": []
+  },
+  "verdict": "wrong",
+  "repair_hints": "Replace the finite-epsilon modulus assertion by (Delta+k^2)(sqrt(|U|^2+epsilon^2)-epsilon) >= -k^2 epsilon, and let epsilon tend to zero in the displaced-wall argument; alternatively use the unshifted square root. Explicitly restrict the inverse-uniqueness conclusion and its Rellich argument to 0<k<=K. The convergence and component assertions may still include k=0, but uniqueness at zero cannot follow from the leading decaying coefficient alone."
+}

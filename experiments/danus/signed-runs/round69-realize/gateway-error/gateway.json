@@ -1,0 +1,21 @@
+{
+  "accepted": false,
+  "verdict": "error",
+  "error": "HTTP Error 500: Internal Server Error",
+  "undefined_symbols": [
+    "O_f(l^3)",
+    "O_f(l^6)",
+    "O_f(t^2)",
+    "V_I",
+    "V_{I_l}",
+    "V_{q_l+p_l}",
+    "V_{q_l}",
+    "m_i",
+    "mu_D",
+    "mu_I",
+    "mu_t",
+    "mu_{I_l}",
+    "q_l+p_l",
+    "x_i"
+  ]
+}

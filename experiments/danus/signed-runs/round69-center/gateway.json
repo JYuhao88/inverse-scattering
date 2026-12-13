@@ -1,0 +1,13 @@
+{
+  "accepted": true,
+  "fact_id": "9b94add94ea1cd6c",
+  "undefined_symbols": [
+    "H_I",
+    "H_{I_j}",
+    "V_I",
+    "V_{I_j}",
+    "mu_D",
+    "mu_I",
+    "mu_{I_j}"
+  ]
+}

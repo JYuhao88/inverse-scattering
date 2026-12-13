@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement specifies its hypotheses and includes the zero potential and zero frequency cases. The weighted spherical-harmonic estimate establishes the continuation and measure-zero nodal-set properties used subsequently. Fredholm uniqueness and parameter continuity justify the effective solutions and uniform bounds. The screened-energy identity, pressure modulus inequality, normalization argument, and distributional flux identity correctly establish potential convergence, vanishing obstacle volume, diverging interior eigenvalues, and uniform field and pressure convergence. The corrector equation has the stated signs; its scalar L2 and vector L4 sources yield the claimed uniform Newton-potential estimate, and the zero wall trace permits the local energy estimate without uniform geometric assumptions. The component restrictions belong to H1_0, their energy estimates give positive volume lower bounds, and the limiting indicators prove the bounded-component count inequality. Compactness then provides one weak neighborhood for all parameters. The last-contact argument and interior Rayleigh-quotient contradiction establish uniqueness against unrestricted comparison obstacles at strictly positive frequency. Both cited facts, 797074206354d1de and 3f412b973193feef, were read and checked: the cited methods are present, neither statement contains a prohibited conditional narrowing, and the current proof reconstructs the extensions it needs without assuming their additional smallness hypotheses. There are no external-paper citations requiring retrieval and no hard-prohibition violations. No realization assumption or mathematical computation is used.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
