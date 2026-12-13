@@ -1,0 +1,5 @@
+'InverseScattering.radiation_frame_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.radiation_multiplier_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.radiation_skew_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.radiation_skew_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.radiation_motion_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]

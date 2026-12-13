@@ -1,0 +1,17 @@
+{
+  "accepted": false,
+  "verdict": "error",
+  "error": "HTTP Error 500: Internal Server Error",
+  "undefined_symbols": [
+    "E_z",
+    "E_{z'}",
+    "H_{\u03c8_b\u2212g\u2212c\u2081\u03c1\u2081\u2212c\u2082\u03c1\u2082}",
+    "N+",
+    "N_+",
+    "N_++CN_+",
+    "P_I",
+    "T+",
+    "Tg_b",
+    "p_{z'}"
+  ]
+}

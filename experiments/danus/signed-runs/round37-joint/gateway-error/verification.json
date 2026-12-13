@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially through all five sections. The modal reduction, smooth Herglotz correction, and orthogonality argument establish the asserted representation and closure property. The shell-complement estimate and angular recovery justify the matching cost bounds. The real-direction coefficient calculation yields the stated constants and Sobolev threshold; the two polynomial tests establish the nonreal lower bound uniformly in real axes. The cutoff choices then give the uniform limits, and truncation establishes the claimed exact-range exclusions and ranks. The statements and relevant arguments of facts 0dc654d69ca030ca and 003838bd0c9534cb were checked and apply in the stated setting; neither cited statement contains a prohibited conditional premise. No external-paper citations require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

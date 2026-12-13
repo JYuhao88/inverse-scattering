@@ -2,6 +2,8 @@
 
 ## 13 December 2026 (Shanghai)
 
+The [round thirty-seven build](20261212T235926Z-3d63b532/run.log) passed 4,143 jobs. [Source hashes](20261212T235926Z-3d63b532/source-sha256) cover RadiationSkew and the umbrella. The [five checks](20261212T235926Z-3d63b532/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. The existing TwistingRimPeriod import warning remains.
+
 The [round thirty-six build](20261212T234159Z-afa98d7b/run.log) passed 4,142 jobs. [Source hashes](20261212T234159Z-afa98d7b/source-sha256) cover OneWallRigidity, WallTransferKernel and the umbrella. The [six checks](20261212T234159Z-afa98d7b/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. The existing TwistingRimPeriod import warning remains. The first build 20261212T233411Z-853b2434 checked the first module. The combined build 20261212T234057Z-221fd0d0 passed with a haveI style suggestion, fixed before the linked run.
 
 The [round thirty-five build](20261212T230239Z-d24a16df/run.log) passed 4,140 jobs. [The two source hashes](20261212T230239Z-d24a16df/source-sha256) match ExcavationMoments and the umbrella. The [six axiom checks](20261212T230239Z-d24a16df/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. An earlier build 20261212T230146Z-8fb157ce passed with an unused hypothesis in the cubic estimate. The recorded rebuild removes it. The existing TwistingRimPeriod import warning remains.

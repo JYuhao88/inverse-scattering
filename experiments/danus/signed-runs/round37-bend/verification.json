@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Fact 9d71444d41fcc25a supplies the applicable exact-resonance tuning, reduced boundary solver estimates, and separated-profile half-space limit; its statement contains no prohibited unproven conditional premise. The fixed outer-projection frame justifies the first and mixed second variation formulas. The fixed-direction second-variation estimate follows from the smooth adjoint on separated walls and the invertible control moment matrix. The linear observation correctly produces a nonzero order-epsilon-cubed pairing against bumps whose L1 norm product is order epsilon to the fourth. The scalar annihilator argument is valid by the polynomial identity in r2/r1 and Cauchy uniqueness. These results establish escape by order two when either Kq_i is nonzero, and by order three when both vanish: the remaining third-variation terms have bounded L1 product norm and cannot cancel the unbounded term. Polarization, analytic tuning, and continuity give the claimed supported analytic variation, frame independence, and relative openness and density. Connectedness of the exteriors is not needed for this local argument and is harmless. No external-paper citations or hard-prohibition violations occur.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

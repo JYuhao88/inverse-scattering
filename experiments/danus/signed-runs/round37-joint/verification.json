@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified all five proof sections in order. The matching hypothesis and full shell multiplicity two justify the modal basis and the recovery estimate modulo the two incident functionals. The layer identities give the stated smooth correction and the inclusion of the smooth B-range in the smooth L-range; Green's identity establishes the real range-closure assertion. The differentiated addition formula gives the stated real Sobolev threshold and constants, with uniformly bounded projection corrections. For nonreal z, the two polynomial tests cover every real unit axis and give the uniform exponential lower bound, matching the truncation upper bound. The cutoff choices yield the claimed uniform cost limits, and truncation of representing distributions justifies the exact-range exclusions and rank conclusions. Both cited facts, 0dc654d69ca030ca and 003838bd0c9534cb, were checked in the fact graph: their hypotheses and relevant assertions match their uses, and neither statement contains a prohibited unproven conditional premise. No external-paper citations require verification. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

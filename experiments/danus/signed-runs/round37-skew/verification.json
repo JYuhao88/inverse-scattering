@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The stable-line exponential and layer gluing agree with 0dc654d69ca030ca; the ray argument establishes independence of the real and imaginary parts, and Rellich uniqueness establishes t>0. The hypotheses for the quadratic-gap equivalence in c63da9488f6a20d4 match the stated full multiplicity-two and stable-core assumptions. The exterior flux identity in a6436c7282144a44 has the required normalization K_D=k G_D*G_D, and its derivation does not require multiplicity two. Reciprocity and conjugation give the real symmetric operator needed for the coefficient determinant identity. Applying the translation operators yields the stated k^3 cross-product formula on both walls. The lower bound follows from X perpendicular to Y, |X|^2=1+|Y|^2, and |M|<=t. The boundary normal-derivative calculation and surface integration by parts give the force identity with factor k/2. For the specified rigid motions at a real match, the normal component of the derivative of the velocity vanishes by skew symmetry, and the tangential divergence calculation gives the stated bracket sign and factor -1/4. Consequently the six translation forms and the two prescribed-axis forms annihilate the same nonzero decomposable vector Re U wedge Im U. The higher-multiplicity conclusions are correctly limited to necessary conditions. All three cited fact statements were checked for applicability and inherited conditional-premise defects; none were found. No external-paper citations or hard-prohibition violations occur.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The cited fact 0dc654d69ca030ca has compatible geometric hypotheses, supports the layer-space construction, and contains no prohibited conditional premise in its statement. Step 1 establishes the exact Herglotz-range equivalences, including the refined identity needed for the rank calculation. Step 2 correctly uses real structure, the Helmholtz equation, and multiplicity two to obtain a two-dimensional translation-invariant quotient and E intersect S = {0}, which implies injectivity of L. Step 3 correctly lifts both joint eigenclasses; its coordinate-division argument resolves the possible singularity at a real exponent. Step 4 establishes the required independence of affine exponential terms modulo smooth Herglotz waves and the rotation-axis test. Step 5 correctly classifies translation rank loss and constructs the bare combination in the plane case. The conjugated-layer argument excludes simultaneous vanishing of both corrections: a vanishing correction would force the nowhere-zero exponential to vanish on the outer boundary. The final bare real plane-wave equivalence, its necessity for every nonzero real mode, and the prescribed-direction qualification follow. The statement is self-contained, no hard prohibition is triggered, and no external-paper citation requires checking.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

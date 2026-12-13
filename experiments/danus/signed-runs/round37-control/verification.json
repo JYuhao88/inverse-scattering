@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification establishes strict positivity of the finite point Gram matrices of the radiation kernel, and the two-level sampling argument then proves infinite rank for every nonzero translation combination. Fact 9d71444d41fcc25a supplies the exact double-resonance chart, reduced boundary operator, separated-wall estimate, and shrinking-profile limit used here. The fixed observation normalization introduces only smooth finite-rank corrections. Variation fact (i) follows from boundary Cauchy uniqueness and the polynomial identities in the ratio of the inner traces. For variation fact (ii), stationarity permits removal of a symmetric mode combination; the remaining nonzero boundary data force the two nonconstant factors needed for the nonzero order-epsilon-cubed term. The control corrections and product-L1-bounded terms are order epsilon to the fourth, excluding a finite-rank Hessian. On a constant deficient-rank patch, the differentiated annihilator identity gives precisely the finite-rank Hessian contradicted by this result unless the adjusted boundary functions vanish. Differentiating their vanishing and applying (i) forces a nonzero operator combination to have finite rank, contradicting the hypothesis. This proves open density of full derivative rank and local attainment of nearby values. Removing the zero set preserves open density, and fact 1328372b99243997 supplies the necessary vanishing at every real match. Both cited fact statements were checked and contain no prohibited conditional premise. No external-paper citation requires verification, and no hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

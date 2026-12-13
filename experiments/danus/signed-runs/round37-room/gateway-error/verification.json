@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms the room-boundary vanishing, H^1_0 membership without seam regularity, and injective realization of the h_L-dimensional kernel. The access hypothesis supplies the connected continuation domain needed for the exact atomic/outgoing/incoming column-rank formula and the direct-sum bound m_L >= h_L+r+n. Translation amplitudes are independent by the point-source singularity argument. For powers of a fixed-point-free isometry, the nonzero invariant translation component forces decay of the relevant spherical Fourier integrals, excluding unitary eigenvectors and hence finite dependencies among distinct powers. The aperture symmetry correctly constructs two independent kernel data, and the reflection argument establishes independence of all 2N outgoing amplitudes required for (b). The cited fact fc89a6590b1c0f9b was checked: its hypotheses and conclusions support the uses made here, including the access-independent bound m_L >= h_L+2, and its statement contains no prohibited conditional premise. The candidate statement is self-contained. No external-paper references require lookup, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
