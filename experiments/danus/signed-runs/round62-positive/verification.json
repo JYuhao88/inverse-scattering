@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Checked sequentially: Step 1 correctly scales the Green representation, uses the same continuous root in both radiation-sign equations, and obtains the integral inequality and parameter bounds. Step 2 justifies closedness of the contact projection, compactness of the cutoff solution families, finite fibers, and the local real-analytic common-root test. Rellich uniqueness and continuation supply an open set of projected boundary zeros; analytic propagation then forces a cutoff contact on the specified transverse ray. Step 3 correctly derives the contact inequalities and bounds the integrand in both cases, with constants sufficient for (1). The same contact source works throughout the integral, including sources of zero measure and the b_y=0 convention. Monotonicity yields (2), and the final case split gives both stated consequences with a universal constant. The statement specifies its hypotheses and notation. Internal fact 844fb7309cb90b48 was checked: its hypotheses and continuation construction are compatible, and its statement contains no prohibited unproven conditional premise. No external-paper references or hard-prohibition violations were found. Verification used text-only reasoning.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

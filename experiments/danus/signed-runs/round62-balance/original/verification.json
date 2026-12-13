@@ -1,0 +1,18 @@
+{
+  "verification_report": {
+    "summary": "The proof is incomplete. The sign-part Sobolev argument, anisotropic Faber-Krahn estimate, phase selection, whole-domain orthogonality identity, and weighted Cauchy argument establish the displayed localized estimate conditional on W>2. The obstacle application correctly explains the required boundary condition and real-linear independence. However, W>2 relies on an unidentified predecessor, and the strict 7/5 bound relies on computational assertions not established by a complete written argument. No mathematical computation was executed.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Opening sentence: W>2 follows from the stronger double-mode volume predecessor",
+        "issue": "The predecessor is neither stated nor identified by a signed fact_id or a specific external reference, so its hypotheses and applicability to arbitrary bounded connected open sets cannot be checked. The subsequent sign-volume estimates give W>=2, but the proof does not exclude equality. Strictness is needed to obtain t>a and to divide by 1-a/t in the weighted Cauchy step."
+      },
+      {
+        "location": "Scalar-bound paragraph and pseudocode: The 1300 terminal comparisons all pass",
+        "issue": "The pseudocode specifies finite computations and asserts that their terminal inequalities hold, but supplies no complete written verification of those inequalities. The upper-bound invariant for q and the subsequent interval comparison are valid conditional on the asserted checks; they do not prove that q<x or that the final strict inequality holds for every iteration. Consequently the scalar bound on [0.47,0.60], and hence the claimed strict 7/5 cost, remains unproved. The text-only verification contract prohibits executing these computations to fill the gap."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "Identify and state the double-mode volume predecessor with a signed fact_id or a precise external citation whose hypotheses cover irregular connected open sets, or give a direct argument excluding equality W=2 using the equality case of Faber-Krahn and connectedness. Replace the assertion that the 1300 checks pass with a complete written rational verification, or an analytic proof of the scalar inequality throughout [0.47,0.60]. Retain the valid upper-bound invariant and interval comparison when supplying that verification."
+}

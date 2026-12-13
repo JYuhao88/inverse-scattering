@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and the proof passes sequential verification. The real-quadrature identity appears in Step 5 of fact 6d039c0dad43e2ef with the required hypotheses, phase and far-field normalization; its statement introduces no prohibited conditional premise. The neighborhood estimates justify the source field, its outgoing asymptotics, Rellich identification and local holomorphic continuation. The covering arguments correctly establish the measure-zero real singular set and access to a transverse wall patch. The uniform Fourier decay estimates, contour polynomial construction and Rouche argument justify the finite root covering and the simple real roots on the tail. Stratifying source incidences by their finite vanishing orders and applying the implicit function theorem correctly makes their projected union a countable union of Lipschitz images of the zero-length set P. The resulting path permits continuation of the wall identity. On the final real tail, the continued square roots differ from the canonical roots by a holomorphic sign function on a fixed neighborhood of P, giving S=O(1/r) and contradicting the unit modulus of the incident wave. No external-paper citations require checking, and no hard-prohibition violations, critical errors or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

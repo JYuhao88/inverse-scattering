@@ -1,6 +1,8 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[第六十一轮报告](round-sixty-one.md)汇集[差室体积](round-sixty-one-volume.md)、[双壁正定权](round-sixty-one-positive.md)、[有符号权](round-sixty-one-signed.md)、[横向支撑](round-sixty-one-cauchy.md)与[角谱反模型](round-sixty-one-counter.md)。[证明图](index.html#590d54138c739116)已更新。一般唯一性未决。
+**后续进展**　[第六十二轮报告](round-sixty-two.md)汇集[临界散射强度](round-sixty-two-energy.md)、[正定证书与双壁反模型](round-sixty-two-disk.md)、[横向支撑](round-sixty-two-positive.md)、[复源排除](round-sixty-two-cauchy.md)与[单原子角谱修正](round-sixty-two-counter.md)。[证明图](index.html#32730c813c7bce90)已更新。一般唯一性未决。
+
+[第六十一轮报告](round-sixty-one.md)汇集[差室体积](round-sixty-one-volume.md)、[双壁正定权](round-sixty-one-positive.md)、[有符号权](round-sixty-one-signed.md)、[横向支撑](round-sixty-one-cauchy.md)与[角谱反模型](round-sixty-one-counter.md)。[证明图](index.html#590d54138c739116)已更新。一般唯一性未决。
 
 [第六十轮报告](round-sixty.md)汇集[实对称正定权](round-sixty-real.md)、[一阶观测](round-sixty-flat.md)、[模长定轴](round-sixty-axis.md)、[角谱审计](round-sixty-dual.md)、[单侧几何](round-sixty-physical.md)及[角谱极限反模型](round-sixty-counter.md)。[证明图](index.html#29ff3ac1273ac691)已更新。一般唯一性未决。
 

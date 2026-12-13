@@ -2,6 +2,8 @@
 
 ## 13 December 2026 (Shanghai)
 
+The [round sixty-two build](20261213T154129Z-c6fdebaa/run.log) passed 4,171 jobs. The [nine axiom reports](20261213T154129Z-c6fdebaa/lean-target-axioms.log) for BalancedSign list only propext, Classical.choice and Quot.sound. The older TwistingRimPeriod warning remains. Two intermediate attempts at the polynomial minorant failed before correcting its domain, factorization and scaling. The [independent rational check](20261213T152359Z-245266fc/run.log) passed on the two outer ranges and all 1,300 middle intervals. Reproduce it with `python3 experiments/run_remote.py python experiments/certify_balanced_sign.py`.
+
 The [round sixty-one build](20261213T150053Z-23b38b36/run.log) passed 4,170 jobs after removing an unnecessary tactic separator in SectorTrace. The [five axiom reports](20261213T150053Z-23b38b36/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound. The older TwistingRimPeriod import warning remains. A [separate rational check](20261213T150132Z-07984c91/run.log) passed for the phase-sector, ball trace and Ritz constants. Reproduce it with `python3 experiments/run_remote.py python experiments/certify_sector_trace.py`.
 
 The [round sixty build](20261213T142355Z-633cd620/run.log) passed 4,169 jobs. The [four axiom reports](20261213T142355Z-633cd620/lean-target-axioms.log) for DiagonalRigidity list only propext, Classical.choice and Quot.sound. The existing TwistingRimPeriod import warning remains.

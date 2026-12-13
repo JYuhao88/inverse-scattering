@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes verification in textual order. The statement is self-contained. Cited fact 590d54138c739116 has matching hypotheses, supplies W>2.008, and contains no unproven conditional premise in its statement. The sign-part approximation works for arbitrary bounded open domains, and the determinant-one Faber-Krahn argument gives the claimed directional bounds. Phase-volume bisection, the localized energy estimates, the same-eigenvalue integration identities, and weighted Cauchy establish the stated gain. The scalar identities, rational bounds, convexity arguments, and interval coverage establish the strict 7V/5 consequence. In the obstacle application, the boundary argument, value truncations, and unique continuation establish the required Dirichlet eigenfunction and independence on every specified nonempty component. No external-paper citations or hard-prohibition violations occur. Verification used text-only reasoning, without executing mathematical computations.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

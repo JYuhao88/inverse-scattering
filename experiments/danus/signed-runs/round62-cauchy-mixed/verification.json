@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially using text-only reasoning. The statement supplies the required hypotheses. The cited fact d055a625e487aafe was read: its proof supports the continuation, real exceptional-set, and fiber-contour arguments used here, and its statement contains no prohibited conditional premise. The candidate independently establishes the quadrature identity for A₀, without imposing its phase condition on the finite perturbation or the measured amplitude. Polynomial reduction and the generic choice of e ensure nonzero leading multipole symbols and separation from all other centers. The sign product yields an entire function with the required zero-free fiber boundaries; the finite-covering and length-null avoidance arguments produce a continuous escaping path on which both continued fields vanish. The estimates exclude a bounded-imaginary tail and force any remaining tail exponentially close to one fixed finite cone. Disjointness from K and its conjugate makes all other source contributions holomorphic there with exponential growth in w. The leading singularity contradicts simultaneous vanishing when both fields have a multipole at that center. In the one-sided case, the stated interpolation and three-circle argument validly forces successive Taylor coefficients of the other correction to vanish, leaving a remainder too small to cancel its incident wave. The empty finite-set case is also covered by the cited fact. No external-paper citation requiring retrieval, hard-prohibition violation, critical error, or unresolved gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
