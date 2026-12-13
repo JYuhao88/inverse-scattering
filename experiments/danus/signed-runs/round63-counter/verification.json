@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The distributional source sign, single-layer identities, conjugated far field, and uniform exterior expansions are consistent. The atomless-measure argument justifies removing the continuous incident component in the required radial-angular squared mean. Absolute uniform summability and exclusion of countably many zero-area resonance sections justify the frequency averaging and the factor 8k^4. The nullspace argument correctly forces a locally constant phase whenever a nonzero a cross D is assumed, giving the required contradiction; real analyticity then establishes the local-span conclusion and the global constant-phase characterization. The single-atom specialization gives the stated factor 16k^4. The determinant transformation proves the two-column exclusion, and Rellich uniqueness with connected exterior proves nonzero scattering for a pure plane wave. The statement is self-contained, and no hard-prohibition violations were found. There are no cited fact IDs or external-paper references requiring retrieval; the named uniqueness results are used with their applicable hypotheses.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

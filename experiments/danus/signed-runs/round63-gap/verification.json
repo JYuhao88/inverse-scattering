@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms that finite exterior energy, local Lipschitz regularity, and the prescribed values on K give the asserted global homogeneous Sobolev bounds. The cutoff and smoothing argument makes f admissible for capacity, and the amplitude/phase decomposition gives both vanishing energy losses. The cube estimates correctly convert the volume hypothesis into local capacity concentration. Compactness and near-minimality justify distributional superharmonicity, the variational identity (ii), equation (1), and nonvanishing of the limit. The truncated conservation-law tests are supported away from K_n; their limits and the vanishing phase loss yield the stated transport equation without requiring boundary convergence. Escaping centers force translation invariance incompatible with a nonzero L6 function. For a finite limiting center, absolute continuity on almost every ray gives the stated radial profiles. Rescaling and superharmonicity force their angular parameter to be a positive constant R. Equation (1) then gives strong local convergence of gradients. Outside the limiting ball, the vanishing phase current forces v to have one constant phase. The final variational tests are admissible and uniformly bounded; their limit, together with the surface measure identity for minus the Laplacian of min(1,R/r), forces the traveling-wave phase to be constant on the sphere. This contradicts R>0 and the unit length of d. All hypotheses needed for these steps are present. The argument establishes a qualitative uniform excess for every center under either concentration hypothesis. There are no external-paper or fact-graph citations to check, and none of the hard prohibitions is triggered.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

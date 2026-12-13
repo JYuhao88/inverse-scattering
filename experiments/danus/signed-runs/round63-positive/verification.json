@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement specifies the geometric, physical, and finite-dimensional hypotheses needed for its conclusions. The cited fact d2bdc43b5f38550b supplies the simultaneous real gluing space and physical traces; the single-wall transverse identity in 2f72644d5bb54554 has the required orientation and far-field normalization. Both cited statements were checked for inherited unproven conditional premises, and none affects these applications. No external-paper reference requires retrieval. In the nested case, continuation and the incident-wave asymptotics establish phase independence, while boundary Cauchy uniqueness establishes the asserted open-patch trace property. The outgoing flux identity has the correct sign and powers of k. Antipodal symmetry for real layer densities and reciprocity of the outgoing Dirichlet-to-normal map justify both decompositions into real quadratic sums. The common oriented orthonormal pair and determinant-one covariance give the claimed inequalities for every mixture and finite average, including singular forms. Min-max and trace zero yield the constant 2 sqrt(6). The stated injectivity or open-patch hypotheses imply uniform positivity through a fixed positively weighted continuous family. The disjoint-set cancellation and two Cauchy-Schwarz estimates give a bound independent of geometry and the number of columns, proving the sequence obstruction. Finally, the Taylor remainder, trigonometric-polynomial band estimate, and factorial bound establish the explicit no-solve lower bound and the asserted order of N. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

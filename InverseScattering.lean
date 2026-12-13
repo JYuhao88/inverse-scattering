@@ -287,6 +287,7 @@ public import InverseScattering.PeriodicIncidenceGap
 public import InverseScattering.PeriodicPhaseSelection
 public import InverseScattering.PeriodicRimWronskian
 public import InverseScattering.PeriodicSlabChambers
+public import InverseScattering.PhaseCapacityGap
 public import InverseScattering.PhaseExit
 public import InverseScattering.SlabWork
 public import InverseScattering.PhaseSlice

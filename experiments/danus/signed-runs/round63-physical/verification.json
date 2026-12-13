@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Equality of the far fields gives the common exterior field and zero boundary values; the discrepancy rooms support two independent real Dirichlet eigenfunctions, including when their boundaries are irregular. The single-layer representation has the stated sign and normalization and, with the minimum principle, proves K is contained in L_D. The Lipschitz phase construction, divergence identity, wall flux, and outgoing limit give the asserted exact energy identity. The room contribution is (2/3) integral_Q |U|^2 + (4/3) integral_Q |s|^2. The glued phase functions meet the pre-truncation hypotheses of fact 164b1d564352d659, yielding the stated exterior bound and H(R) with the correct constants. Facts 590d54138c739116 and 185cc40f83751bc8 apply to each nonempty room and give the strict volume and scattering-cost estimates. All three cited fact statements were inspected and contain no prohibited conditional premise. Support-function monotonicity, monotonicity of H above R_0, and reversal of the obstacle roles establish the exclusion and conditional uniqueness conclusions. No external-paper citations require verification, and no critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

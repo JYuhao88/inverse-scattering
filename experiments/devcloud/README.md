@@ -1,5 +1,9 @@
 # DevCloud validation receipts
 
+## 14 December 2026 (Shanghai)
+
+The [round sixty-three build](20261213T161550Z-7d45fcf9/run.log) passed 4,172 jobs. The [six axiom reports](20261213T161550Z-7d45fcf9/lean-target-axioms.log) for PhaseCapacityGap list only propext, Classical.choice and Quot.sound. The existing TwistingRimPeriod import warning remains. Both [source hashes](20261213T161550Z-7d45fcf9/source-sha256) matched the local files.
+
 ## 13 December 2026 (Shanghai)
 
 The [round sixty-two build](20261213T154129Z-c6fdebaa/run.log) passed 4,171 jobs. The [nine axiom reports](20261213T154129Z-c6fdebaa/lean-target-axioms.log) for BalancedSign list only propext, Classical.choice and Quot.sound. The older TwistingRimPeriod warning remains. Two intermediate attempts at the polynomial minorant failed before correcting its domain, factorization and scaling. The [independent rational check](20261213T152359Z-245266fc/run.log) passed on the two outer ranges and all 1,300 middle intervals. Reproduce it with `python3 experiments/run_remote.py python experiments/certify_balanced_sign.py`.

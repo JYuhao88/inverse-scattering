@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and the proof passes sequential verification. The Newtonian potential has the asserted distributional Laplacian and square-integrable Hessian. Plancherel gives total Hessian energy V, and the trace inequality on K gives exterior Hessian energy at most 2V/3. The scalar-kernel superlevel-set argument has the stated volume and integral, yielding the bound |g| <= R/5^(2/3). The modulus-current identities hold almost everywhere and distributionally, including at zeros of the functions. The prescribed values on the interior of K and its measure-zero boundary justify the contribution 2bV. The stated regularity and decay justify the global curl integration by parts. The bracket-square expansion is correct. For the cross term, the positive-part tests have compact support inside G; local Lipschitz continuity and the stated integrability justify their limit, while decay removes the outer cutoff term. Thus this step requires no boundary area or diameter condition. The resulting bound is c R^2 X + 4V/3, and Cauchy-Schwarz gives exactly the asserted product inequality. Applying AM-GM with the shift 4V/(3cR^2) gives the second inequality with the stated constants. Projection onto the closed complex unit disk preserves the prescribed values and common modulus and decreases each Dirichlet energy, establishing both inequalities for energies measured before truncation. No external-paper or fact-graph citations require checking, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

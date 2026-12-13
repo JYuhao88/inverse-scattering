@@ -1,0 +1,103 @@
+{
+  "goal_snapshot": {
+    "tokensUsed": 38574110,
+    "timeUsedSeconds": 129483,
+    "status": "active",
+    "updatedAt": 1797179053
+  },
+  "native_verifiers": [
+    {
+      "receipt": "experiments/danus/signed-runs/round63-cauchy/receipt.json",
+      "run_id": "20261213T155725Z_33dc70ae8cb6",
+      "verdict": "correct",
+      "tokens_used": 52125,
+      "log_sha256": "c91c8a1ea379a2c974b05a8af6038dbcce1b5bd4b64dfa70dd420310d8d62513"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round63-cauchy-mixed/receipt.json",
+      "run_id": "20261213T160004Z_1b9bd402612a",
+      "verdict": "correct",
+      "tokens_used": 69155,
+      "log_sha256": "3a56069dff9044ae8a8e264d5532e0717e0b9f37a0423fa72a50bd9b9eef62c9"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round63-cauchy-segment/receipt.json",
+      "run_id": "20261213T160227Z_8cc52fd6fae6",
+      "verdict": "correct",
+      "tokens_used": 53312,
+      "log_sha256": "83b7d7aa6701bd6829668381cec7183ac5b773ba7ee68ff0c3a83b9bf21e8ab3"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round63-counter/receipt.json",
+      "run_id": "20261213T160029Z_e36a05056d68",
+      "verdict": "correct",
+      "tokens_used": 44661,
+      "log_sha256": "b7d95955fbec1fbcd021037c25e51bbb8d30de3b9c27b103f76701bd7eae0746"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round63-counter-band/receipt.json",
+      "run_id": "20261213T160411Z_4245e2d1cf30",
+      "verdict": "correct",
+      "tokens_used": 60647,
+      "log_sha256": "a799f7487abf06c17280a9ffe15c78ddcc92c5027ff3f644ccc526017fffef3b"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round63-counter-limit/receipt.json",
+      "run_id": "20261213T160151Z_f7ecf98d647b",
+      "verdict": "correct",
+      "tokens_used": 39555,
+      "log_sha256": "d3a5623953fbe95e4af4a4bca795169acb97a66715d66c80115e2a61cf238e08"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round63-curl/receipt.json",
+      "run_id": "20261213T160018Z_8426fea07942",
+      "verdict": "correct",
+      "tokens_used": 36874,
+      "log_sha256": "9bd89b327a2c3ef4707028e1d4356543f9ae8ef8199ba221a11e4587b89d8ef1"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round63-gap/receipt.json",
+      "run_id": "20261213T161416Z_1465dfb3e099",
+      "verdict": "error",
+      "tokens_used": 38842,
+      "log_sha256": "b0ee2ad0e9b1360a7bb2b45687825bcd3c2f2114cb0060351f7afb6430d93a51"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round63-physical/receipt.json",
+      "run_id": "20261213T160346Z_7af3ce939cc4",
+      "verdict": "correct",
+      "tokens_used": 46147,
+      "log_sha256": "d9c37e845480c8ea46c5b0f576c757bf486c690aa5001a7a9f6ee9f59898d69b"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round63-positive/receipt.json",
+      "run_id": "20261213T160326Z_2286e41d8900",
+      "verdict": "correct",
+      "tokens_used": 54678,
+      "log_sha256": "91df63172afb5282ef46c738658198d31690196ca0247a2e8634a8d7aa880a1f"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round63-positive-phase/receipt.json",
+      "run_id": "20261213T160721Z_5204ef5e58ff",
+      "verdict": "correct",
+      "tokens_used": 47735,
+      "log_sha256": "e1dcde8c7755f57c146b964689ec4c825fda94e373d08352e092cf3f105152e8"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round63-positive-twins/original/receipt.json",
+      "run_id": "20261213T160536Z_96fa5e99d541",
+      "verdict": "wrong",
+      "tokens_used": 62297,
+      "log_sha256": "e7dadc9db13db7325184b3a866423592dd3af55905fde5c1ac4aa1f8f64dceda"
+    },
+    {
+      "receipt": "experiments/danus/signed-runs/round63-positive-twins/receipt.json",
+      "run_id": "20261213T160859Z_96fa5e99d541",
+      "verdict": "correct",
+      "tokens_used": 57899,
+      "log_sha256": "ae1d6f2f02cea5098ee512f97e1d4cb31c15617d0e39fdf3cb79e0258293614b"
+    }
+  ],
+  "verifier_cli_total": 663927,
+  "verifier_cli_rounds_4_to_63": 55863004
+}
