@@ -1,0 +1,32 @@
+{
+  "accepted": true,
+  "fact_id": "62ff943d2e948480",
+  "undefined_symbols": [
+    "B_{R+n+1}",
+    "B_{b_n}",
+    "B_{l_n}",
+    "B_{r_n}",
+    "U_I",
+    "U_X",
+    "U_{I_n}",
+    "U_{J_m}",
+    "U_{J_n}",
+    "V_X",
+    "V_{I_n}",
+    "V_{J_n}",
+    "a_{s+1}",
+    "c_{n1}",
+    "c_{n2}",
+    "c_{nj}",
+    "dS_Gamma",
+    "f_{m1}",
+    "f_{m2}",
+    "f_{mj}",
+    "f_{n1}",
+    "f_{n2}",
+    "f_{nj}",
+    "mu_D",
+    "mu_X",
+    "mu_{I_n}"
+  ]
+}

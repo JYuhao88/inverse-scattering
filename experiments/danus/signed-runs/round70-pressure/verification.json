@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified all five proof steps in textual order. The statement supplies the necessary geometric, frequency, incident-field, and containment hypotheses. The cited facts 9b94add94ea1cd6c, 348db8446d16d062, and 3f412b973193feef were inspected; the particular stability, boundary domination, and modulus arguments used here apply, and their statements contain no prohibited conditional premises. Step 1 establishes the required uniform bounds using only the outer body's proximity to D. Step 2 correctly handles the exterior Green representation, crossing or touching comparison walls, and cancellation of the interior volume term. Step 3 validly converts the static estimate into epsilon <= C E. Step 4 establishes nonvanishing of every real phase, the positive frequency lower bound, and the uniform lower bound for M_2. Step 5 correctly identifies the transformed Dirichlet spectrum, proves the residual estimate uniformly in T, and obtains both multiplicity conclusions by spectral orthogonality and the quadratic polynomial inequality. The open-window endpoint convention and the stated shrinking-window consequences are consistent with that inequality. No external-paper citations require retrieval. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

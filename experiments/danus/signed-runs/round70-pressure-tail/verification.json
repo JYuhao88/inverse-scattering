@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified Steps 1–7 in textual order. The statement specifies its hypotheses. The cited fact b7fe437f6b920dff was read: its seed, shape controls, spectral continuity, and smoothing arguments support the uses made here, and its statement contains no prohibited conditional premise. Step 1 supplies an isolated full double with three independent controls. Step 2 extends the spectral tuning to the disconnected core-plus-collar limit; the collar spectral assumption excludes additional eigenfunctions at k^2. Step 3 uses the stated Sobolev volume bound to obtain coercivity, the cone decomposition, and continuity of the aperture traces, without incorrectly extending nonzero cut data in H^1. Step 4 bounds propagation to other apertures using the separated Poisson kernel and the small-volume Newton-potential estimate; absorption gives the claimed cross-contribution bound. Step 5 correctly applies Poincare–Miranda using continuity, zero values on lower faces, and positive minima on upper faces. Step 6 preserves connectivity, full multiplicity two, and trace convergence through smoothing and retuning. Step 7 correctly orders the finite-mesh, aperture, epsilon, and smoothing choices, giving bounded total variation, concentration, weak convergence, volume convergence, compact containment, and strong H^1 convergence. The smooth transfer kernel between the two disjoint spheres yields convergence in every stated C^l norm at Gamma. The prescribed smaller ball can remain inside the core throughout. No external-paper references or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

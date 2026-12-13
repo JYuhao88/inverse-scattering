@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement specifies its hypotheses, and the cited facts 9b94add94ea1cd6c, 348db8446d16d062, and 93df18e458a8e2fa supply the stability, uniform flux domination, and low-mode arguments actually used. Their statements contain no prohibited unproven conditional premises. The fixed-wall conclusion of the third fact is not improperly applied to moving walls; the required replacement argument is supplied here. No external-paper citations require retrieval. Shell connectedness, matching by Rellich and continuation, and independence of the two real phases justify the orthonormal triple and its energy bounds. Potential convergence gives vanishing outer excess volume, so compactness places the triple in H^1_0(D). The variational argument forces k^2=lambda_2(D)=lambda_3(D)>0. The gradient identity and the two-nodal-domain property exclude collapse of the shell ground gap. The strict gap then places both physical columns in the limiting second eigenspace and yields strong H^1 convergence; analyticity and strong L^2 convergence give vanishing inner volume. Positive-part boundary measures provide uniform normal-flux variation bounds, which, together with weak convergence of the outer fluxes and Cauchy uniqueness, bound the complex coefficients. The signed measure inequalities survive the moving-wall limit. Their boundary restrictions have the stated positive-part normal densities, yielding the common measurable factor beta in [0,1] through all real projections. Finally, a rank-one coefficient map would produce a nonzero eigenfunction with zero Cauchy data on an open boundary patch, a contradiction. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

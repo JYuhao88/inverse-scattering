@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 obtains compactness, support in the limiting solid, and convergence of the outer physical fields from the cited facts. Step 2 correctly identifies the signed wall measures and passes the modulus inequality to the limit. Step 3 establishes the strong L1 inward trace using the fixed-domain Green kernel, a uniform parallel-surface potential bound, and finite-measure approximation; the boundary distribution has the stated sign and density. Step 4 justifies the limiting Wronskian identity and yields w_0(g+q_a)=0. Step 5 correctly applies the cited local finite-order boundary argument to exterior real phases and derives both the complex phase alignment and the singular-phase conclusions. The three cited fact statements were checked and contain no prohibited conditional narrowing; the portions of their proofs used here apply in the stated context. No external-paper citations require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

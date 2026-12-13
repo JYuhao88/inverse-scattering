@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement specifies its hypotheses and conclusion. On the open nonzero-jump patch, tangency of the dilation field makes all iterated dilation traces vanish. The harmonic lift and its dilation derivatives are harmonic separately on each side. Their traces agree everywhere: they vanish on the closure of the nonzero-jump patch, while transmission regularity applies locally off that closure. Consequently the piecewise derivatives are weak derivatives, and the interface term in the energy identity vanishes even at the relative boundary of the patch. The resulting Caccioppoli estimate is uniform in the dilation order. Nested-ball iteration gives the claimed factorial H1 bounds, and the integral identity for dilation orbits justifies their H1 differentiability and real analyticity. The continuous trace map then propagates the zero trace along every positive dilation. A spatial point of the chosen patch distinct from a escapes to infinity, contradicting the unit modulus of the incident plane wave and decay of the outgoing correction. In the zero-exterior case, the escaping neighborhoods are taken with spatial projections separated from a; analyticity gives vanishing for x distinct from a, and continuity handles x=a. This localization is appropriate because the lifted exterior is cylindrical. When the jump is identically zero, transmission gives a global Helmholtz solution. Continuation resolves the zero-exterior case, and the flux and outgoing spherical-harmonic argument resolves the plane-wave case. The connectivity assumptions are harmless additional restrictions; the dilation argument does not require them. No external-paper or fact-id citations require retrieval, and no hard prohibition is triggered.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -91,6 +91,7 @@ public import InverseScattering.ContactExit
 public import InverseScattering.ConvexCarrierEscape
 public import InverseScattering.ConvexShellBand
 public import InverseScattering.ConvexShellTuning
+public import InverseScattering.CriticalShell
 public import InverseScattering.CrossingAnnularPhase
 public import InverseScattering.CubicTraceEnergy
 public import InverseScattering.CubicTransport

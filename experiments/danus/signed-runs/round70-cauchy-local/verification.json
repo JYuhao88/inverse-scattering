@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Fact 9b94add94ea1cd6c applies to the stated screened measures and moving outer bodies, giving the required stability and vanishing exterior excess volume. Strict nesting and equality of the full complex far fields give two independent real shell eigenfunctions and a positive lower bound on frequency. The replacement for the common outer annulus is valid: vanishing excess volume supplies bounded control points in a fixed exterior ball, and the negative-part estimate, harmonic lift and Harnack chains give local compactness throughout A. The analytic graph argument in step 2 of fact 9b4c6358e93c7710 applies at p and establishes divergence of every unit phase's negative norm and the required normalized local vanishing. Both branches of the three-column construction are valid, including normalization of the small negative part in the dependent case. Exact shell energy identities and compactness yield a three-dimensional subspace of H_A with maximal quotient at most the limiting squared frequency. The final spectral argument establishes strict inequality even with eigenvalue multiplicities; the distance and weak-neighborhood conclusions follow as stated. Both cited fact statements were checked for applicability and inherited conditional-premise defects. No external-paper citations require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

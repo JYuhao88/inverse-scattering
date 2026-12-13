@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Fact 1e1d22365b4cf6f6 supplies the threshold equality and strongly convergent orthonormal eigenfunctions under the stated hypotheses. Fact 9b94add94ea1cd6c supplies the required screened-potential and total-field convergence. The uniform energy bound, support tests, and strong-weak pairings justify the limiting measure and boundary identities. The local analytic collar argument in 3708fd494f007320 applies on both sides of the analytic wall. Analytic continuation of the boundary identities, followed by Cauchy uniqueness and outgoing uniqueness, forces trace one and exterior equality. Compactness and exterior elliptic estimates give the asserted convergence. For star-shaped inner domains, contraction preserves their solids and provides admissible tests converging strongly in H¹; the patch condition then forces the contradictory global identities. The analytic patch condition follows from connectedness, analyticity, and the divergence theorem. All three cited facts were checked for applicability and conditional-premise defects. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

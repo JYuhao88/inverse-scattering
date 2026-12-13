@@ -1,5 +1,7 @@
 # Lean 4 formalization plan
 
+[Round seventy](audit-20261212/round-seventy.md) adds [CriticalShell](../InverseScattering/CriticalShell.lean). The [three axiom reports](../experiments/devcloud/20261213T200832Z-1157b9dd/lean-target-axioms.log) cover the common pressure attenuation from projection inequalities, the simultaneous phase lower bound and the two-column gradient defect identity. Boundary measure convergence, the spectral gap, the dilation argument and the resonator constructions remain paper proofs.
+
 [Round sixty-nine](audit-20261212/round-sixty-nine.md) adds [NodalTransfer](../InverseScattering/NodalTransfer.lean). The [five axiom reports](../experiments/devcloud/20261213T193105Z-739202d8/lean-target-axioms.log) cover the overlap identity, the norm bound on two cross terms, limiting energy defect, moving-test bound, and the final injective count. The PDE arguments, selection of limiting components and effective-potential rank condition remain paper proofs.
 
 [Round sixty-eight](audit-20261212/round-sixty-eight-probes.md) adds [QuadraticProbes](../InverseScattering/QuadraticProbes.lean). The [five axiom reports](../experiments/devcloud/20261213T191210Z-d3e191b2/lean-target-axioms.log) cover abstract primal stability and transpose error estimates, scaling of the jet coefficient norms, residual multiplication and margin transfer through the inner parallel. The domain limit, shape calculus, finite projection argument, propagation estimates and closest-point theorems remain paper proofs.

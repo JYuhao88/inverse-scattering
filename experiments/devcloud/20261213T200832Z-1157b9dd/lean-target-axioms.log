@@ -1,0 +1,3 @@
+'InverseScattering.critical_pressure_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.critical_phase_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.critical_gradient_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
