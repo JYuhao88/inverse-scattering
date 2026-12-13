@@ -1,6 +1,8 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[第五十一轮报告](round-fifty-one.md)给出[稀疏直管对任意比较体的唯一性](round-fifty-one-tube.md)及二次方向范围上的严格矩阵证书。另见[任意固定参考体的高频谱窗](round-fifty-one-rigidity.md)、[凸旋转比较体的统一长度](round-fifty-one-coupling.md)和[双壁解调相位与反驳式审查](round-fifty-one-counter.md)。
+**后续进展**　[第五十二轮报告](round-fifty-two.md)给出[稀疏直管对任意单束入射的唯一性](round-fifty-two-tube.md)，保留参考体局部小容量条件，比较体任意。[真实远距聚焦](round-fifty-two-counter.md)说明单点一阶判据会失败。另见[强陷获与二重谱窗](round-fifty-two-rigidity.md)和[一般凸截面的角质量集中](round-fifty-two-coupling.md)。
+
+[第五十一轮报告](round-fifty-one.md)给出[稀疏直管对任意比较体的唯一性](round-fifty-one-tube.md)及二次方向范围上的严格矩阵证书。另见[任意固定参考体的高频谱窗](round-fifty-one-rigidity.md)、[凸旋转比较体的统一长度](round-fifty-one-coupling.md)和[双壁解调相位与反驳式审查](round-fifty-one-counter.md)。
 
 [第五十轮报告](round-fifty.md)由[单束能量与支撑恢复](round-fifty-aperture.md)和[斜入射相位](round-fifty-oblique.md)给出高频排除。固定参考体可为弱星形，比较体可为任意光滑凸体。保留固定壁传播输入。另见[非凸比较体的两种情形](round-fifty-rigidity.md)、[支撑薄层的内切球](round-fifty-counter.md)和[任意形状的空间限制](round-fifty-coupling.md)。
 

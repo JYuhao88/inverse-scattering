@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The statement is self-contained, and cited fact fbe9a67d6a179c80 has matching hypotheses and no unproven conditional premise in its statement. Its anchor (I) and two-sided increment estimate justify (1): the sums of d_n over the indicated power-scale intervals are uniformly bounded, and the subsequent recurrence permits fourth-root growth for sufficiently small eta. Capacity cell testing gives the angular estimate and the stated radial amplitudes, including their mixed derivatives. The phase separation bounds justify two integrations by parts; the near and far matrix row sums give the claimed L2 estimates and a convergent dyadic shell sum. Angular Sobolev embedding and Cauchy-Schwarz then yield the radial integral bound. Since b*T^(1/4) >= 1 and s >= T/2 tends to infinity, both bounds are o(b*s) uniformly in the stipulated ranges. No external-paper citations require verification, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

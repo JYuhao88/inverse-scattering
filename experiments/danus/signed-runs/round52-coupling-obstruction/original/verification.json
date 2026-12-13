@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The proof was checked sequentially. The separation estimates, analytic strictly convex construction, interior points, holomorphic second-difference argument, and axial rescaling are valid. Fact a39c9976d358dcc1 was read: its transfer condition matches the intended application and its statement has no prohibited conditional narrowing. No external-paper citations require checking. However, the claimed deficit bound for arbitrary points contains a false negative-deficit case. The strict verdict is wrong, although restricting that bound to positive numerator repairs the argument needed for the conclusion.",
+    "critical_errors": [
+      {
+        "location": "Proof paragraph beginning 'For any x of height z′ in O_N', negative-deficit case",
+        "issue": "Set K=bε|z′−z_j|−δ. For g<0 the argument gives g≥K/(1−bε), with K<0. But K/(1−bε)<K/(1+bε), so this does not imply the displayed bound g≥K/(1+bε); the purported weaker bound is stronger. The unrestricted displayed bound can actually fail in the constructed domain. For even N choose j=N²/2, so c_j=z_j=0, and choose δ/(1+bε)<t<δ. At x=(L+t)ω_j, the radial constraint and the two j-th linear constraints are strictly below their defining thresholds. For sufficiently large N, the separation estimates also put every other linear constraint strictly below its threshold. Consequently F(x)<1 for sufficiently large admissible A. Nevertheless z′=0 and g=−t<−δ/(1+bε), contradicting the displayed bound. This is a false intermediate assertion, even though the later endpoint application only needs the positive-numerator case."
+      }
+    ],
+    "gaps": []
+  },
+  "verdict": "wrong",
+  "repair_hints": "Restrict the displayed deficit bound to K=bε|z′−z_j|−δ≥0 and remove the incorrect negative-numerator assertion. The preceding identities imply g≥K−bε|g|. If K≥0, then g<0 would imply (1−bε)g≥K≥0, a contradiction. Hence g≥0 and (1+bε)g≥K. At z′=(s±h₀)/24, K≥[b(H−1)/24−ε]ε³>0 for sufficiently large N, and the corrected bound gives g≥3ε³ as required. The remaining second-difference proof then applies. To state a bound for all points, use K/(1−bε) when K<0 and K/(1+bε) when K≥0."
+}

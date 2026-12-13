@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The statement specifies its hypotheses and conclusion self-containedly. Steps 1–2 of a39c9976d358dcc1 supply the remote geometry, zero lateral trace, flux identity, complex analytic bounds and central logarithmic estimate without using its additional transfer hypothesis. Convexity supplies the stated radial concavity and uniform normalized radial bounds. The scalar one-radius transfer construction and the cited half-disk argument justify (2). The capped entropy maximization, its fractional-derivative comparison and the maximal-function estimates give the required selection-lemma bounds with N of order n sqrt(M). At nonbad sections, normalization establishes the claimed comparison between the maximizing and physical angular densities. The proof of 7f899b64c3d03882 permits the additional exclusion of centers with excessive nearby bad measure. In Step 5, the zero lateral trace eliminates both moving-boundary terms; the resulting differential inequality and short-interval maximum principle bound the amplitude between the selected endpoints. The cutoff energy estimate then supplies a point where the flux identity contradicts the weighted phase bound after choosing delta and gamma sufficiently small and R sufficiently large. Finally, comparability of the radial functions converts bad angular density into the asserted actual-area and mass fractions. All six cited fact files were checked for applicability and conditional-premise defects; none introduces an unproved narrowing assumption. There are no external-paper citations requiring retrieval and no hard-prohibition violations.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

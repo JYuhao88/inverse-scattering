@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The multiplier establishes the stated automatic energy control, and compactness supplies the smooth limiting upper graphs required by the cited reduction. The comparison-side aperture construction applies independently of the excluded geometric hypothesis. Orientation reversal on lines avoiding the convex hull of D yields the contradiction in the remaining highest-face case. The uniform lower bound for every real quadrature then gives a common two-dimensional real quasimode space and the claimed simultaneous spectral-window estimates. Under the additional resolvent assumptions, approximation of two orthonormal real quadratures by the same complex pole space forces its dimension to be at least two. All seven directly cited fact statements and the relevant proof constructions were checked; no prohibited conditional premises or external-paper references requiring retrieval were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

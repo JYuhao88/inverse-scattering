@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The local work and moment tests from a7ec0c6aef7bfbc4, together with the shifted Fourier test explained in f81f2533f1a61180, justify (1) for unrestricted incidence: the incident errors are controlled by mu_n p_n on both sides of S. The weighted supremum argument has summable tails and absorbable coefficients, giving (2) and the subinterval estimates. In the contradiction argument for (I), the assumed divergent ratio makes the incident forcing negligible throughout the required scales. The bounded-radius kernel approximation is valid; for growing radius, the scale comparison and work-error estimates supply the hypotheses needed to reproduce the sharp Fourier and strict-loss arguments of 5cd0370ee5468f7f and 7e3972a9b81e4544 without their original angular restriction. The kernel estimates from 72ee25e40682ec60 extend using the established local bounds and D_{N0}, so the strict loss contradicts simultaneous vanishing of the value and axial derivative. The concluding recurrence yields both stated ranges of scale estimates. All five cited fact statements and their relevant proof arguments were checked; none contains the prohibited conditional narrowing. The candidate statement supplies its hypotheses, no hard prohibition is triggered, and no external-paper citation requires retrieval. Verification used text-only reasoning.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

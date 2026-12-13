@@ -1,0 +1,23 @@
+{
+  "accepted": true,
+  "fact_id": "2fe52d51a36a2046",
+  "undefined_symbols": [
+    "B_{R+1}",
+    "B_{R+2}",
+    "E+",
+    "F_rev(-omega,b)",
+    "J_{F_rev}(-omega,x)",
+    "O+",
+    "P_e",
+    "P_{d0}",
+    "U_E",
+    "U_O",
+    "U_O+U_O",
+    "n_s",
+    "nu_O",
+    "v_D",
+    "w_E",
+    "w_O",
+    "y_s"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The cited facts support the initial reductions, confinement to a length-dependent ball, and the all-incidence field estimates. At an unbounded transverse maximum, the smooth exposed wall supplies the required simultaneous value and axial-derivative zero. The finite angular vanishing-order argument correctly constructs an analytic zero germ without assuming wall analyticity. The angular sheet exclusion applies when a' < S^4; when a' >= S^4, the supplied extension is valid because the outer radial variation estimate controls the argument on the entire initial continuation interval, while the resultant argument controls the modulus. After transverse confinement, the weighted estimates justify the relative H¹ approximation. Its normalized main terms form a compact family with no identically zero limit, giving uniformly vanishing occupied volume through the line argument. The truncated energy identities and cube Sobolev estimate then contradict a nonzero restricted total field. The zero-quadratic specialization of 39ee519d51e8aeb8 yields the stated strict certificate under its assembly hypotheses. The cited fact statements contain no prohibited unproven narrowing premises, and no external-paper citations require retrieval. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

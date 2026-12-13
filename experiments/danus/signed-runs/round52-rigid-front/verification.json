@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. All six directly cited fact statements and the relevant portions of their proofs were checked; no prohibited conditional premise was inherited. The weighted multiplier argument applies to the controlled real quadrature using its zero trace, subexponential wall bound, and distant Cauchy bounds. The strict-support selection, compact polynomial-mass source construction, and transverse local trials justify the upstream Fourier estimate, including its extension off the unit frequency sphere and to smooth oscillatory tests. The source substitution preserves the physical far field and optical identity, yielding the aperture budget; the smooth upper-graph calculation saturates that budget. On D, the two matching-trace tests use only the controlled quadrature, and the distant-band estimates remove the conjugate-field contributions. The resulting local reflected measure formula supports the final support-function and determinant argument, giving coincident unique supports and smooth convergence of the actual O supports. The use of c159a0148f7abb4a is confined to its explicitly reconstructed local trial construction, so its global propagation hypotheses are not imported. No external-paper citation requires checking, and no global wavefront propagation input is used. No critical errors or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

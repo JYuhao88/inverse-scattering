@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The hypotheses match the anchored estimates in fact fbe9a67d6a179c80, and its recurrence and weighted supremum bound justify (3) and the larger radial range uniformly in the axial length. The complex-distance and source-derivative estimates give angular holomorphy and the required uniform o(h(r)) bound. For radial means, the near and far contributions have the stated derivative and integral bounds. The weighted Fourier inequality in the proof of fact a7ec0c6aef7bfbc4 applies to Y(2N); the frequency split and monotone phase-increment argument give the claimed logarithmic gain. The phase and multiplier replacement errors are controlled because N <= s^2, establishing (4). Geometric summation over radial bisection lengths and dyadic axial windows yields both conclusions in (2), using d_s(1+log s) <= C and M <= sqrt(eta). Both cited facts were read and checked for applicability and conditional-premise defects. No external-paper references or hard-prohibition violations occur in the submitted proof.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

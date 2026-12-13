@@ -4,7 +4,7 @@ import re
 
 from rebuild import HERE, LAST, PROJECT, REPO, ID, sha, proof_node, stable, structural_checks
 
-END = "0e4fb2df35251211"
+END = "1272867d9d1b6cd7"
 RUNS = REPO / "experiments/danus/signed-runs"
 
 
@@ -38,7 +38,7 @@ def main():
                     "round45-*/**/receipt.json", "round46-*/**/receipt.json",
                     "round47-*/**/receipt.json", "round48-*/**/receipt.json",
                     "round49-*/**/receipt.json", "round50-*/**/receipt.json",
-                    "round51-*/**/receipt.json"):
+                    "round51-*/**/receipt.json", "round52-*/**/receipt.json"):
         for receipt in RUNS.glob(pattern):
             detail = json.loads(receipt.read_text())
             if detail.get("verification_id") is None:
@@ -96,7 +96,7 @@ def main():
               "AperturePolarization", "SpecularPhase", "RelativeSpectralFloor", "ApertureJetScale",
               "ConcentratedWall", "ExcavationMoments", "OneWallRigidity", "WallTransferKernel",
               "RadiationSkew", "TransverseRadiation", "SupportCapTransport", "AffineLayerRank", "ShellRankVariation",
-              "LocalJetIsolation", "WaveMoment", "RadiationCertificate", "WallCertificateTransfer", "StressInertia", "WallMeasure", "OpticalCapacity", "SparseChannel", "PhaseExit", "SlabWork", "WallOrbit", "ApertureSupport", "AxialWork")]
+              "LocalJetIsolation", "WaveMoment", "RadiationCertificate", "WallCertificateTransfer", "StressInertia", "WallMeasure", "OpticalCapacity", "SparseChannel", "PhaseExit", "SlabWork", "WallOrbit", "ApertureSupport", "AxialWork", "DyadicRadialMean")]
     files += [REPO/"experiments"/name for name in (
         "check_nine_fifths.py", "check_radius_two.py", "certify_window_axis.py",
         "certify_window_axis_integer.py", "certify_window_poles_near.py", "near_axis_table.py",
