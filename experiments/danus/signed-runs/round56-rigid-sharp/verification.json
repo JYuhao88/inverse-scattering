@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Checked sequentially, its construction satisfies the prescribed direction, smoothness, connectedness, containment, and scattering conditions. Fact 7e6a920f3a4256bf supplies the nonzero far-field limit and the shrinking-patch lift formula with the required conventions. The capacity minimization argument gives strict capacity below pi, while the shrinking trace support and nonzero far-field limit force the field suprema to diverge. The cutoff identity supplies local H1 compactness; the trace argument, outgoing representation, and exterior uniqueness establish a limit supported in the ball and uniform decay of the normalized fields outside a fixed larger ball. The Rayleigh inequality places the limit in the first ball eigenspace. The four-dimensional submean argument prevents loss of the supremum, fixes its modulus at one, and locates its maximum at the origin. A single phase therefore makes the limit nonnegative; local L2 convergence gives the positive-supremum limit, and the submean estimate for negative parts, together with the exterior tail estimate, gives their uniform decay. Fact aa9bf2506550bb57 applies to these real quadratures and yields capacity convergence, vanishing body volume, and strong convergence of equilibrium potentials. Approximate maximizing centers converge to zero, removing the translations in that fact. Rescaling restores arbitrary k. Both cited fact statements were checked for applicability and inherited conditional-premise defects; none were found. No external-paper citations or hard-prohibition violations occur in the submitted proof.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

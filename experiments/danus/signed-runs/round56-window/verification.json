@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Checked sequentially, the first paragraph of fact 86450387e7613d4f supplies two independent eigenfunctions at eigenvalue one and a strictly lower eigenvalue on each nonempty component of Q_E. The path and smooth-wall argument shows every component meets the other solid in an open set, so the spectral-space argument and unique continuation establish strict domain monotonicity. Gaussian heat domination gives the asserted square-summable local bounds uniformly in spectral dimension. The local supersolution comparison is valid on arbitrary chambers, using the stated buffered coefficients if needed. The superharmonic logarithmic estimate controls the quotient gradient locally by H, and the primitive integration argument proves H <= C epsilon for the truncated-potential example. The signed-minimum approximation justifies the products in H^1_0(P) and H^1_0(Q_E), including when a approaches zero. Finally, the spectral deficit inequality absorbs the mixed error, yielding an O(H) Rayleigh excess and an injective transfer for sufficiently small H. Min-max gives all claimed eigenvalue bounds and counts. Both proposed choices of b satisfy the required conditions. The cited facts have matching hypotheses and no prohibited conditional premises; fact 39ee519d51e8aeb8 gives the stated zero-cost certificate after direction-independent exclusion. No external-paper references require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

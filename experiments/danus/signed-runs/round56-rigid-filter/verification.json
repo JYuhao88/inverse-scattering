@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The local logarithmic argument establishes b v = 0 without a global capacity bound, and the concave square-root test controls the additional potential-cutoff gradient cost. Compactness and accessibility then justify the two alternatives: a limit with both signs supplies two low Rayleigh quotients on P_h, while a one-sign limit supplies a low Rayleigh quotient on S_h. The contradiction with discarded marks respects the required order of choosing H and then rho. Retention holds for every phase, so the single real orthogonality constraint and the cited exponentially small residual estimate apply at a retained peak and force spectral rank at least two in the stated open window. The capacity example follows from the equilibrium-potential superlevel capacity bound, the cited isocapacitary inequality, and Faber-Krahn. All seven directly cited fact files were checked; their hypotheses support their uses and their statements contain no prohibited conditional narrowing. The reflection and zero-cost certificate conclusions are consistent with the cited facts. No external-paper citations require retrieval, and no critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

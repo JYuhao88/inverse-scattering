@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Boundary truncation and unique continuation give two independent real eigenfunctions at eigenvalue one on each component of Q_E; simplicity of the first eigenvalue then gives at least three eigenvalues at most one. The ground-state inequality and heat-semigroup local mass estimate yield the stated uniform lower bound L. Multiplication by a_F maps into H¹_0(P), and the energy identity, Jensen inequality and min-max principle establish the claimed eigenvalue-count transfer. The large-s separation and empty-P conclusions follow. Both cited facts were checked: 4d5c5e2a067e618a supports the boundary truncation argument, and 39ee519d51e8aeb8 supplies the zero-cost certificate when the geometry excludes all real directions under its complete-assembly hypotheses. Neither cited statement contains a prohibited conditional premise. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

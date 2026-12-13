@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The screened-potential comparisons establish the stated uniform upper and lower profile bounds, which give the reference profile its escape property. The choices of epsilon and b ensure the comparison hypothesis of 6cbb7043f23f58dd and place a point of its bounded sublevel component in {M<2epsilon}; the asserted escape path remains inside that same sublevel, giving a contradiction. The smooth tubular collar supplies the geometric conditions for each fixed reference at sufficiently small scales. Direction independence permits application of 39ee519d51e8aeb8 with zero quadratic cost under its stated assembly hypotheses. Both cited fact statements were checked and contain no prohibited conditional narrowing; no external-paper citations require verification.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

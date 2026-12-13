@@ -2,6 +2,8 @@
 
 ## 13 December 2026 (Shanghai)
 
+The [round fifty-six build](20261213T110157Z-234a87a1/run.log) passed 4,165 jobs with the existing TwistingRimPeriod deprecation warning. The [source hashes](20261213T110157Z-234a87a1/source-sha256) cover the root import and PocketTransfer. The [four axiom checks](20261213T110157Z-234a87a1/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. They cover the abstract spectral count and error absorption in the [pocket estimates](../../notes/audit-20261212/round-fifty-six-window.md).
+
 The [round fifty-five build](20261213T100716Z-309b22f8/run.log) passed 4,164 jobs with the existing TwistingRimPeriod deprecation warning. The [hashes](20261213T100716Z-309b22f8/source-sha256) cover the root import and SignSwap. The [four axiom checks](20261213T100716Z-309b22f8/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. They cover the continuous determinant and diagonal energy argument in the [third-mode obstruction](../../notes/audit-20261212/round-fifty-five-array.md).
 
 The [round fifty-four build](20261213T094756Z-3aaa6073/run.log) passed 4,163 jobs with the existing TwistingRimPeriod deprecation warning. The [source hashes](20261213T094756Z-3aaa6073/source-sha256) cover the root import and HiddenMassDecay. The [four axiom reports](20261213T094756Z-3aaa6073/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. The proofs check the coupled iteration under the analytic estimates stated in the [local argument](../../notes/audit-20261212/round-fifty-four-local.md).

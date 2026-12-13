@@ -214,6 +214,7 @@ public import InverseScattering.LevelCollarSqueeze
 public import InverseScattering.LobedMeridianClearance
 public import InverseScattering.HiddenMassDecay
 public import InverseScattering.SignSwap
+public import InverseScattering.PocketTransfer
 public import InverseScattering.LocalizedRows
 public import InverseScattering.LocalWallRoot
 public import InverseScattering.LocalizedOuterSpeed

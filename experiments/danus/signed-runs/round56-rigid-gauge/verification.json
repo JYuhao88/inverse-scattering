@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The smooth radial-bump construction contains the required finite net of segments while its capacity in each fixed slab can be made arbitrarily small by the supplied logarithmic cutoffs. Star-shapedness and the explicit escape paths correctly identify P_h with the exterior epsilon-neighborhood in the slab. The ball-and-thin-cylinder containment, cube Sobolev estimate, compactness, and min-max argument establish the uniform lower spectral bounds; the small-capacity cutoff supplies the upper endpoint bound for the first eigenvalue. The offset cone argument establishes the Lipschitz regularity needed for the stated domain-convergence proof of eigenvalue continuity, so tuning r gives lambda_1(P_h)=1 while retaining lambda_2(P_h)>=1.1. Widely separated identical constructions, the connecting cylinder and smooth caps preserve these local conclusions and give smooth connected bodies with connected exteriors. The construction of D satisfies confinement, core containment, mark sparsity, and the slab capacity condition, with closure O strictly inside D. Both cited fact statements were read and checked; neither has an unproven residual-narrowing premise. The exact unit eigenvalues pass the unfiltered rank test for every positive window half-width, whereas the capacity bound is strictly below the cited filter threshold and discards every mark. The resulting exclusion uses the cited necessary condition for a hypothetical match and does not assume the constructed pair is matched. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

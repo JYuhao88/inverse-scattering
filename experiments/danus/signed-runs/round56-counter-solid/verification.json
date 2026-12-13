@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 correctly adapts fact 6cddeb57d9358b8b: the shifted axially symmetric source approximations preserve the required local derivatives while leaving the southern sector free, and the nonvanishing background field ensures distinct limiting physical fields. The cited fact was read and contains no unproven conditional premise; there are no external-paper citations requiring retrieval. Step 2 correctly identifies the effective potential at both frequencies: the annular corrector has the stated capacity weights, the sphere-to-cube replacement error tends to zero, and coercivity and uniqueness identify the full-sequence limit. Local elliptic estimates and exterior representation give the asserted field, far-field and static-coefficient convergence. Step 3 supplies disjoint connecting arcs, smooth tube junctions with vanishing added area and volume, and logarithmic cutoffs whose vanishing H1 cost justifies convergence by coercivity and Galerkin orthogonality. These constructions preserve the common cap and cone. The resulting limits establish the positive interior field separation and capacity gap; harmonic continuation and a signed bump give the local static test. Step 4 correctly confines the difference regions and clearance pockets to B_{2L}, giving the stated Dirichlet spectral bound. Under hypothetical equal far fields, continuity and truncation place a nonzero total field in H1_0 of a nonempty bounded difference region, contradicting that bound at frequency one. The statement is self-contained, the required hypotheses are respected, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

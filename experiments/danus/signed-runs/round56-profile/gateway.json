@@ -1,0 +1,27 @@
+{
+  "accepted": true,
+  "fact_id": "779f9ba6a171a8b5",
+  "undefined_symbols": [
+    "A_E+1",
+    "B_{10r}(y)",
+    "B_{2r}",
+    "B_{3r}",
+    "B_{4r}",
+    "B_{4r}(y)",
+    "B_{6r}",
+    "B_{8r}",
+    "B_{Rr}(x_*)",
+    "U_E",
+    "Y_E",
+    "Y_J",
+    "Y_S",
+    "a_E",
+    "a_E(z)",
+    "a_E+r",
+    "a_S",
+    "mu_E",
+    "mu_J",
+    "nu_E",
+    "nu_S"
+  ]
+}

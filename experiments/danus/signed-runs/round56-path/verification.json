@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Fact 0ce811b2b523713b supplies the nonzero continuous hidden Dirichlet field under the stated scattering hypotheses. The screened comparison and spherical-mean argument correctly give Y(x_*) <= (kr)^2 and M_{E,r} <= C Y. The positive measure (-Delta+r^{-2})Y, supported where Y=1, justifies the cutoff energy and capacity bounds. The explicitly proved ball lemma in 49b7c32f6fc8f5ab applies to the union of the closed solids and yields the claimed volume-fraction dichotomy. Neither cited statement contains a prohibited conditional narrowing, and no external-paper citation requires checking. Convex truncation on the selected superlevel component gives the asserted distributional Laplacian bound; its mean inequality supplies both the high K fraction at x_* and the absolute k^{-3} volume bound. Continuity of the fraction and boundedness of K then force the containing profile component to be bounded. Distinct smooth domains ensure at least one nonempty Q_E, and uniform profile closeness transfers the bounded-component and volume conclusions to both profiles. Finally, star shape makes outward dilations preserve the exterior; the resulting screened subsolution comparison gives an unbounded ray within the same sublevel component, establishing the final contradiction. The constants can be chosen in the stated order, independently of the obstacles. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The sequential check validates the contradiction reduction: choosing a=c=1/n gives r tending to zero, kr tending to zero, and uniform signed mean errors o(r^2). Fact 0ce811b2b523713b supplies the nonzero hidden field, peak concentration, and capacity upper bound under the stated scattering hypotheses. In case 1, positivity, the submean estimate, and the cutoff energy identity justify the local bounds; convolution transfers the signed average control to the measure pairing, yielding the wall capacity lower bound. In case 2, comparison with (1+k^2)A_E and the submean inequality contradict the small interior average, since (1+k^2)r^2 tends to zero. In case 3, the screened mean inequality gives the uniform lower bound for f; the resulting local L1, measure, and energy estimates justify the capacity trial. The ball lemma in 49b7c32f6fc8f5ab and continuity of the K-volume fraction along paths outside the fixed reference collar then contradict peak concentration. All estimates used along these paths are uniform in the moving centers and obstacles. The unit-ball L1 corollary follows from the r^3 volume factor and the r^2 threshold. Direction-independent exclusion gives the zero-cost certificate by 39ee519d51e8aeb8 with q=0. All three cited facts were read and checked for applicability and prohibited conditional premises; none were found. No external-paper citation requires verification, and no hard-prohibition violation was identified.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. All four cited facts were read and their applications and conditional-premise chain checks passed. The tangential-contact result excludes non-strict nested containment, ensuring a nonzero hidden field in the remaining case. The chosen radii satisfy r=o(l) and e=o(r^4), so the wall-capacity lower bounds apply uniformly. Transporting capacity gives a lower bound proportional to tr/L, whereas the hidden-field estimate gives an upper bound proportional to k^2 L^3 t^3 r^3; these contradict kr tending to zero uniformly for 0<t<=1. The same estimates exclude maxima near the reference wall. Outside the reference domain, the cited potential comparison and the Hopf bound imply that K occupies o(r^3) of the ball, contradicting the hidden-field mean estimate. These exhaustive cases establish a threshold depending only on S and L. The star-shaped contraction satisfies the transmission condition, applying the result to both solids excludes distinct matches, and the cited certificate theorem applies with zero quadratic cost. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

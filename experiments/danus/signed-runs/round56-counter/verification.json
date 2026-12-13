@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Checked sequentially: Step 1 establishes the exterior DtN bounds, coercivity, perturbation expansions, and convergence upon inserting a small Dirichlet core. Step 2 correctly computes the linearized nonvanishing conditions; the point-source calculation, smooth approximation, positive local bump, and small-core limit produce a smooth nonnegative background satisfying both conditions on the required toroidal patch. Step 3 supplies a valid support-preserving divergence right inverse with the stated Sobolev estimate. Its compact-perturbation and annihilator arguments establish surjectivity of the orthogonality linearization, so the implicit function theorem produces exact compactly supported deformations. The regularity and strict local positivity margins ensure that the resulting potentials are real, nonnegative, C², below the prescribed bound, and arbitrarily close to the background. Step 4 correctly derives the static-coefficient variation and its expression in the local coordinates. If this variation vanished on the tangent kernel, the resulting distributional compatibility equations would contradict condition (1). A sufficiently small deformation therefore changes the static coefficient while preserving the physical wave field outside the torus and near the common core. The statement is self-contained; its geometric and size requirements are met. There are no external-paper or fact_id citations requiring retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

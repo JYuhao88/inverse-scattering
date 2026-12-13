@@ -1,0 +1,11 @@
+{
+  "accepted": true,
+  "fact_id": "aa9bf2506550bb57",
+  "undefined_symbols": [
+    "B_pi",
+    "B_{pi+epsilon}",
+    "u_+",
+    "u_{j,+}",
+    "u_{j,-}"
+  ]
+}

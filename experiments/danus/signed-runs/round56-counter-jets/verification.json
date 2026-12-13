@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 justifies the small-core expansion by a uniformly controlled boundary lifting; its differentiated local estimates transfer the two required nonvanishings from the point-source calculation. Step 2 establishes the real differential's surjectivity: independence of the leading angular-derivative polynomials and generic ray frequencies eliminates nonforward terms, while the nonzero hard-core scattered field eliminates the remaining forward terms. Real-analytic dependence on the potential parameter then permits one positive parameter for all finite jet orders. Step 3 supplies continuous families of genuine smooth connected obstacles and uniform approximation over each compact parameter ball, using parameter-dependent diffeomorphisms, coercivity, compactness and the tube cutoff approximation. Step 4 applies Brouwer's theorem with the stated uniform error bounds to obtain exact interpolation. The diagonal choices preserve the fixed effective limits, positive capacity gap, positive limiting field separation, common cap and cone, local static tests, and volume and area convergence. The spectral argument excludes full far-field equality, and discarding finitely many indices preserves the requested interpolation orders and direction lists. Both cited facts, 6cddeb57d9358b8b and c61ad2d0ea3c3548, were read and their invoked constructions checked for applicability; neither statement contains a prohibited conditional premise. No external-paper references require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
