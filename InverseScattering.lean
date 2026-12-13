@@ -333,6 +333,7 @@ public import InverseScattering.QuarticShellTrace
 public import InverseScattering.QuarticVisibleCap
 public import InverseScattering.RadialBallTraceEnergy
 public import InverseScattering.RadialCollarPoincare
+public import InverseScattering.RadialCurrent
 public import InverseScattering.RadialIntervalTrace
 public import InverseScattering.RadialPressureKernel
 public import InverseScattering.RadiationSkew

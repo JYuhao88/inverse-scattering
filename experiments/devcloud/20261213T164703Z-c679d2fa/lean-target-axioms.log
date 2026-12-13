@@ -1,0 +1,6 @@
+'InverseScattering.radial_current_wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.radial_current_curl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.radial_current_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.radial_current_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.radial_current_concentration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.radial_current_copies' depends on axioms: [propext, Classical.choice, Quot.sound]

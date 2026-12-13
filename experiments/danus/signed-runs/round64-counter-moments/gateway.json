@@ -1,0 +1,29 @@
+{
+  "accepted": true,
+  "fact_id": "b6df8d6eaa502e50",
+  "undefined_symbols": [
+    "B_u+iB_v",
+    "C_{xx}",
+    "C_{yy}",
+    "E_{D,b}(w)",
+    "E_{I,b}",
+    "E_{I,b}(u)",
+    "E_{I,b}(v)",
+    "E_{O,b}",
+    "G_D",
+    "G_D((b·n)",
+    "L_{bb}",
+    "L_{xx}",
+    "L_{yy}",
+    "Q_u",
+    "Q_u+O",
+    "S_O",
+    "b_tan",
+    "q_u+iq_v",
+    "q_v",
+    "u_A",
+    "u_A(0)",
+    "v_{l+1}",
+    "v_{l−1}"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification establishes core volume convergence from the capacity hypothesis, global volume convergence from the radial exit condition and the H¹(S²) bound on the square root of the truncated radius, and capacity convergence on exterior compact sets by radial contraction. Scaling by k_n preserves these convergence hypotheses and bounds the wave-number-one tail integral by k₊B. The cited ball and ellipsoid zero-set results imply a countable local covering by real curves and points; the stated segment-avoidance argument therefore proves connectedness of the exterior nonzero set. Fact 41d2b3893e46468a then gives eventual containment and, under the stated eigenvalue inequality, equality. For a distinct contained match, fact bc4270826eed634a excludes boundary contact, and fact 11869d7475e9851c makes the enclosing boundary analytic, proving the additional uniqueness assertion. Compactness of the wave number interval and incident-direction sphere gives a uniform positive tolerance. All five cited fact statements were checked against their uses and for prohibited conditional premises. The statement is self-contained, and no hard-prohibition violations or direct external-paper citations occur in the submitted proof.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

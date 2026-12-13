@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially and checked both cited facts against their fact-graph statements and proofs; neither has an inherited unproven conditional premise. The axial terminal construction establishes continuation and reduces monodromy to endpoint connections and closed angular cycles. The contour deformations, endpoint expansions, and residue calculation give the four stated classes, including the Helmholtz property in (i) and the specified coefficient dependence. For growing nonreal frequencies, the convergent distributional endpoint expansion and analytic continuation of its density justify absolute rapid decay when all combined coefficients vanish. The arguments also supply local uniformity and fixed Y-derivatives. No external-paper citations require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

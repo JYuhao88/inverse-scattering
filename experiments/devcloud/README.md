@@ -2,6 +2,8 @@
 
 ## 14 December 2026 (Shanghai)
 
+The [round sixty-four build](20261213T164703Z-c679d2fa/run.log) passed 4,173 jobs. The [six axiom reports](20261213T164703Z-c679d2fa/lean-target-axioms.log) for RadialCurrent list only propext, Classical.choice and Quot.sound. The existing TwistingRimPeriod import warning remains. Both [source hashes](20261213T164703Z-c679d2fa/source-sha256) matched the local files.
+
 The [round sixty-three build](20261213T161550Z-7d45fcf9/run.log) passed 4,172 jobs. The [six axiom reports](20261213T161550Z-7d45fcf9/lean-target-axioms.log) for PhaseCapacityGap list only propext, Classical.choice and Quot.sound. The existing TwistingRimPeriod import warning remains. Both [source hashes](20261213T161550Z-7d45fcf9/source-sha256) matched the local files.
 
 ## 13 December 2026 (Shanghai)

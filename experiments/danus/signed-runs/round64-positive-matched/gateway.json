@@ -1,0 +1,30 @@
+{
+  "accepted": true,
+  "fact_id": "ddaad0ea91549743",
+  "undefined_symbols": [
+    "A_ff",
+    "A_ff(d)",
+    "B>=1",
+    "B_A+i",
+    "B_B",
+    "C_11",
+    "C_11+C_22",
+    "C_22",
+    "C_ij",
+    "D_3",
+    "D_4+(7/3)",
+    "E_{D,v}",
+    "E_{I,v_j}",
+    "E_{O,v_j}",
+    "L_11",
+    "L_11+L_22",
+    "L_22",
+    "W_v",
+    "W_{v_j}",
+    "j_l+i",
+    "q_A",
+    "w_A",
+    "w_A+i",
+    "w_B"
+  ]
+}

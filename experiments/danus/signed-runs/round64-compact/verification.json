@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The divergence identity, wall square completion, and cutoff estimate establish uniform global gradient energy under (i), using capacity-based passage to the exterior equation, the finite-energy outgoing characterization, exterior uniqueness, and local Caccioppoli estimates. The radial contraction argument then establishes the escaping-capacity condition in (ii). Under either alternative, translated scattered fields have zero local limits: the limiting covariant derivatives are whole-space L2 Helmholtz solutions and vanish. The discrepancy constructions have the asserted Sobolev regularity and bounds despite possible wall contacts. Connectedness of the reference field's exterior nonzero set excludes bounded discrepancy concentration, and the translated argument excludes concentration at infinity. The cube estimate consequently forces discrepancy volume to zero. Signed fact 590d54138c739116 was read and supplies the contradictory strict volume lower bound for precisely these discrepancy components; its statement contains no prohibited conditional premise. For distinct contained competitors, the two independent real eigenfunctions and the lower ground state give three orthonormal trial functions. Volume convergence ensures their L2 tightness, and their limits contradict lambda_3(D_*) > 1. The statement is self-contained, the hypotheses are appropriately used, and no hard-prohibition violations or external-paper citations requiring lookup were found. Verification used text-only mathematical reasoning.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

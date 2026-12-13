@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The separated bores and smooth corner profiles give strictly nested smooth domains with the required connectivity, symmetries, and smooth parameter dependence. The capacity, compactness, and min-max arguments establish spectral convergence with multiplicity and operator-norm convergence of the isolated cluster projections; the annular spectral gap excludes additional limiting modes near one. The pole decay and tube estimates control both first and second boundary derivatives: the dyadic-ring and neck contributions to the alternating normal-pressure tensor vanish, while smooth convergence elsewhere gives the asserted limits and orientation signs. The Green identities establish equality of all three wall data for modes exactly at one. Finally, cavity nonresonance gives uniform bounds for the scattering fields, and complementary exponential decay of the scattering fields and shell modes makes the reciprocity integrals tend uniformly to zero. These arguments remain valid for the stated smoothly converging seeds. No external-paper references or fact-ID citations occur, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

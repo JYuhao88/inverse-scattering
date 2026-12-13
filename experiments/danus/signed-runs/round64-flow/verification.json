@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms the clipping energy decomposition, admissibility of f for the capacity bound, the vector-potential estimates and curl identity in the near-center case, and the rearrangement/Hardy bound with the stated anisotropic factor. In the far-center case, the regularized test functions are supported away from K, the cutoff limits are justified, and the identity involving P and F correctly includes the contribution from K. Both cases give the claimed explicit lower bounds. The sharp Sobolev constant, Newtonian-potential concentration argument, and subsequent numerical estimates establish Y > 4·10^(-9) and the strict energy improvement. The statement is self-contained, and no hard-prohibition violations were found. There are no external-paper or fact-graph citations requiring reference checks; the specifically named classical inequalities are used with their correct hypotheses and constants.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,19 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Specify explicitly that Y ranges over a small neighborhood of Y0 within {Y in C³: e·Y=0}, with Y0 real and perpendicular to e, and that Y-derivatives are taken on this displacement space. Alternatively, retain an ambient neighborhood but revise (ii) to allow the factors exp(±ik e·Y), and revise the polynomial-coefficient requirements in (iii) and (iv) to include exp(ikκ e·Y).",
+  "verification_report": {
+    "summary": "The cited facts support the continuation constructions, and the contour and distributional cancellation arguments are coherent. However, the polynomial-coefficient conclusions use an orthogonality restriction on Y that the statement does not explicitly impose. The proof therefore does not establish the statement as written.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement; endpoint asymptotics; whole-circle paragraph asserting e·Y_perp=0",
+        "issue": "The neighborhood for Y must be specified to lie in the complexification of e-perp. Merely placing its fixed real center in e-perp does not imply e·Y=0 throughout a complex neighborhood in C³. Since e·v=0, e·Y_perp=e·Y, so the identity used in the proof needs this additional restriction. Without it, the polynomial-coefficient assertions fail already for P=1 and s(X)=exp(ik sqrt(X·X))/sqrt(X·X) outside a ball containing the origin. This satisfies the amplitude hypothesis with A=1 and site a=0. Taking Y=t e near the allowed center Y=0 gives s(r e+Y)=exp(ikr)exp(ikt)/(r+t), whose leading coefficient after extracting exp(ikr) is exp(ikt), not a polynomial in Y. The same missing restriction affects the claimed polynomial coefficients at the other frequencies: their endpoint factors contain exp(ikκ e·Y)."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "Y_perp",
+    "h_+"
+  ]
+}

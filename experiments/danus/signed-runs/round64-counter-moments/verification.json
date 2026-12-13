@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The ball spectrum, reflection decomposition, moment constraints on the deformation, and invertible spectral controls establish the required isolated double eigenspace. The center-value and derivative expansions give independent normalization rows. The small-hole radial formulas and harmonic-tail bounds justify the stated pressure expansions and the leading moment residuals, including their constants and signs. The parameter-uniform screening limits and the two-stage degree homotopy establish simultaneous exact spectral and moment equations without requiring a continuous branch of double eigenvalues. Reflection symmetry, trace identities, and shell Green identities supply the remaining components and transfer the equalities to both walls. The covariance reduces to the strictly positive radiation covariance; the proposed complex rescaling enforces the optical identity and preserves the other assertions. Uniform diagonal bounds for all admissible forms prove the strict determinant inequalities for arbitrary finite probability mixtures. Radiation injectivity and the strict order of the exterior forms are justified, and the layer representation and reflection argument exclude exponential lines with complex frequencies. Internal facts 4383f3dd7f44ca11 and 0ca8abcc89d1f06c were checked against their statements and relevant proofs; the common-matrix implication was also checked in 8df1f2571781004d. These references fit their uses and contain no inherited prohibited residual-narrowing premise. No external-paper citations require retrieval. The statement is self-contained, and no hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

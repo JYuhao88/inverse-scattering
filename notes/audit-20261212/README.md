@@ -1,6 +1,8 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[第六十三轮报告](round-sixty-three.md)汇集[三相能量](round-sixty-three-energy.md)、[一致容量间隙](round-sixty-three-gap.md)、[双壁法导相位](round-sixty-three-positive.md)、[复解析延拓](round-sixty-three-cauchy.md)与[原子角谱反驳](round-sixty-three-counter.md)。[证明图](index.html#e0e4d7b3e7abb81c)已更新。容量间隙稿网关失败，单独列出。一般唯一性未决。
+**后续进展**　[第六十四轮报告](round-sixty-four.md)汇集[差室紧性](round-sixty-four-compact.md)、[密集尖峰](round-sixty-four-spikes.md)、[双壁矩阵](round-sixty-four-positive.md)、[真实反模型](round-sixty-four-counter.md)、[复延拓](round-sixty-four-cauchy.md)与[显式相位下界](round-sixty-four-flow.md)。[证明图](index.html#a6a72a99605ab725)已更新。一般唯一性未决。
+
+[第六十三轮报告](round-sixty-three.md)汇集[三相能量](round-sixty-three-energy.md)、[一致容量间隙](round-sixty-three-gap.md)、[双壁法导相位](round-sixty-three-positive.md)、[复解析延拓](round-sixty-three-cauchy.md)与[原子角谱反驳](round-sixty-three-counter.md)。[证明图](index.html#e0e4d7b3e7abb81c)已更新。容量间隙稿网关失败，单独列出。一般唯一性未决。
 
 [第六十二轮报告](round-sixty-two.md)汇集[临界散射强度](round-sixty-two-energy.md)、[正定证书与双壁反模型](round-sixty-two-disk.md)、[横向支撑](round-sixty-two-positive.md)、[复源排除](round-sixty-two-cauchy.md)与[单原子角谱修正](round-sixty-two-counter.md)。[证明图](index.html#32730c813c7bce90)已更新。一般唯一性未决。
 

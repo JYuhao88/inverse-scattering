@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The collar, passage and rounded connector construction gives the required smooth connected domains, boundaries, exteriors and shells. Normal Poincare estimates exclude eigenvalue 1 from the auxiliary layer and limiting gap. Boundary Cauchy uniqueness establishes independence of the three shape-derivative products; spectral convergence and the degree argument then preserve exactly the full double eigenvalue, with the stated modal convergence. The truncated exterior formulation, nonpositive real part of the outgoing spherical Dirichlet-to-Neumann map, and the connector's vanishing H1 capacity justify the successive exterior limits. The modulus estimates at the junctions, summable annular bounds and exponentially decaying cylinder barrier control the boundary integrals needed for uniform far-field convergence. The ordered limits in alpha, rho and h therefore make the outer radiation matrices vanish while the fixed inner matrices remain uniformly positive definite. Fact 8df1f2571781004d was read: its proof supplies the common-matrix equalities and independence of the physical phases in precisely the strictly nested setting used here, with consistent normals and far-field normalization. Its statement has no prohibited unproven reduction premise. The symmetry construction and invariant spectral projections preserve both reflections and the even parities. No external-paper references require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

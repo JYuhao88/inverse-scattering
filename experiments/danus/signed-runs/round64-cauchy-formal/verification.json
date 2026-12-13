@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and the proof is valid in its stated order. Simple implicit inversion supplies the root and its Laurent-polynomial dependence on W at each order. The two-root principle correctly clears division denominators, constructs two distinct roots after the scaled t substitution, and uses the injectivity of that substitution to prove divisibility. For growing terms, frequency averaging isolates each maximal growth rate; evaluation at the formal large root then produces an exponential-polynomial identity. Polynomial exponential independence excludes this identity when v has a nonzero h component, and the endpoint argument excludes it when v is parallel to d. The explicit absolute-negligibility hypothesis permits removal of zero-series growing terms and iteration through the remaining rates. The real-frequency restriction 0<|kappa|<=1 leaves precisely the sparse polynomial cases treated in the proof, so the half-integer terms also have zero expansions. Divisibility of the remaining integer part gives L B_plus=C D_plus and L B_minus=C D_minus. Rationality of the formal quotient and exponential independence force v to be parallel to d and L=CQ with polynomial Q. The Helmholtz equation then forces Q to be independent of t. Equality of the remaining expansions, together with the derivative assumptions and the special negligibility condition for growing terms, proves the claimed remainder estimates throughout a neighborhood. The case Q_plus=Q_minus=0 is consequently impossible. No external-paper citations, fact-graph citations, or hard-prohibition violations occur.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

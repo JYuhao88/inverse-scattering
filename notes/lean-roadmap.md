@@ -1,5 +1,7 @@
 # Lean 4 formalization plan
 
+[Round sixty-four](audit-20261212/round-sixty-four.md) adds [RadialCurrent](../InverseScattering/RadialCurrent.lean). The [six axiom reports](../experiments/devcloud/20261213T164703Z-c679d2fa/lean-target-axioms.log) cover the wall square completion, two anisotropic curl bounds, a shell estimate, finite concentration and averaged energy of probability measures given row bounds. The limiting PDE and the physical application are paper arguments.
+
 [Round sixty-three](audit-20261212/round-sixty-three.md) adds [PhaseCapacityGap](../InverseScattering/PhaseCapacityGap.lean). The [six axiom reports](../experiments/devcloud/20261213T161550Z-7d45fcf9/lean-target-axioms.log) cover the variation inequality, a ray profile given its order properties, two Hessian estimates, scalar energy elimination and the chamber identity. Compactness, the moving-set trace argument, radiation and the wall examples remain paper proofs.
 
 [Round sixty-two](audit-20261212/round-sixty-two-energy.md) adds [BalancedSign](../InverseScattering/BalancedSign.lean). Its [nine axiom reports](../experiments/devcloud/20261213T154129Z-c6fdebaa/lean-target-axioms.log) cover scalar parts of the sign-region argument, the angular multiplier identity, the transverse energy bound and the polynomial comparisons yielding a fifth of a comparison ball. [Rational checks](../experiments/certify_balanced_sign.py) separately test the 7/5 estimate. The PDE, operator separation and wall constructions remain paper proofs.

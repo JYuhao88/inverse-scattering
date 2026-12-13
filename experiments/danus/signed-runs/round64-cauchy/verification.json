@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Radiation dependence gives the nontrivial entire real quadrature, and the cited analyticity result excludes straight wall segments. The root-covering construction continues the common zero graph to a transverse tail, including a neighborhood of offsets, with the required nonzero oscillatory coefficient. The contour lemma supplies the asserted continuation and asymptotic expansions for arbitrary roots and multiplicities, including the exceptional roots ±1 and purely imaginary roots. Its distribution argument justifies absolute negligibility when all coefficients of a growing contribution vanish. The extension of dc378de14a613b36 correctly separates the additional real-frequency terms by imaginary transverse frequency; each remaining monomial or binomial is excluded by the distinct valuations of the quadratic's two formal roots. The integer-order conclusion, convergent filtered identity, reverse continuation, and two-ended constant-coefficient ODE argument then give the contradiction with the physical boundary condition. The rank-one consequence follows from the physical phase columns. All five cited fact records were read and their uses checked; none has the prohibited conditional-premise defect. No external-paper citations or other hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
