@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the statement and all four proof sections in textual order. Section 1 establishes outer-space recovery from the volume and capacity assumptions, the required spherical DtN bounds and continuity, and strong H1 convergence of the outer totals. Section 2 correctly extends spectral-frame compactness and recovery to the common ambient ball, obtains reverse inner-volume convergence, and uses the obstacle-free ball to control physical projection coefficients. The spectral-gap and spectral-window alternatives give the asserted recovered modes and the stated stronger convergence conclusions. Section 3 handles the third-threshold ground-gap collapse through the nodal-room argument and normalized truncations; its harmonic-lift submean and Harnack estimates supply the local two-sided control needed without a fixed continuation collar. Section 4 correctly uses local Cauchy equality in the exponential identification argument, excludes nonreal and opposite directions, identifies subsequential limits, and proves the crowding consequence. The statements and relevant proofs of internal facts 604c8c18272d3da2 and 93df18e458a8e2fa were checked; the portions invoked apply as explained, and neither cited statement contains a prohibited conditional premise. No external-paper citation requires retrieval. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

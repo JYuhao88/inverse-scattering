@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes the sequential verification. The combined-potential argument justifies frequency differentiation at the fixed positive frequency, including interior resonances, and the exterior flux identity has the stated sign and normalization. The assembly identities and real normalization give A_I=b A_O and C_I=b² C_O. The dilation identity establishes the strict volume bound and the orthogonality used later. Holding b fixed makes the derivative difference homogeneous and outgoing; the bilinear and conjugated Green identities yield the stated D₀ and W formulas. The real Gram determinant gives (1), with W strictly positive, and its equality condition gives the boundary phase relations, antipodal amplitude relation, and entire real decaying extension. Both cited facts, 2ea9c891c0ba7a4a and da7764228294d478, were inspected: their hypotheses apply in the strictly nested setting, and neither cited statement contains a prohibited unproven conditional premise. The injective reading identifies the joint derivative kernel correctly, so the final certificate equivalence follows with the stated dimension and geometry restrictions. No external-paper citations require retrieval. No hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

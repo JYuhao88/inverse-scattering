@@ -1,0 +1,15 @@
+{
+  "accepted": true,
+  "fact_id": "da7764228294d478",
+  "undefined_symbols": [
+    "Bp_d",
+    "G_i",
+    "P_i",
+    "W_i",
+    "W_i+S_i",
+    "X>=0",
+    "X_i",
+    "g_a(x)",
+    "g_a(y)"
+  ]
+}

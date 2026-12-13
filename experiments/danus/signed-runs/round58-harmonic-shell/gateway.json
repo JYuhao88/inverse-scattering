@@ -1,0 +1,20 @@
+{
+  "accepted": true,
+  "fact_id": "30e39b61c16269fe",
+  "undefined_symbols": [
+    "D_{i+1}",
+    "P_{s+m}",
+    "Z_s",
+    "Z_s(t)",
+    "g_{i,s}",
+    "g_{i,s}(t)",
+    "h_1+i",
+    "j_b",
+    "j_{b+1}",
+    "j_{b+q}",
+    "j_{b−1}",
+    "p_i",
+    "tZ_s",
+    "v_{j'}"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "accepted": true,
+  "fact_id": "b9a1f89883b51de8",
+  "undefined_symbols": [
+    "A_O",
+    "B+",
+    "J+",
+    "P_I",
+    "P_O",
+    "W_D+S_D",
+    "W_O",
+    "a_I(k,1/r,ω)",
+    "a_O(k,1/r,ω)",
+    "q_I",
+    "q_O",
+    "v_D",
+    "v_D(κ)",
+    "v_I",
+    "v_I(k)",
+    "v_O",
+    "v_O(k)"
+  ]
+}

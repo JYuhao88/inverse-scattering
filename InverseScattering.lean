@@ -208,6 +208,7 @@ public import InverseScattering.InwardDiskJet
 public import InverseScattering.InwardRadialODE
 public import InverseScattering.InwardRay
 public import InverseScattering.IrrationalRadialOrbit
+public import InverseScattering.KernelFaces
 public import InverseScattering.LaurentMeridianWidth
 public import InverseScattering.LemniscateFocus
 public import InverseScattering.LevelCollarSqueeze

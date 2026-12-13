@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 correctly uses the one-sided volume assumption, compact embedding, and spectral expansion to extract independent seed eigenfunctions, obtain strong recovery at the limiting energy, eliminate coefficients on uniformly lower moving modes, and deduce two-sided volume convergence. Step 2 establishes the asserted sufficient no-common-patch condition: the component dimension count gives p >= h+2 in the disconnected case, while the compatible local analytic common divisors define the sign cover and yield the required strict odd-eigenvalue obstruction in the connected case. Step 3 correctly proves local zero capacity of the joint zero set and uses the recovered modes to obtain Mosco convergence and convergence of every fixed eigenvalue. Step 4 establishes boundedness, physical identification, and strong convergence under (A), and obtains the claimed real trace projections and closure conclusions under (B). The protected-collar argument in Step 1 and the stable-exponential argument in Step 6 of cited fact 93df18e458a8e2fa were checked against their actual hypotheses; these arguments do not require that fact's third-eigenvalue assumption when used here. Its statement contains no prohibited conditional premise. The final subsequence and compactness arguments justify both liminf conclusions and the stated uniform positive spectral cost. The candidate statement supplies its hypotheses, no hard-prohibition violation was found, and there are no external-paper citations requiring literature matching. Verification used text-only reasoning.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

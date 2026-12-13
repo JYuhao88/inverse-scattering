@@ -1,0 +1,24 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Expand the covariance addendum in the statement using the hypotheses already given in the proof: require every point of Gamma_1 intersect Gamma_2 intersect closure(G) to be a transverse wall intersection; define gamma as the pair of interior value traces, N as a basis row of the fields with gamma F=0, n as its dimension, and P_j=partial_j/(ik); then require that for all Hermitian n-by-n matrices Z_1,Z_2,Z_3, sum_j (P_j N)Z_j=0 implies Z_1=Z_2=Z_3=0. Alternatively, remove the optional covariance addendum. No mathematical repair to (W), the strict phase-branch exclusion, or (D) was identified.",
+  "verification_report": {
+    "summary": "The sequential mathematical checks pass: the optimal splitting proves (W) with a continuous strictly positive minimizing weight; the strict derivative-pair estimate and transferred antinode tests support the adaptation of f6a5bace042ddc9b; and the rank-one symmetry and trace-kernel argument establish (D). The four cited fact statements were checked and contain no prohibited unproven narrowing premises. The strict Gram and conditional covariance conclusions match their cited facts, and the final functional example is valid. However, the statement's covariance addendum does not explicitly state its additional hypotheses, violating the required self-contained-statement rule. This statement-level gap forces the strict verdict wrong.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement, covariance-weight addendum beginning 'Under the extra transverse-exposure and (C) hypotheses of 296a3a19953a7be4'",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. In particular, condition (C) is only named by reference: the statement does not define the joint zero-value kernel, its field basis row N, or the quantified Hermitian-matrix implication imposed on its derivatives. The proof later supplies this condition and correctly applies the cited fact, but that does not make the candidate statement itself self-contained. The transverse-exposure hypothesis should also be stated explicitly in this addendum."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "F_{z_d}",
+    "G_D",
+    "G_tt",
+    "W_i",
+    "W_i+S_i",
+    "X_i",
+    "Z_0j+Z_j0"
+  ]
+}

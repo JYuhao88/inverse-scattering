@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct under the stated hypotheses. The statement is self-contained, and all six steps were checked sequentially using text-only reasoning. Step 1: the phase-symmetric argument in the cited fact 6d039c0dad43e2ef supplies the same real entire Helmholtz field for both walls, with the stated normalization. The cited statement contains no prohibited conditional premise. The dipole argument validly excludes equality in the derivative bound, including a dipole center on the wall. Step 2: the harmonic leading-term argument excludes tangency of distinct nodal walls; connectedness and the gluing argument justify the overlap alternatives and the negligible projection of transverse intersections. Step 3: the orthogonal derivative rows give the asserted critical-point structure. The signed sinc bounds and five-row estimate correctly limit the wall range to four integers. Step 4: distinct exit zeros on each side force the index inequalities; parity then selects one common extremum index throughout the nodal-domain projection, and continuity supplies the boundary readings. Step 5: the truncation and slicing arguments justify the Dirichlet variational bounds without boundary regularity. The eigenfunction construction yields a positive boundary probability with the claimed Fourier estimate. In the small-eigenvalue case, Faber-Krahn and the stated Bessel bound give the required area; the disk-and-convex-hull argument and slab restriction establish four separated boundary points and the bound 0.355. Step 6: the averaged row estimates yield 9 <= 2.91 sigma <= 8.73, a contradiction. The named standard theorem applications have the required hypotheses; no external paper citation requires matching. No critical error, substantive gap, or hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

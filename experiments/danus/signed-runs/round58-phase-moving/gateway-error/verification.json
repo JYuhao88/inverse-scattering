@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Conditions (i) and (ii) give the exterior-space approximation and compactness needed for strong convergence of the outer totals. Shell-frame recovery supplies reverse volume convergence and the required seed modes. The inner-body-free ball controls physical projection coefficients; the harmonic-lift and Harnack argument also handles the collapsed ground-gap case at the third threshold. Local Cauchy equality suffices for the stated exponential identification, and the additional spectral hypotheses give the claimed unscaled strong convergence. Facts 604c8c18272d3da2 and 93df18e458a8e2fa were checked against their uses and contain no prohibited conditional premises in their statements. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

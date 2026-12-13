@@ -1,6 +1,8 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[第五十七轮报告](round-fifty-seven.md)包含[双壁正定权与精确核](round-fifty-seven-dual.md)、[法线刚性](round-fifty-seven-pencil.md)、[体积矩和共同 Schiffer 函数](round-fifty-seven-moment.md)、[整壁真实单相](round-fifty-seven-phase.md)及[两侧共用双模的反模型](round-fifty-seven-counter.md)。[离线依赖图](index.html#296a3a19953a7be4)列出前提及核验回执。
+**后续进展**　[第五十八轮报告](round-fifty-eight.md)汇集[正核与严格证书](round-fifty-eight-kernel.md)、[有限复频谱临界片](round-fifty-eight-spectrum.md)、[出射常值检验](round-fifty-eight-capacitance.md)、[定相远场](round-fifty-eight-dual.md)、[高谱闭性](round-fifty-eight-phase.md)、[可达解析图](round-fifty-eight-counter.md)、[线性代价](round-fifty-eight-clearance.md)及[多层零迹反模型](round-fifty-eight-harmonic.md)。[依赖图](index.html#da7764228294d478)可按轮筛选。一般唯一性与严格反例仍未决。
+
+[第五十七轮报告](round-fifty-seven.md)包含[双壁正定权与精确核](round-fifty-seven-dual.md)、[法线刚性](round-fifty-seven-pencil.md)、[体积矩和共同 Schiffer 函数](round-fifty-seven-moment.md)、[整壁真实单相](round-fifty-seven-phase.md)及[两侧共用双模的反模型](round-fifty-seven-counter.md)。[离线依赖图](index.html#296a3a19953a7be4)列出前提及核验回执。
 
 [第五十六轮报告](round-fifty-six.md)给出[单一屏蔽势的局部唯一性](round-fifty-six-local.md)、[单边谱窗](round-fifty-six-window.md)、[保谱形变与匹配闭性](round-fifty-six-phase.md)、[紧支撑近反例](round-fifty-six-counter.md)和[正负峰与共振筛选](round-fifty-six-rigidity.md)。[离线依赖图](index.html#779f9ba6a171a8b5)列出适用条件与原始核验记录。
 

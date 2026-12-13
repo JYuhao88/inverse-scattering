@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The clipping construction gives an admissible continuous strictly positive minimizing weight, attains the splitting infimum, and establishes both inequalities and equality in (W). The symmetry-preserving splitting yields the strict derivative-pair bound; transferring the signed tests to u/(1-c) preserves the five-index estimate and final contradiction in f6a5bace042ddc9b, while the nodal geometry continues to use the original field. The full assembly and rank-one radiation symmetry justify the phase hypothesis and common scaling of the two sides of (D). Under (D), exclusion of all real matches supplies the strict block certificate through bc821b7ad5a60f40; the additional transversality and Hermitian-kernel assumptions supply the joint certificate through 296a3a19953a7be4. All four directly cited facts were read, their relevant hypotheses match, and their statements contain no prohibited conditional narrowing. The final analytic example has the claimed norm properties. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

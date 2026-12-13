@@ -1,0 +1,4 @@
+'InverseScattering.kernel_scalar_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.kernel_scalar_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.kernel_common_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.kernel_reflected_face' depends on axioms: [propext, Classical.choice, Quot.sound]

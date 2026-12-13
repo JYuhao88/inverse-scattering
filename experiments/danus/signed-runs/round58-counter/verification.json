@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement supplies the necessary hypotheses. Fact 2bc0f7aeb864fa20 applies to exclude shared graph points and establish a single owner. The local estimates in part II(b) of 3708fd494f007320 and the disk formula 04edc39682c9ecc5 justify the uniform analytic continuation and zero exclusion argument. The weighted polynomial dichotomy, propagation along the accessible corridor, and nonzero annular incident-field obstruction yield the logarithmic distance bound. The barrier comparison, trace inequality, and local Sobolev estimate give the fifth-power energy bound. Finally, zero extension and energy estimates justify compactness; radiation and the flux identity force the normalized exterior limit to vanish. The clearance cutoff then yields normalized Dirichlet approximate eigenfunctions in the low-clearance regions, proving the spectral necessity and the uniform bounds under a spectral gap. All three cited facts were checked for applicability and prohibited conditional premises; none were found. No external-paper citations require retrieval, and no hard-prohibition violations were identified.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

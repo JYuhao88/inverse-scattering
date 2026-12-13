@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification establishes necessity of (a) and (b), and the five cited fact statements match their uses without inherited unproven conditional premises. The rank hypothesis permits application of 784d70cd5dc69ded to the triple supplied by cb08fb28149b37b4. Zero-trace lifting places the Schiffer derivatives in ker B, whereas (b) excludes the nonzero Schiffer function itself from E. The alternating-symbol contraction has the stated sign and makes the remainder kernel invariant under simultaneous translations. The separating evaluation functional puts the Schiffer function in its finite-dimensional section span; translation invariance makes that span derivative-invariant, yielding the claimed entire exponential-polynomial extension. Nesting places a nonplanar inner-wall patch inside K, so d7ae5cedf030b871 applies and excludes a nonzero triple. The zero-triple conclusion gives exactly the asserted observable covariance cone; wave rank-one matrices provide the converse inclusion, and zero observed covariance forces X=0. Finally, separation from the open product positive cone gives precisely the displayed dual constraints and proves the strict certificate under (a) and (b). No positivity of the remainder kernel, condition (C), or membership of all common Schiffer functions in E is required. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
