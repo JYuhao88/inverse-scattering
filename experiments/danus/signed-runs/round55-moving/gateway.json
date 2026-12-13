@@ -1,0 +1,13 @@
+{
+  "accepted": true,
+  "fact_id": "e4af661be567a24f",
+  "undefined_symbols": [
+    "F<=1",
+    "F<=2",
+    "F>=1",
+    "P_D+P_O",
+    "P_O",
+    "P_S",
+    "k_max"
+  ]
+}

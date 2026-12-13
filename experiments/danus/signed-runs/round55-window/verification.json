@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The three cited facts were read and their hypotheses checked; none of their statements contains an unproven residual-narrowing premise. Fact 4d5c5e2a067e618a supplies the uniform L6 separation for the stated class. The spherical exterior estimate in 3708fd494f007320, actually located in II(a), extends to zero frequency by the stated uniform multiplier estimates and static coercivity. Uniform decay of the reference scattered field then bounds every matching obstacle by the outermost-point argument. The functional T is nonnegative by superharmonic comparison, and Green's identity gives its smooth strictly positive boundary density with the claimed sign. If T tends to zero, positivity of that density controls the boundary deficit, harmonic comparison controls the interior of D, and the superharmonic mean inequality propagates local L1 convergence throughout the connected exterior. Bounded potentials and the uniform integrable sixth-power tail yield global L6 convergence, contradicting the cited separation. Capacity monotonicity supplies uniform local H1 bounds; the translation estimate and compact trace map justify uniform approximation of the boundary measure by smooth densities. Compactness of the fixed wall permits the smoothing support to lie in any prescribed open neighborhood, preserving a positive separation constant. Finally, taking the angular cost identically zero in 39ee519d51e8aeb8 yields the asserted strict certificate under its stated assembly condition. No external-paper references or hard-prohibition violations occur.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

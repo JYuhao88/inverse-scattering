@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The spectral compactness, modal measure domination, layer-potential identification, separation conclusions, and capacitary arguments pass the sequential mathematical check. The reflected frequency argument also supplies the needed boundary zero-set justification. However, the automatic zero-capacity case relies on a vague density appeal explicitly prohibited by P5, so the strict acceptance rule requires rejection. No external-paper citations or internal fact_id citations occur in the proof.",
+    "critical_errors": [
+      {
+        "location": "Step 1, paragraph establishing recovery of trial spaces: automatic zero-capacity case",
+        "issue": "Hard Prohibition P5: vague gesture at classical result without specific citation. The sentence 'Zero capacity of Z gives the assumption by usual smooth cutoff density' invokes a standard density argument without providing its cutoff construction, a specific signed fact_id, or a specific external-paper citation. This is the justification offered for the statement's automatic zero-capacity case, and falls within the expressly prohibited category of vague standard density appeals. The underlying implication is repairable; the finding concerns the proof as submitted under the mandatory verification rules."
+      }
+    ],
+    "gaps": []
+  },
+  "verdict": "wrong",
+  "repair_hints": "Replace the quoted density appeal with a written argument. For each phi in C_c^infinity(Q0), use capacity zero to construct smooth compactly supported cutoffs eta_j equal to one near Z intersect supp(phi), with 0 <= eta_j <= 1 and H^1 norm tending to zero. Then phi(1-eta_j) belongs to C_c^infinity(Q0 minus Z) and converges to phi in H^1, by the product rule. This proves equality of the two H^1_0 spaces under zero extension. The variational characterization then gives lambda_p(Q0 minus Z) = lambda_p(Q0) < k^2 for p > 0. Alternatively, provide a specific signed fact_id or a precise external-paper reference establishing this density statement with matching capacity conventions."
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Step 1 establishes spectral compactness under volume convergence, recovers the seed eigenspace, and obtains the required lower spectral gap under either stated hypothesis; the two automatic cases are valid. Step 2 correctly constructs the positive modulus measure, identifies its wall restrictions, and controls the modal derivative measures. Step 3 proves the capacity-weighted layer estimate, including the diameter and tube bounds, and identifies the limiting outer measure using volume convergence and exterior uniqueness. Step 4 correctly applies equality in the complex triangle inequality, proves positivity of tau on a separated nonempty patch, and obtains equality of the seed far fields by Cauchy matching, with analytic continuation in the analytic-boundary case. The nonzero-limit argument and the application to exact physical matches are valid. No external-paper or fact_id citations require checking, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

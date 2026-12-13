@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification validates the equilibrium-potential energy identities and positive-part comparison; the Dirichlet eigenfunction and Faber-Krahn volume bound in case (i); and the superharmonic mean-value argument giving L^6 separation. In case (ii), the cited tangency theorem excludes wall contacts, the eigenvalue bound keeps matching frequencies away from zero, and one match supplies a fixed analytic boundary patch. Compactness of the illumination parameters, uniform analytic continuation, and the first-contact argument then give a uniform obstacle-free ball. Harmonicity on that ball contradicts L^6 convergence to P_D, yielding the nested capacity gap by Sobolev. The stronger energy inequality implies the stated combined bound. All three directly cited facts were read and their hypotheses and conditional-premise chain checks pass. The analytic collar estimates cited as Part I of 3708fd494f007320 are actually in Part II; this is a harmless section-label error because the required estimates are explicitly proved there. The application of 39ee519d51e8aeb8 with zero cost is valid under the stated complete-assembly condition. No external-paper citations require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

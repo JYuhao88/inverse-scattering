@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 correctly obtains boundary finite order of vanishing by harmonic lifting, reflection with Lipschitz elliptic coefficients, and the displayed frequency inequalities. Compactness and the one-dimensional divided-difference estimate then give the uniform sublevel bound for complex coefficient vectors. Step 2 has the correct solid-normal sign in the exterior energy identity. The spherical radiation operator, source-problem duality, and boundary regularity justify the stated Dirichlet-to-Neumann estimates, off-diagonal smoothness, and holomorphic parameter dependence for both radiation signs. Step 3 obtains uniform support caps using smoothness and compactness, without requiring curvature. Its normalized lower bound, polynomial upper bound, and off-cap integration by parts combine with the sublevel estimate to exclude dependence for all sufficiently large complex directions. Step 4 correctly characterizes dependence by evaluation determinants. A nonzero determinant supplies finitely many local analytic branches; the identity theorem forces a branch containing an accumulating exceptional sequence into the exceptional set. The maximum principle for squared Euclidean norm contradicts maximality on its compact accumulation set, proving finiteness. The final conjugation identity establishes the claimed implication for real directions, including measurable real multipliers. The statement is self-contained, the hypotheses suffice, and no hard-prohibition violations were found. There are no fact-ID or external-paper citations requiring reference lookup; the named general theorems are used with appropriate hypotheses.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

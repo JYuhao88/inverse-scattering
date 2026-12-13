@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Checked sequentially: the Dirichlet cutoff identity and harmonic lift give geometry-independent local H1 and supremum bounds for the zero extension. The positive measure (Delta+1)|U| dominates the wall-charge variation; testing with cut-off, mollified equilibrium potentials gives the required capacity-weighted bound, including the treatment of exceptional sets. Local L2 integrability of the Helmholtz kernel yields the remainder estimate, and the sparse counting hypothesis gives decaying tails for core contributions. In the contradiction argument, erosion confines the selected core charges to its limiting boundary. Weak convergence of these bounded measures gives strong local L2 convergence of their potentials, while the other contributions vanish. The nonzero limit is outgoing, locally H1, and zero inside the limiting core, hence has zero exterior trace. Exterior Dirichlet uniqueness applies because that core has smooth boundary and connected exterior, giving the required contradiction. The resulting uniform bound also proves convergence away from all core heights, uniformly in incidence. The statement is self-contained; no prohibited justification, external-paper citation, or fact-ID citation occurs. The orientation restriction and requirement of at least two centers are unnecessary for this argument, which causes no defect.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

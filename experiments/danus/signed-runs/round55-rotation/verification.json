@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The spectral hypothesis and fact 1d018dad0899cd35 yield, after subselection and sign reversal, a phase with negative hidden comparison norm O(L). Its slab recurrence, also applicable to the reference positive part, gives exponential decay away from marks; e0aa9a97975a37dc and b54a4d60d1ba89c6 provide the required reference bounds and confinement. Fact 07d860645c167364 then supplies the one-sided four-dimensional mean estimate at points of D. The charge estimate in the proof of e0aa9a97975a37dc supports the localized squared H^{-1} bound o(L). Local convolution estimates and the summable, source-differentiable far-kernel remainder justify the two-axial-wave approximation outside o(L) boxes. Sparseness leaves a retained box remote from marks and endpoints for every fixed M. Harmonic lifting transfers the mean inequality to the displayed cosine inequality uniformly on D in that strip. Connectedness supplies a crossing path, forcing the axial cosine amplitude to approach one; its peaks then constrain consecutive incident phases to the stated closed arc. Compactness and the elementary irrational/rational rotation alternatives give precisely the claimed inequalities. Since a rational s in (0,1) has denominator at least two, the pi/2 exclusion follows, and a fixed margin below pi bounds the denominator. All four direct fact citations were checked against their statements and relevant proofs; no inherited unproven narrowing premises or other hard-prohibition violations were found. There are no external-paper citations requiring retrieval, and no axial length restriction was introduced.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

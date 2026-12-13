@@ -2,6 +2,8 @@
 
 ## 13 December 2026 (Shanghai)
 
+The [round fifty-five build](20261213T100716Z-309b22f8/run.log) passed 4,164 jobs with the existing TwistingRimPeriod deprecation warning. The [hashes](20261213T100716Z-309b22f8/source-sha256) cover the root import and SignSwap. The [four axiom checks](20261213T100716Z-309b22f8/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. They cover the continuous determinant and diagonal energy argument in the [third-mode obstruction](../../notes/audit-20261212/round-fifty-five-array.md).
+
 The [round fifty-four build](20261213T094756Z-3aaa6073/run.log) passed 4,163 jobs with the existing TwistingRimPeriod deprecation warning. The [source hashes](20261213T094756Z-3aaa6073/source-sha256) cover the root import and HiddenMassDecay. The [four axiom reports](20261213T094756Z-3aaa6073/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. The proofs check the coupled iteration under the analytic estimates stated in the [local argument](../../notes/audit-20261212/round-fifty-four-local.md).
 
 The [round fifty-three build](20261213T090038Z-f92e33be/run.log) passed 4,162 jobs with the existing TwistingRimPeriod deprecation warning. The [source hashes](20261213T090038Z-f92e33be/source-sha256) cover the root import and StarTailMass. The [four axiom reports](20261213T090038Z-f92e33be/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. These check the finite slab recurrence and scalar flux cancellation. The PDE bounds, limit passage and spectral test remain mathematical arguments.

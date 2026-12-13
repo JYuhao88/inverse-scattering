@@ -1,0 +1,4 @@
+'InverseScattering.sign_swap_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.sign_swap_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.sign_swap_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.sign_swap_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

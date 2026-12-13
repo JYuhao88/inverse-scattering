@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The statement specifies its hypotheses and notation. The real truncation argument in bd5c8e955c901fbb establishes that H applied to each hidden positive or negative part is a nonnegative locally finite measure. Equality of the physical fields on G and continuity justify the hidden zero extensions and the global identity H(w-z)=H(u-v). Inside K, Hu=Hw gives both one-sided bounds. On the exposed D wall, 2bc0f7aeb864fa20 excludes tangential common contacts because the obstacles are distinct; transverse contacts have zero surface measure, so Hv has no mass there. The displayed signed-measure decomposition therefore gives both bounds on that boundary as well. Elsewhere Hu vanishes and the bounding measures are nonnegative. Finally, s=u-w_+-z_- is continuous, satisfies Hs<=0, and is nonpositive on closure K. Its exponential lift has nonpositive distributional Laplacian, so its ball average is at most its nonpositive value at the center. This proves the asserted integral inequality for every specified center and radius. Phase reversal and obstacle interchange give the remaining assertions. The cited facts match the applications and contain no prohibited conditional premises; no external-paper references require checking.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

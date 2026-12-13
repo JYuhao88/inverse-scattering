@@ -1,6 +1,8 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[第五十四轮报告](round-fifty-four.md)给出[任意几何双壁局部下界](round-fifty-four-local.md)、[可达性和体积](round-fifty-four-access.md)、[双重局部谱窗](round-fifty-four-array.md)与[全角一致逼近](round-fifty-four-counter.md)。另见[平均曲率](round-fifty-four-coupling.md)、[高频例外方向](round-fifty-four-rigidity.md)及[证明依赖图](index.html)。
+**后续进展**　[第五十五轮报告](round-fifty-five.md)给出[平衡势的局部唯一性](round-fifty-five-local.md)、[正负部交换与第三低模态](round-fifty-five-array.md)、[单壁相位与闭性](round-fifty-five-counter.md)、[最远点曲率](round-fifty-five-coupling.md)和[高频首点](round-fifty-five-rigidity.md)。[离线依赖图](index.html#6a267dd1a97751b8)可逐项查看前提和核验记录。
+
+[第五十四轮报告](round-fifty-four.md)给出[任意几何双壁局部下界](round-fifty-four-local.md)、[可达性和体积](round-fifty-four-access.md)、[双重局部谱窗](round-fifty-four-array.md)与[全角一致逼近](round-fifty-four-counter.md)。另见[平均曲率](round-fifty-four-coupling.md)、[高频例外方向](round-fifty-four-rigidity.md)及[证明依赖图](index.html)。
 
 [第五十三轮报告](round-fifty-three.md)允许[任意多个大实体](round-fifty-three-cores.md)，另证[星形比较体排除及局部谱窗](round-fifty-three-screen.md)。[真实双壁反模型](round-fifty-three-counter.md)说明任意预设有限点检查会被精确通过。另见[远端曲率代价](round-fifty-three-coupling.md)、[单片高频排除](round-fifty-three-rigidity.md)和[完整事实图](index.html)。
 

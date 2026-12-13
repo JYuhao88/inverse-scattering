@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The reference capacitary potential has the asserted Lipschitz and exterior collar bounds. Superharmonic averaging gives the uniform lower estimate for each physical potential, and comparison on the bounded open set K outside the reference solid gives the stated control of 1-F. The local collar estimate and the two potential-error integrals yield the claimed volume bound in every wavelength-scale ball. Holder and the scaled inhomogeneous Sobolev inequality on cubes then give the spectral bound after absorption; this argument does not require regularity of the boundaries of Q_E. The physical field has the continuity and local H1 regularity needed for the positive-part truncation, whose increased-threshold approximations are compactly supported in Q_E. The modulus subsolution inequality and the spectral bound yield the stated boundary lower bound. Connectedness of each physical exterior and unique continuation ensure its L2 norm on every nonempty Q_E is positive. A boundary maximizer with positive value lies outside the closed E solid, on the other wall in the closure of G; exterior equality under a far-field match would force that value to vanish. Distinctness ensures at least one such Q_E is nonempty. All constants can be chosen using S alone, independently of direction, so exclusion holds in every direction. The internal fact 39ee519d51e8aeb8 and its assembly definitions were checked: under the stated complete-assembly condition, taking A=0 gives q=H=0 and the asserted strict certificate. No prohibited conditional narrowing or external-paper citation requiring retrieval occurs.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

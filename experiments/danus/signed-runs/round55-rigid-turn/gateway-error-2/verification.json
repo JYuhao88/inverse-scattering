@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification under the explicitly assumed local microlocal propagation and glancing derivative rules. The statement specifies its hypotheses, including the subexponential bound and the additional rule at every glancing instant. The cited facts 12d29493436ebd7c, c090fae0182d446b, 567058a88a865cfc, and 72e97ac795ed59b4 were inspected: the particular distant-sphere estimates, weighted cap argument, and time-lift construction used here apply with the stated hypotheses, and their statements introduce no prohibited residual-narrowing premise. The cap estimate extends to arbitrary support sets because adverse normals have a fixed height gap. At accumulating glancing times, the assumed observable derivatives determine the relative velocity derivative; strict diffraction excludes positive curvature there. The closed-set argument consequently establishes monotonicity and the claimed total-variation bound. These bounds keep all backward continuations in the cap and give uniform escape with vanishing velocity change as delta decreases. The local H1 time lift, outgoing momentum exclusion, and assumed propagation yield wavefront absence. Lacunary frequency separation then gives rapid plate readings, including nearby nonunit frequencies; the compact-neighborhood and contradiction arguments establish the asserted reverse-direction uniformity. The conditional conclusion near the forward direction correctly excludes the direct covector. No external-paper citation requiring literature verification or hard-prohibition violation was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

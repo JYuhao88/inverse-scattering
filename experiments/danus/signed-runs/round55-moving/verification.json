@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Smoothness, the Hopf lemma, connected exterior and decay give the fixed reference potential's Lipschitz and near-boundary superlevel estimates. Superharmonic averaging yields P_E >= F - C_S e^(1/4). The comparison on K outside the reference solid has the stated boundary bounds, including jointly trapped components, and gives the claimed uniform local volume estimate; the e=0 case follows by a limiting argument. Distinctness supplies a nonempty Q for at least one competitor. The Dirichlet-mode argument in fact 4d5c5e2a067e618a applies: exterior field equality, continuous boundary vanishing, truncation and unique continuation give a nonzero H^1_0(Q) Helmholtz mode. The cube Sobolev estimate then yields h + C_S e^(1/4) >= c(1+k)^(-3), which implies e+h >= c_S(1+k)^(-12), with large e handled by decreasing the constant. This also gives injectivity on a common neighborhood uniformly over the stated frequencies and directions. The separated-ball construction has vanishing uniform local indicator and potential errors, while its equal-weight charge energy bounds capacity below by c sqrt(n); arbitrarily thin connecting tubes preserve these conclusions. The direction-independent exclusion permits fact 39ee519d51e8aeb8 with A=0 under its stated nontrivial complete-assembly hypotheses. Both directly cited facts were read and their uses match their hypotheses; neither introduces a prohibited conditional narrowing. No external-paper citations require retrieval, and no hard-prohibition violations or mathematical gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

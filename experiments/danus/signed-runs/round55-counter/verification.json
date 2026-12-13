@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and all six proof steps pass sequential verification. Step 1 establishes spectral compactness, recovers the required lower spectral gap under each stated alternative, and proves strong H1 convergence of the normalized modes. Step 2 correctly obtains positive modulus measures, identifies their wall restrictions, and controls the signed modal derivative measures with the stated normal conventions. Step 3 proves the capacity-weighted layer estimate, controls escaping sources, and identifies the limiting outer measure with the scaled physical Neumann data; it also excludes a zero limiting mode. Step 4 derives the real multiplier relation and the separation and analytic-continuation conclusions. Step 5 justifies strong H^{-1} convergence of the derivative measures, the equilibrium-potential trace argument, and the boundary zero-area assertion through the supplied reflection and frequency argument, establishing both capacity alternatives. In Step 6, fact 6bd9767f74e71dd8 was read from the fact graph: its hypotheses and real-multiplier conclusion apply after dividing by positive tau, and its statement contains no prohibited conditional premise. The amplitude and capacity conditions each ensure this positivity. The exact-match consequence and both bounds on M(O) are justified. No external-paper citations require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct under the explicitly assumed local microlocal propagation and glancing derivative rules. The four cited fact-graph entries were checked: their relevant estimates and time-lift arguments apply as used, and their statements contain no prohibited unproven conditional narrowing. The subexponential hypothesis supplies the distant-sphere bounds and, through the weighted stress estimate, polynomial control throughout a fixed support cap without a curvature assumption. The glancing derivative rule justifies differentiation along the closed set of glancing times; the monotonicity argument across its complementary intervals yields the claimed total-variation bound and uniform backward escape. The outgoing-source representation excludes incoming scattered wavefront at the terminal points, and propagation followed by lacunary time-frequency extraction gives the stated rapid readings, including nearby nonunit spatial frequencies and the specified subsequence-dependent conclusion. No external-paper citation requires verification, and no hard-prohibition violation, critical error, or gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
