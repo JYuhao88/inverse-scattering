@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially through all six steps. The statement specifies its hypotheses and assembly. The three cited fact-graph entries support the assembly, plane-wave equivalence, and separation mechanism used here; their statements contain no prohibited conditional premises. Transversality at exposed intersections supplies the local boundary geometry needed for trace lifting, and the zero-extension identities have the stated signs. Separation with a positive semidefinite weight gives the covariance inequality and Hermitian visible matrices; a small identity perturbation makes a feasible weight positive definite. The Pauli identity and injectivity justify the Hermitian factorization, and condition (C) eliminates its three Pauli coefficients. The curl-divergence argument removes inactive rows and establishes the required adjoint relations for the completed commuting differential system. Independence of normal derivatives on each wall patch and variation of the Gauss map give l>r, ensuring a positive signature difference. The generalized-eigenspace argument then yields a real joint eigenvector, whose direction is unit and whose field is a physical matching plane wave. Finally, the common-support reduction and the classification of singular Hermitian pencils in dimensions at most two prove both stated sufficient conditions for (C), and inverse congruence proves basis independence. No external-paper citations require retrieval. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

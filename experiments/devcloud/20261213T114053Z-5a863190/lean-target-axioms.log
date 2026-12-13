@@ -1,0 +1,4 @@
+'InverseScattering.pencil_hermitian_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.pencil_spin_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.pencil_spin_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.pencil_projected_lift' depends on axioms: [propext, Classical.choice, Quot.sound]

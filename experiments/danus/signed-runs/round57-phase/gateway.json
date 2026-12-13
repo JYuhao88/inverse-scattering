@@ -1,0 +1,18 @@
+{
+  "accepted": true,
+  "fact_id": "93df18e458a8e2fa",
+  "undefined_symbols": [
+    "U_O(k,d)",
+    "U_O(k_n,d_n)",
+    "U_{O,d}",
+    "U_{O,z}",
+    "c_{jn}",
+    "e_2",
+    "e_{0n}",
+    "e_{1n}",
+    "e_{2n}",
+    "e_{jn}",
+    "p_{-d}",
+    "q_O(k,d)"
+  ]
+}

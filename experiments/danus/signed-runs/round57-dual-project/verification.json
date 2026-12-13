@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Fact 296a3a19953a7be4 has matching hypotheses, contains no prohibited conditional premise in its statement, and its Steps 3–5 establish the invoked invariant-subspace implication without a contraction hypothesis. Sequential verification confirms the projection and pure-flux descent, the positive definite separating covariance when descent stalls, and the resulting contradiction to absence of matches. Each successful step strictly decreases dimension; the projection ranges are nested and the descent is independent of alpha. Reverse Schur-complement combination and a small identity perturbation give the claimed positive definite weight for every finite alpha>0. A matching plane-wave column obstructs strict positivity for alpha>=1. For 0<alpha<1, separation gives the stated covariance inequality; trace injectivity on E_inf eliminates N', and the Helmholtz identity contradicts the resulting contraction bound. Since E_inf is contained in E, the final injectivity condition is implied by ker B=0. No errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

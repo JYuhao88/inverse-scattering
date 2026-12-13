@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Checked sequentially, the construction in 0a73a6a2e689a147 supplies the asserted polynomial Helmholtz family with parameter degree at most two. For sigma-degree one, its filtration and compact-source pairing arguments give the first-moment hypothesis of 78d9c70c7c9e9ee0; for sigma-degree two, homogeneity gives precisely the polynomial hypothesis of 57a64da368ca8ea4. Both cases therefore force the corresponding solid to be a ball. The finite spherical-harmonic expansion and translation-phase argument correctly exclude a nonzero simultaneous Dirichlet field for nonconcentric balls. Consequently at least one boundary polynomial is independent of sigma, and Cauchy uniqueness and the parameter-dependent gradient identity produce a real common Schiffer field with nonzero constant values on both walls. The rotational-derivative argument correctly shows that a spherical wall would force concentric balls. Conversely, trace lifting places the three independent derivatives of a common Schiffer field in ker B, and the imaginary skew cross-product matrices give the required Hermitian pencil of maximum real rank two. Normal surjectivity excludes full pencil rank, and 44d95e6ead03ef84 excludes corank one outside concentric balls, giving the bound n-2 and hence the stated conclusion for n<=9. The positive covariance implication follows with the hypotheses and matching convention of 296a3a19953a7be4. All five directly cited facts were read and checked for applicability and prohibited conditional premises; none were found. No external-paper citation requires retrieval, and no mathematical computation was executed.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

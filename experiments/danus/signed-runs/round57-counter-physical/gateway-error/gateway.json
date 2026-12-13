@@ -1,0 +1,32 @@
+{
+  "accepted": false,
+  "verdict": "error",
+  "error": "HTTP Error 500: Internal Server Error",
+  "undefined_symbols": [
+    "D_eps",
+    "F_O",
+    "M_ij",
+    "O_eps",
+    "Q_E",
+    "U_E",
+    "U_O",
+    "U_S",
+    "U_S(Y_i)",
+    "U_S(x)",
+    "U_{S,-omega}(x)",
+    "Y_i",
+    "Y_i+eps(X',0)",
+    "c_{j+1}",
+    "g_{ij}",
+    "g_{ij}(Y_i+eps(X',0)",
+    "nu_y",
+    "p_{j,eps}",
+    "q_{-omega}",
+    "q_{-omega}(Y_i)",
+    "q_{-omega}(x)",
+    "q_{-omega}(y)",
+    "w_{j,eps}",
+    "w_{j,eps}(y_i+eps(X',0)",
+    "y_i+eps"
+  ]
+}

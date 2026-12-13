@@ -1,0 +1,28 @@
+{
+  "accepted": true,
+  "fact_id": "2e0c302a6d49034a",
+  "undefined_symbols": [
+    "(p,p)",
+    "(p,v)",
+    "(u,v)",
+    "(v,v)",
+    "(w,v)",
+    "(w,w)",
+    "D_eps",
+    "M_ij",
+    "O_eps",
+    "Q_E",
+    "Q_O",
+    "U_E",
+    "U_S(Y_i)",
+    "Y_A",
+    "Y_D",
+    "Y_E",
+    "Y_O",
+    "Y_S",
+    "Y_i",
+    "t_eps",
+    "v_lim",
+    "x_i"
+  ]
+}

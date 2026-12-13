@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The mathematical argument passes the sequential check when the full assembly and trace-space definitions are imported from 296a3a19953a7be4. The shell angular support, Hankel amplitude recurrence and phase argument excluding adjacent degrees, separation of value and derivative trace spans, derivative injectivity, and positive metric scaling are valid. Both cited fact statements were checked; neither contains an unproven residual-narrowing premise, and no external-paper references require verification. The strict verdict is wrong because the candidate statement fails the required self-containment check.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement, opening sentence: 'In the setting of 296a3a19953a7be4'",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The phrase imports the definition of the full assembly E and its source identities without stating them. These definitions are essential to the first paragraph of the proof. Moreover, the referenced fact also imposes condition (C), whereas the present claim is intended to cover a nonzero Hermitian divergence triple that violates that condition; the statement should explicitly identify which assembly hypotheses are retained and that (C) is not imposed. The exact fact citation makes the intended interpretation recoverable, but does not supply the required self-contained statement."
+      }
+    ]
+  },
+  "verdict": "wrong",
+  "repair_hints": "Restate the concentric-ball assembly explicitly: define the inner and outer balls, K, the shell Q_1 and empty Q_2, the smooth densities q_i, the Dirichlet Helmholtz fields and their zero extensions W_i, both distributional source identities, and F=W_i+S_i^+q_i with the outgoing Helmholtz single-layer kernel. State that E is the resulting nonzero finite-dimensional field space, define the coefficient maps and common injective trace reading, and explicitly omit condition (C). The existing proof then establishes the asserted inequality for every alpha>0 without requiring a Hermitian divergence condition."
+}

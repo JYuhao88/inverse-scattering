@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct under the stated hypotheses. Sequential verification confirms that the trace-lifting result in fact 296a3a19953a7be4 makes the reading injective on W when ker B=0. Its assembly hypotheses agree with the present statement, and the plane-wave correspondence is also supported by its cited assembly facts. The Hermitian flux construction has the stated sign and cancels L_1 exactly, proving strict positivity for alpha<1 and identifying the fixed-H affine family at alpha=1 with the pure-flux space. Separation on the complementary block correctly characterizes failure of exact-kernel feasibility by a Hermitian covariance whose complementary block is positive semidefinite and nonzero. The intertwining equations make its range derivative-invariant. The joint generalized-eigenspace argument correctly eliminates nonreal blocks and reduces an obstruction to a real unit tuple. Positivity and nilpotence imply L_i Q=0; the subsequent first-order equations, commutation, and Helmholtz identity give precisely the real positive semidefinite matrix S, real vector b, and displayed packet. Conversely, the packet constructs an obstructing covariance with the required nonzero positive semidefinite complementary block. Trace pairing with any positive semidefinite feasible form forces annihilation of all its first-order fields. The packet spans a derivative-invariant space of dimension at least three, proving the final consequence. The statement is self-contained, the cited facts have no prohibited residual-narrowing premise, and no external-paper citation or other hard-prohibition violation occurs.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,26 @@
+{
+  "accepted": true,
+  "fact_id": "c6fbaa1037ba2a79",
+  "undefined_symbols": [
+    "B+",
+    "B<=4",
+    "Bp_d",
+    "C_i+N",
+    "D_i+N",
+    "E+",
+    "E_inf",
+    "E_inf+J0",
+    "G_i",
+    "M_i",
+    "P_i",
+    "Q>=0",
+    "W_i",
+    "W_i+S_i",
+    "X+",
+    "X_block",
+    "X_i",
+    "Y>=0",
+    "a_il",
+    "x_i"
+  ]
+}

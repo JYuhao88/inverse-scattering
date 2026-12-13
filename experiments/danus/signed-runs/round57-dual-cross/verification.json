@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct for the stated domains in R^3 and arbitrary finite assembly and dark-space dimensions. Sequential verification confirms that Hermiticity permits restriction off the common kernel, and Gauss-map surjectivity with Cauchy uniqueness forces the restricted pencil to be identically singular. The resulting polynomial kernel vector gives a nonzero field y; the commuting-operator identities and degree induction correctly produce y=t cross P phi. Polynomial divisibility and the finite Taylor translation establish the asserted full Cauchy data on each smooth wall chart. At a transverse intersection, the open region inside both solids ensures agreement of the two interior derivative limits, including at hidden intersections. For the open set of parameters pairing nontrivially with the intersection tangent, the value data identify the two chart polynomials. The common Hessian annihilates both distinct tangent planes, forcing |t|^2 p''+k^2 p=0 on an interval and hence p=0. Cauchy uniqueness, connected continuation, and polynomial dependence then contradict nonzero y. The cited facts 296a3a19953a7be4 and eeb8c2e6ba88bd81 were checked: the required smoothness, polynomial reduction, and final positive-weight implication match their uses, and neither cited statement contains a prohibited unproven conditional narrowing. No external-paper citations require checking. The proof establishes condition (C) and the claimed equivalence without asserting the impossibility of matching directions. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -212,6 +212,7 @@ public import InverseScattering.LaurentMeridianWidth
 public import InverseScattering.LemniscateFocus
 public import InverseScattering.LevelCollarSqueeze
 public import InverseScattering.LobedMeridianClearance
+public import InverseScattering.HermitianPencil
 public import InverseScattering.HiddenMassDecay
 public import InverseScattering.SignSwap
 public import InverseScattering.PocketTransfer

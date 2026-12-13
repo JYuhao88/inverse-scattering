@@ -1,0 +1,37 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Provide the signed fact abfb37d4d2927c63 in the project fact graph, or correct its identifier, so its statement and citation chain can be checked. Alternatively, remove this unavailable dependency and present the packet reduction solely as the self-contained argument developed in this submission, removing the corresponding attribution and comparison from the statement and proof.",
+  "verification_report": {
+    "summary": "No mathematical error was identified in the written separation argument, indefinite derivative-invariant completion, packet construction and obstruction, or small-dimensional consequence. The available facts 296a3a19953a7be4, f4c023e3f35fdffa, and 58370a9ec7795e1a have compatible hypotheses and support their cited uses. Verification remains incomplete because the additional cited fact abfb37d4d2927c63 is absent from the supplied fact graph. Under the required zero-gap rule, this unresolved reference check prevents acceptance; it does not establish that the theorem is false.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement's packet reference and proof paragraph beginning 'For clarity the last finite-dimensional reduction from the proof of abfb37d4d2927c63'",
+        "issue": "The file runtime/projects/single-wave-uniqueness/fact_graph/facts/abfb37d4d2927c63.md does not exist in the supplied workspace, and searching the available fact graph found no occurrence of this identifier. Consequently its statement, hypotheses, and the mandatory P3 citation-chain check cannot be verified. The proof explicitly attributes its finite-dimensional reduction to this fact. Although the reduction is also developed in the submitted text and no internal mathematical error was identified there, the required audit of this cited dependency remains unresolved. No inherited P3 violation is asserted without the missing statement."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "B+",
+    "B<=4",
+    "Bp_d",
+    "C_i+N",
+    "D_i+N",
+    "E+",
+    "E_inf",
+    "E_inf+J0",
+    "G_i",
+    "M_i",
+    "P_i",
+    "Q>=0",
+    "W_i",
+    "W_i+S_i",
+    "X+",
+    "X_block",
+    "X_i",
+    "Y>=0",
+    "a_il",
+    "x_i"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The assembly definitions and trace-lifting argument were checked against fact 296a3a19953a7be4; the cited statement contains no prohibited residual-narrowing premise. Coordinate multiplication preserves the required boundary regularity, and the divergence identity makes N(x)Z(x) a Helmholtz field. The reconstructed assembly therefore puts it in the full invisible space, giving the constant matrix A. Boundary Cauchy uniqueness supplies the spanning property, and normalization supplies simultaneous annihilating rows even at zeros of q. Hermiticity and the generic corank-one hypothesis correctly establish the one-dimensional real annihilator in (2). Along each selected normal line, a nonzero polynomial minor gives a unique left-kernel line away from finitely many points. The farthest-point argument then applies to either solid, and compactness handles the exceptional points. The resulting diameter balls are the unique smallest enclosing balls; nonparallel selected normals force their centers to coincide. Enclosing-sphere contact supplies points of invertible shape operator. Density extends the common-center property throughout that open set, and continuity of curvature makes each spherical component closed. Connectedness of each wall then yields full spheres and hence concentric balls. The argument requires neither analytic walls nor simple eigenvalues. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

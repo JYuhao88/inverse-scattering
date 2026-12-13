@@ -1,0 +1,16 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Expand the statement to give the geometric hypotheses and define the full two-wall assembly, its simultaneous zero-trace space, a basis row N, and the pencil Z(t)=sum_i t_i Z_i. Specify that the assembly setting of 296a3a19953a7be4 is used without imposing its condition (C). Retain the signed fact citations for the proof's trace-lifting and corank-one results. No further mathematical repair was identified.",
+  "verification_report": {
+    "summary": "The sequential algebraic and geometric arguments pass, and the cited facts support the trace-lifting and corank-one steps without an inherited P3 defect. However, the candidate statement fails the mandatory self-containedness requirement P6, so the strict verdict is wrong.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement, opening sentence: 'In the setting of 296a3a19953a7be4'",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. The opening reference substitutes for the geometric and assembly hypotheses, including smooth bounded connected solids with connected exteriors, k>0, the definitions of G and K, the condition on exposed wall intersections, and the definition of the full assembled field space whose joint zero-trace kernel is N. These hypotheses are available in the cited fact, but are not listed in the candidate statement. Moreover, the cited fact separately imposes condition (C), whereas the candidate assumes a nonzero triple violating (C); the intended incorporation of only the underlying setting should be explicit."
+      }
+    ]
+  },
+  "undefined_symbols": []
+}

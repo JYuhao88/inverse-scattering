@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially and checked all four cited fact statements and their relevant arguments. The separation correctly retains the mixed-block constraints and yields an indefinite covariance positive on the annihilator of A. The range regularization, trace lifting, and Pauli completion are valid with invertible Hermitian H0; condition (C) removes the spin coefficients, and trace injectivity on E_inf eliminates the active invisible columns. The remaining invisible covariance is positive semidefinite and vanishes by the defect inequality and Cauchy uniqueness. The resulting invariant covariance yields precisely the stated packet, and the converse packet obstruction does not require either extra assumption. For m<=5, conjugation of the full assembly gives m>=2r-s, while a nonzero invisible invariant field gives r>=s+3; thus s=0 and r<=2, excluding packets. The cited low-dimensional pencil and concentric-ball facts cover the remaining alternatives. All cited statements have compatible hypotheses and contain no prohibited conditional narrowing. No external-paper citations or hard-prohibition violations were found. Verification used text-only reasoning; no mathematical computation was executed.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

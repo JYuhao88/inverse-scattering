@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The statement specifies the assembly and hypotheses without assuming condition (C). In Part A, Cauchy uniqueness and normal surjectivity establish singularity of the active pencil. The Schur-complement identities, the rank-one family argument, and exclusion of a common image line give active corank one. The primitive polynomial factorization of the adjugate then bounds its kernel-vector degree; independence of the wall normal derivatives forces maximum rank two and support dimension three whenever maximum rank is at most three. In Part B, the congruence transformation makes the coefficient tensor alternating, so the divergence identity becomes a curl-free Helmholtz system. The explicit divergence formula constructs the scalar potential without a topological assumption, and boundary Cauchy uniqueness establishes its nonzero constant wall values and its reality after normalization. The cited trace-lifting argument applies to the Euclidean-motion derivatives. Their relations yield tangent rigid motions fixing both centroids; two independent rotations force concentric balls, while outside that case their span has dimension at least five. The final dimension conclusions follow by excluding full rank and using the cited corank-one rigidity theorem. Internal facts 44d95e6ead03ef84 and 296a3a19953a7be4 were checked: the required assembly, trace lifting, and corank-one result match the present setting and do not require condition (C) for these uses. Neither cited statement introduces an unproven residual-narrowing premise. There are no external-paper citations to verify and no hard-prohibition violations.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

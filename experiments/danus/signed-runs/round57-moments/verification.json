@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The hypotheses match the cited internal facts, whose statements contain no prohibited conditional narrowing. The rank bounds follow from f4c023e3f35fdffa and 44d95e6ead03ef84 together with the wall-normal argument. The rank-one Hermitian compound factors over the polynomial UFD as claimed; dividing the selected cofactor vector gives a nonzero homogeneous kernel vector of degree between 1 and floor(r/2). The portion of 152513cd4ec8b70d used here does not require transverse intersections, and 53c29c6c9a294035 supplies the globalization of the boundary polynomials and the Green identity. Their leading coefficients give V_h=V_{h-1} separately on each solid with the asserted degree bound. The sufficient geometric test and covariance-weight equivalence then follow by contraposition and 296a3a19953a7be4. For n<=7, the degree-one boundary polynomials give the stated two alternatives. The Cauchy-uniqueness argument synchronizes the constant-polynomial case across the walls. The volume-potential argument correctly excludes simultaneous vanishing of all zeroth and first moments, while conjugation symmetry, tangential differentiation, and exterior uniqueness establish real point data with the point in the solid's closure. All proof paragraphs were checked in order; no hard-prohibition violations or external-paper citations requiring retrieval were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
