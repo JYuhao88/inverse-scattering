@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential verification confirms the arrow-pairing identity, the positive first variation on ker D, and the Schur-complement argument yielding a strict density certificate. The cited bulk and far-field transfers apply under the stated geometric hypotheses, including at interior resonance; the kernel-line criterion follows by choosing the real pressure functions as multipliers. For concentric balls, the radial energy identity and strict increase of the positive-degree outgoing DtN imaginary parts give the asserted negative sign. The summed cross terms between distinct angular degrees vanish, so accidental angular coincidences cause no exception. Since Delta is complex symmetric, its negative definite imaginary part implies invertibility and hence full column rank of D. The perturbation argument correctly uses compactness of normalized shell eigenfunctions and norm continuity of the exterior Dirichlet solution operators, without assuming constant multiplicity. The cited facts ce2527b46c1ee14c, 85645dee9fe29552, and 88872845c87448c2 were checked against their texts, and the underlying assembly definition was confirmed in d2bdc43b5f38550b. No mismatched reference, inherited unproven conditional premise, prohibited justification, or missing hypothesis was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The independent five-field representation and injective trace-to-amplitude map give the rank formula; fact 2f5767d6337c9567 supplies the bound s_D <= 2. The Fourier reality constraints, positive-definite homogenized quadric argument, and affine-polynomial divisibility establish the conjugation-intersection bound and hence 2s_D <= n_D + 1. The tangential boundary field yields the weighted section and individual regular-loop identities, which exclude a nonzero member at the first Dirichlet eigenvalue. Fact 13e8ddc50530b074 applies to the real analytic Herglotz remainder when the atomic coefficient is nonzero; otherwise the optical theorem and tangential differentiation establish the required simple backscatter zero. The final construction satisfies both distributional assembly equations and injects V plus its conjugate into the kernel of the common amplitude map, proving the joint dimension and rank bounds. Angular analyticity validates restriction to open observation windows. All three cited fact statements were checked for applicability and prohibited conditional premises; none was found. The hypotheses are explicitly specified, and no external-paper citation requires retrieval.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

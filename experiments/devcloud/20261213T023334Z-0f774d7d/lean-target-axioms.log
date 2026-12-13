@@ -1,0 +1,4 @@
+'InverseScattering.wall_density_to_bulk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.wall_bulk_to_far_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.wall_bulk_to_far_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.wall_band_square' depends on axioms: [propext, Classical.choice, Quot.sound]

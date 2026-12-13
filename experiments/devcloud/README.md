@@ -2,6 +2,8 @@
 
 ## 13 December 2026 (Shanghai)
 
+The [round forty-two build](20261213T023334Z-0f774d7d/run.log) passed 4,151 jobs. [Source hashes](20261213T023334Z-0f774d7d/source-sha256) cover WallCertificateTransfer and the umbrella. The [four axiom checks](20261213T023334Z-0f774d7d/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. The existing TwistingRimPeriod import warning remains.
+
 The [combined round forty-one build](20261213T021702Z-3ce21347/run.log) passed 4,150 jobs. [Source hashes](20261213T021702Z-3ce21347/source-sha256) cover WaveMoment, RadiationCertificate and the umbrella. The [eleven checks](20261213T021702Z-3ce21347/lean-target-axioms.log) use only propext, Classical.choice and Quot.sound. The [first build](20261213T020349Z-057a1026/run.log) passed 4,149 jobs with [seven checks](20261213T020349Z-057a1026/lean-target-axioms.log) before the second import. Its umbrella hash applies to that earlier snapshot. The existing TwistingRimPeriod import warning remains.
 
 The [round forty build](20261213T013348Z-04d784ba/run.log) passed 4,148 jobs. [Source hashes](20261213T013348Z-04d784ba/source-sha256) match LocalJetIsolation and the umbrella. The [six checks](20261213T013348Z-04d784ba/lean-target-axioms.log) use only subsets of propext, Classical.choice and Quot.sound. Earlier umbrella hashes refer to earlier import lists.

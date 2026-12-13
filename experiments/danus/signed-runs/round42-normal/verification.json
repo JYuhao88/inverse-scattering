@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statements of d2bdc43b5f38550b and aa5b8f07c45e8026 were read and support the assembly, one-wall injectivity, matching relations, and original far-field certificate under the stated hypotheses; neither contains an inherited unproven narrowing premise. The normal-derivative and Hessian jumps give the asserted formula for t_j with the correct signs. The imaginary density perturbation preserves the arrow cross terms and decreases the diagonal sum by D_tau, producing a strictly positive density certificate. The bounded finite-dimensional operator U transfers it to the volume Gram. Green's formula, the stress tensor, and the conserved currents give identity (1), and the finite-dimensional inverse of the exterior far-field map transfers that certificate to the stated positive definite Z without assuming interior nonresonance. The outgoing radial coefficient recurrence proves the sphere DtN bound. Its equality case would force all wall normals into one line for a nonzero assembled vector, which is impossible for a bounded smooth domain; therefore the non-strict shell energy hypothesis yields strict positivity of P_{-1}. Finally, the polar-coordinate identity, radial estimates, spherical harmonic bound, and weighted Cauchy inequality yield exactly the stated angular sufficient condition. The statement supplies its hypotheses, and no prohibited justification or external-paper citation requiring retrieval occurs.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

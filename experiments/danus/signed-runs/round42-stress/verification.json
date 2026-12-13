@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 establishes the distributional stress identity, including hidden contacts inside K and exposed transverse intersections, and its rigid-field testing and real polarization give the stated matrix equalities. Step 2 correctly obtains the physical kernel vector and independence of its real and imaginary parts. Step 3 constructs a positive definite density certificate when D has full column rank; connectedness of K makes the two-wall reading map well defined on either solid, and the cited transfer yields the original far-field certificate without interior nonresonance. Step 4 correctly derives the symmetric compression and the necessary two-dimensional determinant and pencil conditions, including the semidefinite exclusion. The statements and relevant proofs of facts d2bdc43b5f38550b and 85645dee9fe29552 were checked: their hypotheses and formulas apply, and neither cited statement contains an unproven residual-narrowing premise. No external-paper citations require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

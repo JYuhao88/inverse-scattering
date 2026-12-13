@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Fact 2f5767d6337c9567 supplies the stated layer identities and rank obstruction; Fourier independence and injectivity of the far-field trace reading give the dimension formula, including on open angular windows. The coefficient-conjugation identity is consistent, and the affine-polynomial determinant argument proves that the real-member space has dimension at most one. Restriction to the interior eigenspace then gives the claimed multiplicity bound. The tangency argument, surface divergence identity, weighted Green identity, and closed-loop integration establish the section and loop assertions. Positivity and simplicity of the first Dirichlet eigenfunction consequently force full rank at first resonance. Fact 13e8ddc50530b074 applies to the normalized real nodal field when its atomic coefficient is nonzero; when it vanishes, the optical theorem and tangential differentiation give precisely the necessary first-order backscatter zero. Finally, the construction associated with d2bdc43b5f38550b places the entire common-wall fields injectively in the kernel of the assembly amplitude map, yielding all joint rank bounds and their strengthened versions. The three cited fact statements match their uses and contain no prohibited residual-narrowing premises. The hypotheses are sufficiently specified, and no hard-prohibition violation, critical error, or gap was found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
