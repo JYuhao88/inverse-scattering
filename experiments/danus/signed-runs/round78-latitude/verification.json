@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct under the stated smooth sound-soft scattering hypotheses. Sequential verification confirms that Green representation supplies the required holomorphic extension and uniform exponential growth bound; the Laurent differential equation and single-valuedness give the asserted exponential form, and growth excludes powers of absolute degree greater than one. The four-function Gram determinant is real analytic through both poles, so infinitely many exceptional latitudes force dependence everywhere. Interpolation gives globally meromorphic coefficients, periodicity makes h constant, and the uniform growth estimates make a and b bounded constants after removal of their singularities. The complex Killing field commutes with the Helmholtz operator, annihilates the incident field, and has the stated outgoing far amplitude, permitting Rellich's lemma. Evaluation at a height maximum forces h=0; boundary unique continuation gives dense nonvanishing normal derivative, hence tangency everywhere. Compactness excludes a nonzero imaginary translation, and the remaining real rotation field preserves the body. Rotational invariance proves the converse, while nonvanishing of the common amplitude forces coincident axes. Finally, every latitude Gram kernel either comes from a zero circle or yields the required Laurent relation; an infinite union of exceptional latitudes would therefore force axial symmetry, proving finiteness uniformly in N. No external-paper or fact-graph citations require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The internal facts ca0fab4b1afd114f, a6247b687b954fa5, and 212087e03406c919 were read and support the chamber geometry, independent real modes, finite rim vanishing order, and rational-angle polynomial bound; their statements introduce no prohibited unproved narrowing. The successive Taylor filtrations lose at most the stated number of dimensions. The conformal Helmholtz transformation, potential bounds, divergence identity, and radial norm identity have the stated factors and signs. The nonnegative wall contribution makes M nondecreasing while mu is positive. The smooth-wall harmonic lifting argument excludes infinite-order vanishing, and the Taylor limits initialize the comparison correctly. The proposed comparison function satisfies the required differential inequality and stays strictly above beta through the cutting radius. Conformal conversion gives exactly the stated Robin flux inequality. Subtracting the disjoint cap energies yields a strictly negative form on every nonzero restricted filtered mode, proving injectivity and the claimed negative index. The nonnegative Robin weight, its strict-positive perturbation, the denominator specializations, and the final global radius obstruction follow under the stated hypotheses. No external-paper citations require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Green's identity has the correct sign for the body-outward normal. The boundary derivatives give the stated diagonal entries, mixed real parts, commutator term, and B(s,V_X)=i M_X/2. Rellich uniqueness ensures N>0. In the complex kernel argument, azimuthal periodicity on an interval of latitudes forces p.d=0; the height extremum then forces c=0. Boundary unique continuation makes the nonzero set of q dense, so the remaining kernel consists exactly of complexified tangent fields. Boundedness excludes tangent translations, and rigid-flow invariance with scattering uniqueness proves the converse for axial rotations. Independence modulo T therefore gives a positive definite projected Gram matrix and both strict inequalities. The far-field formulas identify all entries and T at a common amplitude, and extension by zero gives the negative single-layer representation. No spectral simplicity or relative-position assumption is needed. There are no external-paper or fact-ID citations requiring retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

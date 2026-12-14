@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 establishes independent real phases, the Killing-derivative boundary identity, and the nonnegative outgoing flux, yielding the required semidefinite form and its determinant scaling under basis changes. Step 2 isolates the spherical triple and uses an invertible six-parameter shape differential to construct an exact double eigenvalue at 1, with all other eigenvalues separated. Step 3 correctly derives the rotation and translation variations; the radial Wronskian argument proves the translation coefficient is nonzero. Step 4 correctly computes the mixed variation and transfer ratio, which imply V is nonzero and |U| <= |V|. Step 5 supplies a translation form of signature (2,1), obtains indefiniteness on every V_d using a uniformly large mixed term, and transfers these strict properties to small positive perturbations by compactness. The centroid displacement and simple outer moment spectrum exclude every nonidentity common rigid isometry. The exclusion consequence is justified for the exact-multiplicity-two setting stated in the proof. The statement is self-contained, no hard-prohibition violations were found, and there are no external-paper citations or fact_id references requiring retrieval. Verification used text-only mathematical reasoning.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

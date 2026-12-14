@@ -1,5 +1,7 @@
 # Lean 4 formalization plan
 
+[Round seventy-eight](audit-20261212/round-seventy-eight.md) adds [RigidFluxGram](../InverseScattering/RigidFluxGram.lean). It checks the scaled projection identity and the strict two-column determinant bound, including the imaginary commutator square. The outgoing boundary formula and the classification of tangent fields remain analytic inputs.
+
 [Round seventy-seven](audit-20261212/round-seventy-seven.md) adds [AngularPhasePacking](../InverseScattering/AngularPhasePacking.lean). The [four axiom reports](../experiments/devcloud/20261214T000416Z-906339a6/lean-target-axioms.log) cover the determinant identity with arbitrary gains, its nonzero coefficients, the singular alternative and the rational separation estimate for two extrema. Pressure regularity, coalescing directions, integral estimates, shape variation and the semidefinite certificate remain analytic arguments.
 
 [Round seventy-six](audit-20261212/round-seventy-six.md) adds [MixedPressureGap](../InverseScattering/MixedPressureGap.lean). The [three axiom reports](../experiments/devcloud/20261213T231615Z-797b613f/lean-target-axioms.log) cover elimination of the second phase coefficient, the cost of moving one observation and the paired determinant bound. Existence of a separating coupling, the outgoing boundary estimates and the SDP construction still use written proofs.

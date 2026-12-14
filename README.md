@@ -2,7 +2,11 @@
 
 The research goal is to determine whether the full complex far field of one plane wave at one fixed positive wavenumber and incident direction uniquely identifies a bounded smooth sound-soft obstacle in three dimensions with connected exterior. A proof must include both strict nesting and mutually noncontained pairs. An exact counterexample in this class would also resolve the question. [AIM #054](https://github.com/MColbrook/AIM/blob/main/problems/054-single-wave-obstacle.md) · [Clopen OP-00559](https://clopen.solutions/OP-00559/) · [Left to Solve proposal #139165](https://github.com/lefttosolve2/open-math-agents/pull/139165)
 
-**Current focus, 14 December 2026** · [第七十七轮中文研究报告](notes/audit-20261212/round-seventy-seven.md) · [保谱严格证书](notes/audit-20261212/round-seventy-seven-slice.md) · [动壁方向数与十二束构造](notes/audit-20261212/round-seventy-seven-directions.md) · [几何奇环](notes/audit-20261212/round-seventy-seven-volume.md) · [证明图](notes/audit-20261212/index.html#c95aeb289adf8ca3)
+**Current focus, 14 December 2026** · [第七十八轮中文研究报告](notes/audit-20261212/round-seventy-eight.md) · [全轴双壁秩](notes/audit-20261212/round-seventy-eight-divisor.md) · [严格通量子式](notes/audit-20261212/round-seventy-eight-gram.md) · [横交角与差室大小](notes/audit-20261212/round-seventy-eight-geometry.md) · [依赖图](notes/audit-20261212/index.html#eb7789abc35dcb49)
+
+A single rank defect in a joint two-wall trace test rules out every real incident direction on a double shell without a common axis of rotation. Exposed crossings also give an angle-dependent lower bound on chamber size under a radial sign condition. The general uniqueness problem remains open in this project.
+
+**Round 77** · [第七十七轮中文研究报告](notes/audit-20261212/round-seventy-seven.md) · [保谱严格证书](notes/audit-20261212/round-seventy-seven-slice.md) · [动壁方向数与十二束构造](notes/audit-20261212/round-seventy-seven-directions.md) · [几何奇环](notes/audit-20261212/round-seventy-seven-volume.md) · [证明图](notes/audit-20261212/index.html#c95aeb289adf8ca3)
 
 Local deformations can preserve a double chamber resonance while making near phase agreement on a patch arbitrarily rare in a suitably chosen finite-dimensional family. An angular bound for full pressure values extends to every smooth reference wall through 21 shared real channels. A 12-wave nonradiating sum on a single analytic wall demonstrates rank loss at 23 channels. The fixed single-wave problem remains open.
 

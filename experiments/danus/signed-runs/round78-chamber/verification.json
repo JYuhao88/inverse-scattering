@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The six cited internal facts were read and checked against their uses; their statements contain no prohibited unproven conditional premises. No external-paper citation requires separate literature verification. The statement supplies its hypotheses, and no hard prohibition is violated. Transversality gives the required chamber geometry, boundary orientations, and zero-extension identities. The escaping-line construction and the two beam readings apply to each selected chamber; truncation and Green's identity yield the exponential lower bound uniformly over real phases on the stated local annulus. The pressure estimates give exponentially small normalized exposed traces and polynomial bounds on the full chamber traces. Both signed single-layer representations, together with the Gaussian localization argument and separate Plancherel bounds for the omitted densities, justify localization to the hidden-wall chord set, including near exposed faces. The cutoff vectors belong to the Dirichlet form domain for every allowed truncation, and their exponentially small H^{-1} residuals imply the claimed spectral-window approximation with constants independent of B. Disjoint chamber supports on each fixed side preserve the full dimension 2h. The chamber dilation identity proves the hidden-wall sign exclusion. Finally, the cited outgoing multiplier identity extends to the piecewise smooth common exterior using the actual physical fields and gives a polynomial Q bound under the weak star-shaped sign. The finite selections permit simultaneous constants and a common directional neighborhood.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The statement supplies the required hypotheses. Checked in textual order, the argument establishes the spectral equality, subsequential strong H1 convergence of every orthonormal phase frame to second eigenfunctions, and vanishing obstacle volume. The exclusion of an absolute-value component is justified by the compactness of normalized negative parts and the almost-everywhere nonvanishing of the limiting eigenfunction. The nodal-set arguments establish the capacity conclusion under the no-common-sheet assumption; the analytic common-factor and sign-cover argument supplies that assumption when C is simply connected. The screened-potential identities then establish boundary trace one, boundary support, and the boundary-distance conclusion without the extra restriction, and uniqueness, exact boundary support, and strong H1 convergence with it. The uniform discrepancy conclusions follow by compactness. Fact cf03d9218e8e910d supplies the precise phase estimates and spectral obstruction used here. The local boundary finite-order argument in fact 6bd9767f74e71dd8 applies equally to the interior eigenfunction. Both cited facts were read and neither statement contains an unproven residual-narrowing premise. No external-paper citations or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

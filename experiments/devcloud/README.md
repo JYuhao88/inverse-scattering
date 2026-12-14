@@ -2,6 +2,8 @@
 
 ## 14 December 2026 (Shanghai)
 
+The [round seventy-eight build](20261214T004400Z-f316dd49/run.log) passed 4,187 jobs with the existing TwistingRimPeriod import warning. [Three RigidFluxGram axiom reports](20261214T004400Z-f316dd49/lean-target-axioms.log) cover the projection identity and strict minor algebra. [Source hashes](20261214T004400Z-f316dd49/source-sha256) cover the module and umbrella.
+
 The [round seventy-seven build](20261214T000416Z-906339a6/run.log) passed 4,186 jobs with the existing TwistingRimPeriod deprecation warning. The [AngularPhasePacking axiom audit](20261214T000416Z-906339a6/lean-target-axioms.log) covers four local algebraic results. The [source hashes](20261214T000416Z-906339a6/source-sha256) identify the module and import root.
 
 The [round seventy-six build](20261213T231615Z-797b613f/run.log) passed 4,185 jobs with the existing TwistingRimPeriod import warning. The [three MixedPressureGap axiom reports](20261213T231615Z-797b613f/lean-target-axioms.log) list only propext, Classical.choice and Quot.sound. [Source digests](20261213T231615Z-797b613f/source-sha256) identify the checked files.

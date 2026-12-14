@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The statement is self-contained, and fact 26c1c70c5b7b61af applies under the stronger assumption excluding every common rotation axis. Its statement and supporting argument were checked, together with the cited amplitude-extension fact 29ff3ac1273ac691; no prohibited conditional premises occur. Sequentially, continuation and separation of the order-r incident terms force both complex rotation vectors to be parallel to d. Separation of the remaining incident terms gives P(d)=Q(-d)=0, after which the cited independence argument applies with a constant rotation multiplier. Consequently the restricted image before quotient has dimension 2(l+3), and quotienting by E loses at most m dimensions. When m=2, U and its conjugate span E, so the identity slot is exactly the kernel. Smooth boundary regularity and the Helmholtz equation justify the simultaneous wall-trace test and positive definiteness of the Gram matrix of the nonidentity columns. Reduction modulo the sphere equation gives dimension (L+1)^2 for symbols through degree L. The resulting necessary conditions depend only on the geometry and k, so failure excludes every incident direction. No external-paper citations require separate retrieval, and no hard prohibition is violated.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

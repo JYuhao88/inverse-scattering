@@ -1,0 +1,17 @@
+{
+  "accepted": true,
+  "fact_id": "1fe8473c3e88d1de",
+  "undefined_symbols": [
+    "L+",
+    "N>=0",
+    "R_p",
+    "b_i+1",
+    "b_p",
+    "b_p+1",
+    "b_p+4",
+    "dS_x",
+    "kR_p",
+    "p_i",
+    "v_tt+Delta_S"
+  ]
+}
