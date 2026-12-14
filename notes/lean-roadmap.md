@@ -1,5 +1,7 @@
 # Lean 4 formalization plan
 
+[Round seventy-seven](audit-20261212/round-seventy-seven.md) adds [AngularPhasePacking](../InverseScattering/AngularPhasePacking.lean). The [four axiom reports](../experiments/devcloud/20261214T000416Z-906339a6/lean-target-axioms.log) cover the determinant identity with arbitrary gains, its nonzero coefficients, the singular alternative and the rational separation estimate for two extrema. Pressure regularity, coalescing directions, integral estimates, shape variation and the semidefinite certificate remain analytic arguments.
+
 [Round seventy-six](audit-20261212/round-seventy-six.md) adds [MixedPressureGap](../InverseScattering/MixedPressureGap.lean). The [three axiom reports](../experiments/devcloud/20261213T231615Z-797b613f/lean-target-axioms.log) cover elimination of the second phase coefficient, the cost of moving one observation and the paired determinant bound. Existence of a separating coupling, the outgoing boundary estimates and the SDP construction still use written proofs.
 
 [Round seventy-five](audit-20261212/round-seventy-five.md) adds [PortPhaseSeparation](../InverseScattering/PortPhaseSeparation.lean). The [two axiom reports](../experiments/devcloud/20261213T224110Z-167284e1/lean-target-axioms.log) cover a gain-independent margin and the residual bound from a common real line in a real normed space. The port estimates providing those inputs and the existence of separating tests remain analytic arguments.

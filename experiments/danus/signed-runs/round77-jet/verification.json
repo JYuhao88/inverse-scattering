@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The companion-system parametrization remains smooth at repeated frequencies and gives a compact normalized family. The finite-dimensional dimension argument correctly eliminates incident combinations with identically zero wall trace. Boundary finite-order uniqueness, exponential-polynomial nondecay, and outgoing uniqueness then establish real linear independence of the pressure jets. In the degree induction, this independence makes the first nonzero homogeneous term C_b well-defined. The separated-support scaling argument applies to the combined coefficient profiles, preserving their cancellations without requiring higher-order expansions of the Dirichlet-to-Neumann operator. The nonpolynomial limiting kernel supplies unbounded derivative orders, and their distinct scaling powers establish infinite rank. The dimension argument therefore removes all polynomial-flatness failures; compactness and continuity give openness and the local uniform finite-order positive bound. The relevant arguments in internal facts 6bc78663d829f49a, e2a17f5d80e69bb7, 5880356965f079f5, and 6bd9767f74e71dd8 were checked for applicability. Their cited statements introduce no prohibited conditional premise. No external-paper citations require verification, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

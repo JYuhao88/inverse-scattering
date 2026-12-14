@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially using text-only reasoning and checked the statements and relevant proofs of all five directly cited facts. Step 1 establishes the ball and cylinder core constructions: the negative axial perturbation gives indices 2,3, and rotational symmetry preserves the isolated transverse doublet during cylinder smoothing and dilation. The transverse energy term makes the slab threshold strict for bounded chambers. Step 2 applies the mixed observation control theorem with its required common missed patch and independent augmented tuples. Step 3 supplies the additional arguments needed beyond the cited ball-core construction: local independence of the three flux products, positive affine representations from the convex-hull hypothesis, connectivity and tube routing, and preservation of indices j,j+1 under spectral tuning and smoothing. These arguments also apply to the fixed perturbed collar and preserve uniform positive clearance. Step 4 correctly uses the actual orthogonal projection, completeness of the core eigenspace, interface constraint, and energy identity to establish strong residual convergence and smooth convergence of the actual modal pressure. The invertible column rescaling gives the stated excitation and singular-value conclusions. Step 5 establishes continuity, the required face signs for exact simultaneous interpolation, and nonidentity through the additional far-field reading. Helmholtz recursion supplies the remaining finite jets. The cited fact statements contain no prohibited unproven narrowing premises; the candidate statement specifies its hypotheses, and no hard-prohibition violation was found. There are no external-paper citations requiring literature lookup. No critical errors or gaps remain.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

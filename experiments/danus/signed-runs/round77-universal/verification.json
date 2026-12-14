@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. All six cited facts were checked for applicability and unproven conditional premises; no external-paper references require verification. The coordinate equations justify compactness through coalescence, and real pressure dependencies reduce to purely imaginary incident fields with zero wall trace. Reserving up to five inputs produces a nonzero real quadratic differential operator annihilating their limiting subspaces and their conjugates. The cap transport argument applies to these polynomial-exponential fields and proves the required injectivity, giving the stated rank bound. This bound exceeds m for the selected n, and the cited moving-wall convergence yields uniform separation from real subspaces of dimension at most m. The common-success counting, inverse spacing estimate, and greedy covering establish the claimed count and radius, including eta=0. The antipodal-free improvement and the stated sharpness for 2<=m<=21 follow as claimed. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

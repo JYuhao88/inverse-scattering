@@ -1,0 +1,21 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Expand the statement to list the reference geometry, the smooth normal-graph topology with the whole wall movable, and the admissible moving-domain regularity. Define r as signed distance positive outside D and m_E as the derivative into E of the zero-boundary solution of (-Delta+1)w_E=1 tending to one at infinity. Explicitly state the spectral-level alternatives: an isolated double Dirichlet eigenvalue preserved at its value and full multiplicity, or an isolated multiplicity-M eigenvalue with all M(M+1)/2 real basis normal-derivative products independent on the movable patch; include the connected-shell and fixed-inner-body assumptions where applicable. Retain the fact citations as proof references after making these hypotheses and definitions explicit.",
+  "verification_report": {
+    "summary": "The sequential proof supports the separation argument, both counting bounds, and the separate sharpness constructions under the hypotheses imported from the cited facts. The extension of the moving-pressure convergence argument to compact orthonormal incident families is justified by the supplied argument. The internal references were checked and contain no prohibited conditional narrowing; no external-paper references require checking. Nevertheless, the candidate statement fails the mandatory self-containedness requirement, so the strict verdict is wrong.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Statement: 'Work in the 3D wall setting of ad53b64f78826fd4' and subsequent 'as there' clauses",
+        "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. Essential geometric and regularity assumptions are imported through the cited setting: the reference body is smooth, bounded, nonempty and connected with connected exterior, and the moving exteriors are connected unbounded Lipschitz domains whose boundaries are smooth except for finitely many smooth compact curves or arcs. The statement also leaves the static factor m_E defined only by reference, and does not state the isolation and regularity conditions for the claimed spectral-level conclusion. These are substantive hypotheses and definitions needed for the pressure, measure convergence and relative genericity arguments. The cited facts supply them, but do not make the candidate statement self-contained."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "Z_D(limit)",
+    "Z_E",
+    "m_D",
+    "m_E"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. Step 1 validly extends the thin-collar estimates to nearby inner graphs and excludes relations with c=0, including the constraint rows. Its distributional source argument has the correct jump sign; the blind patch supplies continuation, radiation separates the plane-wave and angular terms, and the prescribed-jet arguments eliminate surface-supported distributions and the permitted point derivatives. Step 2 correctly uses locally maximal rank, differentiable relations, and the shape derivative L'[chi]g=-T(chi T^t g). Density makes T^t c nonzero, and injectivity of T supplies the infinite-dimensional contradiction, establishing open dense surjectivity. Step 3 correctly linearizes the constrained system and obtains the affine transfer family with uniform error, column independence, and the requested finite smooth tolerances. Both cited facts were checked: f5358db687d47097 supplies the collar and transfer arguments, and the local regularity argument in Step 1 of 3a83e58ffa58a529 applies without that fact's separate ball-size hypothesis. Neither cited statement contains a prohibited conditional premise. No external-paper citations, hard-prohibition violations, critical errors, or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

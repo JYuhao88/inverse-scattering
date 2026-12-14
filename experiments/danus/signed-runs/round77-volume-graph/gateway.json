@@ -1,0 +1,15 @@
+{
+  "accepted": true,
+  "fact_id": "ea2663c5eae41244",
+  "undefined_symbols": [
+    "M_i(a)",
+    "N>=1",
+    "d_i+boundary",
+    "d_{i-1}",
+    "e_i",
+    "e_{i+1}",
+    "u_moll",
+    "u_moll(w)",
+    "u_moll(z)"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The statement specifies its hypotheses, and the cited facts aade8a6f8f05b3e0, 95bc9592cc13d788, and 6bd9767f74e71dd8 support the portions used; their statements contain no prohibited conditional narrowing. The accessible-seam justification was also checked in the cited predecessor chain. No external-paper citations require retrieval. The no-crossing hypothesis confines each upper exterior component H_i above r=-2delta. Local component restriction preserves the zero-extension identities, and the omitted exterior components occupy a shrinking collar, so their screened boundary mass vanishes locally. This yields positive port mass on a fixed side. Boundary finite-order nonvanishing, the pressure limit, and compactness of the minimizing phases give positive real flux even for the minimizing quadrature. The restricted chamber mode has the required local H1 zero-extension and admissible test functions; its absolute-value distribution is positive and contains the stated port flux, yielding a fixed local L2 lower bound. Normal Poincare and cutoff energy iteration then give exponential amplification with a rate depending only on D, K, W. Sequence-dependent positive prefactors are absorbed by decreasing that fixed rate. The active side contains the core, and the argument covers every direction and every phase. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

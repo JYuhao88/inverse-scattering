@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The initial chamber, core, phase-independence and uniform bounds are supported by the cited portions of aade8a6f8f05b3e0 under matching hypotheses. Harmonic lifting and the smooth collar pullback give the stated O(delta) residual and projection estimates; spectral separation selects one common eigenvalue, and two independent normalized phase modes force its multiplicity. Taking delta sufficiently small also excludes the finitely separated eigenvalues above K squared. The boundary expansion supplies the positive interior starting values. The displayed supersolution controls negative values in the local strip, and adding the cosine produces a positive Helmholtz solution. The clearance stopping rule, replacement segment and inward normal extension give the claimed Harnack cost without assumptions on the crossing geometry. Exponential absorption then proves the alternative at the specified starting point. Part (i) of a8e7f372d84c645e supplies one side with uniform amplification of both singular phases; their projections and one fixed orthonormalization give the simultaneous estimate for all paths. The detection criterion and the double-eigenvalue and ball consequences follow. Both directly cited fact statements were checked and contain no prohibited unproven conditional premise. No external-paper citations or hard-prohibition violations were found. Verification used written reasoning only.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

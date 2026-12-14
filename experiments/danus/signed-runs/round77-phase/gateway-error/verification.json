@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The cited facts aade8a6f8f05b3e0 and a8e7f372d84c645e have matching hypotheses and no prohibited conditional premises in their statements. The chamber estimates justify normalization, harmonic lifting and uniform regularity on the inward parallel domain. The pulled-back residual and spectral gap give the claimed O(delta) projection and C1 approximation, a unique nearby eigenvalue, and multiplicity from the independent phases. Discreteness excludes eigenvalues above K squared once delta is sufficiently small. The boundary expansion, positive supersolution and localized path replacement justify the Harnack chain without crossing regularity assumptions. Under inequality (2), the lateral exponential is absorbed with constants independent of M, yielding the stated alternative. The cited uniform amplification applies to both singular phases on one fixed side; projection and a single Gram-matrix orthonormalization preserve the estimate simultaneously for every crossing. The large-cost case, detection criterion, double-eigenvalue conclusion and ball specialization follow as stated. No external-paper citations require retrieval, and no hard-prohibition violations, critical errors or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
