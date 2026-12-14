@@ -1,0 +1,20 @@
+{
+  "accepted": true,
+  "fact_id": "cec3d01a418c35be",
+  "undefined_symbols": [
+    "(x,y)",
+    "A>=33",
+    "B+",
+    "B>=1419",
+    "B>=43",
+    "P+",
+    "U_xy",
+    "W+",
+    "X+",
+    "Y+",
+    "Z<=1024",
+    "f_y",
+    "f_yy",
+    "u_y+lambda"
+  ]
+}

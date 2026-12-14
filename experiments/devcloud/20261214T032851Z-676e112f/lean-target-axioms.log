@@ -1,0 +1,4 @@
+'InverseScattering.liftedWall_earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.liftedWall_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.liftedWall_child_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.liftedWall_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]

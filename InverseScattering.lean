@@ -219,6 +219,7 @@ public import InverseScattering.KernelFaces
 public import InverseScattering.LaurentMeridianWidth
 public import InverseScattering.LemniscateFocus
 public import InverseScattering.LevelCollarSqueeze
+public import InverseScattering.LiftedWallOrder
 public import InverseScattering.LobedMeridianClearance
 public import InverseScattering.HermitianPencil
 public import InverseScattering.HiddenMassDecay

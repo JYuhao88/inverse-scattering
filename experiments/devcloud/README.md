@@ -2,6 +2,8 @@
 
 ## 14 December 2026 (Shanghai)
 
+The [round 88 build](20261214T032851Z-676e112f/run.log) completed 4,191 jobs with the existing TwistingRimPeriod import warning. [Four axiom reports](20261214T032851Z-676e112f/lean-target-axioms.log) for LiftedWallOrder list only propext, Classical.choice and Quot.sound. The [source hashes](20261214T032851Z-676e112f/source-sha256) match the local module and umbrella. These declarations address order and clearance given the continuous map.
+
 The [round 87 build](20261214T025418Z-dd85226c/run.log) passed 4,190 jobs after removal of a redundant dsimp in VerticalReturnEnergy (initial run 20261214T025221Z-136da5a0). The existing TwistingRimPeriod deprecation warning remains. [Three axiom reports](20261214T025418Z-dd85226c/lean-target-axioms.log) and [source hashes](20261214T025418Z-dd85226c/source-sha256) cover the finite-interval boundary gap, trace and strict sign tests.
 
 The [round 85 build](20261214T013036Z-38d8cef0/run.log) passed 4,189 tasks, including RealSphereLayer and OrderedBranchSign. [Axiom report](20261214T013036Z-38d8cef0/lean-target-axioms.log) and [source hashes](20261214T013036Z-38d8cef0/source-sha256) cover the compact sign comparison and final imports. The previous run below records the earlier umbrella file.

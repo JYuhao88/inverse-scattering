@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Sequential checking validates the kernel series, its coefficient recursions and differential identities, and the Goursat representation and uniqueness argument. The integral recurrence establishes the convergent holomorphic-plus-logarithmic kernel expansion with logarithmic coefficient -1/pi at p+v=0. Local contour deformations justify both continuations; the weighted logarithm estimates give their common finite limit uniformly in a complex q neighborhood and hence with every fixed number of q derivatives. The exact jump formula yields -2i d(r) with error O(r^(gamma+1)). For the prescribed odd-power data with even m, the constructed holomorphic coefficients reproduce the entire jump; gluing and removable singularity arguments give the asserted fractional-power decomposition. Their leading coefficients equal (-1)^(n+1)c/sin(pi beta). The statement is self-contained, no hard prohibition is violated, and no external-paper or fact-graph references require checking.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

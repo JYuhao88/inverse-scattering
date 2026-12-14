@@ -4,7 +4,7 @@ import re
 
 from rebuild import HERE, LAST, PROJECT, REPO, ID, sha, proof_node, stable, structural_checks
 
-END = "ad247fc9153da484"
+END = "f7955e80c669b565"
 RUNS = REPO / "experiments/danus/signed-runs"
 
 
@@ -42,7 +42,7 @@ def main():
                     "round53-*/**/receipt.json", "round54-*/**/receipt.json",
                     "round55-*/**/receipt.json", "round56-*/**/receipt.json", "round57-*/**/receipt.json", "round58-*/**/receipt.json", "round59-*/**/receipt.json", "round60-*/**/receipt.json", "round61-*/**/receipt.json", "round62-*/**/receipt.json", "round63-*/**/receipt.json", "round64-*/**/receipt.json", "round65-*/**/receipt.json", "round66-*/**/receipt.json", "round67-*/**/receipt.json", "round68-*/**/receipt.json", "round69-*/**/receipt.json", "round70-*/**/receipt.json", "round71-*/**/receipt.json", "round72-*/**/receipt.json", "round73-*/**/receipt.json", "round74-*/**/receipt.json", "round75-*/**/receipt.json", "round76-*/**/receipt.json", "round77-*/**/receipt.json", "round78-*/**/receipt.json",
                     "round79-*/**/receipt.json", "round80-*/**/receipt.json", "round81-*/**/receipt.json", "round82-*/**/receipt.json", "round83-*/**/receipt.json", "round84-*/**/receipt.json", "round85-*/**/receipt.json", "round86-*/**/receipt.json",
-                    "round87-*/**/receipt.json"):
+                    "round87-*/**/receipt.json", "round88-*/**/receipt.json"):
         for receipt in RUNS.glob(pattern):
             detail = json.loads(receipt.read_text())
             if detail.get("verification_id") is None:
@@ -100,7 +100,7 @@ def main():
               "AperturePolarization", "SpecularPhase", "RelativeSpectralFloor", "ApertureJetScale",
               "ConcentratedWall", "ExcavationMoments", "OneWallRigidity", "WallTransferKernel",
               "RadiationSkew", "TransverseRadiation", "SupportCapTransport", "AffineLayerRank", "ShellRankVariation",
-              "LocalJetIsolation", "WaveMoment", "RadiationCertificate", "WallCertificateTransfer", "StressInertia", "WallMeasure", "OpticalCapacity", "SparseChannel", "PhaseExit", "SlabWork", "WallOrbit", "ApertureSupport", "AxialWork", "DyadicRadialMean", "StarTailMass", "HiddenMassDecay", "SignSwap", "PocketTransfer", "HermitianPencil", "KernelFaces", "CubicTransport", "DiagonalRigidity", "SectorTrace", "BalancedSign", "PhaseCapacityGap", "RadialCurrent", "NewtonTail", "ResonantCore", "MixedStress", "QuadraticProbes", "NodalTransfer", "CriticalShell", "PolarTransmission", "AngularSaturation", "ChamberSeparation", "CollarPressure", "PortPhaseSeparation", "MixedPressureGap", "AngularPhasePacking", "RigidFluxGram", "RealSphereLayer", "OrderedBranchSign", "VerticalReturnEnergy")]
+              "LocalJetIsolation", "WaveMoment", "RadiationCertificate", "WallCertificateTransfer", "StressInertia", "WallMeasure", "OpticalCapacity", "SparseChannel", "PhaseExit", "SlabWork", "WallOrbit", "ApertureSupport", "AxialWork", "DyadicRadialMean", "StarTailMass", "HiddenMassDecay", "SignSwap", "PocketTransfer", "HermitianPencil", "KernelFaces", "CubicTransport", "DiagonalRigidity", "SectorTrace", "BalancedSign", "PhaseCapacityGap", "RadialCurrent", "NewtonTail", "ResonantCore", "MixedStress", "QuadraticProbes", "NodalTransfer", "CriticalShell", "PolarTransmission", "AngularSaturation", "ChamberSeparation", "CollarPressure", "PortPhaseSeparation", "MixedPressureGap", "AngularPhasePacking", "RigidFluxGram", "RealSphereLayer", "OrderedBranchSign", "VerticalReturnEnergy", "LiftedWallOrder")]
     files += [REPO/"experiments"/name for name in (
         "check_nine_fifths.py", "check_radius_two.py", "certify_window_axis.py",
         "certify_window_axis_integer.py", "certify_window_poles_near.py", "near_axis_table.py",

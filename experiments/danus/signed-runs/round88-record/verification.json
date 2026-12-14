@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Checked sequentially: the reflected functions satisfy the stated mixed-derivative equation, giving the claimed equation for u and the O(D/F) weighted bounds for r and r_y. The assumed regularity and uniform growth bounds on compact h intervals justify differentiation of E and all integrations by parts, including vanishing boundary terms at infinity. The energy identity has the correct signs and boundary forcing term. Both weighted inequalities hold, and the estimates for positive and negative X' give the stated coefficients A and B. The slope bounds imply uniform positivity of 2-A and B and the lower bound (2-A)B >= 1419/1024. Since F tends to infinity and (D^2)'/D^2 >= 4 lambda, the scalar differential inequality yields limsup Z <= 1024/1419 < 3/4. Completing the final square gives the asserted uniform pointwise estimate for u; the hyperbolic-cosine bound then makes V_y strictly positive throughout the half-line for all sufficiently large h. The boundary condition yields V > 0 in the interior. No monotonicity of X or restriction on its direction changes is used. The statement is self-contained, no hard prohibition is violated, and there are no external-paper or fact-graph references requiring verification.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

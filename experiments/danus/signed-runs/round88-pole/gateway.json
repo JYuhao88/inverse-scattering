@@ -1,0 +1,22 @@
+{
+  "accepted": false,
+  "verdict": "error",
+  "error": "HTTP Error 500: Internal Server Error",
+  "undefined_symbols": [
+    "(w,a)",
+    "D_pq+",
+    "H_j+z",
+    "O_r",
+    "R_p(p,q;u,q)",
+    "R_uv+(k^2/4+1/(4B^2)",
+    "R_ww+R_w+z",
+    "R_wz+R",
+    "R_wz+k",
+    "R_z+w",
+    "R_zz+(1+2z)",
+    "w_uv",
+    "w_v",
+    "z_uv",
+    "z_v+w_v"
+  ]
+}
