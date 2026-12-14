@@ -2,6 +2,8 @@
 
 ## 14 December 2026 (Shanghai)
 
+The [round 87 build](20261214T025418Z-dd85226c/run.log) passed 4,190 jobs after removal of a redundant dsimp in VerticalReturnEnergy (initial run 20261214T025221Z-136da5a0). The existing TwistingRimPeriod deprecation warning remains. [Three axiom reports](20261214T025418Z-dd85226c/lean-target-axioms.log) and [source hashes](20261214T025418Z-dd85226c/source-sha256) cover the finite-interval boundary gap, trace and strict sign tests.
+
 The [round 85 build](20261214T013036Z-38d8cef0/run.log) passed 4,189 tasks, including RealSphereLayer and OrderedBranchSign. [Axiom report](20261214T013036Z-38d8cef0/lean-target-axioms.log) and [source hashes](20261214T013036Z-38d8cef0/source-sha256) cover the compact sign comparison and final imports. The previous run below records the earlier umbrella file.
 
 The [cross-field build](20261214T011022Z-48cd14e1/run.log) passed 4,188 tasks with the existing TwistingRimPeriod import warning. [Two RealSphereLayer axiom reports](20261214T011022Z-48cd14e1/lean-target-axioms.log) cover the real sphere relation and signed-weight dimension arithmetic. [Source hashes](20261214T011022Z-48cd14e1/source-sha256) cover the module and umbrella.

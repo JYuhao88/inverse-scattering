@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. The stated regularity justifies differentiation of the truncated energy on the moving domain. The boundary signs, coefficient estimates, and preliminary uniform energy bound are valid. Integration by parts evaluates the forcing term exactly, and completing the boundary square gives the stated sharp constant without requiring square integrability of L'. The upper endpoint term vanishes by the uniform trace bound and dominated convergence. Monotone convergence, the residual hypothesis, and the derivative of D squared yield the energy limsup bound; the final trace inequality yields the claimed boundary liminf. No external-paper or fact-graph references are invoked, and no hard prohibitions are violated.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

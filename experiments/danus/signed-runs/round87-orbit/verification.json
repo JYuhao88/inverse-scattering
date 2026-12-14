@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The statement is self-contained, and the proof passes sequential verification. The harmonic leading-term argument correctly shows that tangent smooth zero walls coincide locally, and connectedness extends coincidence globally. Regular rays produce every membership size, while orbit incidence counting gives at least C(n) distinct component labels in Q. On each component, the two independent restrictions are Dirichlet eigenfunctions and the simple ground state has smaller eigenvalue. Zero extension and projection onto the lower spectrum then give the bound 3c-2: the projection kernel consists of global k^2 eigenfunctions and injects into the two-dimensional restriction space on one component. This also proves finiteness of the component count without assuming any multiplicity bound at k^2. For the rotation assertion, the finite pole count and infinitesimal invariance argument exclude oblique normals. In the perpendicular case, the normalized rescaling produces a nonzero harmonic polynomial vanishing on vertical planes bounding a regular polygon; its highest axial coefficient contradicts the maximum principle. The named general theorems are applied with appropriate hypotheses. There are no external-paper or fact_id citations to retrieve, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

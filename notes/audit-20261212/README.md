@@ -1,6 +1,8 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[阶段重审、八轮实验与研究路线图](strategy-after-78.md) · [单壁商与双壁缺口](round-eighty.md) · [有限虚高度折返](round-eighty-four.md) · [单侧符号与异阶比较](round-eighty-five.md) · [共轴定理允许纵坐标回落与驻点](round-eighty-six.md) · [签收依赖图](index.html#eef5300a7d164072) · [审计清单](strategy-through-78.json)
+[第 87 轮主稿](round-eighty-seven.md)撤掉尾速假设，允许参考体多次折返、比较体无最终单调段，保留初始延拓条件。[能量严格差](round-eighty-seven-energy.md) · [离散旋转下的轨道数与碰轴刚性](round-eighty-seven-orbit.md) · [最新签收图](index.html#00083ca91a682ae1)
+
+**阶段回顾**　[阶段重审、八轮实验与研究路线图](strategy-after-78.md) · [单壁商与双壁缺口](round-eighty.md) · [有限虚高度折返](round-eighty-four.md) · [单侧符号与异阶比较](round-eighty-five.md) · [共轴定理允许纵坐标回落与驻点](round-eighty-six.md) · [签收依赖图](index.html#eef5300a7d164072) · [审计清单](strategy-through-78.json)
 
 [第七十八轮报告](round-seventy-eight.md)汇集[全轴双壁秩与公因子](round-seventy-eight-divisor.md)、[严格通量子式](round-seventy-eight-gram.md)、[真实双壁分离例](round-seventy-eight-fixed.md)、[横交角与室径](round-seventy-eight-geometry.md)、[指定室的局部放大](round-seventy-eight-chamber.md)、[固定频率谱窗](round-seventy-eight-window.md)和[逼近的代价](round-seventy-eight-limit.md)。[证明图](index.html#eb7789abc35dcb49)可筛选第七十八轮。一般唯一性仍未解决。
 

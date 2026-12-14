@@ -1,0 +1,13 @@
+{
+  "accepted": true,
+  "fact_id": "3b42b91688b69ed7",
+  "undefined_symbols": [
+    "(n,j)",
+    "M>=6",
+    "N>=6",
+    "O_i",
+    "SO(3)",
+    "a_l+delta_l",
+    "m_i"
+  ]
+}

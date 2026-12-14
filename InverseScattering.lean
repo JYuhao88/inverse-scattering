@@ -487,6 +487,7 @@ public import InverseScattering.UpstreamCollarGap
 public import InverseScattering.UpstreamRay
 public import InverseScattering.VariationalShellMatching
 public import InverseScattering.VerticalResultant
+public import InverseScattering.VerticalReturnEnergy
 public import InverseScattering.VerticalSlabEnergy
 public import InverseScattering.WallAccess
 public import InverseScattering.WallIntersectionAngle

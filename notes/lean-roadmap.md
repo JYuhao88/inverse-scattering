@@ -1,5 +1,7 @@
 # Lean 4 formalization plan
 
+[Round 87](audit-20261212/round-eighty-seven.md) adds [VerticalReturnEnergy](../InverseScattering/VerticalReturnEnergy.lean). The two exact finite-interval estimates retain the upper endpoint. They verify the lower boundary square and the trace constant, followed by a strict sign implication. Further targets are the moving-limit derivative, the uniform preliminary energy bound and the passage to an infinite interval. The algebra does not certify the construction of the continued physical field.
+
 [Rounds 79–85](audit-20261212/strategy-after-78.md) add [RealSphereLayer](../InverseScattering/RealSphereLayer.lean) for the real graded sphere relation and a dimension inequality for signed solutions. [OrderedBranchSign](../InverseScattering/OrderedBranchSign.lean) verifies the compact minimum argument behind the two ordered Volterra integrals in [round 85](audit-20261212/round-eighty-five.md). Both orderings use the same proof after a sign change. The next target is the variable-limit domain and its two exponential supersolutions. The analytic continuation and moving boundary energy estimates remain separate obligations.
 
 [Round seventy-eight](audit-20261212/round-seventy-eight.md) adds [RigidFluxGram](../InverseScattering/RigidFluxGram.lean). It checks the scaled projection identity and the strict two-column determinant bound, including the imaginary commutator square. The outgoing boundary formula and the classification of tangent fields remain analytic inputs.
