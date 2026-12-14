@@ -1,6 +1,6 @@
 # 第 85 轮　只需一张壁有尾部估计的共轴唯一性
 
-[阶段重审](strategy-after-78.md) · [有限虚高度的能量证明](round-eighty-four.md) · [原有无穷高度情形](../fold-cusp-propagation.md) · [符号分支的两个三角积分](../../experiments/danus/signed-runs/round84-ordered/449d9c06764e00e1.md) · [不同阶数的分支比较](../../experiments/danus/signed-runs/round85-ramification/754c07791ed5bc8b.md)
+[阶段重审](strategy-after-78.md) · [后续第 86 轮已撤掉纵坐标单调性和额外导数条件](round-eighty-six.md) · [有限虚高度的能量证明](round-eighty-four.md) · [原有无穷高度情形](../fold-cusp-propagation.md) · [符号分支的两个三角积分](../../experiments/danus/signed-runs/round84-ordered/449d9c06764e00e1.md) · [不同阶数的分支比较](../../experiments/danus/signed-runs/round85-ramification/754c07791ed5bc8b.md)
 
 ## 1　可独立检验的固定几何结论
 

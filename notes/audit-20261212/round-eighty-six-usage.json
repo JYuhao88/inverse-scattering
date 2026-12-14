@@ -1,0 +1,19 @@
+{
+  "goal_snapshot": {
+    "tokensUsed": 48019908,
+    "timeUsedSeconds": 163644,
+    "status": "active",
+    "updatedAt": 1797216116
+  },
+  "native_verifiers": [
+    {
+      "receipt": "experiments/danus/signed-runs/round86-strips/receipt.json",
+      "run_id": "20261214T023922Z_b6b4f0893f38",
+      "verdict": "correct",
+      "tokens_used": 38049,
+      "log_sha256": "2b3a7b753c44b5b09f33618cf060367e27ff7d556319a926582d84d5ed3d83c2"
+    }
+  ],
+  "verifier_cli_total": 38049,
+  "verifier_cli_rounds_4_to_86": 70201928
+}
