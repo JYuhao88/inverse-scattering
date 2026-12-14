@@ -1,5 +1,7 @@
 # Lean 4 formalization plan
 
+[Rounds 79–85](audit-20261212/strategy-after-78.md) add [RealSphereLayer](../InverseScattering/RealSphereLayer.lean) for the real graded sphere relation and a dimension inequality for signed solutions. [OrderedBranchSign](../InverseScattering/OrderedBranchSign.lean) verifies the compact minimum argument behind the two ordered Volterra integrals in [round 85](audit-20261212/round-eighty-five.md). Both orderings use the same proof after a sign change. The next target is the variable-limit domain and its two exponential supersolutions. The analytic continuation and moving boundary energy estimates remain separate obligations.
+
 [Round seventy-eight](audit-20261212/round-seventy-eight.md) adds [RigidFluxGram](../InverseScattering/RigidFluxGram.lean). It checks the scaled projection identity and the strict two-column determinant bound, including the imaginary commutator square. The outgoing boundary formula and the classification of tangent fields remain analytic inputs.
 
 [Round seventy-seven](audit-20261212/round-seventy-seven.md) adds [AngularPhasePacking](../InverseScattering/AngularPhasePacking.lean). The [four axiom reports](../experiments/devcloud/20261214T000416Z-906339a6/lean-target-axioms.log) cover the determinant identity with arbitrary gains, its nonzero coefficients, the singular alternative and the rational separation estimate for two extrema. Pressure regularity, coalescing directions, integral estimates, shape variation and the semidefinite certificate remain analytic arguments.

@@ -1,8 +1,10 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
-**后续进展**　[第七十八轮报告](round-seventy-eight.md)汇集[全轴双壁秩与公因子](round-seventy-eight-divisor.md)、[严格通量子式](round-seventy-eight-gram.md)、[真实双壁分离例](round-seventy-eight-fixed.md)、[横交角与室径](round-seventy-eight-geometry.md)、[指定室的局部放大](round-seventy-eight-chamber.md)、[固定频率谱窗](round-seventy-eight-window.md)和[逼近的代价](round-seventy-eight-limit.md)。[证明图](index.html#eb7789abc35dcb49)可筛选第七十八轮。一般唯一性仍未解决。
+**后续进展**　[阶段重审、七轮实验与研究路线图](strategy-after-78.md) · [单壁商与双壁缺口](round-eighty.md) · [有限虚高度折返](round-eighty-four.md) · [单侧符号与异阶比较](round-eighty-five.md) · [签收依赖图](index.html#754c07791ed5bc8b) · [审计清单](strategy-through-78.json)
 
-[第七十七轮报告](round-seventy-seven.md)汇集[保持二重共振的正性证明](round-seventy-seven-slice.md)、[合并方向的实秩](round-seventy-seven-directions.md)、[差室奇环](round-seventy-seven-volume.md)、[真实穿越代价](round-seventy-seven-phase.md)、[低频复核](round-seventy-seven-static.md)及[有限 Cauchy 数据反模型](round-seventy-seven-mix.md)。[最新证明图](index.html#c95aeb289adf8ca3)可回溯原始签收。仍须排除一对固定壁的指定单波。
+[第七十八轮报告](round-seventy-eight.md)汇集[全轴双壁秩与公因子](round-seventy-eight-divisor.md)、[严格通量子式](round-seventy-eight-gram.md)、[真实双壁分离例](round-seventy-eight-fixed.md)、[横交角与室径](round-seventy-eight-geometry.md)、[指定室的局部放大](round-seventy-eight-chamber.md)、[固定频率谱窗](round-seventy-eight-window.md)和[逼近的代价](round-seventy-eight-limit.md)。[证明图](index.html#eb7789abc35dcb49)可筛选第七十八轮。一般唯一性仍未解决。
+
+[第七十七轮报告](round-seventy-seven.md)汇集[保持二重共振的正性证明](round-seventy-seven-slice.md)、[合并方向的实秩](round-seventy-seven-directions.md)、[差室奇环](round-seventy-seven-volume.md)、[真实穿越代价](round-seventy-seven-phase.md)、[低频复核](round-seventy-seven-static.md)及[有限 Cauchy 数据反模型](round-seventy-seven-mix.md)。[当轮证明图](index.html#c95aeb289adf8ca3)可回溯原始签收。仍须排除一对固定壁的指定单波。
 
 [第七十六轮报告](round-seventy-six.md)汇集[正定余量及有限步构造](round-seventy-six-certificate.md)、[独立复核](round-seventy-six-review.md)、[双体几何排除](round-seventy-six-energy.md)、[可变半径路径](round-seventy-six-half.md)、[局部阈值](round-seventy-six-rate.md)、[多入口谱移](round-seventy-six-channel.md)、[方向集中](round-seventy-six-directions.md)和[整壁逼近](round-seventy-six-mix.md)。[证明图](index.html#02846ad7a5f8f7ed)可查原生签收。一般几何的严格分离仍未证明。
 

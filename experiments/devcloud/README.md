@@ -2,6 +2,10 @@
 
 ## 14 December 2026 (Shanghai)
 
+The [round 85 build](20261214T013036Z-38d8cef0/run.log) passed 4,189 tasks, including RealSphereLayer and OrderedBranchSign. [Axiom report](20261214T013036Z-38d8cef0/lean-target-axioms.log) and [source hashes](20261214T013036Z-38d8cef0/source-sha256) cover the compact sign comparison and final imports. The previous run below records the earlier umbrella file.
+
+The [cross-field build](20261214T011022Z-48cd14e1/run.log) passed 4,188 tasks with the existing TwistingRimPeriod import warning. [Two RealSphereLayer axiom reports](20261214T011022Z-48cd14e1/lean-target-axioms.log) cover the real sphere relation and signed-weight dimension arithmetic. [Source hashes](20261214T011022Z-48cd14e1/source-sha256) cover the module and umbrella.
+
 The [round seventy-eight build](20261214T004400Z-f316dd49/run.log) passed 4,187 jobs with the existing TwistingRimPeriod import warning. [Three RigidFluxGram axiom reports](20261214T004400Z-f316dd49/lean-target-axioms.log) cover the projection identity and strict minor algebra. [Source hashes](20261214T004400Z-f316dd49/source-sha256) cover the module and umbrella.
 
 The [round seventy-seven build](20261214T000416Z-906339a6/run.log) passed 4,186 jobs with the existing TwistingRimPeriod deprecation warning. The [AngularPhasePacking axiom audit](20261214T000416Z-906339a6/lean-target-axioms.log) covers four local algebraic results. The [source hashes](20261214T000416Z-906339a6/source-sha256) identify the module and import root.

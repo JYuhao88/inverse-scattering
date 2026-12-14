@@ -1,0 +1,18 @@
+{
+  "accepted": true,
+  "fact_id": "754c07791ed5bc8b",
+  "undefined_symbols": [
+    "(x,y)",
+    "V_xy",
+    "W_i",
+    "W_i(p,y)",
+    "W_i(−(x−alpha_i)",
+    "W_i(−t^(N/n_i)",
+    "W_{1,y}",
+    "W_{1,y}(p,S_1(p)",
+    "W_{i,py}",
+    "n_1",
+    "n_2",
+    "n_i"
+  ]
+}

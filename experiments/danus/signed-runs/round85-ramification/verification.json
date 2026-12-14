@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. In the Taylor recurrence, the y-derivative of an odd coefficient depends only on lower odd coefficients, so the first nonzero odd coefficient is a nonzero constant on the high leg. Its exponent divided by 2n_i is nonintegral, preventing analytic extension of the inward expression through its endpoint. The identity theorem on the common inward interval therefore forces alpha_1=alpha_2. Substitution with N=lcm(n_1,n_2) gives an even series on one side and a series with nonzero odd part on the other if the 2-adic valuations differ, a contradiction. Equal valuations make both substitution exponents odd, so continuation through t=0 identifies the outgoing germs. The stated compact-interval uniformity supports horizontal continuation at high y, followed by vertical continuation to the higher boundary. For x>alpha, the coordinate change is analytic and invertible; the outgoing graphs have positive x-derivatives, lie above y=x, and the transformed fields satisfy V_xy=-cV with V_y=W_y. Real analyticity supplies the local holomorphic extensions required by fact 449d9c06764e00e1. That fact was read and its hypotheses match, including the sign assumption on only the first wall; its statement contains no prohibited conditional premise. Its conclusion gives equality of the outgoing graphs on a tail. No external-paper references or hard-prohibition violations occur.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

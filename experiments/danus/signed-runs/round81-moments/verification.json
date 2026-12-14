@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The Helmholtz relation makes the polynomial quotient well defined, and the sine-kernel identity has the correct normalization for probability area measure. Injectivity gives compactness of the solution set; exterior uniqueness and continuity exclude zero far amplitude, while the sinusoid-versus-smooth-Herglotz argument excludes real coefficient lines. These establish the two-dimensional coefficient plane and uniform bounds on a. The atomic evaluation Gram matrices give the stated two leading singular values, and the uniformly bounded density operator bounds all remaining singular values. The finite-cover directional-derivative argument establishes a uniform sublevel estimate for the nonzero analytic family f. Combined with the polynomial evaluation bound, it gives the claimed lower bound on the norm of fP. The factorial Taylor remainder achieves the required accuracy with C log(N)/loglog(N) extra degrees. The proposed test polynomial has degree at most M, uniformly bounded norm, and annihilates both atoms; its density pairing is at least s squared divided by four. Consequently the least singular value has a uniform polynomial lower bound. Enlarging the test space and intersecting the coefficient plane with a real linear hyperplane justify the exclusion criterion, including the changing test vector when m=2. Finally, Cauchy uniqueness, exterior uniqueness, the single-layer jump relation, and the exterior representation formula justify the complete shell-pressure application. No external-paper or fact-id citations require reference matching, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

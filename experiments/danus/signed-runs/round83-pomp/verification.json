@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "Verified the proof sequentially under the stated geometric, scattering, and positivity hypotheses. The Rellich identity and Green identity have consistent boundary signs and yield the claimed positive budget on agreement. The equality analysis proves strictness for finite complex exponential sums and for the stated rotational averages. The converse correctly extends the bounded functional, uses analytic continuation in frequency and Fourier injectivity, obtains zero boundary traces by elliptic regularity, and glues the resulting solution to the exterior scattering field. In the concentric-ball example, the spherical-harmonic coefficients, surrogate boundary density, uniform series estimates, and positive limiting budget difference establish all characteristic-frequency inequalities. The off-characteristic radial test has squared functional value comparable to epsilon squared and energy O(epsilon^5), and its strict violation persists under finite angular-sum approximation. No external-paper or fact_id citations require retrieval, and no hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

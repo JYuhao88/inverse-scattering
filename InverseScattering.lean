@@ -324,6 +324,8 @@ public import InverseScattering.PortPhaseSeparation
 public import InverseScattering.MixedPressureGap
 public import InverseScattering.AngularPhasePacking
 public import InverseScattering.RigidFluxGram
+public import InverseScattering.RealSphereLayer
+public import InverseScattering.OrderedBranchSign
 public import InverseScattering.PolynomialMeridianSupport
 public import InverseScattering.PolynomialMeridians
 public import InverseScattering.PolynomialRadiusNodal

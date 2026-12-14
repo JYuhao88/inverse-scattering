@@ -1,0 +1,29 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Supply proofs or specific signed facts/external-paper theorem citations for smooth solvability of the exterior Dirichlet problem with an outgoing correction, the stated single-layer representation and trace properties, and the applicable Rellich/radiation uniqueness result. State their hypotheses and verify them for the prescribed domain and the entire, possibly growing exponential-polynomial incident fields. Explain that the outgoing condition is imposed on the correction, and retain the use of the non-eigenvalue hypothesis for interior uniqueness. The algebraic portions and sharpness argument need no repair identified in this verification.",
+  "verification_report": {
+    "summary": "Checked the proof sequentially using text-only reasoning. The cyclic determinant lemma, filtration argument, real degree estimate, one-square certificate, balanced-pairing description of the synchronous kernel, and interpolation argument for sharpness are valid. The single-wall construction is consistent conditional on its scattering-theoretic prerequisites, but those non-elementary prerequisites lack the proofs or specific sources required by the verification contract. Consequently the full proof cannot be accepted under the strict zero-gap rule.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Part 4: paragraph beginning 'Finally let A=C[z]/I_0' and the following single-layer uniqueness argument",
+        "issue": "The construction assumes that every prescribed smooth bounded domain with connected exterior admits a smooth zero-Dirichlet total field with outgoing correction for each entire incident exponential polynomial. It then relies on the single-layer representation, exterior radiation uniqueness/Rellich, and trace properties to establish independence and exclude additional stable functions. These are substantive analytic prerequisites, not consequences of the preceding algebraic proof. No written proofs, signed fact_id citations, or specific external-paper theorem citations are supplied for them; the names 'outgoing uniqueness', 'distributional jump formula', and 'Rellich' do not provide the source identification required by the contract. This is a missing justification under the stipulated source rules, rather than a demonstrated false scattering claim."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "A_{j_b}",
+    "E+",
+    "H_{<=n}",
+    "I+",
+    "V_{a+1}",
+    "e_b",
+    "e_c",
+    "e_{b'}",
+    "p_a+2i",
+    "p_t",
+    "z_3",
+    "z_{j_b}"
+  ]
+}

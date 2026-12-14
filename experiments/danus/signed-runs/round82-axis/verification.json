@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof is correct. Equal complex far fields, Rellich uniqueness, and unique continuation identify the total fields outside D_+, and strict nesting permits the inner field's Green representation on the outer boundary arc. Along z=-it, the stated square-root decomposition gives R tending to infinity with bounded imaginary coordinates. If Q had no zero, compactness supplies compatible holomorphic branches on every compact initial segment and justifies continuation under the surface integral. Uniformly bounded imaginary parts of either square-root determination then make the integral O(1/R), contradicting the positive lower bound for the incident-wave modulus. At a resulting zero, the real and imaginary equations correctly imply p >= R-t and |y_3| <= |beta|t, yielding the claimed m_lambda and H bounds. Continuity and divergence at the endpoint ensure that the minimum is attained; the strict quadratic comparison proves m_lambda > 1-1/(2lambda). For lambda=2 and delta=0, the resulting boundary point is equatorial and has rho>3/4, proving the stated exclusion independently of incidence direction or inner-obstacle symmetry. The statement is self-contained, the named scattering results apply, and no external-paper citations, fact_id citations, or hard-prohibition violations occur.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

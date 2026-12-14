@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof verifies all four assertions. Sequential checking validates the cyclic determinant lemma, the filtration argument identifying the actual minor span with the truncated annihilator ideal, and the passage to real coefficients. The real degree-filtration estimate justifies both the constant-span claim for J and the one-square certificate, including nonreduced and zero quotients. The balanced-pairing argument identifies the complete Hermitian synchronous kernel with the real dual of R[z]/J. The spherical-layer construction establishes invertibility for the stated radius range, smoothness of the densities, injectivity of the far-field map, independence of all 2r fields, and the prescribed maximal stable subspace. The final conjugate-pair example proves sharpness for every positive even length. The hypotheses are sufficient, and no prohibited justification, external-paper citation, or fact_id citation occurs. No critical errors or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}
