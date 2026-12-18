@@ -1,0 +1,100 @@
+\subsection{Two obstructions on a finite comparison segment}
+\label{sec:first-contact}
+
+Retain the physical and initial descent assumptions of
+Theorem~\ref{thm:angle}. Suppose the comparison reaches $X=a$ for
+the first time at $s_0$, and its positive continuation is defined
+through this point. We no longer require any unbounded continuation
+of the comparison. The incoming zeros in \eqref{eq:allzeros} hold
+up to the contact, since the argument up to that point needs no
+endpoint crossing.
+
+\begin{proposition}\label{prop:same-foot}
+If $H(s_0)=Q$ and $Y(s)<l(Q)$ immediately before $s_0$, the data
+differ for every incident direction. For a graph $H(s)=s$ the
+second inequality is automatic at a minimum of $X$.
+\end{proposition}
+\begin{proof}
+Use $x=a+u^n$ with $u>0$ before the minimum of the descent, $u=0$
+there, and put $v=y-l(Q)$. The chart in $u$ is regular in $q$.
+In particular $l'(Q)=2$ gives $v=-c u+O(u^2)$ on the incoming
+reference graph with $c>0$. At least one $V_m$ is a nonzero
+analytic germ $W(u,v)$ here. Otherwise every coefficient would
+vanish by continuation on the primary quadrant, contradicting
+the physical field on large real equatorial circles where the
+incident wave has modulus one and the scattered wave tends to zero.
+
+If $L\ge1$ is the order of $W$, its leading term has the form
+$A u^L+B v^L$. Indeed $W_{uv}$ is an analytic multiple of $W$,
+so the mixed derivative of that homogeneous term vanishes.
+The reference zero gives $A+B(-c)^L=0$, whence $AB\ne0$.
+Any sequence of incoming comparison zeros has $u>0$ and $v<0$.
+Normalize by $\sqrt{u^2+v^2}$ and pass to limiting directions.
+Neither coordinate can vanish, and the unique negative root of
+$A+Bz^L$ is $-c$. Hence $v/u\to-c$. But
+$u^{-L}W(u,uz)$ is analytic near $(0,-c)$, with a simple root in
+$z$ there. The two graphs therefore coincide on their incoming
+side. Recovering the radius and height gives $J=F\circ H$ locally.
+
+For a graph this identity continues immediately to zero. More
+generally, for $s<s_0$ near the meeting we have $H(s)<Q$, since
+$Y(s)<l(Q)$ and $X(s)>a$. If $H$ had reached $Q$ earlier, continue
+the identity back to the last such visit. This would give
+$X=a$ before $s_0$. Thus $0\le H<Q$ on the earlier interval and
+continuation to zero contradicts $R>E$. For a graph at a minimum,
+$Y'(s_0)=2$, as claimed.
+\end{proof}
+
+\begin{proposition}\label{prop:low-order}
+Suppose the reference itself continues with positive radius past
+$Q$, with $x(q)>a$ thereafter and $\sup_{q>Q}l(q)=\infty$ on
+this continuation. At a first comparison minimum of order $j$,
+if $n/\gcd(n,j)$ is even, the data differ for every direction.
+\end{proposition}
+\begin{proof}
+Use the incoming coordinate $u$ of the preceding proof. At the
+comparison contact take $X-a=v^j$, $v<0$ on arrival. With
+$g_0=\gcd(n,j)$ write $v=-w^{n/g_0}$, $u=w^{j/g_0}$ for $w>0$.
+The ordinate $Y$ is analytic in $v$. If it meets an interior
+stationary value of the descent, its vertical chart uses a root
+of some odd order $d$. Replacing $w$ by $t^d$ makes that chart
+analytic and even in $t$, since $n/g_0$ is even. For an ordinary
+ordinate take $d=1$. The horizontal parameter is an odd power
+of $t$. The zero identity for $t>0$ continues to $t<0$ and gives
+zeros on both signs of $u$ at exactly the same ordinate.
+
+For each $m$ consider the part of $V_m$ odd in $u$. Writing $r$
+for the vertical coordinate in its chart, the equation is
+\[
+ (V_m)_{ur}=-n u^{n-1}y'(r)c_m(a+u^n,y(r))V_m .
+\]
+If the odd part is nonzero, its lowest coefficient in $u$ is a
+nonzero constant in $r$, since the right side for that part starts
+at least $n-1$ powers higher. It cannot vanish on the incoming
+curve approaching this foot. Thus the germ is even. This holds
+along the entire connected vertical interval $y>a$, $a+y>0$
+by the identity theorem in overlapping charts.
+
+Near $Q$ on the outgoing reference leg the signed parameter is
+negative. Its zero follows by analytic continuation of the original
+reference graph, and evenness puts it on the incoming determination
+too. For all later $q$ we have $x(q)>a$ and $l(q)>x(q)$, so the
+same zero identity propagates in the descending charts with only
+interior odd roots. Taking $l(q)\to\infty$ along a sequence now
+contradicts the high-ordinate argument of Theorem~\ref{thm:angle}
+for this same field. Here monotonicity of $l$ was used only on
+the original compact descent.
+\end{proof}
+
+\begin{remark}
+In the example of Section~\ref{sec:angle} replace $J(s)^2$ by
+$s^2+(1-s^2)^2/64$. Now both minima are quadratic at height one.
+The real squared radii decrease to their first simple zeros and are
+strictly ordered up to the inner pole, as is seen on $0\le z^2\le1/16$.
+Proposition~\ref{prop:same-foot} distinguishes the pair, again
+allowing small smooth perturbations away from the bands and poles.
+For first minima at different heights with equal powers of two
+dividing the two orders, neither parity argument decides the
+comparison. In particular one cannot freely substitute a principal
+layer value after a switch.
+\end{remark}

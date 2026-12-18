@@ -1,0 +1,376 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=27mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[colorlinks=true,urlcolor=blue,linkcolor=blue,citecolor=blue]{hyperref}
+\hypersetup{pdftitle={Plane sections of sound-soft obstacles with the same single-wave data}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Sph}{\mathbb S^2}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\Div}{\operatorname{div}}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\grad}{\nabla_{\Sph}}
+\newcommand{\norm}[1]{\left\lVert #1\right\rVert}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[1]
+\title{Plane sections of sound-soft obstacles\\with the same single-wave data}
+\author{Research draft for independent review}
+\date{18 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Suppose two smooth obstacles in three dimensions have the same complex
+far-field pattern for one incident plane wave. We bound the area cut
+from their filled union by each distant plane transverse to the incident
+direction. The bound uses the scattered intensity of one obstacle on
+a single enclosing sphere. It is independent of the diameter of the
+other obstacle. A flux built from pairs of outgoing point sources gives
+weighted trace estimates on the entire plane. Its first tangential
+moment controls the radial derivative after removal of the outgoing
+phase. The common zero trace then permits an integration by parts in
+the plane, even where the radial direction approaches the plane.
+\end{abstract}
+
+\section{The section bound}
+
+Let $I,O\subset\R^3$ be bounded connected smooth domains with connected
+exteriors. For $D=I,O$, write $u_D=p+V_D$ in the exterior of $\bar D$,
+where $p(x)=\exp(\ii k d\cdot x)$, $k>0$, $d\in\Sph$. The total field
+solves $(\Delta+k^2)u_D=0$ with zero Dirichlet data and $V_D$ satisfies
+the Sommerfeld radiation condition. Write $G$ for the unbounded component
+of the complement of $\bar I\cup\bar O$ and $H=\R^3\setminus G$.
+Thus $H$ includes any bounded components of the common exterior.
+
+\begin{theorem}\label{main}
+Suppose the far fields of $V_I,V_O$ agree in all observation directions.
+Choose the origin so that $\bar I\subset B_R$, with $kR\ge1$, and set
+$M=\int_{\partial B_R}|V_I|^2\,\dd S$. For $e\in\Sph$ and $|t|\ge8R$,
+\begin{equation}\label{area}
+ |d\cdot e|^2\,\mathcal H^2(H\cap\{x:e\cdot x=t\})\le64 M.
+\end{equation}
+In particular every ball of radius $b$ contained in $H$ satisfies
+$b^2\le64R^2+64 M/\pi$.
+\end{theorem}
+
+The last assertion follows by taking $e=d$. A parallel section within
+$8R$ of the ball centre meets the threshold on $|t|$. When $b>8R$
+the section has area at least $\pi(b^2-64R^2)$. The theorem applies
+both to nested and to intersecting obstacles. It leaves open the
+possibility of distinct obstacles satisfying all these bounds.
+
+We use the classical direct problem and Rellich uniqueness
+as in \cite{CK}. First we establish a trace estimate for a general
+outgoing field. The assumption on the incident wave enters in
+Section~\ref{sec:application}.
+
+\section{A flux on concentric spheres}
+
+Suppose $V$ is a smooth outgoing Helmholtz solution on a neighbourhood
+of $\R^3\setminus B_R$. Write $r=|x|$ and $n=x/r$. Fix $s>R$.
+Cut $V$ off radially to zero near $\bar B_R$, keeping it unchanged
+near and outside $\partial B_s$. Applying $-\Delta-k^2$ to the
+result gives a smooth compactly supported source $\lambda$ in $B_s$.
+By outgoing uniqueness, for $r\ge s$,
+\[
+ V(x)=\int\Phi_y(x)\,\dd\lambda(y),\qquad
+ \Phi_y(x)=\frac{\exp(\ii k r_y)}{4\pi r_y},\qquad r_y=|x-y|.
+\]
+We use the same construction for each of the three infinitesimal
+rotations of $V$. For any such field $U$ we denote the corresponding
+source by $\lambda_U$. Define a complex tangent vector by
+\begin{equation}\label{moment}
+ L(U)=\int\Phi_y\,\frac{p_y}{1+c_y}\,\dd\lambda_U(y),
+ \qquad \frac{x-y}{r_y}=p_y+c_y n,\qquad p_y\perp n .
+\end{equation}
+We take Hermitian norms of complex vectors.
+
+\begin{lemma}\label{trace}
+Suppose $t\ge4s$ and set $\Pi=\{x:e\cdot x=t\}$, $\mu=t/r$ on $\Pi$,
+and $Q=r^2/s^2-1$ for $r\ge s$. Then
+\begin{equation}\label{retained}
+ \int_\Pi\mu\big(|U|^2+(Q-1)|L(U)|^2\big)\,\dd S
+      \le2\int_{\partial B_s}|U|^2\,\dd S .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Identify real tangent vectors in an orthonormal frame with complex
+numbers, with scalar product $\Re(z\bar w)$. For sources $y,z$ let
+$\zeta,\eta$ encode $p_y/(1+c_y),p_z/(1+c_z)$ respectively. Set
+\[
+ Z=\zeta\bar\eta,\quad b=(1-QZ)^{-1},\quad f=(1-Z)b,\qquad
+ T=\zeta b+\eta\bar b,\quad K=(\Re f)n+T .
+\]
+Here $T$ is decoded as a real tangent vector before multiplying
+by any wave amplitude. The real vector $K$ is frame independent
+and symmetric in the sources. Put
+\[
+ J=\iint \Phi_y\overline{\Phi_z}\,K\,\dd\lambda_U(y)
+                                    \,\dd\bar\lambda_U(z).
+\]
+This is real. Since $c_y\ge\sqrt{1-s^2/r^2}$,
+\[
+ Q|\zeta|^2=Q(1-c_y)/(1+c_y)
+ \le \frac{r^2-s^2}{(r+\sqrt{r^2-s^2})^2}<1.
+\]
+The geometric series below and their first derivatives converge
+uniformly on each compact radial band.
+
+\paragraph{Divergence of the kernel.}
+Using $p_y=2\zeta/(1+|\zeta|^2)$ in tangent coordinates gives
+\[
+ c_y\Re f+p_y\cdot T=c_z\Re f+p_z\cdot T=\Re((1+Z)b).
+\]
+Thus the phase derivatives cancel in $\Div(\Phi_y\overline{\Phi_z}K)$.
+Differentiating the amplitudes contributes
+$-(r_y^{-1}+r_z^{-1})\Re((1+Z)b)$ after division by
+$\Phi_y\overline{\Phi_z}$.
+
+For clarity we give the remaining kernel calculation. At the point
+of evaluation choose a frame parallel for the projected connection
+to first order. For a unit tangent vector $v$,
+\[
+ D_v\zeta=\frac{v-\zeta^2\bar v}{2r_y}
+              -\frac{v+\zeta^2\bar v}{2r},
+ \qquad D_n\zeta=-\zeta/r_y .
+\]
+These follow by differentiating the unit direction in \eqref{moment}
+and using $D_v n=v/r$. At fixed $Q$,
+\[
+ D_v T=b^2(D_v\zeta+Q\zeta^2\overline{D_v\eta})+
+       \bar b^2(D_v\eta+Q\eta^2\overline{D_v\zeta}),\qquad
+ f_Z=(Q-1)b^2 .
+\]
+In $\sum_{v=1,\ii}\Re(\bar vD_v T)+2\Re f/r+\partial_r\Re f$,
+the $1/r_y$ coefficient is
+$\Re[b^2(1-QZ^2-(Q-1)Z)]=\Re[(1+Z)b]$, and likewise for $z$.
+The remaining curvature term is
+\[
+ \frac2r\Re(f-b^2(1+QZ^2))=-\frac{2(Q+1)}r\Re(Zb^2).
+\]
+There is also the radial derivative of $Q$, contributing
+$Q'\Re(\partial_Q f)$.
+
+
+\paragraph{Moment expansion.}
+Write $\zeta^+=\zeta$, $\zeta^-=\bar\zeta$ and
+$L_j^\pm=\int\Phi_y(\zeta^\pm)^j\,\dd\lambda_U(y)$.
+Both columns use the original complex measure. In particular
+$L_0^\pm=U$ and
+$\tfrac12\sum_\pm|L_1^\pm|^2=|L(U)|^2$. Expanding
+$f=1+\sum_{j\ge1} F_j Z^j$, with $F_j=(Q-1)Q^{j-1}$, gives
+\begin{align*}
+ J\cdot n&=|U|^2+\tfrac12\sum_{\pm,j\ge1} F_j|L_j^\pm|^2,\\
+ J_T&=\sum_{j\ge0} Q^j
+       \big(L_{j+1}^+\overline{L_j^+}+L_j^-\overline{L_{j+1}^-}\big),\\
+ \Div J&=\tfrac12\sum_{\pm,j\ge1}
+ \left(F_j'-\frac{2(Q+1)}r jQ^{j-1}\right)|L_j^\pm|^2 .
+\end{align*}
+Here $J_T$ encodes the real tangent component. For example its
+first product comes from $\zeta Z^j$ and the second from
+$\eta\bar Z^j$. As $Q'=2(Q+1)/r$, the coefficient in parentheses
+vanishes at $j=1$ and equals $-2(Q+1)(j-1)Q^{j-2}/r$ at $j\ge2$.
+In particular $\Div J\le0$.
+
+\paragraph{Boundary estimates.}
+Use the region $s<r<N$, $e\cdot x<t$, with $N>t$.
+On its outer spherical part $J\cdot n\ge0$ and at $r=s$,
+$J\cdot n=|U|^2-|L(U)|^2$. On the plane put
+$\tau=\sqrt{1-\mu^2}/\mu$ and $q=Q$. Then $q\ge15$ and
+$\tau^2\le(q-15)/16$. For each sign set
+$a_0=|U|$ and $a_j=\sqrt{q-1}\,q^{(j-1)/2}|L_j^\pm|$ for $j\ge1$.
+By the formulas for $J\cdot n$ and $J_T$, the ratio $J\cdot e/\mu$
+is bounded below by the average of the two expressions
+\[
+ \sum_{j\ge0}a_j^2-2\sum_{j\ge0}\gamma_j a_j a_{j+1},
+ \qquad
+ \gamma_0=\frac{\tau}{\sqrt{q-1}},\qquad
+ \gamma_j=\frac{\tau\sqrt q}{q-1}\quad(j\ge1).
+\]
+All coefficients are at most $1/4$ since $q(q-15)\le(q-1)^2$.
+Each expression retains at least half of the square sum.
+The divergence theorem and monotone convergence on the planar
+part as $N\to\infty$ now prove \eqref{retained}.
+\end{proof}
+
+\section{Rotation and radial differentiation}
+
+Put $B=e^{-\ii kr}V$. In this section $M=\int_{\partial B_R}|V|^2$.
+Angular derivatives are taken on the unit sphere at fixed $r$.
+For a skew matrix $A$ let $W_A=(Ax)\cdot\nabla$, and write $W_j$
+for the three generators with unit coordinate angular velocities.
+
+\begin{lemma}\label{energy}
+If $kR\ge1$ and $t\ge8R$, there is a choice of the common cutoff
+in \eqref{moment} such that, with $\mathcal D=\Div_{\Sph} L(V)$,
+\begin{align}
+ r\partial_r B&=-B-e^{-\ii kr}\mathcal D, \label{radial}\\
+ \int_\Pi\left(\mu|\grad V|^2+\frac7\mu|\mathcal D|^2\right)\dd S
+   &\le120(kR)^2M,\label{angular}\\
+ \int_\Pi \mu |V|^2\,\dd S&\le2M,\qquad
+ \int_\Pi \frac{|\partial_e V|^2}{\mu k^2}\,\dd S\le8M. \label{normal}
+\end{align}
+\end{lemma}
+
+\begin{proof}
+For the real vector $\zeta=p_y/(1+c_y)$ the tangent derivative
+above gives $\Div_{\Sph}\zeta=r/r_y-1$. In addition
+$\grad\Phi_y\cdot\zeta=r(\ii k-1/r_y)(1-c_y)\Phi_y$.
+After integration these two identities give
+$\mathcal D=(\ii kr-1)V-r\partial_rV$, proving \eqref{radial}.
+
+Rotation covariance of \eqref{moment} gives
+$L(W_A V)=W_A L(V)-A L(V)$ by changing variables in the source
+integral. At a given $n$ take orthonormal tangent vectors $u_1,u_2$
+and set $A_i=u_i n^T-nu_i^T$. Then $A_i n=u_i$ and
+$u_i\cdot A_i L(V)=0$. The two angular velocities $n\times u_i$
+are orthonormal, so
+\[
+ |\mathcal D|^2=\left|\sum_{i=1}^2 u_i\cdot L(W_{A_i}V)\right|^2
+        \le2\sum_{j=1}^3|L(W_j V)|^2 .
+\]
+
+We recall why $\int_{\partial B_r}|V|^2$ is nonincreasing.
+In the outgoing spherical harmonic expansion each radial weight
+is a constant multiple of $G(x)=|x h_\ell^{(1)}(x)|^2$, $x=kr$.
+By the finite expansion in \cite{DLMF}, $G$ is a polynomial in $x^{-2}$
+with constant term one. Writing $l=\ell(\ell+1)$, the radial equation
+gives $G'''+4(1-l/x^2)G'+4lG/x^3=0$.
+The ratio of consecutive coefficients at powers $j+1,j$ of
+$x^{-2}$ is $(2j+1)(l-j(j+1))/(2j+2)>0$ for $0\le j<\ell$.
+Orthogonality gives the assertion.
+
+Now take a radial piecewise linear $\chi$ supported on $[R,5R/2]$,
+equal to one on $[3R/2,2R]$, with slope bounded by $2/R$.
+Testing the equation and taking real parts gives
+\[
+ \int|\nabla(\chi V)|^2
+     =\int(k^2\chi^2+|\nabla\chi|^2)|V|^2\le(15/2)k^2RM .
+\]
+Thus some $s$ in $[3R/2,2R]$ satisfies
+$\int_{\partial B_s}\sum_j|W_j V|^2\le60(kR)^2 M$.
+Apply Lemma~\ref{trace} to these three fields at this $s$.
+Since $Q-1\ge14/\mu^2$ and $\sum_j|W_jV|^2=|\grad V|^2$,
+we get \eqref{angular}. Applying the lemma to $V$ gives the first
+inequality in \eqref{normal}. By \eqref{radial},
+\[
+ \int_\Pi\frac{|\nabla B|^2}{\mu k^2}\,\dd S
+ \le\frac{1}{(kt)^2}
+   \int_\Pi\mu\left(2|V|^2+2|\mathcal D|^2+|\grad V|^2\right)\dd S
+ \le124(R/t)^2M\le2M .
+\]
+Finally $\partial_e V=e^{\ii kr}(\partial_e B+\ii k\mu B)$
+proves the second inequality in \eqref{normal}.
+\end{proof}
+
+\section{Using the incident phase}\label{sec:application}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Write $V=V_I$ and $u=p+V$. Rellich's lemma and unique continuation
+give $u_I=u_O$ in $G$. In particular $u$ vanishes on $\partial H$
+by continuity from $G$. We only use equality
+of the physical fields in that component.
+
+\paragraph{Flux on individual sections.}
+Restrict $u$ to $\Omega=\operatorname{int}H\setminus\bar I$
+and extend by zero elsewhere to obtain $w$. The restriction lies
+in $H^1_0(\Omega)$. Indeed it is smooth up to the original wall from
+outside, bounded with bounded gradient, and continuous with zero
+boundary values on this bounded open set. Truncating the positive
+and negative parts of each real component at a small positive height
+gives compactly supported approximations converging in $H^1$.
+Test the equation in $\Omega$ with $\chi(e\cdot x)w$ for real
+$\chi\in C_c^\infty(\R)$ and take the imaginary part. The section
+integral of $\Im(\bar w\partial_e w)$ has zero distributional
+derivative and compact support. On planes outside $\bar B_R$
+the flux density extended by zero is continuous, as $u=0$ on
+$\partial H$. Hence on each such plane
+\begin{equation}\label{zero}
+                    \int_{H\cap\Pi}\Im(\bar u\,\partial_e u)=0 .
+\end{equation}
+
+Flip $e,t$ together if necessary so $t\ge8R$. Let $m=d\cdot e$,
+$h=|m|$, and write $A$ for the area in \eqref{area}. We can
+assume $h>0$. Below integrals without a subscript are over
+$H\cap\Pi$. Expanding \eqref{zero} gives
+\begin{equation}\label{expanded}
+ 0=mA+m\int\Re(\bar p V)+k^{-1}\Im\int(\bar p+\bar V)\partial_e V.
+\end{equation}
+By \eqref{normal} the absolute value of the last term is at most
+$\sqrt{8AM}+4M$. To estimate the other integral one must account
+for the decay of the weight $\mu$ as $|x|\to\infty$ within $\Pi$.
+
+\paragraph{An integration by parts.}
+For a vector $v$ write $v_T=v-(e\cdot v)e$. Define
+\[
+ a=d_T-he,\qquad \delta=1-n\cdot a,\qquad
+ X=\frac{h n+\mu a}{\delta},\qquad \phi=r-d\cdot x .
+\]
+The vector $a$ has unit length, $X$ is tangent to the plane, and
+$2\delta=|n_T-d_T|^2+(h+\mu)^2$. Direct differentiation gives
+\begin{equation}\label{mult}
+ X\cdot\nabla_\Pi\phi=h-\mu,\qquad
+ r\Div_\Pi X=(h+\mu)/\delta,\qquad
+ X\cdot n=(h+\mu)/\delta-\mu .
+\end{equation}
+Indeed $r\Div_\Pi(hn+\mu a)=h(1+\mu^2)-\mu n_T\cdot d_T$,
+and differentiating the reciprocal adds $\mu(2-\delta)$
+to this numerator. In particular $|X\cdot n|\le2/\mu$ and
+$|X-(X\cdot n)n|=\mu\sqrt{2\delta-\delta^2}/\delta\le2$.
+
+The function $f=\Im(\bar p V)$ on $H\cap\Pi$, extended by zero,
+is compactly supported and Lipschitz on the plane. This follows by
+cutting a segment at a boundary point and using $V=-p$ there.
+Even if the boundary has positive planar measure, the tangential
+derivative of the smooth function $\Im(\bar p V)$ vanishes almost
+everywhere on its zero set. We may therefore integrate
+$\Div_\Pi(fX)$ without a boundary term. Use
+\[
+ \nabla_\Pi\Im(\bar p V)
+ =k\nabla_\Pi\phi\,\Re(\bar p V)
+       +\Im(e^{\ii k\phi}\nabla_\Pi B)
+\]
+on the section. By \eqref{radial} and \eqref{mult}, the term
+$-B$ from radial differentiation cancels part of the divergence,
+leaving
+\begin{align*}
+ h\int\Re(\bar p V)
+ &=\int\mu\Re(\bar p V)-\int\frac{\mu f}{kr}\\
+ &\quad+\int\frac1{kr}
+    \Im\left(\bar p\{(X\cdot n)\mathcal D-X\cdot\grad V\}\right).
+\end{align*}
+The first line is bounded in absolute value by
+$(1+1/8)\sqrt{2AM}$. In the second line the sum of the squared
+dual weights for \eqref{angular} is bounded pointwise by
+\[
+ \frac1{(kr)^2}\left(\frac{\mu}{7}|X\cdot n|^2
+             +\frac{|X-(X\cdot n)n|^2}{\mu}\right)
+ \le\frac{4\mu}{(kt)^2}\left(1+\frac17\right).
+\]
+Cauchy--Schwarz now bounds the second line by
+$\tfrac14\sqrt{120(1+1/7)AM}$. Substituting in \eqref{expanded}
+and using $\tfrac98\sqrt2+\tfrac14\sqrt{120(1+1/7)}+\sqrt8<7.5$
+gives $hA\le7.5\sqrt{AM}+4M$. With $x=h\sqrt A$ and $y=\sqrt M$
+we get $(x-8y)(x+y/2)\le0$, proving \eqref{area}.
+\end{proof}
+
+\paragraph{Scope and disclosure.}
+The estimate includes sections meeting several components of a
+difference region. It gives no area bound when the incidence is
+parallel to the plane.
+OpenAI Codex developed the proof, carried out internal adversarial
+checks and drafted this text. Lean checks in the project cover selected
+finite algebraic steps. The analytic reasoning and the constants in
+this draft await independent human review.
+
+\begin{thebibliography}{2}
+\bibitem{CK} D. Colton and R. Kress,
+\emph{Inverse Acoustic and Electromagnetic Scattering Theory},
+4th ed., Springer, \href{https://doi.org/10.1007/978-3-030-30351-8}{doi:10.1007/978-3-030-30351-8}.
+\bibitem{DLMF} NIST Digital Library of Mathematical Functions,
+\href{https://dlmf.nist.gov/10.49.E6}{Eq.~10.49.6},
+explicit expansion of the spherical Hankel function.
+\end{thebibliography}
+\end{document}

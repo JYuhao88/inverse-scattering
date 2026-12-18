@@ -1,0 +1,8 @@
+Source HEAD f25306b2657aaafd714737b93e3ab6bff9fd50fd plus the synchronized working tree
+VM-208-8-tencentos
+Fri Dec 18 03:35:02 UTC 2026
+python -c 'import sys,runpy;sys.path.insert(0,"../../20261218T033126Z-012f5021/algebra");runpy.run_path("experiments/certify_confocal_branch.py",run_name="__main__")'
+S,T 4334009*z**2/403259040 + 9*z/136 + 27/20 46862753*z**2/6048885600 + 113*z/2040 + 9/20
+polynomials {1: (-s**2*z/18 + s + z**2*(s**3/792 - s**2/9720), -41473*z**2/757350 - 8*z/15 - 10, 123416063*z**2/1386202950 + 11*z/85 + 34/5), 3: (s**3 - 27*s/55 + z**2*(s**5/2584 - 33*s**4/3733880 - 19*s**2/67320 - 134846417*s/670922227800) + z*(-s**4/34 + 3*s**2/110 + 28*s/4675), -1640421*z**2/25670425 - 38*z/85 - 54, 470138903*z**2/924135300 + 264*z/85 + 144/5)}
+p, dp/dm 235/1496 3561497625/3975835424
+Terminated

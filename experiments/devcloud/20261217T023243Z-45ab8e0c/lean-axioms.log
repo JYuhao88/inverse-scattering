@@ -1,0 +1,3 @@
+'InverseScattering.RadiationLine.sameVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.RadiationLine.sameAxis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.RadiationLine.oriented' depends on axioms: [propext, Classical.choice, Quot.sound]

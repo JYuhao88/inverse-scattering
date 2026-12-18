@@ -1,0 +1,4 @@
+'InverseScattering.ArcEnergy.coefficient_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ArcEnergy.weighted_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ArcEnergy.angular_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ArcEnergy.mixed_test' depends on axioms: [propext, Classical.choice, Quot.sound]

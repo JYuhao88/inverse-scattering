@@ -1,0 +1,106 @@
+\subsection{One angular mode for every direction}
+\label{sec:one-mode}
+
+The zeroth mode contains two solutions of the same real equation
+in the continued coordinates. Their independence uses the radiation
+condition in the physical coordinates.
+
+\begin{theorem}\label{thm:one-mode}
+Under the geometric hypotheses of Theorem~\ref{thm:upper-contact},
+allow any one incident direction, including axial incidence with
+both obstacles globally axisymmetric. Equality of the data requires
+$r=-u$ near contact. Either additional continuation hypothesis in
+that theorem implies unequal data.
+\end{theorem}
+
+\begin{lemma}\label{lem:two-germs}
+At the reference minimum let $W$ denote the germ in the proof of
+Theorem~\ref{thm:upper-contact} for $m=0$. Then $W$ and
+$W^\#(u,r)=\overline{W(\bar u,\bar r)}$ are linearly independent
+over $\mathbb C$.
+\end{lemma}
+
+\begin{proof}
+Use the translated coordinates with the constant incident phase
+removed. Write $M(T,z)$ for the physical angular mean of the total
+field at radius $T$ and height $z$, where the circular orbit is
+exterior. Its incident part is
+\[
+ I(T)e^{2id_z z},\qquad
+ I(T)=\frac{1}{2\pi}\int_0^{2\pi}
+           e^{2i|d_\perp|T\cos\theta}\,d\theta .
+\]
+Here $I$ is real on the real axis, entire and $I(0)=1$.
+
+A zero two-variable germ would continue back to the primary
+quadrant by the descending charts of Theorem~\ref{thm:angle}.
+The changes $x=a+u^n$, $y=\ell(r)$ are regular for small positive
+$u$ and small $|r|$. Near large real equatorial circles use
+$x=T-h$, $y=T+h$ and $h=iz$, and divide by $\sqrt T$.
+Thus $M$ would vanish on an open physical set and hence outside a
+large ball, where the angular mean is analytic. This is impossible
+at fixed small $T>0$ as $z\to+\infty$, since the scattered mean
+is $O(1/z)$. In particular $W\ne0$.
+
+If $W=\lambda W^\#$, continue this identity back in the same
+charts. The changes in the continued variables are real analytic
+with real values on real inputs. Complex conjugation of the
+continued coordinates sends $h=iz$ to $-iz$. We obtain
+\[
+                M(T,z)=\lambda\overline{M(T,-z)}
+\]
+first on an open set and then throughout the exterior of a large
+ball centered at the origin. With the same fixed $T$ and
+$z\to+\infty$, the incident part gives $\lambda=1$. Subtract it.
+The scattered mean is outgoing and equals its reflected complex
+conjugate, which is incoming. It vanishes outside the ball. Indeed
+the outgoing and incoming radiation conditions together give
+$o(1/|x|)$ decay, and Rellich uniqueness applies.
+
+For all sufficiently small $|z|$ every circle $T>f_D(z)$ is in
+the exterior. To see this, first take a narrow annular box in the
+reference band, then exclude larger radii by compactness and
+outermost radius $E$ at height zero. Continue the vanishing
+scattered mean through this connected region and take the limit
+$T\downarrow f_D(z)$. Continuity and the full Dirichlet band give
+$I(f_D(z))=0$ throughout the interval. But $f_D$ is nonconstant,
+since a constant germ would give $x(q)=E-q$ all the way to $Q$,
+without a minimum there. Hence $I$ vanishes on an interval,
+contrary to $I(0)=1$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:one-mode}]
+Both germs solve the same real mixed equation and vanish on the
+diagonal. The incoming comparison supplies common real zeros with
+$u>0$, $r<0$ approaching zero. As in the proof of
+Theorem~\ref{thm:upper-contact}, the leading homogeneous term of
+$W$ is $A(u^L-r^L)$, with $L$ even. The simple root in $r/u$
+gives a real analytic graph $r=\chi(u)$, common to both germs.
+If $\chi(u)=-u+b u^p+O(u^{p+1})$ with $b\ne0$, consider
+\[
+                     W-\frac{A}{\bar A} W^\# .
+\]
+This is a nonzero solution by Lemma~\ref{lem:two-germs}, with
+the same two zero graphs and strictly larger order $L'$. The
+calculation of \eqref{eq:upper-iterate} applies to both solutions.
+Since $D_0>0$ for $m=0$ and $n+p-2>0$, the common coefficient
+of $u^{n+p+1}$ requires
+\[
+       (L+1)(n+L+p-1)=(L'+1)(n+L'+p-1),
+\]
+which contradicts $L'>L$. Thus $\chi(u)=-u$.
+
+The first further exclusion now follows from $J=F(H)$ as before.
+For the second, every angular mode vanishes on the diagonal and
+on the reflected graph, including any identically zero germs.
+The odd-part argument of Theorem~\ref{thm:upper-contact} therefore
+applies to every mode. The outgoing reference continuation and
+the high-ordinate contradiction of Proposition~\ref{prop:low-order}
+give the result.
+\end{proof}
+
+The independence lemma needs only the reference obstacle. The
+reflection conclusion itself needs only the incoming zero of its
+angular mean. For the second continuation test we used the full
+comparison zeros. No reflection symmetry of the physical field or
+of the obstacle away from the band has been assumed.

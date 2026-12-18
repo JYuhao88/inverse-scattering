@@ -1,0 +1,7 @@
+import InverseScattering.ContactHarmonics
+
+#print axioms InverseScattering.ContactHarmonics.vertex
+#print axioms InverseScattering.ContactHarmonics.harmonic_factor
+#print axioms InverseScattering.ContactHarmonics.determinant
+#print axioms InverseScattering.ContactHarmonics.roots
+#print axioms InverseScattering.ContactHarmonics.angular_numerator

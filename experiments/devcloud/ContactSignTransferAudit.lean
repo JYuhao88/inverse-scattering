@@ -1,0 +1,5 @@
+import InverseScattering.ContactSignTransfer
+
+#print axioms InverseScattering.ContactSignTransfer.vanish
+#print axioms InverseScattering.ContactSignTransfer.weighted
+#print axioms InverseScattering.ContactSignTransfer.agree

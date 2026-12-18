@@ -1,0 +1,19 @@
+Source HEAD f25306b2657aaafd714737b93e3ab6bff9fd50fd plus the synchronized working tree
+VM-208-8-tencentos
+Tue Dec 15 14:18:11 UTC 2026
+lake build InverseScattering.SectionJensen
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✖ [2938/2938] Building InverseScattering.SectionJensen (2.7s)
+trace: .> LEAN_PATH=/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/Cli/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/batteries/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/Qq/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/aesop/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/proofwidgets/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/importGraph/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/LeanSearchClient/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/plausible/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/mathlib/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/runs/20261215T141749Z-104a99d4/src/.lake/build/lib/lean /data/home/felixjjiang/research-compute/inverse-scattering/tools/lean-4.35.0-linux/bin/lean /data/home/felixjjiang/research-compute/inverse-scattering/runs/20261215T141749Z-104a99d4/src/InverseScattering/SectionJensen.lean -o /data/home/felixjjiang/research-compute/inverse-scattering/runs/20261215T141749Z-104a99d4/src/.lake/build/lib/lean/InverseScattering/SectionJensen.olean -i /data/home/felixjjiang/research-compute/inverse-scattering/runs/20261215T141749Z-104a99d4/src/.lake/build/lib/lean/InverseScattering/SectionJensen.ilean -c /data/home/felixjjiang/research-compute/inverse-scattering/runs/20261215T141749Z-104a99d4/src/.lake/build/ir/InverseScattering/SectionJensen.c --setup /data/home/felixjjiang/research-compute/inverse-scattering/runs/20261215T141749Z-104a99d4/src/.lake/build/ir/InverseScattering/SectionJensen.setup.json --json
+error: InverseScattering/SectionJensen.lean:28:62: Unknown identifier `zero_ne_top`
+warning: InverseScattering/SectionJensen.lean:61:28: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: InverseScattering/SectionJensen.lean:63:28: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Some required targets logged failures:
+- InverseScattering.SectionJensen
+error: build failed

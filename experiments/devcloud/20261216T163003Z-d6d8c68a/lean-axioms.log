@@ -1,0 +1,4 @@
+'InverseScattering.PhaseFiber.incident_product' depends on axioms: [propext, Quot.sound]
+'InverseScattering.PhaseFiber.branch_points' depends on axioms: [propext, Quot.sound]
+'InverseScattering.PhaseFiber.two_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.PhaseFiber.trace_numerator' depends on axioms: [propext, Quot.sound]

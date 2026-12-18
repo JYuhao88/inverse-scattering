@@ -1,0 +1,254 @@
+\subsection*{Two switches at quadratic contacts}
+
+We give a strictly nested pair for which the start on $A$ requires
+the equality case in \eqref{eq:even-contact}. Both donors have
+quadratic minima, and the receiving ordinate touches their common
+value twice, each time to order two. The comparison concerns the
+start hypotheses of Theorem~\ref{thm:main} on the given axis and
+equatorial plane.
+
+\paragraph{The reference profile.}
+Set
+\[
+ \epsilon=1/100,\qquad a=2+\epsilon,\qquad
+ u=2+3\epsilon,\qquad v=2+4\epsilon .
+\]
+We first prescribe the following properties of $F=F_A$,
+$X=F-h$ and $Y=F+h$.
+\begin{itemize}
+\item $F(0)=8$ and $X(1)=a+1$. On $[0,1]$ the only critical
+points of $X$ are the three quadratic extrema
+\[
+       (1/4,a),\qquad (1/2,a+1),\qquad (3/4,a)
+\]
+listed as points of its graph, starting with a minimum.
+\item $Y>a$ on $[0,3/2)$ and on $(2,\infty)$. On $[3/2,u]$ its
+only critical points are the three quadratic extrema
+\[
+       (3/2,a),\qquad (7/4,a+1),\qquad (2,a),
+\]
+again starting with a minimum. Also $0<Y(u)-a<1$ and $X(u)+a<0$.
+\item $F>0$ on $[0,\infty)$ and $X$ tends to infinity with finitely
+many changes of direction.
+\end{itemize}
+
+To realize these properties start with a smooth model on $[0,v]$.
+Take $F=8$ near zero, $X$ linear of slope one near $1$, and the
+specified quadratic extrema given locally by parabolas. In a left
+neighborhood of $2$ and all the way from $2$ to $v$ take
+\[
+ Y=a+\frac{(h-2)^2}{3\epsilon}.
+\]
+There $F=\epsilon-(h-2)+(h-2)^2/(3\epsilon)\ge\epsilon/4$.
+This gives $Y(u)-a=3\epsilon$ and $X(u)+a=-\epsilon$.
+On each prescribed monotone interval the endpoint germs can be
+joined with the required strict derivative sign in the interior.
+Use short endpoint neighborhoods, join the derivatives smoothly
+to a small constant of the same sign, then adjust the integral
+by adding a bump of that sign in the middle. Between $1$ and
+$3/2$ we need only $Y>a$ in the interior, achieved by a smooth
+interpolation of the positive values of $Y-a$. Positivity of $F$
+up to $2$ follows from $Y\ge a>2$.
+
+In the variable $w=h^2$ approximate $F(\sqrt w)/\sqrt{1+w}$ on
+$[0,v^2]$. Extend it smoothly to $[-1,0]$ with lower bound seven,
+using the germ $8/\sqrt{1+w}$ near zero. Take a polynomial $P(w)$
+arbitrarily close in $C^2([-1,v^2])$, matching the values and the
+first two derivatives at the eight nodes $w_i$ given by squaring
+the six critical heights and $0,1$. Indeed, approximate the second
+derivative uniformly by a polynomial, integrate twice, and correct
+the small errors at the fixed nodes by Hermite interpolation.
+For a sufficiently close approximation, $\sqrt{1+h^2}P(h^2)$ retains
+the specified extrema, values at the nodes and strict inequalities
+on the compact interval. Near each extremum use its nonzero second
+derivative to preserve the derivative signs, and away from the
+extrema use compactness.
+
+Fix $u^2<b<v^2$ and add to $P$ the polynomial
+\[
+              \left(\prod_i(w-w_i)^4\right)
+                     \left(\frac{1+w}{1+b}\right)^N .
+\]
+For large $N$ this preserves the jets and is arbitrarily small in
+$C^2([-1,u^2])$. It is nonnegative on $[u^2,v^2]$ and exceeds
+$|P|+a+1$ throughout $[v^2,\infty)$. For the last assertion first
+fix an exponent giving higher degree than $P$. The ratio to
+$|P|+a+1$ then has a positive infimum on that interval since all
+nodes lie to its left. Each further power increases the ratio by a
+uniform factor greater than one. With $P$ now denoting the corrected
+polynomial, take
+\[
+       F_A(h)=\sqrt{1+h^2}P(h^2),\qquad
+       A=\{\,|z|<1,\quad \rho^2<(1-z^2)P(-z^2)^2\,\}.
+\]
+The abscissa tends to infinity. Its derivative has only finitely many
+zeros since $X_A'=0$ implies
+$h^2(P(h^2)+2(1+h^2)P'(h^2))^2=1+h^2$, a polynomial equation
+which fails at zero. We have $P\ge6$ on $[-1,0]$, so the real
+squared radius is positive in the interior with simple endpoint
+zeros. This gives an analytic closed wall with the stated germ.
+
+\paragraph{Failure on the ordered arc.}
+For $0<h<3/2$ follow the ray child if $Y_A(h)\ge8$, and otherwise
+take the inverse $q$ of $X_A$ on $0<q<1/4$ with $X_A(q)=Y_A(h)$.
+It is earlier than $h$, using $X_A(h)<Y_A(h)$ and strict decrease
+when $h<1/4$. The inverse joins the ray regularly.
+As $h$ passes $3/2,7/4,2$, the child height passes $1/4,1/2,3/4$,
+respectively, in increasing order. Indeed at each of these matches
+the two extrema are of the same type. After absorbing analytic
+units the equation is $w^2=z^2$ in increasing local coordinates.
+The arriving branch with both coordinates negative continues with
+both positive by Lemma~\ref{lem:chains}. Between contacts the two
+monotone projections have matching ranges. After the last contact
+the child stays below $1$ up to $u$, since $Y_A(u)<a+1$.
+All further children require only the ray or the regular initial
+descent since $Y_A>a$ up to height $1$. The height gap terminates
+this recursion. Thus the parent goes forward to its first visit $t$
+to $u$, and the child prefix has passed the first minimum. Hence
+\[
+                 m(t)+m(\phi(t))\le X_A(u)+a<0 .
+\]
+
+\paragraph{A donor with a longer increasing segment.}
+Put
+\[
+ H_0(s)=s-s^3/16+s^5/768,\qquad
+ J_0(s)=\sqrt{1+16s^2}(1+s^4),\qquad s\ge0 .
+\]
+We have $H_0(s)\ge s/4$ by completing the square in $H_0(s)/s$.
+Up to $s=1/10$ we have $J_0''>0$ and $H_0''\le0$. Thereafter
+\[
+ J_0'\ge \frac{16s}{\sqrt{1+16s^2}}+16s^4
+                >1+5s^4/768\ge H_0'.
+\]
+Thus $J_0-H_0$ decreases to a unique quadratic minimum $d$
+and then increases to infinity. Since the minimum occurs before
+$1/10$ and $H_0(s)\le s$ there, $9/10<d<1$. Set
+\[
+           L=a/d,\qquad H(s)=L H_0(s/L),\qquad J(s)=L J_0(s/L).
+\]
+Then $X_B\ge a$ gives \eqref{eq:lift-P} on $B$, and $Y_B$ is
+unbounded. Define $B$ by
+\[
+ |t|<1/4,\qquad z=L(t+t^3/16+t^5/768),\qquad
+          \rho^2<L^2(1-16t^2)(1+t^4)^2 .
+\]
+The axial coordinate increases strictly, the squared radius has
+simple endpoint zeros, and $t=-is/L$ gives the prescribed germ.
+Both bodies have connected interiors and exteriors by their disk
+sections. Since $L<12/5$, the closure of $B$ lies in
+$|z|<2/3,\ \rho<3$. The radius of $A$ is at least $6\sqrt5/3>3$
+throughout that height interval. Thus $\overline B\subset A$.
+
+\paragraph{Comparison of the starts.}
+We have $\ell_*=a=\min Y_A$. The strict low start fails on $A$,
+and the two contacts have equality in \eqref{eq:even-contact}
+for either donor. On the interval between them $Y_A\le a+1$.
+The first increase of $X_B$ passes $a+1$, so $B$ supplies
+\eqref{eq:paired-range}. Together with the failure of
+\eqref{eq:lift-P} on $A$ this shows the gain from allowing switches.
+
+Changing the comparison parameter cannot lower $\ell_*$. Up to the
+first positive zero of $H_0'$ the height determines a regular graph
+and fixes $J$ by analytic continuation. This zero lies between $2$
+and $3$, well after the first minimum of $J_0-H_0$. Any continuation
+of the same germ with unbounded ordinate must first reach the height
+of that minimum, as the graph up to it is bounded. A first descent
+ending earlier stays above $a$, and one reaching that height cannot
+decrease past $a$ there. Any first reversal still has even order.
+Nor can $B$ serve as the reference graph, since $J_0'>0$ at the
+first zero of $H_0'$ and both projections stay bounded up to it.
+The graph of $A$ has bounded projections on every finite height
+interval, so shortening it cannot bypass the contacts while meeting
+the reference tail hypotheses. Common scaling preserves the orders,
+the range comparison and the sign in the failed path test. Thus
+Theorem~\ref{thm:main} separates these bodies at every positive
+frequency for axial incidence.
+
+\subsection*{Touching the highest supplied ordinate}
+\label{sec:paired-peak}
+
+We next give a strictly nested example requiring equality in
+\eqref{eq:paired-range} among the starts just compared. A quartic
+maximum of the receiver meets a quadratic maximum of the donor.
+
+\paragraph{Changing the reference.}
+Keep the parameters, critical heights and values of the preceding
+example. Make the maxima of $X_A$ at $1/2$ and $Y_A$ at $7/4$
+quartic, leaving the minima quadratic. For this use negative
+quartic terms about the two maxima in the smooth model. Join the
+germs by the same derivative construction. Approximate in $C^4$,
+interpolate through order four at all nodes, and replace the fourth
+powers in the product for the tail correction by sixth powers.
+Near each new maximum the fourth derivative stays negative and the
+first three derivatives vanish at the specified point. This preserves
+both derivative signs. All the strict bounds and the closure of the
+real wall follow as before.
+
+At the middle match in the child calculation the normalized equation
+is now $w^4=z^4$. Its arriving real branch still continues as $w=z$.
+The child again passes $1/4,1/2,3/4$ in order, so the same bound
+$m(t)+m(\phi(t))<0$ rules out \eqref{eq:lift-P} on $A$. The first
+rise of $X_A$ stops at $a+1$, and its own quartic maximum cannot
+supply the quartic receiving contact under \eqref{eq:peak-order}.
+
+\paragraph{A shorter rise on the comparison curve.}
+Set $H=H_0$ and $J(s)=\sqrt{1+16s^2}\,P_B(s^2)$. Let $X_B=J-H$
+fall from $12/5$ at zero to $a$ at $1/4$ and rise to $a+1$ at $1/2$.
+Both turns are quadratic. We require $X_B>a$
+after $1/2$, $X_B\to\infty$, and $J'>0$ at the first positive
+zero of $H_0'$.
+
+First take a smooth model $X_B$ on $[0,4]$, equal to $12/5-H_0$
+near zero, with the specified parabolas and monotone joins up to
+$1/2$. After this peak join smoothly to $a+s$ on $[2,4]$, staying
+above $a$. Extend
+\[
+             \frac{X_B(\sqrt w)+H_0(\sqrt w)}{\sqrt{1+16w}}
+\]
+smoothly to $[-1/16,0]$ with values in $(2,2.8)$ there, using
+the germ $12/(5\sqrt{1+16w})$ near zero. Approximate on $[-1/16,16]$
+in $C^2$ by a polynomial matching the jets through order two at
+$0,1/16,1/4$. Add
+\[
+         \big(w(w-1/16)(w-1/4)\big)^4
+                    \left(\frac{1+w}{13}\right)^N .
+\]
+For large $N$ this is small in $C^2$ through $w=9$, nonnegative
+on $[9,16]$, and exceeds the absolute value of the approximating
+polynomial plus $a+1+(1+w)^3$ on $[16,\infty)$. The resulting
+$P_B$ gives all the required properties. In particular $J'$ is
+close to one at the first positive zero of $H_0'$ in $(2,3)$.
+
+Take the real body
+\[
+ |t|<1/4,\qquad z=t+t^3/16+t^5/768,\qquad
+          \rho^2<(1-16t^2)P_B(-t^2)^2 .
+\]
+Its axial coordinate increases strictly and the squared radius
+has simple endpoint zeros. Substitution of $t=-is$ gives the
+prescribed germ. Again the interior and exterior are connected.
+Its closure lies in $|z|<1/3,\ \rho<3$, hence strictly inside $A$.
+
+\paragraph{Why the endpoint is needed.}
+Now $B$ starts by $X_B\ge a$. The two quadratic minima of $Y_A$
+require switches with the quadratic minimum of $X_B$. Between
+them $Y_A$ reaches $a+1$ to order four. This gives equality in
+\eqref{eq:paired-range} and satisfies \eqref{eq:peak-order} since
+$\nu_2(4)>\nu_2(2)$.
+
+As before the graph up to the first positive zero of $H_0'$ fixes
+the germ and precludes exchanging the reference and comparison
+roles. Any reparametrization ending its initial descent before
+the first minimum stays above $a$. Upon reaching that minimum,
+a return towards zero gives at most $12/5<a+1$. Going forward,
+one cannot pass the first peak on a single increasing segment.
+Indeed the height determines the graph throughout this range,
+and to reach larger heights one must traverse the following
+decrease. If the new height parameter meets the minimum height
+to order $m$, the abscissa there has order $2m$ since $H_0'$ is
+nonzero. Thus the quadratic receiving contacts either require
+switches or fail the order test. Neither donor can give a strict
+range bound. The separation holds for the same fixed axis and
+equator and is preserved by common scaling.
+

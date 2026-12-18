@@ -1,0 +1,2 @@
+'InverseScattering.TraceEnergy.defect_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.TraceEnergy.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]

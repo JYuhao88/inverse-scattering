@@ -1,0 +1,7 @@
+Source HEAD f25306b2657aaafd714737b93e3ab6bff9fd50fd plus the synchronized working tree
+VM-208-8-tencentos
+Thu Dec 17 16:37:33 UTC 2026
+python experiments/certify_ball_contacts_640.py
+VERIFIED Counter({'amplitude': 1889, 'angular': 186}) depth 18 normalized area 2
+precision 192 orders 24 predicate thresholds [2.15000000000100000000000000000000000000000000000000000000 +/- 1.74e-57] [4.50000000000100000000000000000000000000000000000000000000 +/- 1.99e-57]
+Analytic tails and large-radius estimates are separate.

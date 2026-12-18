@@ -1,0 +1,6 @@
+import InverseScattering.ChamberMoments
+
+#print axioms InverseScattering.ChamberMoments.imageLower
+#print axioms InverseScattering.ChamberMoments.rankOfImageLower
+#print axioms InverseScattering.ChamberMoments.rankBound
+#print axioms InverseScattering.ChamberMoments.rankPerturbed

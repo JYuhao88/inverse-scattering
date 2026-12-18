@@ -1,0 +1,338 @@
+\section{A first minimum test for arbitrary incidence}\label{sec:angle}
+
+We now change the geometric hypotheses and allow any one incident
+direction $d$. We retain $k=2$ by scaling. The axis is chosen from
+the geometry and may be perpendicular to $d$. No sign from
+Section~\ref{sec:energy} is used.
+
+\begin{theorem}\label{thm:angle}
+Let $D$ have the analytic equatorial band of Section~\ref{sec:physical}
+with outermost radius $E$. Suppose $F(q)=f_D(-iq)$ is positive
+real analytic on a neighborhood of $[0,Q]$, $Q>0$, and
+\[
+ x(q)=F(q)-q\ \text{strictly decreases},\qquad
+ l(q)=F(q)+q\ \text{is nondecreasing on }[0,Q].
+\]
+Suppose $x$ has a minimum at $Q$ of even order $n$, with value
+$a=x(Q)$. For the other obstacle $C$, assume that at one point
+$p=(R,\theta_0,0)$, $R>E$, in the closure of the unbounded common
+exterior component, its smooth boundary is a radial graph
+$\rho=g(\theta,z)$ with the full Taylor series of an even analytic
+$f(z)$ independent of $\theta$. For example, the accessibility
+condition holds if the open outward radial ray misses $\overline C$.
+
+Take a parametrization $(H(s),J(s))$ as in
+Section~\ref{sec:physical} starting with $f$ in place of $f_B$,
+and set $X=J-H$, $Y=J+H$. Suppose
+\[
+ X\ge a,\qquad \sup Y=\infty,\qquad
+ \frac{j}{\gcd(j,n)}\ \text{is even at every contact of order }j
+ \text{ of }X\text{ with }a .
+\]
+Then the far fields differ for every choice of one incident direction.
+In particular $X>a$ suffices without a uniform gap. If $n=2$,
+contacts of order divisible by four are allowed.
+\end{theorem}
+
+\begin{proof}
+Reverse the axis if necessary so $d_z\ge0$. The even germs are
+unchanged. Remove any common constant phase due to translation.
+Suppose the data agree. Since $p$ is exterior to $D$, a small
+connected cap on the exterior side of $C$ at $p$ lies in the
+unbounded common exterior component by accessibility.
+Thus $u_D$ vanishes on the nearby physical patch of $C$.
+Replacing $g$ by $f$ preserves every Taylor coefficient of the
+composition. The new composition is real analytic, hence zero
+near the point. A full narrow band at radius $f(z)$ lies in the
+exterior of $D$ by compactness and $R>E$. Angular analyticity gives
+zero on this entire band.
+
+\emph{The two coordinates at the minimum.}
+For an integer $m$ take the coefficient with weight
+$e^{-im\theta}\,d\theta/(2\pi)$ of the actual field of $D$ and
+multiply by $\sqrt T$. The resulting $V_m$ satisfies
+\[
+ (V_m)_{xy}=-c_m V_m,\qquad
+ c_m=1+\frac{1/4-m^2}{(x+y)^2}.
+\]
+The primary layer and the two local zero graphs of $D$ are available
+as before, for each fixed $m$. The full zero band just proved gives
+$V_m(X,Y)=0$ near $s=0$.
+
+We describe the descending determination including its endpoint.
+For $a\le x\le E$ use the parameter $q$ with $x=x(q)$,
+and for $x>E$ use the ordinary primary coordinate. The same rule
+applies independently to the second coordinate. They join analytically
+at $E$ since $x'(0)=-1$. In these charts $V_m$ has analytic germs
+throughout
+\[
+               x,y\ge a,\qquad x+y>0 .
+\]
+Only the incident determination of each descending parameter is
+claimed at its endpoint, with an analytic germ in the parameter.
+
+Here are details of the construction. First take $y\ge E$.
+The primary field on $x=E$ is available by the equatorial germ and
+the characteristic rectangles of Section~\ref{sec:lift}. Solve
+\eqref{eq:lift-strip} in $q,y$, starting at zero with the graph
+$y=l(q)\ge E$, using $c_m$. To reach a prescribed $y\ge E$ at
+$q_1\le Q$ with $x(q_1)+y>0$, take a small $\delta>0$ less than
+that sum and less than $\min_{[0,Q]}2F$. A lower edge for successive
+steps is $\max(E,-x(q)+\delta)$, evaluated at the beginning of
+each step. It is nondecreasing and lies below or on the graph.
+Small steps keep the denominator positive, and the analytic
+charts extend slightly past closed edges. A top above all the
+required values completes the construction. The swapped zero graph
+gives the other strip with $x\ge E$. For $x,y\le E$ the two edges
+at $E$ give characteristic data on a rectangle in the two descent
+parameters. Its least coordinate sum is the target sum.
+The formulas agree as germs at seams by uniqueness near the initial
+intersection and analytic continuation along the edge. This argument
+works at $q=Q$ because the mixed equation in this parameter
+multiplies by $x'(q)$ and never divides by it.
+
+Follow $(X,Y)$ with these two charts. At an interior stationary
+point of the descent the inverse uses an odd root. A contact of
+order $j$ with the endpoint has, after analytic changes of coordinates,
+\[
+ x-a=u^n,\quad u\ge0\ \text{on the descending side},\qquad
+ X-a=v^j,\quad v\ \text{increasing through zero}.
+\]
+With $g_0=\gcd(j,n)$ take
+$v=w^{n/g_0}$ and $u=w^{j/g_0}$. The first exponent is odd by
+coprimality and the second is even by hypothesis. Thus the real
+parameter crosses the contact while the lift stays on the same
+side of the minimum. Since $Y>X$ for $s>0$, $Y$ never hits $a$.
+Any simultaneous interior odd roots are accommodated by another
+odd substitution. On compact prefixes there are finitely many
+contacts with the finitely many critical levels by analyticity
+and the initial derivatives. The identity theorem now gives
+\begin{equation}\label{eq:allzeros}
+                V_m(X(s),Y(s))=0\quad\text{for every }s,m
+\end{equation}
+on this determination. No uniform analytic radius in $m$ was needed.
+
+\emph{High ordinates.}
+Take a sequence $(x_*,y_*)=(X,Y)$ with $y_*\to\infty$ and put
+$T_*=(x_*+y_*)/2$. On a subsequence either $x_*\to\infty$ or
+$x_*$ stays bounded. For fixed $m$, the difference $S_m=V_m-P_m$
+from the weighted incident coefficient is $O_m(e^{C_m\sqrt{y_*}})$
+on bounded abscissae. Indeed on a fixed high bottom across the
+compact path the coefficient $c_m$ is bounded. The ordered
+rectangle proof of Lemma~\ref{lem:sector} applies to this difference,
+including at the endpoint. For $d_z>0$ and bounded $x_*$ this
+already contradicts \eqref{eq:allzeros}. To see this for tilted
+incidence put $\beta=2|d_\perp|T_*$ and rotate the angular origin.
+The zeroth and first coefficients of $e^{i\beta\cos\theta}$ are
+$f_0(\beta)$ and $f_0'(\beta)/i$, by reflection in $\theta$.
+Integrating the derivative of $\sin\theta\,e^{i\beta\cos\theta}$
+gives $f_0''+f_0'/\beta+f_0=0$. For $w=\sqrt\beta f_0$,
+$J_0=|w|^2+|w'|^2$ satisfies $|J_0'|\le J_0/(4\beta^2)$, so
+$J_0$ is bounded below on $[1,\infty)$ by uniqueness and $f_0(0)=1$.
+The sum of squares of the two coefficients is at least $c/\beta$.
+Restoring $\sqrt{T_*}\exp(d_z(y_*-x_*))$ proves the contradiction.
+For axial incidence the zeroth mode alone suffices.
+
+For $x_*\to\infty$ the physical layer at real angle divided by
+$\exp(d_z(y_*-x_*))$ is $O((x_*y_*)^{-1/2})$ before weighting
+when $d_z>0$. Indeed $|\Im\sqrt Z|\le C(y_*-x_*)/\sqrt{x_*y_*}$
+as in Lemma~\ref{lem:high-growth}. All Fourier coefficients vanish
+in \eqref{eq:allzeros}, so the pointwise primary field would vanish
+as well. This is impossible.
+
+\emph{Transverse incidence.}
+Suppose $d_z=0$. Extend the descent slightly to $q_e<0$ with
+$x_e=x(q_e)>E$, preserving the derivative signs. Choose the positive
+integer
+\[
+ m=\lceil y_*+\max(x_e,x_*)\rceil+1,\qquad \beta=2T_* .
+\]
+Then $1\le m-\beta\le 2+x_e-a$. We show that $|S_m|$ at the
+target is exponentially small in $m$.
+
+If $x_*\ge x_e$, use the primary layer. Uniformly for
+$y\ge x\ge x_e$ the real-angle quantity $|Z|/y$ is bounded below.
+For large $x$ this follows from $\Re Z\ge xy/2$, and for bounded
+$x$ use compactness and the nonvanishing limit
+$x-e_\theta\cdot s+i s_z$ for each source $s$. A sufficiently small
+fixed negative imaginary shift of the observation angle changes
+$Z$ by less than half its modulus. The principal roots at real
+angle continue on the strip, periodically, and the angular weight
+gives $e^{-c m}$. On this strip $|\Im\sqrt Z|\le C\sqrt y$ by
+the large-$x$ real-part bound and $|\Im Z|\le Cy$, or by
+$|Z|\le Cy$ for bounded $x$. The layer thus has the asserted
+decay after decreasing $c$.
+
+If $x_*<x_e$, take $q_*\in[q_e,Q]$ with $x(q_*)=x_*$.
+On the initial line $q=q_e$, $l(q_e)\le y\le y_*$, we have
+$|(S_m)_y|\le C e^{-cm}$. Near $E$ use the analytic band to give a
+uniform complex angle strip, taking $q_e$ sufficiently close to zero.
+For $y\ge E+\delta$ with fixed small $\delta>0$ use the same shift
+as above, with a compact additional part if $y<x_e$. Differentiating
+the layer only costs polynomial factors. The upper growth
+$e^{C\sqrt{y_*}}$ is absorbed into $e^{-cm}$.
+On $q_e\le q\le q_*$ and $l(q)\le y\le y_*$ put
+\[
+ b=-x'(q)\ge0,\qquad \lambda=\frac{m^2-1/4}{(x(q)+y)^2}-1>0.
+\]
+Write $S=S_m$. Then $S_{qy}=-b\lambda S$ and $S(q,l(q))=-P_m(q,l(q))$.
+On this compact graph $|P_m|\le Ce^{-m}$ by shifting the incident
+angle by $-i$. With $I(q)=\int_{l(q)}^{y_*}|S_y|^2\,dy$,
+\[
+ I'=-l'|S_y(q,l)|^2-b\lambda(q,y_*)|S(q,y_*)|^2
+       +b\lambda(q,l)|P_m(q,l)|^2
+       +b\int_l^{y_*}\lambda_y |S|^2\,dy .
+\]
+Since $\lambda_y<0$ and $\lambda(q,l)=O(m^2)$, integration gives
+$I(q_*)\le Ce^{-c'm}$. Cauchy--Schwarz from the bottom now gives
+$|S(q_*,y_*)|\le Ce^{-c''m}$.
+
+Finally the incident angular coefficient, up to a phase, equals
+\[
+ \frac1\pi\int_0^\pi \cos(mt-\beta\sin t)\,dt .
+\]
+After multiplication by $\beta^{1/3}$ it tends to
+$\pi^{-1}\int_0^\infty\cos(u^3/6)\,du>0$.
+Indeed scale $t=\beta^{-1/3}u$ on bounded $u$ intervals, using
+$m-\beta=O(1)$. Beyond $u=M$ the phase derivative in $t$ is
+nondecreasing and at least $c\beta t^2$, giving a scaled error
+$O(M^{-2})$ by integration by parts. Substitution $v=u^3/6$
+and integration by parts reduce positivity to that of
+$\int_0^\infty v^{-5/3}\sin v\,dv$, by pairing successive half
+periods. Thus $|P_m|\ge c\sqrt{T_*}\,\beta^{-1/3}$ at the target.
+This contradicts \eqref{eq:allzeros} for the chosen $m$.
+\end{proof}
+
+\subsection{Finite data on the larger side}
+
+\begin{corollary}\label{cor:finite}
+Fix $D$ and a comparison profile $f$ with $f(0)=R>E_D$.
+Use either the geometric tests of Corollary~\ref{cor:one-point}
+(with $f_C=f$) or those of Theorem~\ref{thm:angle}
+(with $E_D=E$). Impose the tests on the profile without requiring
+any obstacle to realize it. Fix the experiment in the former case.
+In the latter case allow all incident directions and any compact
+interval of positive frequencies, in fixed physical coordinates.
+
+There exist $N\ge1$ and $h,\epsilon_0,B>0$, uniform also in a
+neighborhood of the indicated experiments, with the following
+properties. Let $C$ be any smooth comparison obstacle as in
+Section~\ref{sec:physical}. Call a point of $\partial C$ accessible
+if it belongs to the closure of the unbounded common exterior
+component.
+\begin{enumerate}
+\item The data differ if at one accessible point the wall is
+a smooth radial graph $\rho=g(\theta,z)$ with $|z|\le h$ and
+\[
+       \max_{|\alpha|\le N}|\partial^\alpha(g-f)(\theta,z)|
+                     \le\epsilon_0 .
+\]
+\item If the data agree, then for $0<\epsilon\le\epsilon_0$
+the set of $(\theta,z)$ with $|z|\le h$ for which there exists
+an accessible $(\rho,\theta,z)$ with $|\rho-f(z)|\le\epsilon$
+has $d\theta\,dz$ measure at most $B\epsilon^{1/N}$.
+Inside any coordinate disk of radius $0<r\le1$ the bound improves
+to $Br\epsilon^{1/N}$. No graph condition is needed here.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+Work in fixed coordinates, including when varying the frequency.
+For each indicated $(k,d)$ the analytic function
+\[
+ W(\theta,z;k,d)=u_D(f(z),\theta,z;k,d)
+\]
+is defined on a common narrow band in the exterior of $D$.
+It cannot vanish on an open subset of that band.
+Otherwise it vanishes throughout by analyticity. Both preceding
+arguments, starting with this zero band, use only the field of $D$
+and the continued profiles, and give a contradiction. For the
+second test, common dilation preserves the order and contact
+conditions.
+
+All spatial derivatives here vary continuously with $(k,d)$.
+For clarity, bound the total fields in $L^2$ between $\partial D$
+and a fixed large sphere. If these norms diverge along a convergent
+sequence of experiments, divide by the norms. In an annulus
+strictly inside the sphere, interior estimates give compactness
+with all derivatives on a smaller enclosing sphere. The incident
+waves now tend to zero. The outgoing Green representation of the
+scattered fields gives convergence outside the smaller sphere,
+locally with all derivatives away from it, including near the large
+sphere. Up to $\partial D$ use local Dirichlet estimates and compact
+embedding. The limit is outgoing with zero trace and has norm one,
+contrary to uniqueness. With bounded norms the same argument
+identifies every subsequential limit with the field at the limiting
+experiment.
+
+At each point of the central circle and for each indicated
+experiment, some directional derivative of a real component of $W$
+is nonzero, allowing order zero. Indeed a nonzero homogeneous
+Taylor term is nonzero on some line. By continuity and compactness,
+finitely many products of coordinate rectangles and parameter
+neighborhoods suffice. On each product a chosen derivative of
+order $j\le N$ has absolute value bounded below by a common $c>0$.
+The products cover a closed thinner band and a neighborhood of
+the compact parameter set. Keep a fixed radial margin in the
+exterior of $D$.
+
+For equal data, $u_D$ vanishes at every accessible point in this
+margin, by continuity from the common exterior. In the graph
+case the entire local graph has zero trace by the connected cap
+argument. The chain rule and uniform continuity on compact sets
+of the finite jets show that for sufficiently small $\epsilon_0$
+the chosen derivative on this graph differs from that on the
+profile by less than $c/2$. This proves the first assertion.
+
+In the second case $|W|\le K\epsilon$ on the indicated projection
+by a uniform bound on the radial derivative. Take $\epsilon_0\le1$
+small enough to exclude the rectangles with $j=0$. We include the short one-dimensional
+sublevel argument (see also \cite[Lemma 1.2]{CCW}). On a line
+in the chosen direction in any remaining rectangle, let the
+sublevel set have length $m>0$. Select $j+1$ points of the set
+separated by at least $m/(3j)$, successively discarding intervals
+of radius $m/(3j)$. The divided difference of the chosen component
+has modulus at most $(j+1)K\epsilon(3j/m)^j$, and at least $c/j!$
+by the mean value theorem. Thus $m=O(\epsilon^{1/N})$.
+Integrate across the lines and sum over the finite cover.
+Inside a disk the transverse integration length is at most $2r$.
+In particular a fixed positive fraction of a shrinking disk cannot
+be covered to radial accuracy $o(r^N)$.
+\end{proof}
+
+The order and tolerance depend on the fixed reference obstacle
+and the specified profile. The area bound concerns proximity of
+accessible points to that profile under exact equality of the data.
+It gives no stability estimate for errors in the far field.
+
+\subsection{A fourth-order contact and asymptotic approach}
+
+In physical lengths take the central bodies with squared radii
+$F(iz)^2$ and $J(iz)^2$ given by
+\[
+ F(q)^2=q^2+\frac{(1-q^2)^2}{256},\qquad
+ J(s)^2=s^2+\frac1{64}\left(\frac{1-s^2/4}{1+s^2}\right)^4,
+ \qquad H(s)=s .
+\]
+On $0\le q\le1$, $F'\ge0$ and $F'<1$ before $1$, by
+$FF'=q(1-(1-q^2)/128)$ and $F>q$ there.
+Rationalizing $F-q$ gives a quadratic minimum $a=0$ at $Q=1$.
+Similarly $J-s$ has its only zero at $s=2$, of order four.
+It tends to zero at infinity, so no positive uniform clearance
+is available and the late points never return to $x>E$.
+
+For the real bodies write $v=z^2$. On $0\le v\le1/16$ both
+squared radii decrease from positive values to negative ones.
+Indeed the derivative of $(1+v)^2/256$ is less than one, and
+for $r=(1+v/4)/(1-v)$ one has $r\le13/12$ and $r'\le64/45$,
+so $(r^4/64)'<1$. The outer squared radius exceeds the inner
+one there since $r^4/64\ge1/64>(1+v)^2/256$. The first roots
+therefore close smooth analytic nested bodies, with strict
+containment of the inner closure. Both may be perturbed slightly
+in smooth patches away from the equators and poles, breaking
+global symmetries while preserving the two bands and connected
+exteriors. Theorem~\ref{thm:angle} distinguishes every such pair
+at every frequency, since the geometric assumptions persist under
+common dilation. Equal quadratic orders at a shared minimum do not
+pass the even-exponent test. The proof does not identify the
+outgoing branch in that case.

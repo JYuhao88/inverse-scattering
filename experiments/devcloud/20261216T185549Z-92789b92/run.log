@@ -1,0 +1,33 @@
+Source HEAD f25306b2657aaafd714737b93e3ab6bff9fd50fd plus the synchronized working tree
+VM-208-8-tencentos
+Wed Dec 16 18:56:13 UTC 2026
+python experiments/optical_pair.py
+verified angular eigenvalue 0 in (333/500,6661/10000)
+verified angular eigenvalue 1 in (489/2000,1223/5000)
+verified angular eigenvalue 2 in (47/1250,377/10000)
+verified covariance
+verified angular residual
+verified large argument
+verified uniform sphere minorant
+verified weighted sphere minorant
+verified middle argument
+verified initial energy
+verified ordinary operator
+verified weighted operator
+verified capacity > 147/250
+angular boxes by depth [0, 46, 161, 305, 172, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Traceback (most recent call last):
+  File "/data/home/felixjjiang/research-compute/inverse-scattering/runs/20261216T185549Z-92789b92/src/experiments/optical_pair.py", line 120, in <module>
+    cover(0,0,0,n,0)
+  File "/data/home/felixjjiang/research-compute/inverse-scattering/runs/20261216T185549Z-92789b92/src/experiments/optical_pair.py", line 117, in cover
+    cover(i,j,l,half,depth+1)
+  File "/data/home/felixjjiang/research-compute/inverse-scattering/runs/20261216T185549Z-92789b92/src/experiments/optical_pair.py", line 117, in cover
+    cover(i,j,l,half,depth+1)
+  File "/data/home/felixjjiang/research-compute/inverse-scattering/runs/20261216T185549Z-92789b92/src/experiments/optical_pair.py", line 117, in cover
+    cover(i,j,l,half,depth+1)
+  [Previous line repeated 19 more times]
+  File "/data/home/felixjjiang/research-compute/inverse-scattering/runs/20261216T185549Z-92789b92/src/experiments/optical_pair.py", line 112, in cover
+    check(side>1, ("joint",u,x,d,side,n))
+  File "/data/home/felixjjiang/research-compute/inverse-scattering/runs/20261216T185549Z-92789b92/src/experiments/optical_pair.py", line 15, in check
+    raise ArithmeticError(msg)
+ArithmeticError: ('joint', 1635431, 1245183, 0, 1, 4194304)

@@ -1,0 +1,3 @@
+import InverseScattering.AxialWallJet
+#print axioms InverseScattering.AxialWallJet.transverse
+#print axioms InverseScattering.AxialWallJet.longitudinal

@@ -1,0 +1,6 @@
+import InverseScattering.AntipodalResidual
+
+#print axioms InverseScattering.AntipodalResidual.opticalCancellation
+#print axioms InverseScattering.AntipodalResidual.prefixStability
+#print axioms InverseScattering.AntipodalResidual.parameterBound
+#print axioms InverseScattering.AntipodalResidual.minimaDifference

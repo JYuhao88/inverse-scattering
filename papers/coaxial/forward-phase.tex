@@ -1,0 +1,114 @@
+\subsection{Forward angular averages and the first height}
+\label{sec:forward-phase}
+
+This test uses a line parallel to the incident direction. It applies to an axial
+experiment even when neither obstacle has rotational symmetry.
+We restore the physical wavenumber $k>0$ in this subsection.
+Write $p(x)=e^{ikd\cdot x}$, $s=u_D^s$ and $A$ for the coefficient
+of $e^{ikr}/r$ in $s$. Choose $y\perp d$ and define
+\[
+ f_y(t)=e^{-ikt}s(y+td),\qquad
+ \beta_y(u)=\frac{1}{2\pi}\int_0^{2\pi}
+                  e^{ik\omega\cdot y}A(\omega)\,d\phi ,
+\]
+where
+\[
+ \omega=ud+\sqrt{1-u^2}\,(e_1\cos\phi+e_2\sin\phi)
+\]
+in an orthonormal frame $e_1,e_2,d$. On a common axis through
+the origin an axisymmetric far field gives $\beta_0(u)=A(\omega)$.
+In general the average discards all nonzero azimuthal modes about
+the chosen line.
+
+\begin{proposition}\label{prop:forward-phase}
+Suppose $P,Q$ are real polynomials, not both zero, and
+\begin{equation}\label{eq:forward-phase}
+             P(t)\Im f_y(t)=Q(t)\Re f_y(t)
+                   \qquad\text{for all sufficiently large real }t.
+\end{equation}
+Then $Q$ is nonzero, the line meets $\overline D$, and
+\[
+ t_D(y)=\max\{t:y+td\in\overline D\}
+                 \qquad\text{satisfies}\qquad Q(t_D(y))=0.
+\]
+In particular every physical far field satisfies
+\begin{equation}\label{eq:forward-span}
+ \operatorname{span}_{\mathbb R}
+         \{i^j\beta_y^{(j)}(1): j=0,1,\ldots\}=\mathbb C
+                    \qquad\text{for every } y\perp d .
+\end{equation}
+For a strictly nested pair, a common far field requires at least
+two distinct real roots of $Q$ whenever \eqref{eq:forward-phase}
+holds on even one line.
+\end{proposition}
+
+\begin{proof}
+For large positive $t$ we have the convergent expansion
+\begin{equation}\label{eq:forward-series}
+             f_y(t)=\sum_{j\ge0}(i/k)^j\beta_y^{(j)}(1)t^{-j-1}.
+\end{equation}
+This is the polar form of the classical Atkinson--Wilcox expansion
+(see \href{https://www.math.bas.bg/serdica/2007/2007-363-376.pdf}{Arnaoudov, Georgiev and Venkov, 2007}).
+About the origin $y$ the far field picks up the factor
+$e^{ik\omega\cdot y}$. The compact single layer representation gives
+a convergent expansion of the outgoing field after removal of the
+radial exponential, locally uniformly in the angular variables
+with their derivatives. One expands the square root of
+$1-2\omega\cdot(x-y)/t+|x-y|^2/t^2$ at $1$ for $x$ on the wall.
+Writing $A_j$ for the angular coefficients, the Helmholtz equation
+gives $A_0=e^{ik\omega\cdot y}A$ and
+\[
+    2ik(j+1)A_{j+1}=(\Delta_{S^2}+j(j+1))A_j .
+\]
+The azimuthal average commutes with the spherical Laplacian and is
+analytic in $u$ at the pole, since only even transverse degrees
+survive averaging. For an averaged function $g$,
+\[
+ (\Delta_{S^2}g)^{(l)}(1)
+     =-2(l+1)g^{(l+1)}(1)-l(l+1)g^{(l)}(1).
+\]
+The factors in the recurrence commute. Evaluating their product
+with $\Delta_{S^2}$ outermost and then the shifts $l(l+1)$ in
+increasing order gives \eqref{eq:forward-series}.
+
+The optical theorem in this normalization gives
+$\Im\beta_y(1)=\Im A(d)=k\|A\|_{L^2(S^2)}^2/(4\pi)>0$.
+For example, let $q$ be the exterior normal derivative of the
+total field, with normal pointing out of the solid. The outgoing
+single layer $S q$ equals $p$ inside and $-s$ outside. Taking the
+imaginary part of $\int_{\partial D}\bar q S q$ and using the
+spherical integral for the sine kernel gives the formula.
+Vanishing far field would contradict the zero boundary value
+by Rellich uniqueness. Thus $Q$ cannot vanish identically.
+
+If the line misses the closed obstacle, real analyticity propagates
+\eqref{eq:forward-phase} along the whole line. At the negative end
+the physical expansion about $y$ in direction $-d$ gives
+\[
+                    f_y(-r)=e^{2ikr}\sum_{j\ge0}b_j r^{-j-1}.
+\]
+All coefficients cannot vanish since this series converges and
+the forward leading coefficient is nonzero. Take the first nonzero
+$b_j$ and the highest degree present in $P,Q$. Along sequences
+with $2kr$ equal to $0$ and $\pi/2$ modulo $2\pi$, the leading
+real linear functional in \eqref{eq:forward-phase} must annihilate
+both $b_j$ and $i b_j$. This is impossible.
+
+The relation therefore extends from the positive end up to the
+first contact. Continuity and the full complex Dirichlet condition
+give $f_y(t_D(y))=-1$. This proves the root assertion even for
+tangency. Constant $P,Q$ now give \eqref{eq:forward-span}.
+For two obstacles the positive end germ in \eqref{eq:forward-series}
+is the same. Apply the argument separately up to each first
+contact. Strict nesting makes the two heights different.
+\end{proof}
+
+As an example, the averaged data cannot have the form
+$\beta_y(u)=c\langle\mu(v),e^{ik(1-u)v}\rangle$ for a real compactly
+supported distribution $\mu$ on the line and a constant $c\in\mathbb C$.
+All the quantities in \eqref{eq:forward-span} would belong to
+$c\mathbb R$. This exclusion imposes no condition on the discarded
+azimuthal modes. The proposition gives no general reason why
+the phase of a hypothetical common field would satisfy
+\eqref{eq:forward-phase}.
+

@@ -1,0 +1,3 @@
+'InverseScattering.FilledEnergy.polarize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.FilledEnergy.radical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.FilledEnergy.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]

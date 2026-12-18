@@ -1,0 +1,135 @@
+\subsection{Approach from above at the same virtual height}
+\label{sec:upper-contact}
+
+Keep the finite comparison segment of
+Section~\ref{sec:first-contact}, including the initial descent of
+Theorem~\ref{thm:angle}. Suppose $H(s_0)=Q$ and $Y(s)>l(Q)$
+immediately before $s_0$. Write $x(q)=a+u^n$ with $u>0$ on the
+incoming reference leg. Let $q=q(u)$ denote the analytic inverse
+in this signed coordinate and put $\ell(u)=l(q(u))$. In particular
+$\ell'(0)<0$. At comparison points close to contact on the incoming
+side set
+\[
+            u=(X-a)^{1/n}>0,\qquad r=\ell^{-1}(Y)<0 .
+\]
+All the quantities in this display depend only on the geometry.
+
+\begin{theorem}\label{thm:upper-contact}
+For a direction with nonzero transverse component, equality of the
+data requires
+\[
+                         r=-u
+\]
+throughout a left neighborhood of $s_0$. In particular the data
+differ if $F$ extends real analytically over
+$[0,\max_{0\le s\le s_0}H(s)]$. They also differ under the
+outgoing reference hypothesis of Proposition~\ref{prop:low-order},
+without its order condition. Neither conclusion needs a long
+continuation of the comparison.
+\end{theorem}
+
+\begin{proof}
+For each integer $m$ use the same descending determination as in
+Theorem~\ref{thm:angle} and set
+\[
+ W(u,r)=V_m(a+u^n,\ell(r)),\qquad
+ W_{ur}=u^{n-1}D(u^n,r)W,\qquad
+ D(z,r)=-n\ell'(r)c_m(a+z,\ell(r)).
+\]
+The formula for $W$ uses the signed parameter for its first argument.
+We have $W(u,u)=0$. Each of these germs is nonzero. Otherwise
+continuation to the primary quadrant would give a vanishing mode
+on all sufficiently large real equatorial circles. For transverse
+wave number $\beta>0$, the incident coefficient before multiplication
+by the square root of the radius $T$ is a constant of modulus one
+times $J_m(\beta T)$. Its two stationary points give
+\[
+ J_m(t)=\sqrt{2/(\pi t)}
+           \cos(t-m\pi/2-\pi/4)+O_m(t^{-3/2})
+ \qquad(t\to+\infty).
+\]
+In particular a sequence of its values has size comparable to
+$T^{-1/2}$, whereas the scattered coefficient is $O(T^{-1})$.
+This argument takes $m$ fixed each time.
+
+The first nonzero term of $W$ is $A(u^L-r^L)$ with $L\ge1$
+and $A\ne0$, by the mixed equation and the diagonal zero.
+The comparison zeros give $r/u\to-1$ and $L$ even, by passing
+to normalized limiting directions. The simple root at $-1$ of
+$A(1-z^L)$ gives a unique analytic branch $r=\chi(u)$ there,
+by applying the implicit function theorem to $u^{-L}W(u,uz)$.
+All modes give the same germ, since the same comparison values
+of $u$ accumulate at zero. In particular $\chi$ is real on the real
+axis. Suppose
+\[
+                \chi(u)=-u+b u^p+O(u^{p+1}),\qquad b\ne0,\quad p\ge2 .
+\]
+We compute a coefficient of its second iterate, allowing $L$ to
+depend on the mode.
+
+Put $B(u)=W(u,0)$ and take odd and even parts in the first variable.
+Since $n$ is even, $W_o$ satisfies the same mixed equation and
+$W_o(0,r)=0$. If $B_o$ has lowest term $B_j u^j$, then $W_o$
+has the same lowest homogeneous term, by integration from the
+two coordinate lines. If $B_o=0$ then $W_o=0$. On the other hand
+\[
+  2W_o(u,\chi(u))=-W(-u,\chi(u))
+               =-ALb\,u^{L+p-1}+O(u^{L+p}),
+\]
+by $W(-u,-u)=0$ and the leading derivative in $r$. Thus
+$j=L+p-1$, $B_j=-ALb/2$ and $p$ is even.
+
+Integrating the mixed equation between the two zeros at the
+same ordinate gives
+\[
+ B(\chi(u))-B(u)=
+ \int_{\chi(u)}^u t^{n-1}\int_0^{\chi(u)}
+                   D(t^n,r)W(t,r)\,dr\,dt .
+\]
+Write $D_0=D(0,0)$. The even part of $W$ contributes only on the
+short difference of the integration intervals, since the integrand
+is odd in $t$ on $[-u,u]$. At $t=-u$ the inner integral to $-u$
+has leading term $-D_0 ALu^{L+1}/(L+1)$. The lower endpoint shifts
+by $b u^p+O(u^{p+1})$, so the contribution at order $n+L+p$
+is $-D_0 ALb/(L+1)$. For the odd part one may keep $[-u,u]$
+and replace the upper inner limit by $-u$ at this order.
+Integrating $D_0 B_j t^{n+j-1}$ gives $D_0 ALb/(n+j)$
+as the other coefficient. Higher Taylor terms and the indicated
+endpoint errors gain at least one power. Hence
+\[
+ B(\chi(u))-B(u)
+ =D_0 ALb\left(\frac1{n+L+p-1}-\frac1{L+1}\right)
+          u^{n+L+p}+O(u^{n+L+p+1}).
+\]
+The displayed exponent is even. Composing once more and adding
+doubles this coefficient. Since $\chi(\chi(u))=u+O(u^2)$, the
+divided difference of $B$ at these two arguments starts with
+$ALu^{L-1}$. We obtain
+\begin{equation}\label{eq:upper-iterate}
+ \chi(\chi(u))-u
+   =\frac{-2D_0 b(n+p-2)}{(L+1)(n+L+p-1)}u^{n+p+1}
+                  +O(u^{n+p+2}).
+\end{equation}
+But $D_0=-n\ell'(0)(1+(1/4-m^2)/(4F(Q)^2))$ is positive for
+$m=0$ and negative for large fixed $|m|$. This contradicts the
+common left side. We conclude that $\chi(u)=-u$.
+
+In that case $X=x(q(-u))$ and $Y=l(q(-u))$, so $J=F(H)$
+locally. Under the first extension hypothesis this identity
+continues to $s=0$, contradicting $R>E$. For the second hypothesis
+observe that $W_o(u,-u)=0$ forces $W_o=0$ by its lowest term
+argument above. Evenness transfers the outgoing reference zero
+to the incoming determination. The last paragraph of the proof
+of Proposition~\ref{prop:low-order} now applies, since $x>a$
+on the rest of the outgoing leg.
+\end{proof}
+
+\begin{remark}
+For axial incidence the zero mode is still nonzero by the equatorial
+far field. If $r\ne-u$ as germs, \eqref{eq:upper-iterate}
+applies to every nonzero mode. For each such $m\ne0$ the ratio
+$c_m(a,l(Q))/c_0(a,l(Q))$ must be positive rational and the order
+$L_m$ must be strictly less than $L_0$. In particular this alternative
+requires only finitely many nonzero modes. An axisymmetric field
+does not give the two signs used in the theorem.
+\end{remark}

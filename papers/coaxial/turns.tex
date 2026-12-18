@@ -1,0 +1,97 @@
+\subsection*{Arbitrarily many turns on one excursion}
+
+Fix $n\ge1$. We construct nested analytic walls for which the
+path in \eqref{eq:donor-path} has to visit at least $2n$ distinct
+turns after $t_0$. We count the farthest turn once and ignore
+repeat visits on the return. This comparison keeps the axis and
+equator fixed and uses one donor with return to its first minimum,
+as in Theorem~\ref{thm:main}.
+
+\paragraph{The receiving wall.}
+Keep $\epsilon,a,u,v$ from the preceding examples and write
+$P_*=a+1$, $L_*=a+1/2$. On each of $[1/4,3/4]$ and $[3/2,2]$
+take $4n+1$ equally spaced points, including the endpoints.
+Number each set from $i=0$ to $i=4n$. For $X_A$ at the first set
+of points and for $Y_A$ at the second prescribe critical values
+\[
+ v_0=v_{4n}=a,\qquad v_{2j-1}=P_*\quad(1\le j\le2n),\qquad
+ v_{2j}=L_*\quad(1\le j<2n).
+\]
+Odd indices are maxima, even indices minima. All turns are
+quadratic except the central minimum $i=2n$, which has order four.
+Use no stationary points between consecutive entries.
+Let $X_A$ decrease from eight to the first entry and increase from
+the last to $X_A(1)=P_*$. Require $Y_A>a$ before $3/2$ and after
+$2$, retaining $a<Y_A(u)<P_*$ and $X_A(u)+a<0$.
+
+These prescriptions use the same construction as the preceding
+quartic example. Shrink the neighborhoods of the prescribed
+polynomial germs to keep them disjoint. Use the old quadratic
+model from just before $2$ to $v$. On the intervening monotone
+intervals prescribe the sign of the derivative and adjust its
+integral as before. Between $1$ and $3/2$ keep $Y_A>a$.
+Approximate in $C^4$ with interpolation through order four at
+the squares of all the listed heights and at zero and one.
+Use sixth powers at all nodes in the tail correction. The
+specified derivative signs near each turn persist by the first
+nonzero derivative there. The same estimates give a polynomial
+$P_A\ge6$ on $[-1,0]$, a closed analytic wall and $X_A$ tending
+to infinity with finitely many turns.
+
+The ordered start still fails. Before $3/2$ the child uses the
+ray and the first descent as before. It then follows the two
+lists in step. In increasing local coordinates the arriving
+branch of $w^2=z^2$ or $w^4=z^4$ continues as $w=z$.
+Thus the child passes from $1/4$ to $3/4$ and remains below one
+up to $u$. Further children use only the initial descent or the
+ray. The first visit to $u$ again gives
+$m(t)+m(\phi(t))\le X_A(u)+a<0$.
+
+\paragraph{The donor.}
+Use $H_0$ and $J(s)=\sqrt{1+16s^2}P_B(s^2)$ from the preceding
+example. On $[1/4,3/4]$ prescribe for $X_B$ the first $2n+1$
+entries $v_0,\ldots,v_{2n}$ at equally spaced points, with
+\emph{all} turns quadratic. Before the list decrease from $12/5$.
+After it increase for a short interval and stay above $a$
+thereafter. Use the same smooth model $a+s$ on $[2,4]$, with
+$C^2$ approximation, second order interpolation at the squared
+nodes and zero, and fourth powers in the correction. As before,
+$2<P_B<2.8$ on $[-1/16,0]$, and $J'>0$ at the first positive
+zero of $H_0'$. The real wall still lies strictly inside $A$.
+The comparison starts since $X_B\ge a$ and $Y_B>X_B$ for $s>0$.
+
+As the receiver touches $a$ it switches onto the increasing
+segment. The first $2n-1$ subsequent turns match quadratic with
+quadratic, so the foot crosses each turn. At the central minimum
+the normalized equation is $w^2=z^4$. The arriving branch
+$w=-z^2$ turns back. The remaining list repeats the values in
+reverse order. The foot retraces the path and returns to the
+first descent at the last contact with $a$. This gives
+\eqref{eq:donor-path}, taking $t_*$ just beyond $3/4$.
+In fact one can take the stopping parameter on the initial
+descent above $1/5$ and $t_*<1$. On this strip
+$Y_B\ge a+2H_0(1/5)>12/5$, so no old horizontal center occurs.
+The added projection stays at most $P_*$ if $t_*$ is close
+enough to the last minimum. The restriction to the first part
+can be made just after $2$ and before $u$, since up to $2$
+we have $X_A+a\ge2a-4>0$.
+
+\paragraph{Why the intervening turns are necessary.}
+A donor using $A$ follows both full lists and reaches a different
+minimum at $3/4$. It cannot return to the first minimum.
+For $B$, as in the preceding example, the bounded graph up to
+the first positive zero of $H_0'$ fixes the profile as a function
+of height and prevents exchanging the two roles. Reversing the
+initial descent early cannot lower the minimum. On the side of
+the first minimum towards zero the values stay below $P_*$,
+so the rising receiver must enter the other side to meet its
+first peak. In the original $s$ coordinate recovered by
+$H_0^{-1}$, analytic continuation through each quadratic match
+forces a crossing, even after any odd root change of the
+receiver parameter. Strict monotonicity between the entries
+then forces the next visit. All these heights precede the
+first turn of $H_0$. Each of the $2n$ distinct extrema reached
+this way remains a strict extremum under any nonconstant analytic
+reparametrization visiting it. In particular the first ascent
+test cannot suffice. The quadratic receiving peak cannot satisfy
+\eqref{eq:peak-order} at any even-order donor maximum.

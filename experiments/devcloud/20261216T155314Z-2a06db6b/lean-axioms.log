@@ -1,0 +1,4 @@
+'InverseScattering.MeridianSymbol.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.MeridianSymbol.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.MeridianSymbol.next_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.MeridianSymbol.angular_example' depends on axioms: [propext, Classical.choice, Quot.sound]

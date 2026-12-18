@@ -1,0 +1,159 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=27.5mm]{geometry}
+\usepackage[hypertexnames=false,colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\title{Single-wave uniqueness for sound-soft obstacles\\
+with local analytic equatorial data}
+\ifdefined\PairedComparison
+\ifdefined\DriftingComparison
+\author{Research draft with reversals of the reference ordinate}
+\else
+\author{Research draft with extended axial comparison}
+\fi
+\else
+\author{Research draft}
+\fi
+\date{16 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We compare two smooth three-dimensional obstacles using the full complex
+far field for one axial plane wave. Near their outermost equatorial
+circles the obstacles have analytic bands of revolution. Elsewhere they
+may lack both rotation and reflection symmetry. For unequal radii,
+the larger circle can be replaced by full Taylor data at one
+accessible point, even if that radius is not maximal. For a fixed
+reference obstacle and comparison profile, sufficiently close
+finite Taylor data suffice. We also bound the projected area of
+accessible points near the profile under equality of the data.
+We give sufficient
+conditions on the real continuations of the two complexified meridians.
+One meridian can return to large characteristic abscissae at arbitrary
+speed, or turn infinitely often under a pointwise speed bound,
+an integral condition on the speed or a bound on horizontal displacement.
+\ifdefined\PairedComparison
+The other meridian may return repeatedly to small ordinates after
+arbitrarily high excursions. We continue the transposed field
+alongside the original one to treat these returns.
+\else
+The other can reverse even in virtual height.
+\fi
+The argument uses
+ordered continuations of the circular mean, a sign on vertical lines,
+and a comparison of analytic germs above the folds. The two curves
+can start by different constructions. A pair of contacts at a
+descent minimum can take a zero onto a second branch and back,
+with a contact order test at the peak. An alternative path test permits
+several reversals along a single excursion. Within this test
+strictly nested examples require arbitrarily many turns. A separate first-minimum test works for
+arbitrary incidence,
+including transverse incidence, and permits contact at the minimum
+under an explicit condition on the two orders. For a common first
+minimum at the same virtual height, we give a local obstruction
+when the comparison ordinate approaches the contact from below.
+\ifdefined\UpperContact
+\ifdefined\OneModeContact
+For approach from above, the zeroth angular mode and its complex
+conjugate in the continued coordinates force the comparison onto
+the outgoing reference curve, for every incident direction.
+\ifdefined\HiddenBand
+A section condition on the hidden walls allows both profiles
+to be specified at just two exposed points, even on the same wall.
+\fi
+\else
+For approach from above and nonzero transverse incidence component,
+two angular modes force the comparison onto the outgoing reference
+curve near the minimum.
+\ifdefined\AxialContact
+For axial incidence the same conclusion holds if either obstacle
+lacks global rotational symmetry about the chosen axis.
+\fi
+\fi
+\fi
+After a change of branch, a winding estimate for two angular
+modes allows any finite limiting horizontal projection, even
+with reversals in both coordinates.
+The general smooth single-wave problem remains open in this analysis.
+\end{abstract}
+\setcounter{tocdepth}{1}
+\ifdefined\PairedComparison
+\begingroup
+\renewcommand{\addvspace}[1]{\vskip 3pt\relax}
+\tableofcontents
+\endgroup
+\clearpage
+\else
+\tableofcontents
+\fi
+\input{physical}
+\input{lift}
+\input{energy}
+\input{transport}
+\input{comparison}
+\ifdefined\DriftingComparison
+\input{drifting-comparison}
+\fi
+\input{examples}
+\input{angle}
+\input{contact}
+\ifdefined\UpperContact
+\input{upper-contact}
+\ifdefined\OneModeContact
+\input{one-mode-contact}
+\ifdefined\HiddenBand
+\input{hidden-band}
+\fi
+\fi
+\ifdefined\AxialContact
+\input{axial-contact}
+\fi
+\fi
+\input{return}
+\input{phase}
+
+\paragraph{Research and writing disclosure.}
+OpenAI Codex and collaborating AI agents developed mathematical
+arguments, proposed and tested counterexamples, searched the
+literature, drafted the text and conducted internal proof reviews.
+These reviews are automated. No independent human verification or
+external peer review is claimed. The accompanying Lean results
+check selected implications under stated hypotheses. They do not
+verify the analytic arguments of this paper.
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{BL} C. Borges and J. Lai.
+\href{https://arxiv.org/abs/2005.01541}{Inverse scattering reconstruction of a three dimensional sound-soft axis-symmetric impenetrable object}.
+Inverse Problems 36 (2020), 105005, Theorem 3.1.
+\bibitem{SU} P. Stefanov and G. Uhlmann.
+\href{https://www.math.purdue.edu/~stefanop/publications/obst.pdf}{Local uniqueness for the fixed energy fixed angle inverse problem in obstacle scattering}.
+Proc. Amer. Math. Soc. 132 (2004), 1351--1354.
+\bibitem{HL} H. Liu.
+\href{https://arxiv.org/abs/2408.10132}{Solving Schiffer's problem in inverse scattering theory almost surely}.
+arXiv:2408.10132, Theorem 2.1.
+\bibitem{CK} D. Colton and R. Kress.
+\href{https://num.math.uni-goettingen.de/bibi/preprintserie/preprints/kress/colton-kress-2009.pdf}{Inverse Scattering}.
+G\"ottingen preprint 2009-16, Lemma 2.2 and Theorem 2.6.
+\bibitem{KZ} C. Kenig and Z. Zhao.
+\href{https://arxiv.org/abs/2107.06324}{Expansion of harmonic functions near the boundary of Dini domains}.
+arXiv:2107.06324, Theorem 1.1.
+\bibitem{MN} C. B. Morrey Jr. and L. Nirenberg.
+\href{https://doi.org/10.1002/cpa.3160100204}{On the analyticity of the solutions of linear elliptic systems of partial differential equations}.
+Comm. Pure Appl. Math. 10 (1957), 271--290.
+\bibitem{M} M. K. Venkatesha Murthy.
+\href{https://www.numdam.org/item/ASNSP_1961_3_15_4_355_0.pdf}{A remark on the regularity at the boundary for solutions of elliptic equations}.
+Ann. Scuola Norm. Sup. Pisa (3) 15 (1961), 355--370.
+\bibitem{CCW} A. Carbery, M. Christ and J. Wright.
+\href{https://math.berkeley.edu/~mchrist/Papers/ccw.pdf}{Multidimensional van der Corput and sublevel set estimates}.
+J. Amer. Math. Soc. 12 (1999), 981--1015, Lemma 1.2.
+\end{thebibliography}
+\end{document}

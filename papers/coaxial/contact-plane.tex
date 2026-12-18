@@ -1,0 +1,163 @@
+\subsection{Passing through a characteristic circle}\label{sec:contact-plane}
+
+Here the original source may meet the moving disk. We use the tangent
+space of a continued wall or curve at the contact, without any
+analyticity assumption on the hidden faces.
+
+\begin{proposition}\label{prop:contact-plane}
+Take $T=K_0$ as in Section~\ref{sec:hidden}, in arbitrary coordinates.
+Let $X:S\to\mathbb C^3$ be a holomorphic immersion of a complex
+curve or surface. At a point $u_0$ suppose that in local coordinates
+$X$ is real on the real slice and has the full Taylor series there
+of a smooth parametrization of a curve or patch on an exposed wall.
+Consider a continuous path from $u_0$ in $S$. Along it write
+\[
+ X=A+iB,\qquad (A-y)\cdot B\ge0\quad (y\in T),\qquad
+ C=\{y\in T:(X-y)\cdot(X-y)=0\}.
+\]
+Assume the indicated inequalities and $X(u)\notin T$ for every
+$u$ on the path, including nonreal parameters. Suppose along a
+sequence on the path that
+$R=|A|+|B|\to\infty$ and at least one of the following holds
+on that sequence, with $c>0$ fixed:
+\[
+ |X\cdot X|\ge cR^2,\qquad |d\cdot B|\ge cR,\qquad
+                       |d\cdot B|=o(\log R).
+\]
+If the data agree, then somewhere on the path there are simultaneous
+contacts with
+\begin{equation}\label{eq:balanced-contact}
+       y_*\in\operatorname{conv} C,\qquad
+       (X-y_*)\cdot dX_u=0 .
+\end{equation}
+In particular a single contact cannot give this obstruction on a
+surface with a nonisotropic complex normal at contact. No
+transversality of the physical walls is required.
+\end{proposition}
+
+\begin{proof}
+Assume equality. Use the bounded surface densities on $T$ justified
+after Proposition~\ref{prop:tilt}. As in that proof the germ gives
+$p=V$ on the immersion and on its conjugate reflection, where $V$
+is the same outgoing potential in both identities. The real slice
+is a uniqueness set in the local parameters. The reflected map
+$X^\sharp:\overline S\to\mathbb C^3$ given by
+$X^\sharp(\bar u)=\overline{X(u)}$ has the same initial
+complexified germ in these coordinates. Suppose
+\eqref{eq:balanced-contact} fails everywhere. We prove the two
+identities along the path in the sense of boundary values.
+
+Write $Z_y=(X-y)^2$. At each parameter with contacts there is a
+real tangent vector $w$ of the underlying manifold such that
+\[
+                 \Im\,d Z_y(w)>0\qquad(y\in C).
+\]
+Indeed the compact convex hull of the real covectors $\Im\,dZ_y$,
+$y\in C$, omits zero. Otherwise averaging gives a $y_*$ for which
+the imaginary part of the complex linear form in
+\eqref{eq:balanced-contact} vanishes on all real tangent vectors.
+Testing also on their multiples by $i$ gives the full equation.
+Strict separation gives $w$. The inequality persists for all
+contacts in a small parameter neighborhood by compactness.
+
+On any compact initial path segment take a smooth vector field
+satisfying these inequalities on its image. Use local extensions,
+the zero vector on contact-free neighborhoods and a partition of
+unity, with the field zero near $u_0$. Move the path for a small
+positive time by the flow of this field. Use the square root with
+argument of $Z_y$ in $(-\pi/2,3\pi/2)$. Originally $\Im Z_y\ge0$.
+Near the compact set of incident pairs with $Z_y=0$ the first
+variation of $\Im Z_y$ is uniformly positive. The remaining pairs
+stay a positive distance from the downward imaginary cut. Thus on
+the perturbed path all roots are analytic locally in the parameters,
+uniformly in $y$, and start at the positive root. Use the reflected
+cut and reflected path for the other identity. The identity theorem
+continues both equalities to the perturbed endpoint.
+
+Let the flow time decrease to zero at this fixed endpoint. At any
+contact $B\ne0$, and the two ambient gradients in $y$ of the parts
+of $Z_y$ are perpendicular with common length $2|B|$. On each
+wall one of them gives a local coordinate, uniformly for small
+flow times. Integrating the corresponding component to the power
+$-3/4$ on a whole rectangle shows a uniform $L^{3/2}$ bound for
+$|Z_y|^{-1/2}$ there. The zero set has area zero and the exponentials
+are bounded at this fixed endpoint. Uniform integrability gives
+the two identities with roots in the closed first quadrant and
+their conjugates, respectively. No holomorphic continuation across
+a singular surface integral was assumed.
+
+At the escaping points, if $|X\cdot X|\ge c'R^2$ on a subsequence,
+the product argument of Proposition~\ref{prop:lowered} gives a
+contradiction. Otherwise $X\cdot X=o(R^2)$. Passing to a subsequence,
+$A/R$ and $B/R$ converge to orthogonal vectors of length $1/2$.
+In finitely many surface charts one of the two components of $Z_y$
+then has a coordinate derivative of magnitude at least $c''R$
+and range of length $O(R)$, uniformly on each chart. This follows
+by projecting the two limiting gradients to the tangent plane,
+as in Proposition~\ref{prop:tilt}. Thus the integral of
+$|Z_y|^{-1/2}$ is $O(R^{-1/2})$. All roots have modulus $o(R)$.
+For $|d\cdot B|\ge cR$ one incident modulus exceeds the available
+$\exp(o(R))$ bound. For $|d\cdot B|=o(\log R)$ the original
+potential is $O(R^{-1/2})$ while the incident modulus is at least
+$R^{-o(1)}$. This proves \eqref{eq:balanced-contact}. For a single
+contact the nonzero vector $X-y_*$ is isotropic, proving the last
+assertion.
+\end{proof}
+
+
+\begin{corollary}\label{cor:contact-plane}
+Suppose $T\subset\{z\le0\}$, and use an even real analytic
+curve germ $(h(z),z)$ based at an exposed point, with the same
+wall jet hypothesis as in Proposition~\ref{prop:lowered}.
+Let $H(q)=h(iq)$ continue along $q\ge0$. If the data agree,
+for some $q>0$ the set
+\[
+       C_q=\{v:(v,0)\in T,\ |H(q)-v|=q\}
+\]
+is nonempty and zero is in the convex hull of the numbers
+\[
+                 q-(H(q)-v)\cdot H'(q),\qquad v\in C_q .
+\]
+In particular $|H'(q)|<1$ at all contacts suffices for uniqueness.
+The same conclusion holds if the base point belongs to $T$ but
+the actual curve $(h(z),z)$ consists of exposed wall points for
+all sufficiently small positive real $z$.
+\end{corollary}
+
+\begin{proof}
+On the imaginary axis $H$ is real. Pass to a subsequence with
+$q/(q+|H|)$ convergent. A zero limit gives the quadratic test,
+and for a positive limit use one of the two incident tests according
+to $d_3$. At contact the derivative of $Z_y$ along $q$ is
+$-2(q-(H-v)\cdot H')$. This proves the exposed case.
+
+For the last assertion we justify the beginning of the path.
+Write $z=a+iq$ with $a>0$ and $a,q$ small. Real even analyticity
+gives $|\Im h(z)|\le Caq$. For $y=(v,t)$,
+\[
+ \Im Z_y=2(a-t)q+2(\Re h(z)-v)\cdot\Im h(z).
+\]
+For $v$ near $h(0)$ this is at least $aq$ when $q>0$, and for
+$v$ bounded away from $h(0)$ the real part is positive after
+shrinking the rectangle. At $q=0$ the exposed curve avoids $T$.
+Thus the identity on the real interval continues into this
+rectangle. At a fixed small $q_0>0$, $H'(q_0)=O(q_0)$, so the
+positive variation in the $a$ direction is admissible there.
+Start the perturbed path at $iq_0$ with vector field $\partial_a$
+near this point, and use the rectangle to supply its perturbed
+initial germ. Use its reflection for the second identity.
+The rest of the preceding proof applies unchanged.
+\end{proof}
+
+For example consider just the profile
+\[
+ h_1(z)=a-b+\sqrt{b^2-z^2}+\eta(e^{z^2/b^2}-1),\qquad h_2=0,
+ \quad 0<a<b,\quad 0<2\eta<b.
+\]
+Here $0\le H_1'(q)<1$ by $e^u\ge\sqrt{1+u}$ for $u\ge0$.
+If the original support contains the origin, the cut disk reaches
+it since $H_1(q)-q$ decreases from $a$ to $a-b-\eta$.
+The test does not require monotonicity of the disk family in
+general. For a single highest source point, every simple crossing
+is allowed, in either direction.
+

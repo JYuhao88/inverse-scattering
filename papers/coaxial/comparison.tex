@@ -1,0 +1,298 @@
+\section{Comparison of the two continuations}\label{sec:comparison}
+
+For a parametrized comparison the construction in
+Lemmas~\ref{lem:chains} and~\ref{lem:ray} and
+Proposition~\ref{prop:propagate} has the following precise reading.
+Replace the ordering variable called height there by $s$.
+Replace $X,Y$ by $J-H,J+H$, and every difference of projections
+$2h$ by $2H(s)$. The initial derivatives are still $-1,1$.
+On compact $s$ intervals the gap in successive parameter values
+in a chain is uniform, since a positive diagonal limit would give
+$2H(s)=0$ and near zero the derivative argument is unchanged.
+Thus normalization, the earlier-child property, the bound
+\eqref{eq:child-min}, and propagation on the lower set apply verbatim.
+The ordinary-line criterion uses $Y_B>X_B$ at positive parameters.
+If $Y_B$ tends to infinity while $\sup X_B$ is finite, eventually
+only the ray child is possible, so $s$ itself is a coordinate there
+even if $Y_B$ reverses. The sector estimate uses only the projection
+along a compact arc. In Proposition~\ref{prop:strip} the ordering
+is directly by parameter, without a chain.
+
+\subsection{Continuation along the projected intervals}
+
+On a compact prefix with a common high half-line, record the
+two-variable germ at high $y$, with its horizontal projection.
+Include the incoming ray, oriented from $+\infty$. We compare germs
+only on open overlaps at sufficiently large $y$. Real analyticity in
+the ordinary vertical variable then identifies their values on the
+common vertical interval connected to infinity.
+
+\begin{lemma}\label{lem:route}
+Use paths real analytic in the preceding charts, with horizontal
+projection nowhere locally constant and a common high half-line
+on each compact portion. Split a continued reference path at its
+true reversals of horizontal direction. Use either a finite number of reversals with a last
+increasing piece tending to $+\infty$, or a compact path cut at an
+ordinary point with nonzero projection derivative. In the former case
+assume the initial and final pieces differ on their common high
+horizontal tail. In the latter assume a short final open arc shares
+no germ on an open horizontal interval with any distinct visit of
+the path, including its incoming ray.
+
+After identifying overlapping identical germs the path consists of
+intervals joined at their ends. At each end there is at most one
+distinct neighboring interval. A path can also turn back on the
+same interval. In the first case any other compact continued
+path from the same primary germ stays in these intervals. In the cut
+case it can leave them only after agreeing on an open part of the
+short final arc, arbitrarily close to the cut.
+\end{lemma}
+\begin{proof}
+Use open projected intervals for the monotone pieces. Interior
+stationary points admit odd root coordinates: locally the projection
+is $v+\sigma p^j$ with $j$ odd, $\sigma=\pm1$, by absorbing an analytic
+unit into the parameter. Any two such coordinates refine to the odd
+root of order the least common multiple. Consequently agreement on an
+open subinterval propagates throughout an overlap by the identity
+theorem. Only finitely many charts are needed between any two
+interior points. Merge agreeing pieces by union until no further
+merge is possible. The number of intervals was finite to start with.
+At each merge the resulting germ agrees on the whole overlap, so the
+same argument continues to apply.
+
+At a reversal write $x=v+\sigma p^e$ with $e$ even and $p>0$ on
+the arriving side. If the two pieces remain distinct, the analytic
+field in $p$ has nonzero odd part as a germ in $(p,y)$, since
+otherwise they would have merged. Neither interval can now contain
+$v$ in its interior. Indeed, compare with an odd root of order $j$
+there using $|x-v|=w^D$, $D=\operatorname{lcm}(e,j)$. The first
+germ retains a nonzero odd part since $D/e$ is odd, whereas the
+second becomes even. Equality for positive $w$ is impossible.
+
+At a given end of one interval there is at most one distinct
+neighbor. For two proposed switches with orders $e_1,e_2$, compare
+their common side using $D=\operatorname{lcm}(e_1,e_2)$. At least
+one $D/e_i$ is odd. Equality and nonzero odd parts force both odd.
+Continuation to negative $w$ then identifies the two other sides.
+An even germ at a reversal merely retraces the same interval and
+creates no edge.
+
+The resulting finite graph is connected by construction, with at
+most one edge at each end. In the uncut case two different intervals
+extend to $+\infty$, leaving two ends unavailable for edges.
+In the cut case the last end is free. An interval extending through
+that end would overlap the short final arc on its arriving side,
+as would any switch there. An identification by a chain of merges
+would give the same overlap with an original piece. All contradict
+the hypothesis on distinct visits. The incoming right end is the
+other free end. This includes the possibility of a single interval
+with no edges. Counting ends, a connected graph on $N$ intervals
+needs at least $N-1$ edges and has room for at most $N-1$.
+It is a path, and every remaining end is occupied. The original
+parametrization may backtrack on it.
+
+To follow another path, start on the common incoming interval.
+In an interior odd chart of order $j$, a new contact of order $m$
+has $D/m$ odd for $D=\operatorname{lcm}(j,m)$, so the known side
+determines the other side by signed substitution. At an occupied
+end an odd crossing is impossible by the parity argument. An even
+contact either retraces the known side or makes the unique switch
+just proved. These statements concern the current germ, even when
+other ends have the same numerical projection. A compact new path
+has finitely many turns and meets the finitely many end levels only
+finitely often. On compact interiors one uses the odd charts above.
+Thus only the free finite end can permit departure, and approaching
+it from within requires traversing a subinterval of the final arc.
+\end{proof}
+
+\subsection{The projection bound before a possible failure}
+
+Suppose the data agree. Begin with the reference continuation supplied
+by its chosen start. Proposition~\ref{prop:strip} can use the initial
+descent of $B$ and, for paired switches, the compact segment in
+\eqref{eq:paired-range} or the interval in \eqref{eq:donor-path}.
+These constructions use the primary square
+and the local zeros of $B$, independently of any continuation of
+the comparison path. Each path starts with the same primary germ at
+large $x,y$. No identification of the two low edges is required.
+Fix $M_*$ as in Proposition~\ref{prop:strip}, taking it large enough
+for both paths. In particular it exceeds the full range of every
+second part of a vertical path.
+We claim that on every already continued compact comparison prefix
+\begin{equation}\label{eq:barrier}
+                         U_B\ge\alpha .
+\end{equation}
+Here the prefix may stop before its next geometric cutoff.
+
+In case 1 the last increasing piece differs from the primary germ.
+Otherwise continue the equality down to its large wall ordinates,
+where the last piece vanishes and the primary real part is positive
+by Lemma~\ref{lem:high-growth}. The last piece has ordinary lines by
+Lemma~\ref{lem:ray} or Proposition~\ref{prop:strip}.
+Lemma~\ref{lem:route} gives \eqref{eq:barrier} directly. In any bounded
+range of abscissae the uncut reference uses a compact set of visits,
+and hence has uniform incident dominance at large $y$ by
+Lemma~\ref{lem:sector}.
+
+In case 2, use Proposition~\ref{prop:record-sign} or
+Proposition~\ref{prop:transport-sign}. On arbitrarily late regular
+open arcs there is a fixed $y_0$ such that
+\[
+ \operatorname{sgn}\Re V_A(t,y)=\operatorname{sgn}(y-Y_A(t))
+ \qquad(y\ge y_0).
+\]
+Also at every sufficiently late visit the real part is positive
+strictly above that visit's wall. A late arc cannot agree with a
+distinct late visit at the same projection. At the higher of the
+two ordinates, strict increase of $Y_A$ gives a zero for one and a
+strictly positive value for the other. Against the fixed earlier
+compact piece use Lemma~\ref{lem:sector} at the late zero. On the
+unbounded incoming ray use Lemma~\ref{lem:high-growth} for large
+abscissae, since $Y_A\ge X_A$. Thus every sufficiently late cut of
+this kind meets the hypothesis of Lemma~\ref{lem:route}.
+
+Fix the comparison prefix \emph{before} choosing the cut. Its high
+germs, too, are dominated by the incident term at sufficiently high
+ordinates on bounded projections. The only unbounded part is the
+incoming ray, treated as above. Choose the cut so late that agreement
+on its final arc would give a comparison germ nonzero at the
+reference zero. This argument descends only to the reference foot,
+still in the high region of the fixed prefix. Departure is impossible.
+This proves \eqref{eq:barrier} also in case 2. Bounds pass to
+endpoints by continuity.
+
+If $B$ uses the alternative $\alpha+Y_B>0$, fix any first-visit arc
+and suppose \eqref{eq:lift-P} first fails at $t_*$. Every shorter
+prefix admits the construction on its own lower set. Hence
+$m_B(t_*)\ge\alpha$ by continuity and \eqref{eq:barrier}, also
+including the ray. By \eqref{eq:child-min}, $m_B(\phi(t_*))$ is at
+least the minimum of $Y_B$ on the compact parameter interval,
+strictly greater than $-\alpha$. This excludes the first failure.
+Thus all compact comparison prefixes are available in either
+construction.
+
+\ifdefined\PairedComparison
+\input{paired-comparison}
+\fi
+\subsection{Finding a common arc of zeros}
+
+In case 1 take first geometric visits by $B$ to arbitrarily high
+ordinates above $M_*$. Their vertical lines are ordinary by Lemma~\ref{lem:ray}
+or the strip construction. We may perturb inside these neighborhoods
+to regular open arcs avoiding the finitely many end levels, retaining
+arbitrarily high ordinates. A bounded subsequence of abscissae would
+contradict the uniform dominance on bounded reference projections
+proved above. Thus both coordinates can be taken arbitrarily large.
+There are then only the primary and last increasing intervals.
+The primary cannot vanish and Proposition~\ref{prop:finite-sign}
+on the last interval forces $Y_B=G(X_B)$ on an open arc.
+
+\ifdefined\PairedComparison
+In case 2 with $\sup X_B<\infty$ the common arc is given by
+Proposition~\ref{prop:bounded-comparison}. It remains to consider
+$\sup X_B=\infty$. We now choose a cut to reach the comparison
+zero in ordinary vertical coordinates.
+\begin{enumerate}
+\else
+In case 2 we now fix a cut and force a passage near it. We must
+reach the comparison's own zero in ordinary vertical coordinates.
+\begin{enumerate}
+\item If $\sup X_B<\infty$, then $Y_B\to\infty$ by hypothesis.
+Beyond a fixed parameter all children are on the ray in the ordered
+construction, or all feet above $M_*$ in the strip
+construction. Take the parameter so late that $Y_B>y_0$ as well.
+Fix the earlier compact prefix, then choose a reference cut so late
+that this prefix cannot even agree on the final arc, as in the proof
+of \eqref{eq:barrier}. If the rest never leaves the cut path,
+its unbounded ordinates and bounded projections give zeros in the
+uniform high region of a fixed compact reference atlas, impossible.
+The required agreement therefore occurs after the chosen prefix.
+\fi
+\item If $\sup X_B=\infty$ and $\sup X_A<\infty$, take a first
+regular attainment on the ordered comparison arc of a horizontal
+level larger than $\sup X_A$, $M_*$ and the primary
+positivity threshold. Such levels exist by first-visit consistency
+and by avoiding the critical values on a countable compact exhaustion.
+In the ordered construction the child is on the ray since $Y_B>X_B$
+exceeds all previous wall projections. In the strip construction use
+$Y_B>M_*$. Fix this prefix and then cut far out on $A$.
+Only the primary interval is available near the foot, a contradiction.
+\item If both suprema are infinite, cut at a sufficiently high regular
+first attainment of a horizontal record $R$ by $A$, above $M_*$,
+$y_0$ and the primary threshold.
+A left neighborhood of the cut has the record signs. Before departure
+from this cut path $B$ cannot exceed $R$. Otherwise a first regular
+attainment of a slightly larger level gives a primary zero as in the
+preceding case. Consequently departure is forced by the time $B$
+reaches $R+1$. On the compact comparison prefix to that level the
+part with $X_B\ge R-1$ is away from the initial point and has
+$H\ge d>0$, taking $R-1>E_B$. Shrink the final reference interval to
+$R-\eta<x<R$ with $\eta<\min(1,2d)$. In the passage through this
+interval before departure we have $Y_B=X_B+2H>R$. In the ordered
+construction its child can only be on the ray, since all preceding
+actual projections are at most $R$. In the strip construction its
+ordinate again exceeds $M_*$.
+\end{enumerate}
+In each possible passage the germ agreement continues vertically
+to $Y_B\ge y_0$. The reference sign forces $Y_B=Y_A$ there.
+The same is true in case 1 by the final graph comparison.
+
+\begin{proof}[Conclusion of Theorem~\ref{thm:main}]
+Equality of both coordinates gives $J(s)=F_A(H(s))$ on an open
+interval, with $H(s)<b_A$. Indeed the two coordinates recover height
+and radius by half their difference and half their sum. A regular
+open arc projects to a nontrivial interval of $s$ by nonconstancy.
+Fix an interior meeting parameter $s_*$.
+If $b_A=\infty$, choose $r$ above the maximum of $H$ on $[0,s_*]$.
+Otherwise case 1 gives $F_A(h)\to\infty$ at $b_A$, so choose
+$H(s_*)<r<b_A$ with $F_A(r)>\max_{[0,s_*]}J$.
+If $H$ hits $r$ on this compact interval, take its last hit.
+From there to $s_*$ the identity theorem gives equality throughout,
+contradicting the choice of $r$ at the hit. Hence $H<r$ throughout
+and the identity extends back to $s=0$. In particular $E_A=E_B$.
+Lemma~\ref{lem:contact} finishes the proof with the physical fields.
+\end{proof}
+
+\begin{corollary}[One accessible point on the larger circle]
+\label{cor:one-point}
+In the axial test of Theorem~\ref{thm:main}, assign the roles $A,B$
+in either order to the following obstacles $D,C$.
+Keep the hypotheses on $D$, including its analytic equatorial band.
+For $C$ replace the entire equatorial band and the maximum radius
+requirement by the following data. At one point
+$p=(R,\theta_0,0)$ with $R>E_D$, assume that
+\begin{itemize}
+\item $p$ lies on $\partial C$ and in the closure of the unbounded
+component of the common exterior,
+\item the boundary is locally a smooth radial graph $\rho=g(\theta,z)$
+whose full Taylor series at $(\theta_0,0)$ agrees with that of
+an even real analytic $f_C(z)$ independent of $\theta$.
+\end{itemize}
+Use $E_C=R$ and $f_C$ for the continuation, start and tail
+hypotheses of the assigned role. If these tests hold, the far
+fields differ. In particular, $C$ may extend beyond $R$ at other
+azimuths in the equatorial plane.
+\end{corollary}
+
+\begin{proof}
+Assume equality. Since $R>E_D$, a neighborhood of the full circle
+at $R$ lies in the exterior of $D$. At $p$ a small connected cap on
+the exterior side of $C$ meets the unbounded common component, so
+the two fields agree there. Hence $u_D(g(\theta,z),\theta,z)=0$
+locally. Replacing $g$ by $f_C$ preserves all derivatives at the
+point. The new composition is real analytic, so it vanishes locally
+and then on the entire narrow band by angular continuation.
+This is the same local argument used for arbitrary incidence in
+Section~\ref{sec:angle}.
+
+For both roles now use only the field of $D$. Its primary solution
+on $x,y>E_D$ restricts to $x,y>R$ and is analytic at $(R,R)$.
+The band just obtained supplies both zero traces there by evenness
+of $f_C$. These are precisely the two starting germs of
+Section~\ref{sec:lift}, with a common primary solution on the overlap.
+All estimates using a compact physical source, including the
+continuation from a low characteristic and the outgoing layer
+estimates, use $\partial D$ for both germs. Thus the proof above
+through the equality $E_A=E_B$ applies unchanged, contradicting
+$R>E_D$ before any appeal to Lemma~\ref{lem:contact}.
+\end{proof}

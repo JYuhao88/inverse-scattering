@@ -1,0 +1,5 @@
+import InverseScattering.DipolePressure
+
+#print axioms InverseScattering.DipolePressure.annihilate
+#print axioms InverseScattering.DipolePressure.determinant
+#print axioms InverseScattering.DipolePressure.positiveWeight

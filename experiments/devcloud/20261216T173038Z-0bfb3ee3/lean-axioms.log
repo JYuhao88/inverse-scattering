@@ -1,0 +1,4 @@
+'InverseScattering.InterfaceFlux.slope_identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.InterfaceFlux.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.InterfaceFlux.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.InterfaceFlux.model' depends on axioms: [propext, Classical.choice, Quot.sound]

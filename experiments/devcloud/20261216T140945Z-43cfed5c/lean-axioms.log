@@ -1,0 +1,3 @@
+'InverseScattering.PhysicalJet.nullTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.PhysicalJet.traceSkew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.PhysicalJet.symmetricTraceFree' depends on axioms: [propext, Classical.choice, Quot.sound]

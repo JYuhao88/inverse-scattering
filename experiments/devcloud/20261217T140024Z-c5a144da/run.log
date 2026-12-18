@@ -1,0 +1,7 @@
+Source HEAD f25306b2657aaafd714737b93e3ab6bff9fd50fd plus the synchronized working tree
+VM-208-8-tencentos
+Thu Dec 17 14:00:53 UTC 2026
+python experiments/certify_complex_pair.py
+bits 120 visited 30919 certified leaves 15460 unresolved 0 pending 0 worst [0.99999506729714879845550519357068169 +/- 1.62e-36]
+leaf count by depth [(7, 14), (8, 22), (9, 34), (10, 265), (11, 175), (12, 412), (13, 1279), (14, 633), (15, 1240), (16, 2652), (17, 839), (18, 1716), (19, 2916), (20, 978), (21, 1675), (22, 610)]
+certified normalized volume 1

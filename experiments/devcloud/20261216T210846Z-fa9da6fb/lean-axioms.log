@@ -1,0 +1,4 @@
+'InverseScattering.BranchReturn.displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.BranchReturn.infiniteOrbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.BranchReturn.fullTwist' does not depend on any axioms
+'InverseScattering.BranchReturn.obstruction' depends on axioms: [propext]

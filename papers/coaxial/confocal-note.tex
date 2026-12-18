@@ -1,0 +1,702 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=28mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{tikz}
+\usepackage[hypertexnames=false,colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\newcommand{\R}{\mathbb R}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\Ga}{\Gamma}
+\newcommand{\cl}[1]{\overline{#1}}
+\title{Distinguishing sound-soft obstacles by one plane wave\\
+using local data on confocal quadrics}
+\author{Research draft}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We give sufficient conditions for two smooth obstacles in three
+dimensions to have different complex far fields for a single incident
+plane wave. The reference surfaces are two confocal triaxial ellipsoids
+or two confocal elliptic paraboloids. The first obstacle agrees with
+one surface on a band about a closed curve. The second has the Taylor
+series of the other surface at one accessible point. A condition on a
+single planar or curved section gives the conclusion for every positive
+wavenumber and every direction of incidence. We expand the field on a
+finite annulus in that section and continue the expansion to infinity.
+On compact positive frequency intervals the first obstacle may vary
+between nearby inner and outer offsets, and only a finite jet of the
+second is needed. A further test uses one point at each end when the
+two exterior fields together cover the section.
+\end{abstract}
+
+\section{Geometry and statements}
+
+An obstacle is a bounded connected open set \(D\subset\R^3\) with
+\(C^\infty\) boundary and connected exterior \(X_D=\R^3\setminus\cl D\).
+For \(k>0\) and \(d\in\mathbb S^2\), its total field satisfies
+\[
+ (\Delta+k^2)U_D=0\ \text{in }X_D,\qquad U_D|_{\partial D}=0,\qquad
+ U_D(x)=e^{ikd\cdot x}+U_D^s(x).
+\]
+The scattered field satisfies the Sommerfeld condition. We compare the
+full complex coefficients of \(e^{ik|x|}/|x|\) in the far-field
+expansions of \(U_D^s\) and \(U_C^s\) for the \emph{same} \(k,d\).
+For two obstacles write \(G(D,C)\) for the unbounded component of
+\(X_D\cap X_C\). We call a boundary point accessible if it belongs to
+\(\cl{G(D,C)}\). Equality of the far fields gives \(U_D=U_C\)
+on \(G(D,C)\) by Rellich's lemma and unique continuation
+\cite[Lemma 2.2]{CK}.
+
+Separation in both coordinate systems is classical
+\cite[Table 1 and \S2]{BKM}. For the Whittaker--Hill equations of
+paraboloidal waves see Arscott \cite{Arscott} and Urwin and Arscott
+\cite{UA}. At positive frequency Urwin \cite[Ch.~IV, \S7(ii)]{Urwin}
+derives double orthogonality and writes a formal series with one
+zero boundary. Cohl and Volkmer
+\cite[Theorems 5.3 and 7.3]{CV} prove related product basis results
+for cyclidic harmonics. Sleeman \cite{Sleeman} treats direct
+scattering by a full ellipsoid. Here two local zero bands force
+boundary conditions of every order on a finite cylinder. We use
+these conditions to continue the series and identify it with the
+physical field on a real section. Neither obstacle needs global symmetry.
+
+\subsection*{Two choices of reference surfaces}
+Use any fixed orthonormal frame and origin. In each case the monic
+cubic \(P(l)F(l,x)\), with denominators cleared, has ordered roots
+\(\nu\le\mu\le\lambda\). We use \(E_l=\{x:F(l,x)=0\}\) when \(l\)
+is not a pole. Choose two levels \(\ell_1<\ell_2\).
+
+\paragraph{Ellipsoids.}
+Choose \(a_1<a_2<a_3<\ell_1\) and set
+\[
+ P(l)=\prod_{i=1}^3(l-a_i),\qquad
+ F(l,x)=1-\sum_{i=1}^3\frac{x_i^2}{l-a_i}.
+\]
+Take \(a_1\le\nu_0<a_2\). For \(\nu_0>a_1\) let \(S\) be either
+sheet of the two-sheeted hyperboloid \(E_{\nu_0}\). For
+\(\nu_0=a_1\) take the plane \(x_1=0\). Use only the part with
+\(\lambda>a_3\).
+
+\paragraph{Paraboloids.}
+Choose \(\nu_0<a_1<a_2<\ell_1\) and set
+\[
+ P(l)=(l-a_1)(l-a_2),\qquad
+ F(l,x)=l-2x_3-\sum_{i=1}^2\frac{x_i^2}{l-a_i}.
+\]
+Take \(S=E_{\nu_0}\) with \(\lambda>a_2\). The section opens upwards
+and the two level surfaces open downwards.
+
+In both cases write
+\[
+ \Ga_j=S\cap E_{\ell_j},\qquad
+ \mathcal A=S\cap\{\ell_1<\lambda\le\ell_2\}.
+\]
+The \(\Ga_j\) are smooth simple closed curves. We say the section
+\emph{reaches infinity in} an open set \(X\) if \(\mathcal A\) lies
+in an unbounded connected component of
+\(S\cap X\cap\{\lambda>\ell_1\}\).
+This allows obstructions to individual coordinate rays beyond
+\(\Ga_2\). A band about \(\Ga_j\) is a relatively open neighborhood
+of the whole curve on \(E_{\ell_j}\).
+
+\begin{theorem}[One band and one point]\label{thm:exact}
+For either choice of quadrics suppose that
+\begin{enumerate}
+\item \(\partial D\) agrees with \(E_{\ell_1}\) near \(\Ga_1\),
+with increasing \(\lambda\) pointing out of \(D\).
+\item The section reaches infinity in \(X_D\).
+\item An accessible point \(p_2\in\partial C\cap E_{\ell_2}\)
+belongs to the component of \(E_{\ell_2}\cap X_D\) containing
+\(\Ga_2\). The local graphs of \(\partial C\) and \(E_{\ell_2}\)
+at \(p_2\) have identical Taylor series.
+\end{enumerate}
+Then the far fields differ for every \(k>0\) and every \(d\in\mathbb S^2\).
+The two obstacles need not be nested.
+\end{theorem}
+
+Here and below the Taylor data are geometric. To specify a tolerance,
+fix \(p_j\in E_{\ell_j}\) and a representation
+\[
+ p_j+T_jy+n_jg_j(y),\qquad y\in\R^2\ \text{near }0,
+\]
+with \(T_j\) a linear isometry onto the tangent plane, \(n_j\) a
+unit normal, and \(g_j(0)=0\). For a point \(p'\) on an actual
+boundary require a local graph \(p'+T_jy+n_j h(y)\), \(h(0)=0\),
+in the same directions. Write
+\begin{equation}\label{eq:jet}
+ J_{j,N}(p')=|p'-p_j|+
+       \max_{|\alpha|\le N}|\partial^\alpha(h-g_j)(0)|.
+\end{equation}
+The graph may be defined on an arbitrarily small neighborhood.
+
+\begin{theorem}[Perturbed reference obstacle]\label{thm:perturb}
+Fix an obstacle \(D_0\) satisfying the first two conditions of
+Theorem~\ref{thm:exact} in place of \(D\). Fix \(p_2\) in the component
+of \(E_{\ell_2}\cap X_{D_0}\) containing \(\Ga_2\).
+Given \(0<k_-\le k_+<\infty\), there exist a finite integer \(N\)
+and \(\delta>0\) such that the far fields differ for all
+\(k\in[k_-,k_+]\), all \(d\in\mathbb S^2\), and all obstacles \(D,C\)
+satisfying
+\begin{equation}\label{eq:sandwich}
+ \{x\in D_0:\dist(x,\partial D_0)>\delta\}
+       \subset D\subset\{x:\dist(x,\cl{D_0})<\delta\}
+\end{equation}
+and \(J_{2,N}(p')<\delta\) at some accessible \(p'\in\partial C\).
+\end{theorem}
+
+No uniform curvature bound on \(D\) or diameter bound on \(C\) is
+required. The actual walls need not contain any confocal bands.
+Section~\ref{sec:two}
+gives a two-point version with a different geometric hypothesis.
+
+\section{A field on a section}\label{sec:section}
+
+\begin{proposition}\label{prop:decay}
+Let the section reach infinity in \(X\), and denote the component in
+the definition by \(Y\). Suppose \(U\) solves the Helmholtz equation
+in \(X\) and extends as a real analytic solution to a neighborhood
+of the closed annulus \(\mathcal A\cup\Ga_1\), agreeing with the field
+along \(\mathcal A\). If \(U\) vanishes on a band about each
+\(\Ga_j\), then \(U(x)\to0\) as \(|x|\to\infty\) in \(Y\).
+\end{proposition}
+
+\subsection{Coordinates and the two boundary conditions}
+
+Off the coordinate planes the rational function \(F\) is strictly
+increasing in each pole interval. Its limits at the poles and infinity
+give the following ranges, which extend by continuity to the planes:
+\[
+\begin{array}{c|ccc}
+ &\nu&\mu&\lambda\\ \hline
+ \text{ellipsoids}& [a_1,a_2]&[a_2,a_3]&[a_3,\infty)\\
+ \text{paraboloids}&(-\infty,a_1]&[a_1,a_2]&[a_2,\infty).
+\end{array}
+\]
+Evaluation of the cubic at each pole gives
+\begin{equation}\label{eq:roots}
+ x_i^2=\frac{(\lambda-a_i)(\mu-a_i)(\nu-a_i)}{P'(a_i)}.
+\end{equation}
+In the paraboloidal case this holds for \(i=1,2\), and
+\(2x_3=\lambda+\mu+\nu-a_1-a_2\).
+In the ellipsoidal case \(|x|^2=\lambda+\mu+\nu-a_1-a_2-a_3\).
+In particular \(\lambda\to\infty\) along sequences escaping to infinity
+in \(S\).
+
+Use the variables
+\[
+ ds=\frac{d\lambda}{\sqrt{P(\lambda)}},\qquad
+ dt=\frac{\pm d\mu}{\sqrt{-P(\mu)}},\qquad
+ dv=\frac{\pm d\nu}{\sqrt{P(\nu)}} .
+\]
+The periodic variable \(t\in\mathbb T\) traverses the interval for
+\(\mu\) four times, once in each successive quadrant of \((x_2,x_3)\)
+or \((x_1,x_2)\), respectively. Use \(v\) only near the value \(v_0\)
+of the section. In the planar case it crosses \(x_1=0\).
+At each simple endpoint the corresponding integral is analytic in
+the signed square root of the distance to the endpoint and has
+nonzero derivative in that variable. Formula~\eqref{eq:roots} with
+the signs chosen accordingly gives analytic coordinates through the
+seams. No two roots coincide here. Thus \(S\) on the stated range
+is parametrized by \(s,t\), with the level curves traversed once.
+Put \(s_j=s(\ell_j)\) and \(s_\infty=\lim_{\lambda\to\infty}s(\lambda)\),
+finite for ellipsoids and infinite for paraboloids.
+
+For a root \(l\) the derivative of each coordinate in
+\eqref{eq:roots} is \(x_i/(2(l-a_i))\) away from the seams.
+The remaining derivative for paraboloids is \(1/2\).
+Subtracting two root equations gives orthogonality, and
+\(\partial_l F(l,x)/4\) gives the squared length of the \(l\)
+derivative at a root. The diagonal entries of the metric in \(s,t,v\)
+are consequently
+\[
+ \tfrac14(\lambda-\mu)(\lambda-\nu),\qquad
+ \tfrac14(\lambda-\mu)(\mu-\nu),\qquad
+ \tfrac14(\lambda-\nu)(\mu-\nu).
+\]
+They stay positive across the seams. With \(p(l)=k^2l^2/4\), write
+\[
+ D_\lambda=\partial_s^2+p(\lambda),\quad
+ D_\mu=-\partial_t^2+p(\mu),\quad D_\nu=\partial_v^2+p(\nu).
+\]
+Using the metric in the Laplacian gives
+\begin{equation}\label{eq:pde}
+ (\mu-\nu)D_\lambda U+(\nu-\lambda)D_\mu U
+                      +(\lambda-\mu)D_\nu U=0 .
+\end{equation}
+Indeed, the volume density divided by any diagonal entry is
+independent of the associated variable. The quadratic terms combine
+by the Vandermonde identity.
+
+On \(Z=[s_1,s_2]\times\mathbb T\) introduce
+\[
+ w=\lambda-\mu,\qquad A=w^{-1}(D_\lambda-D_\mu),\qquad
+ B=D_\mu-\mu A .
+\]
+Equation~\eqref{eq:pde} becomes \(D_\nu U=(\nu A+B)U\).
+The identities
+\[
+ [A,\mu]=-w^{-1}[D_\mu,\mu],\qquad
+ [A,D_\mu]=-w^{-1}[D_\mu,\mu]A
+\]
+imply \([A,B]=0\). Thus \(AU\) also solves \eqref{eq:pde}.
+On the open bands at \(s=s_1,s_2\) we have
+\[
+              (\nu-\mu)AU=(D_\nu-D_\mu)U=0,
+\]
+since both derivatives on the right are tangential there. Induction
+gives, for \(f(s,t)=U(s,t,v_0)\),
+\begin{equation}\label{eq:domain}
+                  A^n f|_{\partial Z}=0\qquad(n=0,1,\ldots).
+\end{equation}
+The distinction between a zero on a curve and a zero on a band
+enters at the \(v\)-derivative in this step.
+
+\subsection{Joint expansion on the finite cylinder}
+
+Use \(L=-A\) with Dirichlet conditions in \(s\) in the Hilbert space
+\(L^2(Z,w\,ds\,dt)\). Since
+\[
+ wL=-\partial_s^2-\partial_t^2+p(\mu)-p(\lambda),
+\]
+the Dirichlet form construction gives a self-adjoint operator bounded
+below with compact resolvent. Eigenfunctions are smooth up to both
+boundary circles by elliptic regularity. The eigenvalues \(\Lambda_j\),
+listed with multiplicity, satisfy
+\(1+\max(\Lambda_j,0)\asymp 1+j\). Indeed, after a constant shift,
+the form and mass are comparable to those for the flat cylinder with
+a positive shift. Its sine and Fourier modes give this estimate by
+counting lattice points.
+
+The operator \(B\) preserves each eigenspace. Its differential
+expression commutes with \(L\). On a \(\Lambda\)-eigenfunction it
+acts as \(D_\mu+\Lambda\mu\), which preserves zero boundary values.
+Also \(wB=\lambda D_\mu-\mu D_\lambda\) is symmetric by integration by
+parts. Diagonalize \(B\) in each finite-dimensional eigenspace to
+obtain a real orthonormal basis \(e_j\), with \(B e_j=b_j e_j\).
+Dropping the index, the equations give
+\begin{equation}\label{eq:ode}
+ \begin{aligned}
+ e(s,t)&=\gamma\phi(s)\psi(t),\qquad K(l)=p(l)+\Lambda l-b,\\
+ \phi''+K(\lambda)\phi&=0,\qquad \phi(s_1)=\phi(s_2)=0,\\
+ -\psi''+(p(\mu)+\Lambda\mu)\psi&=b\psi .
+ \end{aligned}
+\end{equation}
+For the product assertion, each fixed \(t\) gives the same radial
+equation with the same left zero value, whose solutions form a
+one-dimensional space. Normalize each factor in unweighted \(L^2\).
+Then \(|\gamma|\) is bounded above and below uniformly since \(w\)
+is bounded above and away from zero.
+
+Integration of the two equations against the corresponding factors
+and the interval Poincar\'e inequality yield
+\[
+ \min_{t\in\mathbb T}\big(p(\mu)+\Lambda\mu\big)
+ \le b\le
+ \max_{\ell_1\le l\le\ell_2}\big(p(l)+\Lambda l\big)
+                      -\frac{\pi^2}{(s_2-s_1)^2}.
+\]
+In particular \(|b_j|\le C N_j^2\), where
+\(N_j=(1+|\Lambda_j|)^{1/2}\). By \eqref{eq:ode} and one-dimensional
+Sobolev embedding the factors and their first derivatives on these
+intervals are bounded by a fixed polynomial in \(N_j\).
+
+Let \(c_j=(f,e_j)_{L^2(w)}\), with the inner product linear in the
+first variable. Analyticity on the closed cylinder gives a fixed
+complex neighborhood where \(f\) and the coefficients of \(L\) are
+holomorphic and bounded. Using \(n\) nested neighborhoods with equal
+loss of width, the Cauchy estimates give
+\[
+ \|L^n f\|_{L^2(w)}\le C^{n+1} n^{2n}\qquad(n\ge1).
+\]
+By \eqref{eq:domain} we may integrate by parts \(n\) times to get
+\(\Lambda_j^n c_j=(L^n f,e_j)_{L^2(w)}\). For large positive
+\(\Lambda_j\) take \(n=\lfloor c\sqrt{\Lambda_j}\rfloor\) with \(c\)
+sufficiently small. Increasing the prefactor for finitely many terms
+gives
+\begin{equation}\label{eq:decay}
+                  |c_j|\le C_0\exp(-c_0 N_j),\qquad c_0>0.
+\end{equation}
+
+\subsection{Radial continuation and decay}
+
+Continue each radial solution to \(s_1\le s<s_\infty\).
+For sufficiently large \(\Lambda_j\), \(K\) is increasing on
+\([\ell_1,\infty)\), and \(K(\ell_2)\ge\pi^2/(s_2-s_1)^2\).
+On \(s\ge s_2\) we then have
+\[
+ \frac{d}{ds}\left(\phi^2+\frac{(\phi')^2}{K}\right)
+              =-\frac{K_s(\phi')^2}{K^2}\le0 .
+\]
+This gives a polynomial bound in \(N_j\) for the high radial modes
+on the entire real interval, and for their first derivatives on every
+compact subinterval.
+
+To check decay for each fixed mode, take \(r=\sqrt\lambda\) for
+ellipsoids at large \(\lambda\), and \(r=\lambda\) for paraboloids.
+Write \(B_0(r)=(dr/ds)^2\), respectively \(P(r^2)/(4r^2)\) and \(P(r)\).
+The radial equation becomes
+\(B_0\phi_{rr}+\tfrac12 B_0'\phi_r+K(\lambda)\phi=0\).
+Thus \(g=B_0^{1/4}\phi\) satisfies, with derivatives in \(r\),
+\[
+ g''+\kappa g=0,\qquad
+ \kappa=\frac{K(\lambda)}{B_0}-\frac{B_0''}{4B_0}
+                           +\frac{3(B_0')^2}{16B_0^2}.
+\]
+For ellipsoids \(B_0\sim r^4/4\) and \(\kappa=k^2+O_j(r^{-2})\).
+For paraboloids \(B_0\sim r^2\) and \(\kappa=k^2/4+O_j(r^{-1})\).
+In both cases \(\kappa\) is rational in \(r\), eventually bounded
+below by a positive constant, and \(\kappa'=O_j(r^{-2})\).
+The derivative of \((g')^2+\kappa g^2\) equals \(\kappa'g^2\).
+Gronwall's inequality bounds this energy at infinity. Consequently
+\(\phi=O_j(\lambda^{-1/2})\) in both cases. This also bounds the
+finitely many low modes omitted from the monotonicity argument.
+
+By \eqref{eq:decay} the continued series \(\sum_j c_j e_j\)
+converges absolutely and uniformly on the whole real half-cylinder
+and tends to zero uniformly in \(t\) as \(\lambda\to\infty\).
+For identification with the field, fix any compact real subinterval
+of \(s_1<s<s_\infty\). In a small complex neighborhood of this
+interval and the real \(t\)-circle, write the two equations
+\eqref{eq:ode} as first order systems using the derivative divided
+by \(N_j\) as second component. Their matrices have norm at most
+\(C N_j\). Integration along imaginary segments from the real points
+bounds the continued product by a polynomial in \(N_j\) times
+\[
+             \exp\big(CN_j(|\Im s|+|\Im t|)\big).
+\]
+Taking a sufficiently narrow tube, \eqref{eq:decay} gives normal
+convergence. Thus the series is real analytic on the open cylinder.
+On its original interior it agrees with the field by the \(L^2\)
+expansion and continuity. Analytic continuation within \(Y\) proves
+Proposition~\ref{prop:decay}. \hfill\(\square\)
+
+\section{From physical data to zero bands}
+
+\begin{proof}[Proof of Theorem~\ref{thm:exact}]
+Suppose the far fields agree. Near \(p_2\) take a small graph
+neighborhood contained in \(X_D\). The exterior side of \(\partial C\)
+there is connected and meets \(G(D,C)\) by accessibility.
+Hence \(U_D\) vanishes on the actual boundary graph. Replacing this
+graph by the graph of \(E_{\ell_2}\) preserves every derivative of
+the composition at \(p_2\). The latter composition is real analytic
+and therefore vanishes locally. Continuing on the indicated component
+of \(E_{\ell_2}\cap X_D\) gives a zero band about \(\Ga_2\).
+
+At \(\Ga_1\) the homogeneous Dirichlet condition on an analytic
+boundary gives analytic regularity up to the wall
+\cite{MN,Murthy}. In analytic local coordinates the convergent Taylor
+series gives an extension across the wall solving the same equation.
+These extensions agree near the curve by uniqueness on the exterior
+side. Proposition~\ref{prop:decay} now gives \(U_D\to0\) along an
+unbounded sequence in the section. This contradicts
+\(|U_D(x)|=1+O(|x|^{-1})\).
+\end{proof}
+
+\begin{lemma}[Convergence between offsets]\label{lem:offset}
+Let \(D_i\) satisfy \eqref{eq:sandwich} with \(\delta_i\to0\),
+and let \((k_i,d_i)\to(k_*,d_*)\), \(k_*>0\). Then
+\(U_{D_i}\to U_{D_0}(\cdot\,;k_*,d_*)\) locally smoothly in \(X_{D_0}\).
+\end{lemma}
+
+\begin{proof}
+Take \(R\) so all the closed obstacles lie in \(B_R\).
+Extend each field by zero inside its obstacle. If their \(L^2(B_{2R})\)
+norms are unbounded, pass to a subsequence with norms tending to
+infinity and divide by these norms. The resulting fields have an
+\(H^1(B_{7R/4})\) bound by testing with a squared cutoff times the
+conjugate solution. The original zero trace justifies both the test
+and extension by zero. Extract a weak \(H^1\), strong \(L^2\) limit
+there. The inner inclusion makes it zero in \(D_0\), and the outer
+inclusion gives the limiting equation and local smooth convergence
+on the exterior part. Its exterior trace on \(\partial D_0\) is zero
+by the common \(H^1\) extension.
+
+On \(|x|=3R/2\) the normalized incident wave tends smoothly to zero.
+The exterior Green formula for the scattered fields, with converging
+Cauchy data on this sphere, gives smooth convergence on compact
+subsets outside it to a radiating solution. In particular we have
+uniform convergence on \(13R/8\le |x|\le2R\). Exterior uniqueness
+forces the limit to vanish everywhere, contradicting unit norm on
+\(B_{2R}\). The original fields are thus bounded in \(L^2(B_{2R})\).
+The same compactness argument now preserves the specified incident
+wave, and uniqueness identifies every subsequential limit.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:perturb}]
+Otherwise take equal-data pairs for \(N=i,\delta=1/i\) and pass
+to converging wavenumbers and incident directions. A fixed ball about
+\(p_2\) eventually lies in every \(X_{D_i}\). At the accessible
+points \(p_i'\to p_2\), the field \(U_{D_i}\) vanishes on the local
+graph of \(\partial C_i\) by the same exterior-side argument as above.
+For any fixed order \(m\), derivatives of this composition at zero
+use only the graph derivatives through order \(m\) and field
+derivatives at \(p_i'\) through order \(m\).
+Lemma~\ref{lem:offset} and \eqref{eq:jet} therefore give zero
+derivatives of the limiting field on the reference graph at every
+order. The two zero bands for \(U_{D_0}\) and the contradiction follow
+as in Theorem~\ref{thm:exact}.
+\end{proof}
+
+\section{One point at each end}\label{sec:two}
+
+Fix \(R>0\) and a connected open set \(\Omega\) containing
+\(\{|x|>R\}\) and \(\mathcal A\cup\Ga_1\). Require the section to
+reach infinity in \(\Omega\). Choose \(p_j\in E_{\ell_j}\cap\Omega\)
+in the component containing \(\Ga_j\). For the actual obstacles assume
+\begin{equation}\label{eq:cover}
+ \cl D\cup\cl C\subset B_R,\qquad
+ \Omega\subset X_D\cup X_C,\qquad
+ \Omega\cap X_D\cap X_C\subset G(D,C).
+\end{equation}
+The last inclusion avoids identifying the physical fields in a
+bounded component of the common exterior.
+
+\begin{theorem}\label{thm:two}
+Choose \(W_j\in\{D,C\}\) independently for the two ends. Suppose
+\eqref{eq:cover} holds and \(p_j'\in\partial W_j\cap\Omega\) are
+accessible. If \(J_{j,N}(p_j')=0\) for both ends and every \(N\),
+the far fields differ for all \(k>0,d\in\mathbb S^2\).
+
+Given a compact positive frequency interval and \(M<\infty\), there
+exist \(N<\infty\) and \(\delta>0\) depending only on this interval,
+\(M\), and the fixed geometry including \(\Omega\), such that the same conclusion holds at
+each \(k,d\) in the stated range for which
+\begin{equation}\label{eq:bound}
+ \|U_D\|_{L^2(B_{2R}\cap X_D)}+\|U_C\|_{L^2(B_{2R}\cap X_C)}
+ \le M,\qquad \max_{j=1,2}J_{j,N}(p'_j)<\delta .
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Under equality of the far fields, \eqref{eq:cover} defines one
+analytic Helmholtz field on \(\Omega\) by using either exterior field
+where defined. Each actual graph in the assertion is locally a zero
+graph of this field. Indeed the other obstacle's exterior contains
+a neighborhood of the point. For full Taylor data the argument in
+Theorem~\ref{thm:exact} gives both zero bands in \(\Omega\), and
+Proposition~\ref{prop:decay} contradicts the incident wave.
+
+For finite jets take a counterexample sequence as in
+Theorem~\ref{thm:perturb}. By \eqref{eq:bound} the combined fields
+are bounded in \(L^2(\Omega\cap B_{2R})\). Interior estimates give
+local smooth subsequential convergence there. The same outer sphere
+formula as in Lemma~\ref{lem:offset} identifies the limit beyond
+that sphere with a unit incident wave plus an outgoing field. The
+finite-order chain rule at each of the two points gives all zero
+derivatives on the two reference graphs in the limit. This gives
+the same contradiction.
+\end{proof}
+
+\begin{lemma}\label{lem:star}
+On a compact positive frequency interval the field bound in
+\eqref{eq:bound} holds uniformly in all directions if each obstacle
+\(W\) satisfies \(\cl W\subset B_R\) and has a point \(a_W\in\cl{B_R}\) with
+\((x-a_W)\cdot\nu_W\ge0\) on its boundary, where \(\nu_W\) points
+out of \(W\). The constant depends only on \(R\) and the interval.
+\end{lemma}
+
+\begin{proof}
+If one norm tends to infinity, divide that field by its norm and
+write \(u\) for the normalized field. As in Lemma~\ref{lem:offset},
+along a subsequence the limit near and outside \(|x|=3R/2\) is
+outgoing. It has zero imaginary flux, since
+\(\Im\int_{|x|=3R/2}\bar u\,\partial_r u=0\) by Green's identity
+at each stage. The radiation condition and Rellich's lemma make
+that limit zero. Thus \(u\) tends to zero smoothly on
+\(13R/8\le |x|\le 2R\).
+
+At the current wavenumber put \(Y=x-a_W\) and
+\[
+ J=2\Re\big((Y\cdot\nabla\bar u)\nabla u\big)
+        -Y(|\nabla u|^2-k^2|u|^2)+\Re(\bar u\nabla u).
+\]
+Differentiation gives \(\operatorname{div}J=2k^2|u|^2\).
+With \(r_*=13R/8\), integration in the fluid gives
+\[
+ 2k^2\int_{B_{r_*}\cap X_W}|u|^2
+ +\int_{\partial W}(Y\cdot\nu_W)|\partial_{\nu_W}u|^2
+     =\int_{|x|=r_*}J\cdot e_r=o(1).
+\]
+The second term is nonnegative and the first stays bounded below by
+a positive constant, a contradiction.
+\end{proof}
+
+\begin{corollary}
+In Theorem~\ref{thm:perturb} assume the sign condition of
+Lemma~\ref{lem:star} for \(D\), with a fixed \(R\) containing the
+outer offset for \(\delta\le1\). The inner inclusion of
+\eqref{eq:sandwich} need hold only in a fixed open neighborhood
+of \(\Ga_1\). The constants may depend on this neighborhood.
+\end{corollary}
+
+\begin{proof}
+Use the uniform bound of Lemma~\ref{lem:star} on the reference
+sequence. The weak \(H^1\) limit of the zero extensions vanishes
+on the inner side of the first band by the local inner inclusion.
+Hence the limiting field on \(X_{D_0}\) has zero trace there.
+Analytic boundary regularity on this band suffices for the proof of
+Theorem~\ref{thm:perturb}. Its trace on the rest of \(\partial D_0\)
+is immaterial.
+\end{proof}
+
+\section{Examples and scope}
+
+\paragraph{Nested obstacles with rapidly varying inner boundary.}
+Use \((a_1,a_2,a_3)=(0,1,2)\), \((\ell_1,\ell_2)=(10,11)\)
+and \(S=\{x_1=0\}\) on the prescribed range. Let \(r_j\) be the
+radial functions of the two ellipsoids. Take \(D_0\) with radial
+function \(r_1\) plus a smooth perturbation supported in a polar cap
+disjoint from \(S\), of size less than half the minimum of
+\(r_2-r_1\). The exterior part of \(S\) beyond \(\Ga_1\) is free.
+Choose \(p_2\in\Ga_2\). Rotate the second ellipsoid by a small angle
+about a line through \(p_2\), and perturb \(D_0\) by an arbitrary
+sufficiently small smooth radial displacement. The positive radial
+gap preserves strict nesting and accessibility. The jet at \(p_2\)
+depends smoothly on the rotation. The signed radial displacement
+controls \eqref{eq:sandwich} since each changed point lies within
+its amplitude of the original boundary. For any prescribed compact
+positive frequency interval Theorem~\ref{thm:perturb} thus applies
+for sufficiently small amplitudes, independently of the oscillation
+rate of the displacement.
+
+\paragraph{Two separate exposed patches.}
+Keep these ellipsoids and section. Take distinct directions
+\(\theta_1,\theta_2\) on the unit circle of the plane \(x_1=0\),
+and put \(p_j=r_j(\theta_j)\theta_j\). Choose smooth cutoffs
+\(0\le\chi_i\le1\) on the sphere, equal to one near \(e_1,\theta_1,
+\theta_2\), respectively for \(i=0,1,2\), with disjoint small
+supports. Use radial graphs
+\[
+ r_D=1+5\chi_0+\chi_1(r_1-1),\qquad
+ r_C=3/2+5.2\chi_0+\chi_2(r_2-3/2).
+\]
+Each marked point is accessible along its radius. Take \(R=9\) and
+\(\Omega=\{|x|>9\}\cup\{|x|>2,\ |x_1|<\eta|x|\}\)
+with \(\eta>0\) small enough to avoid the polar cutoff in the second
+set. In the belt the smaller radius is at most \(3/2\), whereas
+the smallest radius of \(\Ga_1\) is \(\sqrt8\). Radial escape gives
+\eqref{eq:cover}. At the pole both ellipsoids enter both obstacles.
+Neither obstacle supplies a whole band at either indicated curve.
+For any prescribed compact positive frequency interval,
+Theorem~\ref{thm:two} and Lemma~\ref{lem:star} also apply if each
+\(r_j\) in the cutoff formula is replaced by the radial function
+of the ellipsoid after a sufficiently small rotation fixing \(p_j\).
+Indeed both rotated ellipsoids still contain the origin, their
+local graphs vary smoothly, and the smaller radius in the belt
+remains at most \(3/2\).
+The axes of rotation can be chosen so that the new centers differ.
+
+\paragraph{Paraboloidal bands.}
+Take \((\nu_0,a_1,a_2,\ell_1,\ell_2)=(-1,0,1,2,3)\).
+Write \(y=(x_1,x_2)\), \(r=|y|\) and \(z=x_3\). The heights of \(S\)
+and the two end surfaces are
+\[
+ s_0=-1/2+y_1^2/2+y_2^2/4,\quad
+ b_1=1-y_1^2/4-y_2^2/2,\quad
+ b_2=3/2-y_1^2/6-y_2^2/4 .
+\]
+The first curve projects to \(r=\sqrt2\), the second to
+\(y_1^2/3+y_2^2/4=1\). Let \(D\) have bottom \(z=-40\),
+side \(r=6\) and top \(b_1\) up to \(r=3\), changing to \(-1\)
+by \(r=4\) via a smooth convex combination of the two heights.
+Let \(C\) have bottom \(z=-20\), side \(r=11/2\) and top \(b_2\).
+Round the top and bottom edges of each body smoothly within distance
+\(1/10\), trimming inward. Both are smooth obstacles with connected
+exteriors. On \(S\) beyond the first curve we have \(s_0>b_1\),
+and for \(r\ge3\) also \(s_0>-1\). Thus the section reaches
+infinity in \(X_D\). The second curve is accessible vertically from
+above. Yet at \(r=5\) the entire ring of \(E_{\ell_2}\) is inside
+\(D\). The component on that paraboloid containing the accessible
+point is bounded in \(X_D\). Theorem~\ref{thm:exact} uses the
+unbounded path on \(S\) shown in Figure~\ref{fig:section}.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=2.35cm,y=1cm,font=\small]
+  \def\topD{(0,1) parabola (3,-1.25)
+    .. controls (3.18,-1.52) and (3.27,-1.63) .. (3.4,-1.57)
+    .. controls (3.63,-1.45) and (3.7,-1) .. (4,-1) -- (5.14,-1)}
+  \fill[black!9] \topD -- (5.14,-3.03) -- (0,-3.03) -- cycle;
+  \draw[black!65,->] (0,0) -- (5.3,0) node[right] {\(r\)};
+  \draw[black!65,->] (0,-3.1) -- (0,2.7) node[above] {\(z\)};
+  \draw[very thick] \topD;
+  \draw[thick,dashed] (0,1.5) parabola (5.14,-2.9033);
+  \draw[blue!75!black,very thick,->]
+    plot[domain=1.41421356:2.5,samples=48] (\x,{-.5+.5*\x*\x});
+  \draw[densely dotted] (5,-2.6667) -- (5,0) node[above] {\(5\)};
+  \fill (5,-2.6667) circle (1.7pt);
+  \fill (1.41421,.5) circle (2pt) node[below right] {\(\Gamma_1\)};
+  \fill (1.73205,1) circle (2pt) node[above left] {\(\Gamma_2\)};
+  \node[above left,blue!75!black] at (2.37,2.31) {\(S\)};
+  \node at (.51,.59) {\(E_{\ell_1}\)};
+  \node at (.51,1.87) {\(E_{\ell_2}\)};
+  \node at (1.33,-1.77) {\(D\)};
+  \node at (4.53,-.61) {\(\partial D\)};
+\end{tikzpicture}
+\caption{The half-plane \(x_2=0,\ x_1=r\ge0\) near the two bands.
+The dashed paraboloid enters \(D\) before \(r=5\). The blue arc on
+\(S\) runs from \(\Gamma_1\) through \(\Gamma_2\) and escapes above
+both bodies. The transition of the solid top between
+\(r=3\) and \(4\) is schematic.}
+\label{fig:section}
+\end{figure}
+
+\paragraph{Limitations.}
+The finite orders and tolerances follow by compactness and are
+not computed here. The two-point proof needs control of the fields
+on a common open region. The separation argument relies on the
+specific pair of reference quadrics and the choice of the smallest
+root for the transverse variable. It does not settle uniqueness for
+arbitrary smooth obstacles. We make no claim of priority.
+
+\paragraph{AI disclosure.}
+OpenAI Codex and collaborating AI agents developed and reviewed
+the arguments, checked examples, consulted sources and drafted
+the text. This research draft has had no independent human or external
+peer review. Its analytic proofs have not been formally verified.
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{Arscott} F.~M. Arscott.
+\href{https://doi.org/10.1017/S008045410000813X}{The Whittaker-Hill
+equation and the wave equation in paraboloidal co-ordinates}.
+Proc. Roy. Soc. Edinburgh Sect. A 67 (1967), 265--276.
+\bibitem{BKM} C.~P. Boyer, E.~G. Kalnins and W. Miller, Jr.
+\href{https://doi.org/10.1017/S0027763000017165}{Symmetry and
+separation of variables for the Helmholtz and Laplace equations}.
+Nagoya Math. J. 60 (1976), 35--80.
+\bibitem{CV} H.~S. Cohl and H. Volkmer.
+\href{https://arxiv.org/abs/1301.3559}{Separation of variables in an
+asymmetric cyclidic coordinate system}. arXiv:1301.3559 (2013).
+\bibitem{CK} D. Colton and R. Kress.
+\href{https://num.math.uni-goettingen.de/bibi/preprintserie/preprints/kress/colton-kress-2009.pdf}{Inverse Scattering}.
+G\"ottingen preprint 2009-16.
+\bibitem{MN} C.~B. Morrey, Jr. and L. Nirenberg.
+\href{https://doi.org/10.1002/cpa.3160100204}{On the analyticity
+of the solutions of linear elliptic systems of partial differential
+equations}. Comm. Pure Appl. Math. 10 (1957), 271--290.
+\bibitem{Murthy} M.~K. Venkatesha Murthy.
+\href{https://www.numdam.org/item/ASNSP_1961_3_15_4_355_0.pdf}{A
+remark on the regularity at the boundary for solutions of elliptic
+equations}. Ann. Scuola Norm. Sup. Pisa (3) 15 (1961), 355--370.
+\bibitem{Sleeman} B.~D. Sleeman.
+\href{https://doi.org/10.1093/imamat/3.1.4}{The scalar scattering of a
+plane wave by an ellipsoid}. IMA J. Appl. Math. 3 (1967), 4--15.
+\bibitem{Urwin} K.~M. Urwin.
+\href{https://openresearch.surrey.ac.uk/esploro/outputs/doctoral/Paraboloidal-Wave-Functions/99511043302346}{Paraboloidal Wave Functions}.
+PhD thesis, University of Surrey, 1968.
+\bibitem{UA} K.~M. Urwin and F.~M. Arscott.
+\href{https://doi.org/10.1017/S0080454100008530}{Theory of the
+Whittaker Hill equation}. Proc. Roy. Soc. Edinburgh Sect. A 69
+(1970), 28--44.
+\end{thebibliography}
+\end{document}

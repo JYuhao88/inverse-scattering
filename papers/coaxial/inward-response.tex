@@ -1,0 +1,488 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[colorlinks=true,urlcolor=blue,linkcolor=blue,citecolor=blue]{hyperref}
+\hypersetup{pdftitle={Single-wave response to inward changes of a sound-soft obstacle}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Sph}{\mathbb S^2}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\norm}[1]{\left\lVert #1\right\rVert}
+\newcommand{\eps}{\varepsilon}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[1]
+\title{Single-wave response to inward changes\\of a sound-soft obstacle}
+\author{Research draft for independent review}
+\date{18 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We compare a fixed smooth obstacle in three dimensions with an arbitrary
+smooth obstacle contained in it. For small lost volume, the change in the
+complex far field is at most linear in that volume. A lower bound integrates
+the clearance from the smaller obstacle against the squared physical normal
+derivative on the original wall. We also construct a positive measure on that
+wall which predicts the leading response for all incident and observation
+directions. Its definition uses a single coercive problem independent of the
+frequency. The estimates are uniform on compact positive frequency bands and
+allow deep narrow cavities. A second lower bound extends through the
+first possible resonance by balancing the positive and negative parts
+of one real projection.
+\end{abstract}
+
+\section{The experiment and the bounds}
+Let $K$ be a fixed bounded smooth domain in $\R^3$ with connected exterior.
+Let $I\subset K$ have the same qualitative properties. We allow the boundaries
+to meet. Write $\Gamma=\partial K$, and fix a ball $B$ centered at zero containing $\bar K$ in
+its interior. For $J=I,K$, let $U_J$ be the total field for the incident wave
+$p_d(x)=\exp(\ii k d\cdot x)$, $d\in\Sph$. It solves the exterior Helmholtz
+equation with zero boundary value. The scattered wave is outgoing and its
+leading term is $A_J(\omega,d)e^{\ii k r}/r$, $x=r\omega$. We use standard
+exterior Dirichlet theory as in \cite{CK}. Extend the total fields by zero
+and set
+\[
+ \eps=|K\setminus I|,\qquad \rho(x)=\dist(x,\bar I),\qquad
+ q_d=\partial_{\nu_K}U_K(\cdot,d)|_{\Gamma,+},\qquad F=A_I-A_K .
+\]
+Here $\nu_K$ points into the fluid. All constants may depend on $B,K$ and
+$0<k_0\le k\le k_1$. No uniform chart, curvature or resolvent bound is assumed
+for $I$. Define a complex scalar from one incident direction by
+\[
+ J_d=4\pi F(d,d)-2\ii k\int_{\Sph} F(\omega,d)\overline{A_K(\omega,d)}
+                 \,\dd\omega .
+\]
+
+\begin{theorem}\label{main}
+For sufficiently small $\eps$, uniformly in $k,d$,
+\begin{equation}\label{bounds}
+ \int_\Gamma \rho |q_d|^2\,\dd S
+ \ \lesssim\ \re J_d
+ \ \lesssim\ \|F(\cdot,d)\|_\infty
+ \ \lesssim\ \eps .
+\end{equation}
+Moreover $\re J_d$ is comparable to
+$\|U_I(\cdot,d)-U_K(\cdot,d)\|_{H^1(B)}^2$.
+\end{theorem}
+
+The upper bound concerns volume lost in any part of $K$. The lower bound
+only sees the distance from the original wall and gives less weight where
+the physical normal derivative is small. A distinct $I$ leaves some open
+patch of $\Gamma$ at positive distance, since its exterior is connected.
+Boundary Cauchy uniqueness makes the integral strictly positive.
+For sufficiently small volume the qualitative conclusion already follows
+from the Dirichlet eigenvalue bound on a discrepancy region. Our interest
+is in the size and angular dependence of the response. General single-wave
+uniqueness remains open in this study.
+
+Shape differentiability gives stability under controlled changes of boundary
+parametrization \cite{DFMV}. For a recent analysis using star-shaped
+parametrizations see \cite{KS}. Our test space below accommodates a change
+in topology. In particular, we do not assume a map deforming $K$ into $I$.
+
+\section{A coercive problem on the smaller obstacle}
+Write $V=\{w\in H^1(B): w=0\ \text{a.e.\ in }I\}$. Use the complex bilinear
+form
+\[
+ b(w,z)=\int_B(\nabla w\cdot\nabla z+wz),\qquad
+ \|w\|^2=b(w,\bar w).
+\]
+For smooth complex $q$ on $\Gamma$, define $R q\in V$ by
+$b(Rq,z)=\int_\Gamma qz\,\dd S$ for all $z\in V$. The Riesz theorem gives
+existence and uniqueness. Put
+\[
+ D(q)=\|Rq\|^2,\quad \zeta=R1,\quad
+ \dd\mu=\zeta|_{\Gamma}\,\dd S,\quad m=\mu(\Gamma)=D(1).
+\]
+Testing with the negative part shows $\zeta\ge0$. This construction uses
+only $B,K,I$. In particular, it makes no choice of incident direction.
+
+\begin{theorem}\label{measure}
+As $\eps\to0$, with uniform error constants,
+\begin{align}
+ J_d &=D(q_d)+O(\eps^{2/3}D(q_d)),                                   \label{response}\\
+ 4\pi F(\omega,d)&=\int_\Gamma q_d q_{-\omega}\,\dd\mu
+                             + O(\eps^{2/3}m),\qquad m\lesssim\eps.  \label{positive}
+\end{align}
+The first formula is relative to the load actually used. The second has
+an absolute error on the scale of $m$ and permits cancellation.
+\end{theorem}
+
+\begin{lemma}\label{small}
+Every $w\in V$ satisfies
+\begin{equation}\label{trace}
+ \|w\|_{L^1(\Gamma)}\lesssim\sqrt{\eps}\|w\|,\qquad
+ \|w\|_{L^{4/3}(\Gamma)}+\|w\|_{L^2(K)}
+                   \lesssim\eps^{1/3}\|w\|.
+\end{equation}
+If $w=Rq$ or $w=v=U_I(\cdot,d)-U_K(\cdot,d)$, then
+\begin{equation}\label{smallL}
+       \|w\|_{L^2(B)}+\|w\|_{H^{1/2}(\partial B)}
+                         \lesssim\eps^{1/3}\|w\|.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Integrate the divergence of $|w|X$ on $K$ for a fixed smooth extension
+$X$ of $\nu_K$. The integrand vanishes almost everywhere on $I$, so
+Cauchy--Schwarz gives the first bound. Interpolate with the fixed trace
+bound in $L^4(\Gamma)$ and use the volume embedding into $L^6(B)$.
+
+On the fixed region $B\setminus\bar K$, $Rq$ solves $(-\Delta+1)w=0$
+with homogeneous outer Neumann condition. For $v$ the equation is
+$(-\Delta-k^2)w=0$ with the outgoing spherical boundary condition.
+In either case the exterior $L^2$ norm is bounded by a constant times
+$\|w\|_{L^{4/3}(\Gamma)}$. Indeed, for an arbitrary $L^2$ right hand
+side of norm one, solve the corresponding inhomogeneous problem with
+zero inner Dirichlet data. For the wave problem extend the source by
+zero outside $B$ and take the outgoing solution. Its local $H^1$ bound
+is uniform by invertibility of the truncated problem and continuity on
+the compact frequency band. Local $H^2$ regularity up to $\Gamma$ bounds
+the inner normal derivative in $H^{1/2}(\Gamma)\subset L^4(\Gamma)$.
+Bilinear Green's identity gives the assertion by duality, since the two
+outer conditions cancel in each case. Regularity near the outer sphere
+gives the trace estimate for the Neumann problem. For the outgoing problem
+one can first place the source in a slightly larger ball in the same
+duality argument, then use interior regularity at $\partial B$.
+\end{proof}
+
+\section{From one outgoing wave to a positive measure}
+Let $T$ be the outgoing Dirichlet-to-Neumann map on $\partial B$, and use
+the symmetric bilinear form
+\[
+ a(w,z)=\int_B(\nabla w\cdot\nabla z-k^2wz)-\langle Tw,z\rangle_{\partial B}.
+\]
+Here the last pairing is bilinear. Symmetry follows from Green's identity
+for two outgoing solutions. The map $T:H^{1/2}\to H^{-1/2}$ is bounded
+uniformly in the band. Direct integration gives
+\begin{equation}\label{a}
+ a(v,z)=b(Rq_d,z)\quad(z\in V),\qquad
+ 4\pi F(\omega,d)=\int_\Gamma vq_{-\omega},\qquad
+ J_d=\int_\Gamma v\bar q_d .
+\end{equation}
+Surface integrals use the induced area measure. For the first identity the
+incident terms cancel and the test trace on $\partial I$ vanishes. For
+the remaining two use Green's identity outside $K$, pairing $v$ with
+$U_K(\cdot,-\omega)$ and $\bar U_K(\cdot,d)$ respectively. The outer
+flux $\int(w\partial_r v-v\partial_r w)$ for $w=p_{-\omega}$ tends to
+$-4\pi F(\omega,d)$ by the outgoing representation. Two outgoing fields
+give zero, while $w$ equal to the conjugate scattered field of $K$ gives
+$2\ii k\int F\bar A_K$. These signs use the normal pointing out of $K$.
+
+\begin{proof}[Proof of Theorem \ref{measure}]
+Set $c=b-a$. Lemma \ref{small} implies
+\[
+ \|v-Rq_d\|\lesssim\eps^{1/3}\|v\|,\qquad
+ |c(v,Rr)|\lesssim\eps^{2/3}\|v\|D(r)^{1/2}.
+\]
+For the first estimate test $b(v-Rq_d,z)=c(v,z)$ against an arbitrary
+unit vector in $V$. Thus $\|v\|\asymp D(q_d)^{1/2}$. Since $b$ has real coefficients, $R(\bar q_d)=\overline{Rq_d}$.
+Taking $r=\bar q_d$ in the second estimate proves \eqref{response}. For $r=q_{-\omega}$
+it gives
+\begin{equation}\label{first}
+  4\pi F(\omega,d)=b(Rq_d,Rr)
+         +O\big(\eps^{2/3}D(q_d)^{1/2}D(r)^{1/2}\big).
+\end{equation}
+
+For any of these loads take smooth extensions $q,r$ compactly supported
+in $B$, uniformly bounded through order two by fixed-wall regularity.
+Multiplication by $q$ is bounded on $V$, so
+$D(q)\lesssim D(1)=m\lesssim\eps$ by \eqref{trace}. Put $E_q=Rq-q\zeta$.
+Subtracting the two weak equations gives
+\[
+ b(E_q,z)=-\int_B\zeta(2\nabla q\cdot\nabla z+z\Delta q).
+\]
+In particular $\|E_q\|\lesssim\|\zeta\|_{L^2(B)}$. Expanding both products
+and using $b(\zeta,qr\zeta)=\int_\Gamma qr\,\dd\mu$ gives the exact identity
+\begin{equation}\label{commute}
+ b(Rq,Rr)=\int_\Gamma qr\,\dd\mu
+            -\int_B\zeta^2\nabla q\cdot\nabla r+b(E_q,E_r).
+\end{equation}
+Equations \eqref{smallL}, \eqref{first} and \eqref{commute} prove
+\eqref{positive}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem \ref{main}]
+The upper bounds and norm comparison follow from \eqref{a} and
+Theorem \ref{measure}. For the lower bound, write $q=q_d$. There are
+uniform constants such that for small surface disks $D_s(x)$ on $\Gamma$,
+\begin{equation}\label{disk}
+ s^2|\nabla_\Gamma q(x)|^2
+ \ \lesssim\ \frac{1}{|D_s(x)|}\int_{D_s(x)}|q|^2 .
+\end{equation}
+Indeed, no $q$ vanishes to infinite order at a wall point. Otherwise the
+equation in normal coordinates and the zero trace would force all jets of
+$U_K$ there to vanish. The real part lifted to four dimensions by
+$\exp(kt)$ is harmonic, nontrivial by its incident wave, and has zero
+trace on the smooth cylindrical boundary. The local boundary expansion
+of Kenig and Zhao \cite[Theorem 1.1]{KZ} precludes infinite order. Their
+Dini graph hypothesis holds after shrinking the chart, and the local
+frequency is finite at a fixed sufficiently small scale. In particular
+the spherical boundary mass in the frequency quotient cannot vanish,
+by uniqueness for the harmonic Dirichlet problem on the cut ball.
+
+Compactness in $(x,k,d)$ now gives an integer $M$ such that the sum of
+magnitudes of the tangential jets through order $M$ has a uniform positive
+lower bound in a finite atlas. Scale the chart by $s$ and divide by
+$\sum_{j=0}^M s^j|D^j q(x)|$. The Taylor polynomial has coefficient norm
+comparable to one, and the remainder is $O(s)$ in $C^1$. Finite-dimensional
+norm equivalence on a disk gives \eqref{disk}, and also a uniform lower
+bound $c s^{2M}$ for the average there.
+
+Small $\eps$ implies $\|\rho\|_{L^\infty(\Gamma)}\lesssim\eps^{1/3}$ by
+the uniform interior volume density of $K$. In a fixed normal collar use
+the test function
+\[
+          z(x+t\nu_K(x))=\bar q(x)(\rho(x)-2|t|)_+
+\]
+and set it to zero elsewhere. This belongs to $V$ by the choice of
+$\rho$, and $\rho$ is 1-Lipschitz. Thus
+\[
+  \|z\|^2\lesssim\int_\Gamma \rho |q|^2+\int_\Gamma\rho^3|\nabla_\Gamma q|^2
+            \lesssim\int_\Gamma \rho |q|^2 .
+\]
+For the last inequality apply \eqref{disk} with $s=\rho(x)/4$ wherever
+$\rho>0$. Interchanging integrals works since $\rho(y)\asymp\rho(x)$
+on each disk and all possible centers for $y$ lie within $C\rho(y)$
+of it. Testing $Rq$ against $z$ proves the first bound of \eqref{bounds}.
+In fact, taking a disk at a maximum point gives
+$\re J_d\gtrsim\|\rho\|_{L^\infty(\Gamma)}^{2M+3}$.
+\end{proof}
+
+\section{A smaller error for a cavity with a narrow opening}
+
+When the lost volume stays small but does not decrease, the mass $m$
+can still tend to zero. In that regime the following version of
+\eqref{positive} retains a relative gain on the scale of $m$.
+
+\begin{corollary}\label{mass}
+There is an $\eps_0>0$ such that, for every $\eps\le\eps_0$,
+\[
+  \sup_{\omega,d}\left|4\pi F(\omega,d)-
+       \int_\Gamma q_d q_{-\omega}\,\dd\mu\right|\lesssim m^{5/3}.
+\]
+\end{corollary}
+
+\begin{proof}
+First, $\|w\|\lesssim\sup_{\|z\|=1,z\in V}|a(w,z)|$ on $V$ uniformly
+for sufficiently small $\eps$. Otherwise take $\eps_j\to0$ and unit
+vectors with residual tending to zero. A weak $H^1$ limit, strong in
+$L^2$, vanishes in $K$ by \eqref{trace}. Every $H^1(B)$ test zero in
+$K$ belongs to all the test spaces. Passing to the limit, also taking
+a subsequence in $k$, gives the homogeneous outgoing Dirichlet problem
+outside $K$. The limit is zero. The real part of $T$ is nonpositive
+on a sphere, as follows from the spherical Hankel expansion, so testing
+against the conjugate vectors contradicts the normalization.
+
+The trace of $\zeta$ has $L^1$ norm $m$ and $L^4$ norm $O(\sqrt m)$.
+Interpolation bounds its $L^{4/3}$ norm by $C m^{5/6}$. In $K$,
+$\zeta$ is bounded above by the solution of $(-\Delta+1)w=0$ in the
+whole of $K$ with this trace, by positivity and comparison on
+$K\setminus\bar I$. Equivalently test with the positive part of their
+difference, extended by zero. The fixed-domain duality argument of
+Lemma \ref{small} on both sides gives $\|\zeta\|_{L^2(B)}\lesssim m^{5/6}$.
+Testing positive parts also gives $|Rq|\lesssim\zeta$ for all the loads
+above, separately for both real components. Regularity in a collar of
+$\partial B$ bounds their $H^{1/2}$ traces by $C m^{5/6}$.
+
+Now $a(v-Rq_d,z)=c(Rq_d,z)$, so uniform invertibility gives
+$\|v-Rq_d\|\lesssim m^{5/6}$. Both the $L^2$ norm and outer trace of
+$v$ are then $O(m^{5/6})$. Consequently $c(v,Rr)=O(m^{5/3})$, and
+the same error bound follows in \eqref{commute}.
+\end{proof}
+
+For example take $K$ to be a ball and fix a small concentric cavity.
+Connect it to the exterior by a round radial tube of radius $\tau$ and
+remove an outer layer of thickness $\tau$. Smooth the two tube junctions
+within distance $O(\tau)$ of their rims, keeping the passage open. The
+remaining body and its exterior are connected. The cavity radius may be
+adjusted continuously to keep the lost volume fixed at any sufficiently
+small prescribed value. Indeed the volume removed in addition to the
+cavity is $O(\tau)$ uniformly over a fixed small interval of radii, and
+one can use the same scaled rounding profiles throughout that interval.
+
+Outside an $O(\tau)$-radius patch, normal integration up to the first
+zero on the inner wall bounds the $L^1(\Gamma)$ norm of a unit test
+$z\in V$ there by $C\sqrt{\tau}$. On the patch itself the fixed $L^4$
+trace bound gives $O(\tau^{3/2})$. Thus $m=O(\tau)$ and
+$\|F\|_\infty\to0$. This rules out a positive lower bound based only
+on the volume lost, even for strict containment.
+
+\section{A lower bound that allows a first resonance}\label{large}
+We now drop the perturbative assumption. The following estimate uses
+the forward response, the backward direction and the same inner product
+as in $J_d$. All come from a single incident direction. Write
+\[
+ \mathcal E_d=\operatorname{Im}J_d+
+       \big(\re J_d+4\pi |F(-d,d)|\big)_+,\qquad
+ q_\theta=\re(e^{\ii\theta}q_d).
+\]
+The optical theorem for the two obstacles gives
+$\operatorname{Im}J_d=k\|F(\cdot,d)\|_{L^2(\Sph)}^2$.
+
+\begin{theorem}\label{two}
+Fix $\sigma>0$. Suppose $k^3|K\setminus I|\le 8\pi^4/3-\sigma$.
+There is a constant depending only on $K,B$, the frequency band and
+$\sigma$ such that
+\begin{equation}\label{twoestimate}
+ \min_{\theta\in\R}\int_\Gamma \rho |q_\theta|^2\,\dd S
+       \ \lesssim\ \mathcal E_d
+       \ \lesssim\ \|F(\cdot,d)\|_\infty .
+\end{equation}
+The left side is the smaller eigenvalue of the real two-by-two Gram
+matrix for $\re q_d,\operatorname{Im}q_d$ with weight $\rho$. For
+some uniform finite $M_*$ it dominates a positive constant times
+$\|\rho\|_\infty^{2M_*+3}$.
+\end{theorem}
+
+The volume bound permits more than one ball of radius $\pi/k$ by volume.
+The first Dirichlet frequency of the discrepancy can therefore coincide
+with $k$. No distance from its spectrum enters the constant.
+
+\begin{proof}
+Choose a real phase $\theta$ so that $w=\re(e^{\ii\theta}v)$ satisfies
+\[
+             \int_K (w_+)^2=\int_K (w_-)^2 .
+\]
+The difference is continuous and changes sign under $\theta\mapsto
+\theta+\pi$. Write $H=\|w\|$. From \eqref{a} we have
+\begin{equation}\label{scalar}
+ 2\int_\Gamma wq_\theta
+    =\re\left(J_d+4\pi e^{2\ii\theta}F(-d,d)\right).
+\end{equation}
+A real part of an outgoing wave has an incoming component. To retain
+this component set
+\[
+ g(\xi)=-\frac{\ii k}{4\pi}e^{-\ii\theta}\overline{F(-\xi,d)},
+ \qquad P(x)=\int_{\Sph}g(\xi)e^{\ii k\xi\cdot x}\,\dd\xi .
+\]
+The incoming coefficient of $P$ is $-2\pi g(-\omega)/(\ii k)$, by the
+two stationary points on the sphere. Thus $w-P$ is outgoing outside
+$K$ and its far field has $L^2$ norm at most $C\sqrt{\mathcal E_d}$.
+The same bound holds for $P$ and its first derivatives on bounded sets,
+directly by Cauchy--Schwarz. In particular, for $z\in V$,
+\begin{equation}\label{mismatch}
+ a(w,z)=\int_\Gamma q_\theta z+
+       \langle(\partial_r-T)P,z\rangle_{\partial B},\qquad
+ |\langle(\partial_r-T)P,z\rangle|\lesssim\sqrt{\mathcal E_d}\|z\|.
+\end{equation}
+Here the sphere is centered at the origin. The decomposition only
+requires smoothness of the far field for each individual pair. Uniform
+bounds on its angular derivatives are unnecessary.
+
+We claim $H^2\lesssim\mathcal E_d$. Otherwise take a sequence with
+$H>0$ and $\mathcal E_d/H^2\to0$. Pass to $k\to k_*$ and a weak $H^1(B)$,
+strong $L^2(B)$ limit $W$ of $w/H$. The limit is zero outside $K$.
+Indeed, on a fixed annulus about the outer sphere the outgoing field
+$(w-P)/H$ has far field tending to zero. Each fixed spherical harmonic
+coefficient tends to zero there by its outgoing Hankel formula at positive
+frequency. This identifies the weak limit on the interior part of the
+annulus without any uniform bound on high orders. Unique continuation
+applies throughout the connected exterior of $K$.
+
+Taking real parts in \eqref{mismatch} with $z=w$ and using
+\eqref{scalar} and the sign of the spherical map gives
+\[
+ \|\nabla(w/H)\|_{L^2(B)}^2
+     \le k^2\|w/H\|_{L^2(B)}^2+o(1).
+\]
+Consequently $W\ne0$, $W|_K\in H^1_0(K)$ and
+$\|\nabla W\|_2^2\le k_*^2\|W\|_2^2$. The positive and negative parts
+of $W$ have equal nonzero squared norms. After passage to almost
+everywhere convergence, the volumes $s_+,s_-$ of their nonzero sets
+satisfy $s_++s_-\le(8\pi^4/3-\sigma)/k_*^3$, since every $w$ vanishes
+in the corresponding $I$. By spherical rearrangement applied separately
+to both signs, and convexity,
+\[
+ \frac{\|\nabla W\|_2^2}{\|W\|_2^2}
+ \ \ge\ \frac{\Lambda(s_+)+\Lambda(s_-)}2
+ \ \ge\ \Lambda((s_++s_-)/2)>k_*^2,\qquad
+ \Lambda(s)=\pi^2\left(\frac{4\pi}{3s}\right)^{2/3}.
+\]
+This contradiction proves the claim.
+
+Equation \eqref{mismatch} gives $D(q_\theta)\lesssim\mathcal E_d$.
+The collar argument in Theorem \ref{main} applies to real phases as
+well, uniformly by compactness and the nonzero real incident wave at
+infinity. For large clearance replace $\rho$ in the test by
+$\min(\rho,r_0)$ with a fixed small $r_0$. It is comparable to $\rho$
+since $K$ is bounded. The disk estimate with the uniform order $M_*$
+finishes the proof.
+\end{proof}
+
+The proof uses only the upper bound $\int_\Gamma w q_\theta\le
+\mathcal E_d/2$ in \eqref{scalar}. In particular the sign in the
+definition of $\mathcal E_d$ matters.
+
+\subsection*{A geometric refinement}
+For $0<s\le |K|$, let $\lambda(K,s)$ be the infimum of the larger of
+the two Dirichlet energies of nonnegative $u_1,u_2\in H^1_0(K)$ with
+unit $L^2$ norms, disjoint nonzero sets up to null sets, and combined
+nonzero volume at most $s$. Weak compactness and almost everywhere
+convergence give attainment. The estimate \eqref{twoestimate} holds
+for $|K\setminus I|\le s$ whenever $\lambda(K,s)\ge k^2+\delta$
+for a fixed $\delta>0$.
+
+Indeed, choose the phase so that $Q(w_+)=Q(w_-)$, where
+\[
+       Q(t)=\int_B \big(|\nabla t|^2-(k^2+\delta/2)|t|^2\big).
+\]
+Truncation is continuous in $H^1$ and the difference of the two values
+is antiperiodic. The normalized sequence in the proof has $L^2$ norm
+bounded below, hence both normalized parts have $Q$ bounded above
+by the same strictly negative constant. Their limits are nonzero,
+and each Rayleigh quotient is at most $k_*^2+\delta/2$. This contradicts
+the defining infimum. The criterion includes a strict gap below the
+second Dirichlet eigenvalue of $K$ by the two-dimensional minimum
+principle.
+
+At $s=8\pi^4/(3k^3)\le |K|$, equality $\lambda(K,s)=k^2$ would require
+two disjoint open balls of radius $\pi/k$ in $K$ by the equality case
+of the Faber--Krahn inequality applied to the minimizers. To use this
+for Sobolev nonzero sets, approximate each nonnegative minimizer by
+smooth functions in $H^1_0(K)$, then truncate at small positive regular
+levels. Along a diagonal the truncations converge in $H^1$ and their
+positive sets converge in measure to the nonzero set. Indeed one may
+first fix a level with a null level set and then decrease it to zero.
+The quantitative inequality in \cite[Main Theorem]{BDV} forces these
+open sets to converge in measure to balls up to translations, which
+remain bounded since the sets lie inside $K$. Smoothness of
+$K$ promotes containment up to null sets to containment of the open
+balls. If no such packing exists the strict gap persists for slightly
+larger $s$ when available, by the same compactness argument along
+$s_j\downarrow s$. No criterion here excludes two low energy modes
+in a general large discrepancy region.
+
+\paragraph{Scope and provenance.}
+These estimates use the original plane wave and the complete complex
+far field. The comparison waves in the proof represent observation
+directions by reciprocity. They require no further measurements.
+AI systems contributed to the mathematical arguments, counterexamples,
+internal checks and writing. This draft has not been independently
+peer reviewed or formally verified.
+
+\begin{thebibliography}{9}
+\bibitem{BDV} L. Brasco, G. De Philippis and B. Velichkov.
+\href{https://arxiv.org/abs/1306.0392}{Faber--Krahn inequalities
+in sharp quantitative form}.
+\bibitem{CK} D. Colton and R. Kress.
+\textit{Inverse Acoustic and Electromagnetic Scattering Theory}.
+Fourth edition, Springer, 2019, Chapters 2--3.
+\bibitem{DFMV} R. Djellouli, C. Farhat, J. Mandel and P. Van\v ek.
+\href{https://doi.org/10.1093/imamat/63.1.51}{Continuous Fr\'echet
+differentiability with respect to a Lipschitz domain and a stability
+estimate for direct acoustic scattering problems}.
+\textit{IMA J. Appl. Math.} 63 (1999), 51--69.
+\bibitem{KZ} C. Kenig and Z. Zhao.
+\href{https://arxiv.org/abs/2107.06324}{Expansion of harmonic functions
+near the boundary of Dini domains}. Theorem 1.1.
+\bibitem{KS} S. Kuijpers and L. Scarabosio.
+\href{https://arxiv.org/abs/2410.23100}{Wavenumber-explicit well-posedness
+of Bayesian shape inversion in acoustic scattering}.
+\end{thebibliography}
+\end{document}

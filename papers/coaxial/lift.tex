@@ -1,0 +1,712 @@
+\section{Real analytic continuation along the meridian}\label{sec:lift}
+
+We work first with a single wall, dropping its subscript. Write
+\[
+ X(h)=F(h)-h,\qquad Y(h)=F(h)+h,\qquad E=F(0),\qquad 0\le h<b .
+\]
+In particular $X'(0)=-1$ and $Y'(0)=1$. We start with the primary
+solution $V$ on $x,y>E$ and its compatible analytic germ at $(E,E)$.
+They satisfy
+\[
+ V_{xy}=-cV,\qquad c(x,y)=1+\frac{1}{4(x+y)^2}.
+\]
+The two zero traces near the equator,
+\[
+     V(X(h),Y(h))=V(Y(h),X(h))=0,
+\]
+come from opposite signs of the virtual height. We impose no symmetry on $V$.
+An analytic germ here may be complex valued. All real analytic maps
+on compact arcs are understood in charts extending across their endpoints.
+
+\subsection{An ordered arc of chains}
+
+To follow a zero with ordinate below $E$, we shall need an earlier
+point whose horizontal projection gives that ordinate. The earlier
+point may itself require a choice of this kind. We keep the whole
+chain of choices. Introduce an auxiliary ray $p\le 0$ with
+$U(p)=E-p$ and endpoint $o=0$. Its order runs from large horizontal
+coordinates towards the equator.
+
+\begin{lemma}[Normalization of the chains]\label{lem:chains}
+For each $0<H<b$ one obtains a compact oriented real analytic arc
+$[o,T]$ attached to the ray. Height $h$ is analytic on the arc,
+and $U(t)=X(h(t))$ extends $U$ analytically to the union. We have
+\[
+ h(o)=0,\quad h(T)=H,\quad 0<h(t)<H\quad(o<t<T).
+\]
+There is an analytic map $\phi$ from the arc to the ordered union
+satisfying
+\begin{equation}\label{eq:child-map}
+ \phi(o)=o,\qquad \phi(t)<t,\qquad U(\phi(t))=Y(h(t))\quad(t>o).
+\end{equation}
+Neither $h$ on the arc nor $U$ on the union is constant on a subarc.
+Increasing $H$ preserves the arc up to its first visit to the old
+height, including the analytic germs there. The order on this arc
+need not be the order of heights.
+\end{lemma}
+
+\begin{proof}
+Choose a slightly larger cutoff $H'<b$. Above height zero the possible
+children of height $a$ are the ray point $E-Y(a)$ when $Y(a)\ge E$,
+and all points of heights $0<s<a$ with $X(s)=Y(a)$, each retaining its
+own chain. Identify height zero with the ray endpoint. Near zero only
+the ray is possible, by the derivatives at zero. For every nonnegative
+child height $s<a\le H'$ there is a uniform gap $a-s\ge d>0$.
+Indeed, a sequence with gap tending to zero would have a positive
+diagonal limit with $X(a)=Y(a)$, since small positive $a$ have
+$X(s)\le E<Y(a)$ for $0\le s<a$. In particular chain length is bounded.
+
+Here is the real normalization used in constructing these choices.
+Build the space for open height ranges $a<C$ in successive increments
+less than $d/2$, starting with the range near zero. At the origin the
+coordinate $p=E-X(a)$ joins the ray analytically and the child is
+$p_{\rm child}=E-Y(a)$. At each enlargement all eligible children
+already lie in the preceding space, with a margin at its upper cutoff.
+Using a local coordinate $v$ on that space, solve
+\[
+                         U(v)=Y(a).
+\]
+Restrict to the earlier heights as above. This restriction cannot cut a
+local branch at positive $a$, since equality of positive parent and
+child heights is impossible. At the junction with the ray the same
+equation applies in its two-sided coordinate.
+
+At a solution, subtract the common value. Both functions are locally
+nonconstant by induction and analyticity. Taking positive analytic
+roots of the absolute values of the nonvanishing factors gives local
+coordinates $u=u(v)$ and $w=w(a)$ in which the equation reads
+\[
+ u^j=\sigma w^l,\qquad \sigma\in\{1,-1\}.
+\]
+With $g=\gcd(j,l)$ each incident real half-arc has a parametrization
+\[
+ u=\epsilon_1 \xi^{l/g},\qquad w=\epsilon_2 \xi^{j/g},\qquad \xi>0 ,
+\]
+where the signs are those of the half-arc. Continue by letting $\xi$
+change sign. The exponents are coprime, so at least one is odd. This
+pairs distinct half-arcs uniquely, with the same pair obtained from
+either member. The pairing is intrinsic. Each of $u,w$ is a signed
+root of a prescribed increment, determined up to a constant sign by
+its nonzero derivative. On the open half-arcs the parameters are
+related to the ordinary graph coordinates by analytic diffeomorphisms.
+Keep separate copies of the center for different pairs.
+Isolated real points contribute no arc, even at the next stage, since a
+fixed child allows only isolated parent heights. On each resulting
+arc the projection to the already separated child space is analytic,
+as are the new height and its horizontal projection. The latter two
+are locally nonconstant. In particular no identification is made
+merely because two children have the same height.
+
+For clarity, this construction is finite on compact height ranges.
+Away from zero the relevant children are in a compact part of the
+preceding space by the height gap and boundedness of $Y$ on the range.
+The ray can be truncated beyond all required children. Split the
+child projection $U$ and the parent function $Y$ at their finitely
+many critical points on these compact pieces. Each pair of strictly
+monotone pieces gives at most one graph, with the height restriction
+constant on each connected part of the equality set. The endpoint
+rule just given separates finitely many continuations. This proves
+inductively compactness over closed height ranges strictly below the
+cutoff, after truncating the ray, and finiteness of the arc pieces.
+The construction agrees on overlaps of the open ranges since the
+lower spaces and the local pairings agree there.
+
+Cut at every visit to height $H$, also cutting at tangencies. On the
+positive side the origin has one exit and each interior point below
+the cut has degree two. Following the exit in this finite collection
+of arcs must reach a cut. A repeated point before then would require
+a third incident half-arc where the path joined a cycle. This gives
+the claimed first-visit arc. Deleting the first entry of the chain
+gives a continuous analytic projection to the same normalized space.
+It starts on the ray and never reaches a cut, by strict height descent.
+The component below the cuts containing the ray consists precisely of
+the ray and the initial arc up to its first cut. Thus the child lies
+on this ordered union. Initially it precedes its parent, and equality
+is impossible since $U(\phi(t))-U(t)=2h(t)>0$. This proves
+\eqref{eq:child-map}. The two-sided construction above the cutoff also
+proves the asserted consistency.
+\end{proof}
+
+We use $p,q,t$ for ordered points, and use increasing analytic
+coordinates for differentiation and oriented integration. On the
+ray and any first-visit arc put $m(t)=\min_{p\le t}U(p)$. The minimum
+is attained and depends continuously on $t$, since $U(p)\to+\infty$
+at the unbounded end of the ray. The path condition is
+\begin{equation}\tag{P}\label{eq:lift-P}
+                m(t)+m(\phi(t))>0 \qquad(o\le t\le T).
+\end{equation}
+For a whole meridian we require this on every first-visit arc.
+For any shorter ordered prefix one has
+\begin{equation}\label{eq:child-min}
+ m(\phi(t))\ \ge\ \min_{o\le r\le t}Y(h(r))
+                 \ \ge\ \min_{0\le a\le H}Y(a)>0 .
+\end{equation}
+Indeed $U\ge E=Y(0)$ on the ray, and every $q$ with
+$o\le q\le\phi(t)$ is $\phi(r)$ for some $o\le r\le t$ by continuity.
+Thus $\min_{[0,H]}X+\min_{[0,H]}Y>0$ suffices on the arc.
+In particular $X\ge0$ suffices even without a uniform positive lower
+bound for $X$. The range of $h$ on the entire arc is $[0,H]$, so the
+minimum of $U$ including the ray is exactly $\min_{[0,H]}X$.
+
+\subsection{Continuation on a lower set}
+
+We record the local rule for solving in charts. For horizontal and
+vertical projections $A(s),D(q)$ put
+\[
+ K(s,q)=-A'(s)D'(q)c(A(s),D(q)).
+\]
+On a compact rectangle with $A+D>0$, prescribe $W(r,q)=f_0(q)$
+and $W(s,\psi(s))=0$ with $f_0(\psi(r))=0$. The equation
+$W_{sq}=KW$ is equivalent with these data to
+\begin{equation}\label{eq:lift-strip}
+ W(s,q)=f_0(q)-f_0(\psi(s))+
+       \int_r^s\int_{\psi(s)}^q K(v,z)W(v,z)\,dz\,dv .
+\end{equation}
+In particular the inner limit is evaluated at $s$. The formula follows
+by integrating first the equation for $W_q$ and then using the zero.
+Conversely differentiation in $q$ followed by $s$ gives the equation.
+No monotonicity of $\psi$ or nonvanishing of a projection derivative
+is required.
+
+For analytic data in single charts, allow a small margin around
+the range of $\psi$ in the vertical interval. Take a thin convex complex
+neighborhood of that interval and a sufficiently thin convex
+neighborhood of the horizontal interval so that the complex graph
+stays in the vertical neighborhood and the kernel is holomorphic and
+bounded. The inner segments stay inside, and the outer variables of
+the iterated integrals are ordered along the segment from $r$ to $s$.
+The $j$-th iterate of the integral operator has norm at most $C^j/j!$
+on bounded functions holomorphic there. This gives a unique analytic
+solution, also for reversed integration. For two intersecting
+characteristic data $W(r,q)=f_0(q)$ and $W(s,q_0)=g_0(s)$, replace the
+free term by $f_0(q)+g_0(s)-f_0(q_0)$ and the lower inner limit by
+$q_0$. The same proof applies. If the vertical interval spans several
+charts, solve first in one containing the graph over a short horizontal
+interval, then extend in either direction by the characteristic
+formula on successive rectangles. The chain rule makes the formulas
+invariant under analytic coordinate changes. At a seam, local
+uniqueness at the data intersection identifies the two germs there.
+The identity theorem for analytic germs then identifies them all
+along the common edge. This last step uses agreement on an open
+neighborhood of the intersection, since values on one characteristic
+alone would not determine a germ.
+
+In particular the primary solution has analytic germs along the closed
+quadrant $x,y\ge E$ and on a slightly larger square $[r_0,B]^2$ for
+$r_0<E$ sufficiently close to $E$ and every finite $B>E$. To see this,
+take $E+\delta$ in the equatorial square. Use the short data there
+and the long primary data on the intersecting lines $x=E+\delta$ and
+$y=E+\delta$, in all four directions. Uniqueness gives agreement
+with both original solutions. This step avoids evaluating the source
+integral on the wall.
+
+\begin{proposition}[Propagation on ordered prefixes]\label{prop:propagate}
+Fix any ordered prefix $[o,T_1]$ of the arc in Lemma~\ref{lem:chains}
+on which \eqref{eq:lift-P} holds. On the union with the ray there are
+compatible analytic germs $W(p,q)$ on the lower set generated by
+\[
+              (t,\phi(t)),\quad(\phi(t),t),\qquad o\le t\le T_1 .
+\]
+Here a lower set contains with each point all points preceding it in
+both coordinates. The germs agree with $V(U(p),U(q))$ on the negative
+quadrant and satisfy
+\[
+ W_{pq}=-U'(p)U'(q)c(U(p),U(q))W,\qquad
+ W(t,\phi(t))=W(\phi(t),t)=0 .
+\]
+They are unchanged on old lower sets upon extension of the prefix.
+In particular for all sufficiently high ordinary $y$ the expression
+\[
+ V_I(t,y)=W(t,E-y),\qquad
+ (V_I)_{ty}=-U'(t)c(U(t),y)V_I
+\]
+is jointly analytic along the entire compact prefix and any compact
+part of the incoming ray.
+\end{proposition}
+
+\begin{proof}
+Truncate the ray at $-B<\min(o,\min\phi)$, using $o=0$ in the ray
+coordinate. Form the compact lower set $\mathcal D$ using the
+\emph{whole chosen prefix}. In each rectangle ending at a generator
+the minimum of $U(p)+U(q)$ is at least $m(t)+m(\phi(t))$.
+Compactness gives a uniform margin from the pole on a neighborhood
+of $\mathcal D$. The equatorial square and the closed primary quadrant
+just constructed give a start through some $r>o$, including the two
+zero identities.
+
+In any increasing continuous parametrization of the compact ordered
+interval, let
+\[
+ R(s)=\max_{s\le t\le T_1}\phi(t),\qquad L(s)=\min(s,R(s)).
+\]
+For $s\ge o$ and $q\le s$, the point $(s,q)$ belongs to $\mathcal D$
+exactly when $q\le R(s)$. In fact coverage by $(\phi(t),t)$ would
+imply $q\le s\le\phi(t)\le t$, hence coverage also by $(t,\phi(t))$.
+In particular $R$ is nonincreasing. Using just the generators already
+visited in an induction could leave some needed data undefined.
+
+Suppose the solution has been obtained on
+$\mathcal D\cap\{\max(p,q)\le r\}$. Take a short step to $r'>r$
+so that $\phi(s)<r$ throughout $[r,r']$. Then $\phi(s)\le L(r)$,
+and the data on $\{r\}\times[-B,L(r)]$ are available. Solve
+\eqref{eq:lift-strip} on
+\[
+                       [r,r']\times[-B,L(r)]
+\]
+with $\psi=\phi$ and both projections $U$. At the initial intersection
+the old zero identity extends analytically from the preceding side.
+Thus the new solution agrees as a germ there, and along the initial
+edge by analytic continuation. Solve separately on the transposed
+strip using the other zero. If $R(r)\ge r$, the two strips supply the
+adjacent sides of $[r,r']^2$, which is filled by characteristic data.
+The data have the common old germ at $(r,r)$. If $R(r)<r$, no corner
+is needed by monotonicity of $R$. This covers the required new part.
+
+These steps admit a finite subdivision. Beyond the initial small
+square the separation between $s$ and $\phi(s)$ has a positive
+minimum in the continuous parametrization. By compactness and uniform
+continuity the steps can be chosen so that the horizontal interval
+and its child image each lie in single charts, and any extra points
+of the strips and corner are within the pole-free neighborhood of
+$\mathcal D$. Indeed the strips are within one step of their initial
+edges and the corner is within one step in each coordinate of $(r,r)$.
+The analytic neighborhoods of already constructed data may shrink
+from one step to the next. The integral construction requires only a
+neighborhood of each compact real edge and allows a new choice of
+complex thickness at each step.
+
+The intersection for two nested prefixes or ray cutoffs is again a
+connected lower set containing primary germs. The identity theorem
+there gives consistency. Letting $B$ increase gives the assertion,
+since $E-y$ precedes every child on a fixed prefix for large $y$.
+\end{proof}
+
+\begin{remark}[The pole]\label{rem:lift-pole}
+Positivity of $X(h)+Y(h)=2F(h)$ controls the value at the foot of
+each zero graph. The rectangle used to reach it also contains
+independent earlier minima of the two coordinates. For example, a
+child past a minimum $a>0$ of $U$ gives $m(\phi(t))\le a$, so that
+$U(t)\le-a$ would put the pole $x+y=0$ in the rectangle by continuity.
+At such a point $\rho=0$ may correspond to nonreal axial position.
+Regularity on the real exterior axis gives no identification of the
+continued germs there. No step of the construction crosses that pole.
+\end{remark}
+
+\begin{lemma}[Ordinary vertical lines]\label{lem:ray}
+Work on prefixes propagated by Proposition~\ref{prop:propagate}.
+If $Y(h(t))>E$ exceeds every horizontal projection on the positive
+arc up to $t$, then $\phi(t)$ is on the open negative ray and
+$V_I(t,y)$ continues in the ordinary coordinate $y$ down to its zero
+at $Y(h(t))$. This holds on a neighborhood of the point. In particular
+it holds at the first geometric visit to any ordinate $M>E$ above
+the initial value, and at a first visit on the ordered arc to a
+horizontal level $R>E$. If $Y$ is eventually strictly increasing and
+tends to infinity, all sufficiently late points have this property
+and height itself is then an increasing analytic coordinate.
+\end{lemma}
+
+\begin{proof}
+Equation~\eqref{eq:child-map} forces the child to be $E-Y(h(t))<0$.
+The entire vertical ray to that child is in the lower set, and the
+strict inequality persists locally. For the first geometric visit
+$H$ to $M$, all $0\le s\le H$ have $X(s)<M$, including $s=0$.
+Use the arc stopped at its first visit to $H$. For a horizontal record
+use $Y(h(t))=R+2h(t)>R$.
+
+If $Y$ eventually increases to infinity, it eventually exceeds
+$\max_{0\le s\le a}X(s)$ at every height $a$ since $X(s)<Y(s)$ for
+$s>0$ and the early compact range is bounded. Thus the only chain at
+any such height is the direct ray choice, analytic in $a$. From the
+first entry into this open range in the increasing direction the
+normalized arc follows that graph, with no further reversal of
+height. This also covers $X$ eventually increasing to infinity.
+\end{proof}
+
+\subsection{An alternative start from a descending segment}
+
+There is a second construction which can avoid the rectangles in
+\eqref{eq:lift-P}. It uses a common continuation of the primary fields
+under the assumption of equal far fields. In this subsection $h$
+denotes the meridian parameter (on $B$ the parameter called $s$
+in Theorem~\ref{thm:main}). Write $K(h)$
+for the virtual height, equal to $h$ on $A$ and $H(h)$ on $B$.
+Then $Y-X=2K$.
+
+\begin{proposition}[Continuation from a low characteristic]\label{prop:strip}
+Assume equal far fields. Choose a receiving wall with
+$\ell_*<Y(h)$ at every parameter, or $Y(h)\ge\ell_*$ under the
+contact condition of Theorem~\ref{thm:main}. If it is $B$, assume
+\eqref{eq:ordered}. This wall admits analytic continuation from
+the incoming ray along every compact parameter prefix, with the
+high half-line and mixed equation of Proposition~\ref{prop:propagate}.
+Here $h$ is increasing
+in the ordered parameter, with at most finitely many odd root changes
+on each compact prefix. Fix $M_*$ above both equatorial radii and
+above $X_d(t_1)$ whenever \eqref{eq:paired-range} is used. For
+\eqref{eq:donor-path} take it above $\max_{[t_0,t_*]}X_d$.
+At each wall ordinate above $M_*$ the ordinary vertical line
+descends to the zero. If $Y$ tends to infinity then $h$ itself is
+a coordinate eventually.
+\end{proposition}
+
+\begin{proof}
+We first describe the use of a level $s>0$ strictly within the range of
+the initial descent of a donor wall. Denote its equatorial radius by
+$E_d$. We may adjust $s$ within any prescribed open interval of such
+levels. Our aim is to continue the primary field to $[s,B]^2$ for
+arbitrarily large $B$ with only finitely many real odd root coordinates
+below $E_d$ on each axis. At a center $v$ of order $d$ this means
+using the signed real variable $(z-v)^{1/d}$, $d$ odd. Ordinary points
+have $d=1$. Two such descriptions admit a common refinement by taking
+the least common multiple at each center. They can be compared by the
+identity theorem across the center because the real parameter runs
+through both signs.
+
+Write $h_-(x)$ for the inverse on the initial descent and
+$L_d(x)=x+2K(h_-(x))$. The two prescribed zero graphs are
+$(x,L_d(x))$ and $(L_d(x),x)$. Start with the extended primary square
+$[r_0,B]^2$ constructed above, taking $r_0$ just below $E_d$.
+Both graphs are known near $E_d$. Choose $B$ above all ordinates of
+the compact descent needed, leaving a margin. Fix a target interval
+with closure strictly inside the allowed range below $r_0$. From its
+lower endpoint up to $r_0$ let $\eta$ be the minimum of $K(h_-(x))$.
+This is positive by compactness. Suppose we have reached
+$[r,B]^2$ retaining both zero graphs down to $r$. For a small step to
+$s'<r$ in this range with $r-s'<\eta$ one has
+\[
+             L_d(x)\ge s'+2\eta>r,\qquad s'\le x\le r .
+\]
+Thus each new strip uses only old coordinates on its long side.
+
+Here are details of the chart choice. On a strictly monotone analytic
+segment the local order $j$ of $X(h)-X(h_*)$ at an interior point
+is odd. If $Y(h)-v$ has order $l$ at contact with an old center of
+order $d$, put $g=\gcd(l,d)$ and $h-h_*=\xi^{d/g}$. The signed
+$d$-th root of $Y-v$ is then $\xi^{l/g}$ times a nonvanishing
+analytic factor. The new order of $X-X(h_*)$ is $jd/g$, still odd.
+Absorbing its nonvanishing factor gives a signed root chart in $x$
+in which the zero graph is analytic. There are only finitely many
+contacts and stationary points on this compact descent since $X,Y$
+are analytic and nonconstant. Use the same new centers on both axes.
+
+Solve on $[s',r]\times[r,B]$ by \eqref{eq:lift-strip} with initial
+edge $x=r$ and zero graph $L_d$, then independently on its transpose
+using the other zero graph. The adjacent new sides determine
+$[s',r]^2$ by the characteristic formula. In these charts all
+projections are positive, and seams agree by the local uniqueness
+argument above. Each stopping level can be chosen away from stationary
+values and contacts with old centers. Centers added in the new interval
+are below $r$, whereas $L_d(s')>r$. To see that finitely many steps
+suffice, take step lengths in $(\delta,2\delta)$
+with $2\delta$ less than both $\eta$ and the target interval length,
+avoiding the finite exceptional set at each step, until the interval
+is reached. This gives the claimed $s$. Enlarging $B$ preserves the
+previous germs. Even if the intermediate stopping levels change, the
+solutions agree on the common square in a common odd root refinement
+by continuation from the primary quadrant.
+
+Now consider either receiving wall on $[0,T]$ with $\min Y>s$ there.
+In particular $E>s$. The continued square and the receiver's primary
+field agree on their common primary region by analytic continuation
+from large $x,y$ in the refined coordinates. They also agree as germs
+at $(E,E)$ after pullback of the ordinary equatorial germ, by the same
+identity theorem. Consequently the data on $x=E$, $y\ge s$ are
+available, with ordinary coordinates at and above $E$ by the receiver's
+closed primary quadrant, even if the donor used a center there.
+For example, in a chart $y=E+\tau^d$ with $d$ odd, the line value
+for positive $\tau$ is the pullback of the receiver's ordinary
+analytic germ. The identity theorem gives the same pullback for
+negative $\tau$ near zero. Farther below $E$ we use only the line
+values on $x=E$, retaining any necessary vertical odd root centers.
+No ordinary transverse germ of the donor is needed there. Start at
+$h=0$ using these data and the receiver's zero graph. The incoming ray
+joins this continuation in the coordinate $E-X(h)$, by uniqueness near
+the equator and then along the edge.
+
+Resolve each contact with a retained vertical center by the same odd
+change $h-h_*=\xi^{d/g}$ as above. For this step $X$ may turn,
+and we retain the resulting parameter itself. To avoid the pole put
+\[
+                    \sigma(a)=\min_{a\le q\le T}Y(q).
+\]
+It is continuous and nondecreasing. On $0\le a\le q\le T$ let $\mu$
+be the minimum of $X(a)+Y(q)$. This is positive by
+\eqref{eq:ordered} for $B$ and by the graph formula for $A$.
+In particular $X(a)+\sigma(a)\ge\mu$. Subdivide so finely that
+$|X(h)-X(a)|<\mu/2$ on each piece with left endpoint $a$.
+Use the strip on that piece with lower ordinate $\sigma(a)$
+and top above the entire graph. Then $X(h)+y>\mu/2$ throughout
+the strip, even if the minimum defining $\sigma(a)$ is attained
+before $h$. Formula~\eqref{eq:lift-strip} applies in the new parameter
+and vertical charts, with $Y$ expressed in the latter. Each strip
+supplies the next initial edge since the lower ordinates do not
+decrease. Every wall point is connected to high ordinates, using only
+ordinary vertical coordinates when its ordinate is above the centers.
+
+These solutions agree on common high parts for different choices of
+$s,T$. Indeed the initial lines agree on the common range by the
+square comparison. On a common parameter prefix take common odd root
+refinements, and at each parameter use the larger of the two lower
+ordinates. The shared region contains the zero graph and connects to
+the common initial edge. The local uniqueness and seam argument
+identifies the germs throughout it. One may therefore work with a fixed
+reference continuation even when a different level is used for each
+comparison prefix. In this construction all vertical centers are
+below the receiving equator.
+
+First suppose the receiver satisfies the strict inequality.
+Fix a donor whose descent has infimum $\ell_*$. For a compact
+prefix of the receiver let $Y_{\min}$ be the minimum of $Y$ there.
+Since both $Y_{\min}$ and $E_d$ exceed $\max(0,\ell_*)$, there is an
+open interval of levels $s$ between this maximum and $\min(Y_{\min},E_d)$.
+Choose the level anew on each compact prefix. Its construction
+requires only the donor's initial descent, its two zero graphs and
+the primary quadrant. Condition \eqref{eq:ordered} enters in
+the receiving strips and holds automatically on $A$. The donor
+need not use this construction on its own later path.
+
+For a receiver touching $\ell=\ell_*>0$ use the donor specified
+in the contact condition. The receiving equator $E$ exceeds $\ell$
+since each initial descent goes below its own equator.
+We first treat the increasing segment test. If
+\eqref{eq:paired-range} is strict, we may shorten the increasing
+interval slightly so that $t_1$ is regular and the bound stays strict. Take a regular stopping level $\ell<r<E$ sufficiently close
+to $\ell$ that the donor's ordinate $Y_d$ stays above $r$ on the
+remaining descent and, when needed, on $[t_0,t_1]$. Indeed $Y_d$
+exceeds $\ell$ at the minimum and throughout this compact increasing
+interval since $Y_d>X_d$ there. On the last strip, resolve
+any contact of $Y_d$ at $t_0$ with an old center as above. If
+that center has odd order $d_0$ and the contact has order $p$,
+the order of $X_d-\ell$ becomes
+\[
+                d=j\,d_0/\gcd(d_0,p),\qquad \nu_2(d)=\nu_2(j).
+\]
+With no such center take $d=j$. At the lower endpoint use
+$x=\ell+q^d$ with $q\ge0$. The analytic unit can be absorbed
+in $q$, choosing its sign on the descending side. In this coordinate
+the zero graph is analytic up to $q=0$. The same strip, transposed
+strip and corner constructions give the square down to $\ell$,
+using this endpoint chart on each axis. The integral formulas allow
+analytic extension in the chart variable slightly beyond zero.
+Only the positive side is used in comparing the square with the
+primary germs.
+
+We now construct the entire vertical path needed for the receiving
+line $x=E$. Its first part descends from large $y$ to $\ell$ in
+the square just obtained. Let $m$ be the number of pairs in the
+contact condition. If $m>0$ we continue the \emph{transposed}
+strip beyond the minimum. Keep its old horizontal interval $[r,B]$
+with $B$ above $E$ and the donor ordinates through $t_1$.
+The vertical projection is $y=X_d(t)$ and the zero graph is
+$x=Y_d(t)$. At $t_0$ the vertical chart $y=\ell+q^d$ has $q>0$
+on arrival and $q<0$ on departure. The odd substitution for
+any old horizontal center at $Y_d(t_0)$, followed by
+absorption of the analytic unit, makes the zero graph analytic
+through $q=0$ in these charts. Increasing donor parameter takes
+us from one sign to the other. The whole edge at $q=0$ is known.
+The old zero identity continues across its intersection with this
+edge by analyticity. Thus the transposed form of
+\eqref{eq:lift-strip} continues the solution to negative $q$,
+with agreement of germs along the edge by the seam argument.
+Continue up to $t_1$ by the same formula. Contacts of $Y_d$ with
+old horizontal centers require only odd substitutions. Interior
+stationary points of $X_d$ on this increasing segment still give
+odd orders after those substitutions. Throughout these strips the
+coordinate sum is at least $r+\ell$.
+
+In the equality case of \eqref{eq:paired-range}, put $A_1=X_d(t_1)$.
+At this maximum resolve the old horizontal center, if present,
+exactly as at the minimum. The new order is
+$d_1=j_1d_0/\gcd(d_0,p)$ with $p$ the order of contact of $Y_d$
+with that center of odd order $d_0$. Otherwise take $d_1=j_1$.
+Thus $\nu_2(d_1)=\nu_2(j_1)$. Absorbing a positive analytic unit
+gives $y=A_1-q_1^{d_1}$ with $q_1>0$ on arrival.
+The zero graph in the horizontal charts is analytic in $q_1$.
+Continue the transposed strip up to and slightly through $q_1=0$.
+As at the minimum, the whole edge is available for gluing, and the
+mixed kernel acquires the derivative of the projection. This uses
+no inverse at the maximum. The extra margin is available since
+$Y_d(t_1)>r$ and $A_1>\ell$.
+
+Restricting to $x=E$ gives analytic data all along the path, even
+if $E$ is an old horizontal center. When present the second part
+projects from $\ell$ up to $X_d(t_1)$. Equal projected ordinates
+on the two parts can carry different data. The equatorial germ of
+the receiver uses the first part, as in the construction with a
+strict inequality.
+
+At any contact write $Y(h)-\ell=(h-h_*)^l a(h)$ with $a(h_*)>0$
+and put $g=\gcd(l,d)$. By \eqref{eq:even-contact}, $d/g$ is odd.
+Use
+\[
+       h-h_*=\xi^{d/g},\qquad q=\pm\xi^{l/g}a(h)^{1/d},
+\]
+choosing the sign on arrival. The receiving parameter increases
+through the contact. The exponent $l/g$ is odd precisely at the
+listed $h_i$. Thus the foot switches parts at each $h_i$ and stays
+on its current part at every other contact. The second part is
+used exactly between the members of each pair. By
+\eqref{eq:paired-range} the foot stays on this part up to its
+possible endpoint contacts. At such a contact write
+$A_1-Y(h)=(h-h_*)^{l_1}a_1(h)$ with $a_1(h_*)>0$, since the
+maximum is interior to the pair. Put $g_1=\gcd(l_1,d_1)$ and use
+\[
+    h-h_*=\xi^{d_1/g_1},\qquad
+    q_1=\xi^{l_1/g_1}a_1(h)^{1/d_1}.
+\]
+By \eqref{eq:peak-order} the first exponent is odd and the second
+even. The receiving parameter moves forward while its foot touches
+the maximum and returns on the same part. The analytic margin
+across $q_1=0$ supplies a chart for the strip through this contact.
+There are only finitely many contacts on compact prefixes.
+All other centers on either part require only odd changes of the
+receiving parameter.
+
+\paragraph{Several turns of the donor.}
+Under \eqref{eq:donor-path} use the whole interval $[t_0,t_*]$
+in choosing $r$ and the upper horizontal endpoint $B$.
+The strict margin for $Y_d$ follows from $Y_d>X_d\ge\ell$ on
+this compact interval. Continue the transposed strip along the
+donor parameter, retaining each visit as a separate chart.
+There are finitely many turns and encounters with old horizontal
+centers by analyticity. At every turn the same construction as
+at $t_0$ or $t_1$ applies. The entire edge is known on arrival,
+the zero identity persists in a chart across the edge, and the
+mixed kernel contains the derivative of the projection.
+The sign of that derivative may change. The lower bound $r+\ell$
+on the coordinate sum persists throughout. This constructs
+the data at $x=E$ along the whole ordered path.
+
+To lift a visit in \eqref{eq:donor-path}, let $d'$ be the order on
+the donor after resolving any old horizontal center. As at the
+first maximum, $d'/j'$ is odd. At an even turn, continuity supplies
+the correct sign of the projected difference on both sides.
+Absorb the analytic units and put $g'=\gcd(l',d')$. In centered
+coordinates the receiver parameter is $\xi^{d'/g'}$ and the
+donor chart is $\pm\xi^{l'/g'}$, with sign fixed on arrival.
+The first power is odd. The second is odd exactly for a crossing,
+as required. At an odd order the same formula gives the unique
+real inverse with an odd change of receiver parameter.
+At the endpoints of the pair the original switch rule applies.
+For each critical projection value there are only finitely many
+visits in the pair, since the receiving ordinate is nonconstant
+and analytic there. Thus the foot is analytic in these charts
+all the way back to the first part.
+
+\paragraph{Return to the first part.}
+If $m>0$, the receiving strips must include the full vertical path
+between the foot and high ordinates, including its minimum during
+each excursion onto the second part. For $0\le h\le h_{2m}$,
+\eqref{eq:ordered} or the graph formula gives
+\[
+                    X(h)+\ell=X(h)+Y(h_{2m})>0 .
+\]
+This bound has a uniform positive margin up to some
+$\tau>h_{2m}$ with $Y(\tau)>\ell$. Up to $\tau$ use the full path
+truncated at a sufficiently large ordinate on the first part.
+Apply \eqref{eq:lift-strip} in a chart containing the moving foot
+on each short step, then extend in both directions through the
+successive vertical charts by characteristic data. The integrals
+follow the order of the path. The derivative of its projection
+may vanish and change sign. At $\tau$ restrict the data to the
+first part. Shorter prefixes can be obtained by restriction.
+
+From $\tau$ onwards, or from the start if $m=0$, use the strips
+with lower ordinate $\sigma(a)$ on the first part. The formula
+for the foot uses the same nonnegative root on both sides of
+any remaining contact with $\ell$. At that endpoint one uses
+the small analytic margin in $q$ around zero.
+To compare constructions on a common prefix, take a common odd
+root refinement of the horizontal parameters. On a common high
+strip the two fields agree near the incoming ray, hence throughout
+by analyticity. Every ordinate above $M_*$ occurs only on the first
+part in ordinary vertical coordinates, so a zero above this level
+is reached from that high strip along the ordinary line. Once $Y$
+stays above $M_*$ no further changes of parameter are needed.
+\end{proof}
+
+\subsection{Growth on a common high half-line}
+
+\begin{lemma}[A complex sector at high ordinates]\label{lem:sector}
+For either construction fix a compact portion of the ordered path,
+including any bounded part of the incoming ray. Write $V_I(t,y)$ for
+its continuation in the ordinary high ordinate, and put
+\[
+ S(t,y)=V_I(t,y)-P(U(t),y),\qquad
+ P(x,y)=\sqrt{(x+y)/2}\,e^{y-x}.
+\]
+For all sufficiently large $y_0$ these germs extend holomorphically
+in $y$ to a neighborhood of
+\[
+ \mathcal S_{y_0}=\{y_0+r e^{i\theta}:r\ge0,\ |\theta|\le\pi/6\}.
+\]
+In a finite cover by compact parameter charts, for each integer $j\ge0$
+one has uniformly there
+\begin{equation}\label{eq:lift-sector}
+ |\partial_y^j S(t,y)|+|\partial_t\partial_y^j S(t,y)|
+             \le C_j\exp(C_j\sqrt{|y|}).
+\end{equation}
+The parameter derivative holds $y$ fixed. In particular it may be
+taken in $h$ on compact parts of a late arc parametrized by height.
+For bounded horizontal projection the incoming term dominates on
+the real high half-line, uniformly on the chosen compact portion.
+\end{lemma}
+
+\begin{proof}
+Extend the compact portion backwards to an incoming ray point with
+projection $x_e$ as large as needed. In the primary layer there the
+squared distance to a source $(r\cos\theta,r\sin\theta,z_s)$ is
+\[
+ Z=(x_e-r\cos\theta+i z_s)y
+       -x_e r\cos\theta+r^2+z_s^2-i x_e z_s .
+\]
+By compactness of the physical source wall take $x_e$ so large that
+the leading coefficient has argument of modulus less than $\pi/12$
+and modulus bounded below uniformly. For $y_0$ large, on the sector
+of half-angle $\pi/4$ about $y_0$ enlarged by an open disk of radius
+two, $\Re Z\ge c_0|y|$ and $|Z|\le C|y|$ with $c_0>0$. The principal
+roots agree with the primary ones. The layer kernel
+$\sqrt{(x_e+y)/2}\,e^{2i\sqrt Z}/\sqrt Z$ is holomorphic there with
+modulus at most $C\exp(C\sqrt{|y|})$. Integration against the finite
+source measure gives this estimate for $S$ on the initial vertical
+line. The enlarged sector is convex.
+
+Take $y_0$ also above the common real lower threshold for the whole
+compact path from $x_e$, with $\Re(U(t)+y)$ uniformly positive in the
+enlarged sector. Direct differentiation gives $P_{xy}=-cP$. Hence on
+each parameter chart starting at $t_0$ we can continue $S$ by
+\[
+ \begin{split}
+ S(t,y)={}&S(t_0,y)+S(t,y_0)-S(t_0,y_0)\\
+ &-\int_{t_0}^t\int_{y_0}^y U'(v)c(U(v),z)S(v,z)\,dz\,dv .
+ \end{split}
+\]
+The real bottom data are analytic and bounded on the chart.
+The iterated integrals now have ordering in \emph{both} variables.
+The $l$-th iterate is bounded by the supremum of the free term on
+the two segments times
+\[
+                 \frac{(C|t-t_0|\,|y-y_0|)^l}{(l!)^2}.
+\]
+The sum of these factors is bounded by
+$\exp(2\sqrt{C|t-t_0|\,|y-y_0|})$, by comparison with the square of
+the exponential series. Locally uniform convergence gives the required
+holomorphic continuation, agreeing on the real half-line by uniqueness.
+Induction through finitely many charts gives the asserted bound for
+$S$. Differentiating the displayed formula in $t$ leaves the bounded
+bottom derivative and a single vertical integral, so the same estimate
+holds for $S_t$ after increasing the constant. Cauchy's inequalities
+on fixed-radius disks in the enlarged sector give
+\eqref{eq:lift-sector} for every fixed $j$. Finally for $U$ bounded
+and $y$ real large, $P(U,y)\ge c_1\sqrt y\,e^y$ with $c_1>0$.
+\end{proof}
+
+In fact at a late point with a ray child one may take
+$y_0=Y(h(t))$ for the prefix ending there, once this number exceeds
+the source threshold above and $y_0+\min_{p\le t}U(p)$ has a margin
+greater than two. The generating rectangle of that point already
+provides the real bottom across the prefix. In the construction of
+Proposition~\ref{prop:strip} the same observation uses
+$\sigma(a)\le Y(T)$ for the prefix ending at $T$ and an ordinate above
+$M_*$. The initial strips using a full vertical path already include
+that ordinate on its first part.

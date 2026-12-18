@@ -1,0 +1,5 @@
+import InverseScattering.CurvaturePowers
+#print axioms InverseScattering.CurvaturePowers.meanGauss
+#print axioms InverseScattering.CurvaturePowers.curvatureJet
+#print axioms InverseScattering.CurvaturePowers.coefficient
+#print axioms InverseScattering.CurvaturePowers.twoCircles

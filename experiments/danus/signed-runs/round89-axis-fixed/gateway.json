@@ -1,0 +1,35 @@
+{
+  "accepted": false,
+  "verdict": "wrong",
+  "repair_hints": "Make the cited source passages locally readable and rerun reference verification with the required search tools available. For Colton–Kress, include Theorems 2.4–2.6, formula (2.20), and the surrounding domain, regularity, radiation, and normal-orientation conventions. For boundary analyticity, include the precise Morrey–Nirenberg theorem and its hypotheses, together with Murthy's identifying passage. Alternatively, cite specific signed fact_ids that establish these exact prerequisites. No change to the internally checked calculations is presently indicated.",
+  "verification_report": {
+    "summary": "Checked Sections 1–5 in textual order using text-only reasoning. No internal mathematical error or hard-prohibition violation was identified in the geometry, continuation construction, fold-visibility argument, transfer calculation, or recovery of the full field. However, the required external-reference validation could not be completed: search_arxiv_theorems and built-in web search are unavailable, direct retrieval failed, and browser access is unavailable. The two essential reference dependencies therefore remain unverified. Under the stipulated zero-gap acceptance rule, the verdict is wrong; this is not a finding that the claimed theorem or cited results are false.",
+    "critical_errors": [],
+    "gaps": [
+      {
+        "location": "Section 2, first paragraph: Colton–Kress Theorems 2.4–2.6 and formula (2.20)",
+        "issue": "The exact cited statements and their hypotheses could not be inspected. Consequently, the required source-level verification of exterior Dirichlet existence and uniqueness for every positive real wavenumber, and of the total-field single-layer representation with the stated normal-derivative density and sign, remains incomplete. Tool unavailability and retrieval failure do not establish that this citation is incorrect."
+      },
+      {
+        "location": "Section 2, first paragraph: Morrey–Nirenberg analytic Dirichlet boundary regularity, identified through Murthy p.355",
+        "issue": "Neither the cited 1957 boundary result nor the identifying passage in Murthy could be retrieved for inspection. The proof describes a plausible application to analytic flattened coordinates with homogeneous Dirichlet data, but the required comparison with the actual theorem's regularity hypotheses and boundary-analyticity conclusion remains incomplete. This dependency supplies the convergent equatorial germ on which the subsequent continuation relies."
+      }
+    ]
+  },
+  "undefined_symbols": [
+    "E+",
+    "F+",
+    "H_j+z",
+    "L+",
+    "O_delta(delta^(2j)",
+    "R_pq",
+    "R_ww+R_w+zR_wz+k",
+    "R_z+wR_wz+R",
+    "R_zz+(1+2z)",
+    "T+",
+    "U>=4",
+    "V_xy",
+    "W_xj",
+    "X+"
+  ]
+}

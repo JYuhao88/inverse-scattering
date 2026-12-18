@@ -1,0 +1,5 @@
+'InverseScattering.TubeRatio.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.TubeRatio.sinh_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.TubeRatio.one_lt_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.TubeRatio.ratio_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.TubeRatio.no_four_sections' depends on axioms: [propext, Classical.choice, Quot.sound]

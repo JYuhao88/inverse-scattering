@@ -1,0 +1,268 @@
+\section{The experiment and the geometric hypotheses}\label{sec:physical}
+
+Let $D$ be a nonempty bounded connected smooth domain in $\mathbb R^3$
+with connected exterior. For $k>0$ let $u_D=e^{ikz}+u_D^s$ solve
+$(\Delta+k^2)u_D=0$ in the exterior, with zero Dirichlet trace
+and Sommerfeld outgoing scattered field $u_D^s$. The data are the
+complex coefficients of $e^{ik|x|}/|x|$ in $u_D^s$ in all directions.
+The $z$ axis points along the incident direction. Translation of the
+origin multiplies the data for the two obstacles by the same phase
+factor at each observation direction. We scale lengths by $k/2$ and
+work at $k=2$ throughout. All displacement bounds use these units.
+
+\paragraph{Relation to known uniqueness results.}
+For two globally axisymmetric obstacles with the same axis,
+Borges and Lai \cite[Theorem 3.1]{BL} treat every nonaxial
+direction. Their enclosing-sphere data follow from the far field
+by Rellich uniqueness. This covers the globally symmetric,
+nonaxial instances of our examples. The axial direction has only
+one incident angular mode. With local bands alone, the full
+discrepancy region need not be invariant under rotation. Individual
+angular modes need not satisfy Dirichlet conditions on its boundary.
+The hypotheses below control how the local zero graphs
+continue. They require no small perturbation as in the local
+result of Stefanov and Uhlmann \cite{SU}. We test a prescribed
+direction, which may lie in the exceptional set of a pairwise
+almost-sure statement \cite[Theorem 2.1]{HL}.
+
+In cylindrical coordinates $(\rho,\theta,z)$ suppose that for each
+$D=A,B$ the maximum radius of $\overline D$ in $z=0$ is $E_D>0$,
+and near the entire circle at this radius the boundary is
+$\rho=f_D(z)$, with the exterior on the increasing side.
+Here $f_D$ is even and real analytic. Only this band is prescribed.
+
+For the reference $A$ assume $F_A(h)=f_A(-ih)$ continues as a positive
+real analytic function on $0\le h<b_A\le\infty$. Set
+\[
+ X_A(h)=F_A(h)-h,\qquad Y_A(h)=F_A(h)+h,\qquad
+ \alpha=\inf_{0\le h<b_A} X_A(h)>-\infty .
+\]
+For $B$ take a real analytic parametrized continuation
+$(H(s),J(s))$ on $0\le s<b_B\le\infty$, with
+\[
+ H(0)=0,\quad H'(0)=1,\quad H(s)>0\ (s>0),\quad J(s)>0,\qquad
+ J(s)=f_B(-iH(s))\ \text{near }0 .
+\]
+Put $X_B=J-H$, $Y_B=J+H$. A graph has $H(s)=s$. The parameter
+interval may run through critical points of $H$, even when $J$
+cannot be expressed as an analytic function of $H$ there.
+One construction uses the ordered inequality
+\begin{equation}\tag{C}\label{eq:ordered}
+           X_B(u)+Y_B(v)>0\qquad (0\le u\le v<b_B).
+\end{equation}
+It holds for a graph since the sum is $J(u)+J(v)+v-u$.
+
+\begin{theorem}\label{thm:main}
+Suppose $\sup Y_B=\infty$. Assume one of the following conditions on $A$.
+\begin{enumerate}
+\item $X_A$ changes direction finitely many times and tends to $+\infty$
+as $h\uparrow b_A$.
+\item $b_A=\infty$, $Y_A'\ge0$ eventually, and $A$ satisfies the
+increment condition \eqref{eq:speed-increments}, the speed bound
+\eqref{eq:speed-range} or the displacement condition
+\eqref{eq:transport-window}.
+\ifdefined\PairedComparison\else
+In this case require also that
+$\sup X_B=\infty$ or $Y_B(s)\to\infty$ as $s\uparrow b_B$.
+\fi
+\end{enumerate}
+For each curve take the infimum of $X$ on its initial strictly
+decreasing segment up to the first reversal, or on the whole interval
+if there is no reversal. Write $\ell_*$ for the smaller of these two
+infima, allowing $-\infty$. Stationary points without reversal do not
+end a descent. Choose a start for each curve independently.
+\begin{itemize}
+\item For $A$ require \eqref{eq:lift-P} or $\ell_*<Y_A(h)$ for all $h$.
+\item For $B$ require \eqref{eq:lift-P}, or $\alpha+Y_B(s)>0$ for all $s$,
+or \eqref{eq:ordered} together with $\ell_*<Y_B(s)$ for all $s$.
+\end{itemize}
+All orderings on $B$ use increasing $s$.
+
+In either test involving $\ell_*$ one may allow $Y\ge\ell_*$ under
+the following contact condition. Choose a donor from the two
+curves, possibly the receiving curve itself. Its initial descent
+must attain $\ell_*>0$ at its first reversal $t_0$. Write $X_d$
+for its abscissa and $j$ for the order of $X_d-\ell_*$ there.
+At every contact of the receiving $Y$ with $\ell_*$ require
+\begin{equation}\label{eq:even-contact}
+           \nu_2\big(\operatorname{ord}(Y-\ell_*)\big)\ge\nu_2(j),
+\end{equation}
+where $\nu_2(n)$ is the exponent of $2$ in $n$.
+The contacts giving equality in \eqref{eq:even-contact} must be
+finite in number and occur in pairs. List their parameter values
+in order as $h_1<\cdots<h_{2m}$, using $s$ on $B$. If $m>0$,
+require a compact interval $[t_0,t_1]$ on the donor, with $X_d$
+strictly increasing there, such that
+\begin{equation}\label{eq:paired-range}
+            \max_{1\le i\le m}\ \max_{h_{2i-1}\le h\le h_{2i}}Y(h)
+                          \le X_d(t_1).
+\end{equation}
+If equality holds, $X_d$ must have a strict local maximum at
+$t_1$, of order $j_1$. At every point of the paired intervals
+where $Y(h)=X_d(t_1)$ require
+\begin{equation}\label{eq:peak-order}
+       \nu_2\big(\operatorname{ord}_h(Y-X_d(t_1))\big)>\nu_2(j_1).
+\end{equation}
+Both range and peak tests apply only between the members of each pair.
+
+Alternatively, for $m>0$, keep the same donor and pairs but replace
+the increasing segment, range and peak tests by the following path
+condition. Take a compact donor interval $[t_0,t_*]$ with $X_d\ge\ell_*$
+throughout. On each paired interval require a continuous choice
+\begin{equation}\label{eq:donor-path}
+ t_0\le t(h)<t_*,\qquad X_d(t(h))=Y(h),\qquad
+ t(h_{2i-1})=t(h_{2i})=t_0 .
+\end{equation}
+At an interior visit $h'$, let $j'$ and $l'$ be the orders of
+$X_d$ at $t(h')$ and $Y$ at $h'$ after subtracting the common
+value. For even $j'$ require $\nu_2(l')\ge\nu_2(j')$.
+For equality the choice must cross the turn, and for strict inequality
+it must return on the same side. This includes any interior return to
+$t_0$. At odd orders use the locally monotone inverse.
+All other hypotheses, including the test at the initial minimum,
+are unchanged.
+The ordered inequality on $B$ is retained when using this test on $B$.
+Then equal data imply $A=B$.
+\end{theorem}
+
+\begin{corollary}\label{cor:simple}
+If $X_A\ge0$, the start condition is automatic.
+\ifdefined\PairedComparison\else
+For a graph $B$ the only tail requirement on $B$ is $\sup Y_B=\infty$.
+\fi
+Keeping the other hypotheses, including the lower bound on $X_A$
+and the start condition, the reference tail in case 2 holds if
+$b_A=\infty$ and $X_A$ converges to a finite limit with $X_A'\ge-2$
+eventually, or if $b_A=\infty$ and eventually $-1/4\le X_A'\le13/3$.
+\end{corollary}
+
+Indeed \eqref{eq:child-min} gives the start condition.
+\ifdefined\PairedComparison\else
+A graph with bounded $X_B$ above and unbounded $Y_B$ has $b_B=\infty$.
+Then $Y_B>h$ tends to infinity.
+\fi
+The tests follow from
+Propositions~\ref{prop:transport-sign} and~\ref{cor:speed-tests}.
+
+If $B$ satisfies \eqref{eq:ordered} and the initial descent of $X_A$
+attains $\alpha$, the start condition is again automatic.
+For $\alpha\ge0$ use Corollary~\ref{cor:simple}. For $\alpha<0$ the
+descent reaches a negative value while $\inf Y_A,\inf Y_B\ge0$.
+
+Each descent is nonempty since $X'(0)=-1$ in either parameter.
+In particular $E_B\le\inf Y_A$ suffices for the start on $A$,
+regardless of how the comparison starts. Here $E_D=f_D(0)$.
+A limiting infimum of $Y$ equal to $\ell_*$ is allowed if it is
+never attained.
+
+The two meridians can follow different determinations of an analytic
+field at the same projected coordinate. In particular, two quadratic
+contacts can use the descent and subsequent ascent of the same
+donor. The order test determines when the branch changes. The
+range test ensures that the second branch supplies the entire
+intervening part of the zero curve. The path test also permits
+several turns of the donor during a single excursion.
+Section~\ref{sec:lift} specifies which germs the physical zeros reach.
+Sections~\ref{sec:energy} and~\ref{sec:transport} find portions of the
+reference path where a vertical line has only one high zero.
+Section~\ref{sec:comparison} forces the comparison to use these
+portions. Neither nesting nor a spectral multiplicity bound enters.
+
+\subsection{The physical starting germ}
+
+Whenever the circle lies in the exterior put
+\[
+ M_D(T,z)=\frac1{2\pi}\int_0^{2\pi}
+ u_D(T\cos\theta,T\sin\theta,z)\,d\theta .
+\]
+The angular second derivative integrates to zero. With $H=iz$,
+$x=T-H$, $y=T+H$, set
+\[
+ V=\sqrt T\,M_D(T,-iH),\qquad P=\sqrt T\,e^{y-x}.
+\]
+Here $H$ is the virtual height, evaluated at $H(s)$ for $B$.
+Conjugating the radial operator by $\sqrt T$ adds $1/(4T^2)$,
+so division by four gives
+\[
+ V_{xy}=-cV,\qquad c=1+\frac1{4(x+y)^2}.
+\]
+Let $\nu$ point into the exterior. The outgoing representation
+\cite[Theorem 2.6, (2.20)]{CK} gives, first on physical circles,
+\begin{align*}
+ V&=P-\sqrt T\int_{\partial D}\int_0^{2\pi}
+ \frac{e^{2i\sqrt Z}}{4\pi\sqrt Z}\frac{d\theta}{2\pi}
+ \,\partial_\nu u_D(a)\,dS_a,\\
+ Z&=xy-(x+y)e_\theta\cdot a+|a|^2+i(y-x)a_z,\qquad
+ e_\theta=(\cos\theta,\sin\theta,0).
+\end{align*}
+In real $x,y>E_D$ the principal root works throughout. For $x=y$
+the equatorial circle is exterior. For $a_z=0$,
+$Z\ge(x-|a|)(y-|a|)>0$. In every remaining case the imaginary part is
+nonzero. Compactness gives holomorphic germs under the integral.
+In estimates we absorb the angle average into the finite source
+measure, rotating each source into the frame of the observation radius.
+
+Analytic boundary regularity for the Dirichlet problem with analytic
+coefficients, analytic boundary and zero data
+\cite{MN} (see also \cite[p.~355]{M}) gives analytic extensions
+through the band. They agree on overlaps by the exterior germs.
+A finite cover of the circle gives a common complex neighborhood in
+$(T,z)$ for averaging. It yields the germ at $(E_D,E_D)$ compatible
+with the layer on the exterior side, and the zeros at both
+$(X_D,Y_D)$ and $(Y_D,X_D)$ near the equator by evenness of the
+radius. No evenness of the field is used.
+
+Equality of data gives equality of the two physical fields on the
+unbounded component of the common exterior by Rellich's lemma
+\cite[Lemma 2.2]{CK} and unique continuation. Average on large
+physical circles, complexify the equality on a real open set in
+$(T,z)$, and continue through $x,y>\max(E_A,E_B)$. Thus the
+primary germs agree there. This argument uses no identity of the
+fields in bounded common exterior components.
+
+\subsection{Equality at an accessible tangency}
+
+\begin{lemma}\label{lem:contact}
+If the data agree and $E_A=E_B$, the obstacles coincide.
+\end{lemma}
+\begin{proof}
+At a point on the common equatorial circle the two outward normals
+are radial, and the open outward ray belongs to the unbounded
+common exterior component. More generally consider any point of
+its closure on both boundaries with equal outward normals. In
+tangential coordinates $w$ and normal coordinate $t$, write the
+graphs $t=g_i(w)=O(|w|^2)$. The small common cap above both graphs
+is connected through its top and reaches that component. If the
+graphs differ arbitrarily near the origin, after interchanging them
+the open set $g_2>g_1$ accumulates there. For $v=\Re u_1$ the
+values at both ends of each intervening normal segment vanish, by
+the boundary condition and equality on the cap. Consequently
+\[
+ \int_0^1 v_t(w,g_1(w)+\lambda(g_2(w)-g_1(w)))\,d\lambda=0
+\]
+on this open set. Its left side, using a smooth extension for
+differentiation, is flat at zero.
+
+The function $v$ is nonzero by the incident wave on the far
+equatorial plane. It has finite vanishing order at the boundary.
+Indeed $e^{2\sigma}v$ is harmonic in the product exterior in four
+dimensions with smooth zero boundary. The local expansion theorem
+\cite[Theorem 1.1]{KZ} applies there. One can localize to a smooth
+bounded domain agreeing near the point and take a finite frequency
+bound at a small fixed radius. The surface mass is positive since
+zero mass would give zero boundary data on a truncated domain,
+forcing the harmonic function to vanish there and then everywhere.
+Flatness of $v$ would imply flatness of this lift.
+
+Let $P_m$ be the leading homogeneous Taylor term of $v$. It is
+harmonic by the equation, and $P_m(w,0)=0$. The term of degree
+$m-1$ of the integral is $\partial_t P_m(w,0)$, also zero.
+The harmonic equation recursively gives $P_m=0$, a contradiction.
+Thus the walls coincide locally with common exterior side.
+The set of common points with equal outward normals in the closure
+of the unbounded component is closed and, by this proof, relatively
+open on each boundary. Each boundary is connected by separation,
+since the domain and exterior are connected and lie on opposite
+sides of any one boundary component. The identical boundary
+determines its bounded side.
+\end{proof}

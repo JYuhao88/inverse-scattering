@@ -1,0 +1,4 @@
+'InverseScattering.PairedReadings.determinantGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.PairedReadings.determinantBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.PairedReadings.backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.PairedReadings.phaseBound' depends on axioms: [propext, Classical.choice, Quot.sound]

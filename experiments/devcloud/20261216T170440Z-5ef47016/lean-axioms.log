@@ -1,0 +1,4 @@
+'InverseScattering.LeafReturn.no_resonance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.LeafReturn.quotient_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.LeafReturn.fixed_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.LeafReturn.fixed_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+import InverseScattering.TiltedAxialBarrier
+
+#print axioms InverseScattering.TiltedAxialBarrier.paired
+#print axioms InverseScattering.TiltedAxialBarrier.tiltLoss
+#print axioms InverseScattering.TiltedAxialBarrier.aperture
+#print axioms InverseScattering.TiltedAxialBarrier.ball

@@ -1,0 +1,19 @@
+Source HEAD f25306b2657aaafd714737b93e3ab6bff9fd50fd plus the synchronized working tree
+VM-208-8-tencentos
+Wed Dec 16 01:04:19 UTC 2026
+lake build InverseScattering.InteriorWall
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [1705/1717] Built InverseScattering.ChamberGround (2.2s)
+✔ [1706/1717] Built InverseScattering.FinitePullback (1.9s)
+✔ [1707/1717] Built InverseScattering.PairedPullback (2.4s)
+✔ [1708/1717] Built InverseScattering.UpperPoleWindow (2.1s)
+✔ [1709/1717] Built InverseScattering.ScreenMultiplicity (2.1s)
+✔ [1710/1717] Built InverseScattering.PhasePartition (3.0s)
+✔ [1711/1717] Built InverseScattering.OneSidedCurrent (3.1s)
+✔ [1712/1717] Built InverseScattering.TwoHiddenModes (2.2s)
+✔ [1713/1717] Built InverseScattering.AdaptiveSign (1.9s)
+✔ [1714/1717] Built InverseScattering.PocketVolume (1.0s)
+✔ [1715/1717] Built InverseScattering.DipoleTrace (1.7s)
+✔ [1716/1717] Built InverseScattering.LayerDefect (1.8s)
+✔ [1717/1717] Built InverseScattering.InteriorWall (1.8s)
+Build completed successfully (1717 jobs).

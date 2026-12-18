@@ -1,0 +1,3 @@
+'InverseScattering.PocketBudget.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.PocketBudget.twoPhases' depends on axioms: [propext, Quot.sound]
+'InverseScattering.PocketBudget.common' depends on axioms: [propext, Classical.choice, Quot.sound]

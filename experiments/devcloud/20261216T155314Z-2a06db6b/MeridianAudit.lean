@@ -1,0 +1,5 @@
+import InverseScattering.MeridianSymbol
+#print axioms InverseScattering.MeridianSymbol.separate
+#print axioms InverseScattering.MeridianSymbol.nonzero
+#print axioms InverseScattering.MeridianSymbol.next_coefficient
+#print axioms InverseScattering.MeridianSymbol.angular_example

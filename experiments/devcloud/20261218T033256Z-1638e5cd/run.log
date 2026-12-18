@@ -1,0 +1,16 @@
+Source HEAD f25306b2657aaafd714737b93e3ab6bff9fd50fd plus the synchronized working tree
+VM-208-8-tencentos
+Fri Dec 18 03:33:23 UTC 2026
+python -c 'import sys,runpy;sys.path.insert(0,"../../20261218T033126Z-012f5021/algebra");runpy.run_path("experiments/certify_confocal_branch.py",run_name="__main__")'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "experiments/certify_confocal_branch.py", line 22, in <module>
+    df = sum(ff[i]*s**i for i in range(n+j+1) if i != n)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "experiments/certify_confocal_branch.py", line 22, in <genexpr>
+    df = sum(ff[i]*s**i for i in range(n+j+1) if i != n)
+             ~~^^^
+IndexError: tuple index out of range

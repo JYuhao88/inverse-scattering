@@ -1,0 +1,146 @@
+\subsection{Two exposed points and a hidden source}
+\label{sec:hidden}
+
+Here the two initial profiles may come from the same obstacle.
+Neither radius has to be an outermost radius. The cost is a
+section condition on the parts of the walls where the common
+exterior field need not continue.
+
+Let $G$ be the unbounded common exterior component. An exposed point
+of wall $i$ lies outside the other closed obstacle and has a
+neighborhood in which the exterior side of wall $i$ belongs to $G$.
+Remove these relatively open sets from their respective walls.
+Denote the union of the two remaining closed sets by $K_0$.
+In particular all wall intersections are retained.
+
+\begin{theorem}\label{thm:hidden}
+Choose cylindrical coordinates. At two exposed points with
+$(\rho,z)=(E,0),(R,0)$, $0<E<R$, assume that the walls are locally
+smooth radial graphs whose full Taylor series agree respectively
+with those of even real analytic profiles $f_D(z)$ and $f(z)$
+independent of the angle. Either side of each graph can be exterior.
+Suppose
+\begin{equation}\label{eq:section-hidden}
+                 K_0\cap\{z=0\}\subset\{\rho<E\}.
+\end{equation}
+Use these two profiles for the reference and comparison in
+Theorem~\ref{thm:angle}. Retain its hypotheses on the initial
+reference descent and the local comparison parametrization.
+Then the following tests apply for every incident direction.
+\begin{enumerate}
+\item Under the remaining continuation and contact-order conditions
+of Theorem~\ref{thm:angle}, the data differ.
+\item On a finite comparison segment as in
+Section~\ref{sec:first-contact}, both
+Propositions~\ref{prop:same-foot} and~\ref{prop:low-order}
+hold with the same extra hypotheses on the curves.
+\item At a first contact from above as in
+Section~\ref{sec:upper-contact}, with $H(s_0)=Q$, equal data
+require the reflected graph $r=-u$. Either additional continuation
+condition of Theorem~\ref{thm:one-mode} gives unequal data.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Suppose the data agree. Let $U_i$ be the total field extended by
+zero inside obstacle $i$. The two fields agree in $G$ by Rellich
+uniqueness and continuation. Write $U_G$ for their common value
+there, extended by zero elsewhere. With $p$ the incident wave put
+\[
+                       W=U_1+U_2-U_G .
+\]
+This is the common field in $G$. Near an exposed point of wall $i$,
+$U_G=U_i$, so $W$ equals the other physical field and vanishes
+on the exposed patch. Off both walls, $U_G$ locally solves the
+equation, also in any bounded common exterior component where it is
+identically zero. Thus $(\Delta+4)W$ is supported on $K_0$.
+We have used no equality in the bounded components.
+
+In fact $\mu=(\Delta+4)W$ is a finite measure. The fields $U_i$ are
+locally Lipschitz by smooth boundary regularity and their zero traces.
+The common value tends to zero at every point of $\partial G$,
+since at least one of the two traces vanishes there. This gives
+the same local Lipschitz bound for $U_G$ by taking the first exit
+on a segment from $G$. To test $\mu$ on a smooth compactly supported
+function $\varphi$, insert a smooth cutoff equal to one near $K_0$,
+supported in its $2\epsilon$ neighborhood, with gradient bounded
+by $C/\epsilon$ (mollify a smaller tube). The tube has volume
+$O(\epsilon)$ by the two smooth wall charts and compactness.
+Integration by parts once gives
+\[
+ |\langle\mu,\varphi\rangle|
+       \le C\|\varphi\|_\infty+C\epsilon\|\nabla\varphi\|_\infty .
+\]
+Let $\epsilon$ tend to zero. Since $W-p$ is outgoing, with
+$\Phi(v)=e^{2i|v|}/(4\pi|v|)$ we obtain $W=p-\Phi*\mu$
+by uniqueness for the whole-space equation. This representation
+will be evaluated only off the support.
+
+By compactness and \eqref{eq:section-hidden}, for some $\delta>0$
+with $2\delta<E$ there are no sources in
+$|z|\le 2\delta,\ \rho\ge E-2\delta$. In this entire real region
+$W$ is analytic. At either point replace the actual radial graph
+by its prescribed analytic profile in the zero trace of $W$.
+Every Taylor coefficient remains zero. Analyticity first gives
+vanishing near that point on the replacement graph, then along
+the whole circle for each small $z$. This produces two full bands
+of zeros of the same field.
+
+For $T=(x+y)/2$, $h=(y-x)/2$, $z=-ih$ and a real observation
+angle $\theta$, the squared distance to a source $v=(v_\perp,v_z)$ is
+\[
+ Z=xy-(x+y)e_\theta\cdot v_\perp+|v|^2+2ihv_z,
+ \qquad e_\theta=(\cos\theta,\sin\theta).
+\]
+For $x,y\ge E-\delta$ this avoids the nonpositive real axis.
+Indeed $h=0$ gives an ordinary positive squared distance, and
+$v_z=0$ gives $Z\ge(x-|v_\perp|)(y-|v_\perp|)>0$.
+These are the only ways the imaginary part can vanish. Thus the
+principal root gives compatible analytic germs on the entire
+primary quadrant, including a neighborhood of the two edges
+at $E$. Compactness makes the continuation uniform in the source
+on compact boxes.
+
+We specify how this replaces the physical inputs in the preceding
+proofs. The weighted Fourier coefficients of $W$ satisfy the same
+mixed equations. The reference zeros and their swaps start the
+two descending strips, and the second band starts the comparison.
+The constructions in Theorem~\ref{thm:angle} up to
+\eqref{eq:allzeros} and the finite-contact arguments now use only
+these data. For the high-ordinate bounds all estimates of the
+primary kernel and its derivatives can be integrated against
+$|\mu|$. In particular for $y\ge x\ge E-\delta$ we have
+$|Z|/y$ bounded below by a positive constant. For bounded $x$ use
+the nonzero limit $x-e_\theta\cdot v_\perp+i v_z$, and for large $x$
+use $\Re Z\ge xy/2$. Hence the same fixed angular shift and
+$O(\sqrt y)$ bound for the imaginary part of the root on that strip
+apply. Choose $q_e$ close enough to zero that $l(q_e)>E-\delta$.
+This also covers the initial line in the transverse estimate,
+using compactness for its short part below $x_e$.
+On large real circles the correction is still $O(1/T)$.
+
+Finally, in Lemma~\ref{lem:two-germs} the comparison of outgoing
+and incoming means takes place outside a large ball, where $W$
+is the physical field. A scattered mean vanishing there continues
+through $|z|<\delta,\ T>E-\delta$ to the first artificial band.
+Again $I(f_D(z))=0$ on an interval is impossible, since the first
+minimum requires a nonconstant profile. This proves independence
+and completes the one-mode argument.
+\end{proof}
+
+\begin{remark}
+For a strictly nested example take the outer solid torus
+\[
+    (\rho-A+c z^2)^2+z^2<b^2,\qquad
+               c>1/(2b)>0,\quad A>cb^2+b+2.
+\]
+Choose any smooth inner obstacle compactly contained in its upper
+half, with connected exterior. Then $K_0$ is the inner wall.
+Use both equatorial points on the outer wall, including the
+one facing the hole. The two continuations are
+$F(q)=A+cq^2-\sqrt{b^2+q^2}$ and $J(q)=A+cq^2+\sqrt{b^2+q^2}$,
+with $H(q)=q$. Since $F''\ge 2c-1/b>0$, $F-q$ has a unique
+quadratic minimum, $F+q$ increases, and $J-q>F-q$ everywhere.
+Part 1 applies. This illustrates the hypotheses, without asserting
+that the example requires the full strength of the test.
+\end{remark}

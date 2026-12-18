@@ -1,0 +1,8 @@
+Source HEAD f25306b2657aaafd714737b93e3ab6bff9fd50fd plus the synchronized working tree
+VM-208-8-tencentos
+Tue Dec 15 14:43:04 UTC 2026
+python experiments/certify_projection_volume.py
+First spherical Bessel roots, angular and radial tails, trace cap OK
+Projected small-value volume upper bound below 0.12124568816113496
+Angular averaging lower bound 4920571629455889/39269912500000000 0.1253013138100547
+Strict gap at W=2.02 OK

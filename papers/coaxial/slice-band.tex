@@ -1,0 +1,103 @@
+\subsection{A moving meridian on the outer branch}\label{sec:slice}
+
+For the quadratic displacement in Corollary~\ref{cor:one-torus-point}
+one can discard the reference circle. There is also a test on
+a single curve. We use horizontal unit vectors
+$e\in\mathbb S^1$ and coordinates $(v,z)\in\mathbb R^2\times\mathbb R$.
+For $b,c>0$ and $A+b>0$ put
+\[
+ f(z)=A-cz^2+\sqrt{b^2-z^2},\qquad
+ J(q)=f(iq)=A+cq^2+\sqrt{b^2+q^2},\qquad q\ge0.
+\]
+Only the positive square root near $z=0$ is used to start the
+continuation. Write $K=\{v:(v,0)\in L\}$ for the section of a
+carrier of the measured field, as in Section~\ref{sec:carrier}.
+Use the convention $\operatorname{dist}(x,\varnothing)=+\infty$.
+
+\begin{proposition}\label{prop:slice}
+Suppose $V$ vanishes on the germ of $(f(z)e_0,z)$ at $z=0$,
+based off $L$. Then
+\[
+              \operatorname{dist}(J(q)e_0,K)\le q
+                  \quad\text{for some }q>0.                        \tag{*}
+\]
+A smooth curve on a physical wall with that Taylor series
+and access at its base point suffices.
+
+If $V$ vanishes on a surface patch parametrized by $(f(z)e,z)$
+near $(0,e_0)$ in the variables $(z,e)$, the path component
+of $(0,e_0)$ in the relatively open set
+\[
+ \mathcal U=\{(q,e)\in[0,\infty)\times\mathbb S^1:
+                    \operatorname{dist}(J(q)e,K)>q\}
+\]
+has bounded $q$-projection.
+\end{proposition}
+
+\begin{proof}
+The sufficiency of a physical curve follows from access and
+Taylor substitution into the analytic field, as in
+Proposition~\ref{prop:carrier}. Write the incident wave as
+$p(x)=\exp(ikd\cdot x)$ and choose $\epsilon\in\{1,-1\}$ with
+$\epsilon d_3\le0$. On the complex points
+$X=(J(q)e,i\epsilon q)$ we have $|p(X)|\ge1$.
+For $y=(v,s)$ real the squared distance is
+\[
+ Z_y=|J(q)e-v|^2+s^2-q^2-2i\epsilon qs .
+\]
+On any compact path in $\mathcal U$ this avoids the closed negative
+real axis for all $y\in L$. In fact it is positive at $q=0$,
+positive for $s=0$, and otherwise has nonzero imaginary part.
+
+Choose $Q$ large enough that $J(q)-q$ exceeds the horizontal
+radius of a fixed compact neighborhood of $L$ for all $q\ge Q$.
+Any path reaching $Q$ may be continued to infinity at fixed
+angle. By compactness on the initial path and the bound on the
+tail, the same cut avoidance holds on a sufficiently small
+neighborhood of $L$. Use the cutoff construction in
+Proposition~\ref{prop:carrier} with the transition inside this
+neighborhood, keeping the initial zero germ. Thus $\mu$ is
+compactly supported there and the layer formula for the field
+starts with the physical positive distance. Its continuation
+uses the principal root of $Z_y$ throughout. The integrand
+is holomorphic locally in the complexified curve parameter
+and angle, with uniform bounds on smaller neighborhoods for
+$y\in\operatorname{supp}\mu$. The initial surface identity thus
+continues along the path, even when the real path itself is only
+continuous. For the first assertion only the fixed angle and
+one complex parameter are needed.
+
+Uniformly on the source, $\Re Z_y$ is comparable to $q^4$
+and $|\Im Z_y|=O(q)$ at infinity. Hence
+$|\Im\sqrt{Z_y}|=O(q^{-1})$ and the continued layer is
+$O(q^{-2})$. It cannot equal the incident wave.
+\end{proof}
+
+\begin{corollary}\label{cor:slice}
+In the torus setting of Corollary~\ref{cor:one-torus-point}
+one may take $c>0$ and $A>cb^2+b$, and require the indicated
+component through $P$ to meet only the outer circle. In place
+of disjointness from $Y_E$ it suffices to have a path in
+$\mathcal U$ from the corresponding outer point to unbounded $q$.
+In particular it suffices that every $v\in K$ satisfy
+\[
+                    |v|<B,\qquad B=\min_{q\ge0}(J(q)-q)>A .
+\]
+\end{corollary}
+
+\begin{proof}
+Real analytic continuation on the indicated component supplies
+the outer patch. Apply Proposition~\ref{prop:slice}.
+The minimum is attained by coercivity, and
+$\sqrt{b^2+q^2}-q>0$ at every finite $q$. Under the displayed
+section bound a fixed angle already works.
+\end{proof}
+
+For a nonsymmetric application take a strictly nested pair,
+with $L$ the closed inner obstacle under the hypothesis of equal
+data. A single smooth outer wall curve as in
+Proposition~\ref{prop:slice} rules out equality whenever $K$
+misses the union of the closed disks of radii $q$ centered at
+$J(q)e_0$. The remainder of the outer wall need not have a
+surface of revolution as its Taylor series. The section can
+extend much farther in the opposite direction.

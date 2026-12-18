@@ -1,0 +1,3 @@
+'InverseScattering.TangentSpread.radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.TangentSpread.quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.TangentSpread.spread' depends on axioms: [propext, Classical.choice, Quot.sound]

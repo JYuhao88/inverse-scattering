@@ -1,0 +1,164 @@
+\section{An outgoing branch close to the minimum}\label{sec:return}
+
+We now allow a genuine change of branch at the first minimum, even
+when the two feet have different ordinates. The estimate is local
+in horizontal displacement, although the intervening comparison
+curve can make large excursions.
+
+\begin{theorem}\label{thm:return}
+Keep the physical assumptions, the initial descent and the two
+meridian parametrizations of Theorem~\ref{thm:angle}. Suppose
+$a\ge0$ and the reference continues positively and analytically
+on $[0,b)$, $b>Q$, with $x$ strictly increasing from $a$ to
+$+\infty$ on $[Q,b)$. Suppose
+\[
+ X\ge a,\qquad Y(s_i)\longrightarrow\infty,\qquad
+ X(s_i)\longrightarrow a
+\]
+along some sequence. Replace the parity assumption of
+Theorem~\ref{thm:angle} by the condition that $n/\gcd(n,j)$ be
+odd at every contact of order $j$. For $n=2$ this condition is
+automatic. Then the data differ for every single incident direction.
+\end{theorem}
+
+\begin{proof}
+For each $m$ continue in the reference parameter $q$ past $Q$.
+On any compact prefix use the same strip formula with zero graph
+$l(q)$ and ordinary $y\ge E$. It applies since $x(q)\ge0$,
+$l(q)\ge E$, and $x(q)+E>0$. For $a<y<E$ use the descending
+coordinate of $y$ and the two characteristic edges $q=0$, $y=E$
+as in Theorem~\ref{thm:angle}. The least coordinate sum is positive
+on each required rectangle since $x(q)\ge0$ throughout and $y>a$.
+Thus the extended germs exist for all $q<b$, $y>a$, including
+across $Q$ in the signed parameter. Attach the primary ray for
+$x>E$ at $q=0$ as before. The horizontal lift starts on this ray.
+
+Away from $a$ use the inverse on the current monotone interval
+or the attached ray. Interior stationary points require only odd
+roots. At $a$ take $x-a=u^n$ in the signed reference coordinate
+and $X-a=v^j$ in the comparison coordinate. With $g_0=\gcd(n,j)$,
+use
+\[
+ v=w^{n/g_0},\qquad u=\pm w^{j/g_0},
+\]
+choosing the sign on arrival. The first exponent is odd. An odd
+second exponent switches sides and an even one retraces. Both
+possibilities are available because the outgoing side covers every
+$x>a$ and the incoming side includes the primary ray. All needed
+coordinates stay in compact subarcs on compact comparison prefixes,
+and $Y>a$ there permits the vertical charts just described.
+Thus the entire sequence of zeros lifts for each $m$, on a path
+independent of $m$. Since $x_*=X(s_i)\to a$, either inverse
+approaches the same parameter $Q$. Write $q_i$ for the lifted
+parameter and $y_*=Y(s_i)$.
+
+For $d_z>0$ the bounded-abscissa argument of Theorem~\ref{thm:angle}
+applies on a fixed compact parameter interval around $Q$. Its
+fixed-mode rectangular estimate uses only bounded coefficients
+on a high strip and finite variation on that compact interval.
+For $d_z=0$ choose $m=\lceil y_*+x_e\rceil+1$ as before, taking
+$i$ large enough that $x_*<x_e$. On the incoming side the previous
+energy estimate suffices. For $q_i>Q$ apply it up to $Q$ with top
+$y_*$. In particular, for $S=V_m-P_m$ it gives
+\begin{equation}\label{eq:return-initial}
+ \sup_{l(Q)\le y\le y_*}|S(Q,y)|\le C e^{-\gamma m}
+\end{equation}
+for some $\gamma>0$. This follows from the bottom value and the
+integral bound on $|S_y|^2$, with a factor $\sqrt{y_*}$ absorbed
+in the exponential. The same $\gamma$, decreased if necessary,
+works for $|P_m(q,l(q))|$ on a fixed compact neighborhood of $Q$
+by the shift of the incident angle.
+
+The energy argument cannot simply be repeated with reversed sign
+of $x'$. Instead put $\delta_i=x_*-a$ and use the rectangle
+$Q\le q\le q_i$, $l(Q)\le y\le y_*$. Write $\varphi(y)=S(Q,y)$.
+The mixed equation and the prescribed graph values give
+\begin{align*}
+ S(q,y)={}&\varphi(y)-\varphi(l(q))-P_m(q,l(q))\\
+ &-\int_Q^q x'(r)\int_{l(q)}^y c_m(x(r),z)S(r,z)\,dz\,dr .
+\end{align*}
+The free term is $O(e^{-\gamma m})$. To estimate at $(q_i,y_*)$,
+only points with $y\ge l(q)$ are visited, since $l$ increases
+on the outgoing interval. Both variables are ordered in every
+iterate. Use $x'(r)\ge0$ and
+\[
+ |c_m(x(r),z)|\le 1+\frac{m^2}{(a+z)^2},\qquad
+ B_i=\int_{l(Q)}^{y_*}\left(1+\frac{m^2}{(a+z)^2}\right)dz
+ \le y_*+\frac{m^2}{a+l(Q)}\le C_0m^2 .
+\]
+Enlarging each ordered integration region to the product of its
+two simplices bounds the iterates by $(\delta_i B_i)^p/(p!)^2$.
+The same factor times the finite supremum of $|S|$ on the current
+rectangle controls the remainder for fixed $i$ as $p\to\infty$.
+Consequently
+\[
+ |S(q_i,y_*)|\le
+ C\exp\big(-\gamma m+2\sqrt{\delta_i B_i}\big)
+ \le C\exp\big((-\gamma+2\sqrt{C_0\delta_i})m\big).
+\]
+It is essential here to integrate the inverse square in $z$.
+Replacing it by a constant on an interval of length $y_*$ would
+lose the assertion for slowly vanishing $\delta_i$.
+As $\delta_i\to0$, the right side is exponentially small in $m$.
+The incident lower bound of Theorem~\ref{thm:angle} still applies
+since $m-(x_*+y_*)$ is positive and bounded. The required zero
+is impossible.
+\end{proof}
+
+\paragraph{Different heights and equal quadratic orders.}
+Keep the reference of Section~\ref{sec:angle} and now set
+\[
+ J(s)^2=s^2+\frac1{64}
+       \left(\frac{1-s^2/4}{1+s^2}\right)^2,\qquad H(s)=s .
+\]
+As before, the real squared radii are strictly ordered up to the
+inner pole and both decrease to simple zeros. Indeed on the same
+interval in $v=z^2$, $1\le r\le13/12$, $r'\le64/45$ give
+$(r^2/64)'<1$ and $r^2/64>(1+v)^2/256$.
+The inner $F-q$ increases strictly from zero to infinity after
+$q=1$, since there it equals
+\[
+ q\left(\sqrt{1+(q-1/q)^2/256}-1\right).
+\]
+The comparison has a quadratic contact at $s=2$ and $J-s\to0$.
+The two feet at $x=0$ have ordinates $2$ and $4$ in physical units.
+The contact switches sides. Theorem~\ref{thm:return} applies at
+every positive frequency and with arbitrary incidence, also after
+the small off-band perturbations described above. The estimate does
+not cover a comparison staying a fixed, uncontrolled distance along
+the outgoing determination at all large ordinates.
+
+\begin{corollary}\label{cor:slow}
+For $d_z\ne0$ in Theorem~\ref{thm:return}, the condition
+$X(s_i)\to a$ may be replaced by
+\[
+ x_i=X(s_i)=o(y_i),\qquad
+ \limsup_i\frac{l(q_+(x_i))}{y_i}<1,\qquad y_i=Y(s_i)\to\infty ,
+\]
+where $q_+$ is the outgoing inverse of $x$. In particular any
+bounded sequence of horizontal projections at unbounded ordinates
+suffices.
+\end{corollary}
+\begin{proof}
+Orient the axis so $d_z>0$. The lift above is unchanged. Bounded
+abscissae use compact charts, and unbounded ones on the primary
+ray use the large-$x$ layer estimate. Thus it suffices to take
+$x_i\to\infty$ on the outgoing branch. Fix $m=0,1$.
+Apply the same strip formula on $0\le q\le q_i=q_+(x_i)$ with
+top $y_i$ and bottom $l(q)$. This bottom is increasing throughout,
+and $l(q_i)\le (1-\eta)y_i$ for some $\eta>0$ eventually.
+The initial scattered line at $q=0$ is $O(e^{C\sqrt{y_i}})$ on
+$[E,y_i]$ by the fixed-mode estimate. The incident values on the
+graph are bounded by $C\sqrt{y_i}\exp(d_z l(q_i))$ since $x\ge0$.
+Use the absolute horizontal measure $|x'|\,dq$ of total mass
+$E+x_i-2a$ and the bounded coefficient on $y\ge E$. The ordered
+iterations give
+\[
+ |S_m(q_i,y_i)|\le
+ C\left(e^{C\sqrt{y_i}}+\sqrt{y_i}\,e^{d_z(1-\eta)y_i}\right)
+ e^{C\sqrt{(E+x_i-2a)y_i}} .
+\]
+This is $o(\exp(d_z(y_i-x_i)))$ because $x_i=o(y_i)$.
+The two incident coefficients cannot both be that small, by
+the lower bound in Theorem~\ref{thm:angle}.
+\end{proof}

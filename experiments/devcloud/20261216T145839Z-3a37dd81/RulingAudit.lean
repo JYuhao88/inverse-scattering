@@ -1,0 +1,5 @@
+import InverseScattering.RulingSeparation
+#print axioms InverseScattering.RulingSeparation.null_direction
+#print axioms InverseScattering.RulingSeparation.on_quadric
+#print axioms InverseScattering.RulingSeparation.separates_centers
+#print axioms InverseScattering.RulingSeparation.prefix_margin

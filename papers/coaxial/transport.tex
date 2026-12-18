@@ -1,0 +1,340 @@
+\section{Small horizontal displacements on bounded intervals}\label{sec:transport}
+
+A different estimate uses the horizontal displacement between two
+wall points. Rapid motion in both directions is allowed. We continue
+to use the normalization and the notation of Section~\ref{sec:energy}.
+
+Assume \(b=\infty\), \(\alpha=\inf X>-\infty\), and \(p=Y'\ge0\)
+eventually. Then \(Y\) eventually increases strictly to infinity.
+Consider the condition
+\begin{equation}\label{eq:transport-window}
+ \Omega=\sup_{L>0}\lim_{H\to\infty}
+ \sup_{\substack{t\ge q\ge H\\Y(t)-Y(q)\le L}}
+       |X(t)-X(q)| < \frac35.
+\end{equation}
+Each inner limit exists by monotonicity. In particular, convergence
+of \(X\) to any finite limit gives \(\Omega=0\). A sufficient test
+is the same strict bound on the limiting oscillation
+\(\limsup X-\liminf X\) for bounded \(X\). Condition
+\eqref{eq:transport-window} also allows \(X\) to be unbounded.
+
+\begin{proposition}\label{prop:transport-sign}
+Under these assumptions and \eqref{eq:transport-window}, uniformly for
+\(y\ge Y(t)\) and all sufficiently late \(t\),
+\[
+ 0<c_1\le \frac{R_y(t,y)}{P(X(t),y)}\le c_2<\infty .
+\]
+If \(\Omega=0\), the quotient tends uniformly to one. The full
+conclusions of Proposition~\ref{prop:record-sign} hold as well.
+\end{proposition}
+
+\begin{proof}
+\emph{A rectangle identity.}
+Choose \(h_0\) so late that ordinary half-lines are available on the
+tail, \(p\ge0\), and \(\alpha+Y(h_0)\ge1\). Write \(X_0=X(h_0)\),
+\(Y_0=Y(h_0)\), and \(C_0=1+1/(4(\alpha+Y_0)^2)\). We may enlarge
+\(h_0\) before fixing the initial line. For \(x,z\ge\alpha\) and
+\(y\ge r\ge Y_0\) let \(K(z,r)=K(x,y;z,r)\) solve
+\[
+ K(z,r)=1-\int_z^x\int_r^y c(w,s)K(w,s)\,ds\,dw .
+\]
+The first integral is oriented. With \(u=|x-z|\) and \(a=y-r\),
+the absolute value of the term of order \(j\) in successive
+substitutions from \(1\) is at most \((C_0ua)^j/(j!)^2\). The
+integration variables in each coordinate are ordered. Differentiating
+in the upper endpoint \(y\) fixes the largest ordinate there and
+leaves the other \(j-1\) ordinates ordered. Thus
+\begin{equation}\label{eq:transport-kernel}
+ |K_y(x,y;z,r)|\le B(u,a),\qquad
+ B(u,a)=C_0u\sum_{j=0}^\infty
+ \frac{(C_0ua)^j}{j!(j+1)!}\le C_0u e^{2\sqrt{C_0ua}} .
+\end{equation}
+These bounds give uniform convergence on compact sets. The integral
+equation gives \(K_{zr}=-cK\), \(K(x,r)=K(z,y)=1\) in the abbreviated
+notation.
+
+Fix \(t\ge h_0\), \(x=X(t)\), \(y\ge Y(t)\). In the next identity
+\(K\) is evaluated at \((X(q),r)\) with the observation point fixed.
+The mixed equations give
+\[
+ \partial_q(KR_r)=\partial_r((\partial_q K)R).
+\]
+Integrate over \(Y(q)\le r\le y\). The right side integrates to zero
+since \(\partial_q K=0\) at the top and \(R=0\) at the bottom. The
+moving lower limit in the derivative of the integral on the left
+contributes \(-p(q)g(q)K(X(q),Y(q))\), where \(g(q)=R_y(q,Y(q))\).
+Hence
+\[
+ R(t,y)=\int_{Y_0}^y K(X_0,r)R_y(h_0,r)\,dr
+       -\int_{h_0}^t p(q)g(q)K(X(q),Y(q))\,dq .
+\]
+For \(P\), integrate \(\partial_z(KP_r)=\partial_r(K_zP)\) over the
+oriented rectangle from \((X_0,Y_0)\) to \((x,y)\), and integrate by
+parts on the bottom. This gives
+\[
+ P(x,y)=\int_{Y_0}^y K(X_0,r)P_y(X_0,r)\,dr
+       +K(X_0,Y_0)P(X_0,Y_0)+\int_{X_0}^x K(z,Y_0)P_x(z,Y_0)\,dz .
+\]
+Subtract and differentiate in \(y\) at fixed \(t\), using a right
+derivative at the wall. With \(S(r)=R_y(h_0,r)-P_y(X_0,r)\), we obtain
+\begin{align}
+ R_y(t,y)&=P_y(x,y)+J(x,y)\notag\\
+ &\quad-\int_{h_0}^t p(q)g(q) K_y(x,y;X(q),Y(q))\,dq ,
+ \label{eq:transport-identity}\\
+ J(x,y)&=S(y)+\int_{Y_0}^y K_y(x,y;X_0,r)S(r)\,dr \notag\\
+ &\quad-K_y(x,y;X_0,Y_0)P(X_0,Y_0)
+       -\int_{X_0}^x K_y(x,y;z,Y_0)P_x(z,Y_0)\,dz .\notag
+\end{align}
+All derivatives here are on finite rectangles. In particular
+\eqref{eq:transport-identity} involves no total variation of \(X\).
+
+\emph{Control of the initial line.}
+Fix \(\Omega<d\le3/5\). For any sufficiently small \(\epsilon>0\),
+after enlarging \(h_0\),
+\begin{equation}\label{eq:transport-displacement}
+ |X(t)-X(q)|\le d+\epsilon(Y(t)-Y(q))\qquad(t\ge q\ge h_0).
+\end{equation}
+Indeed, split the ordinate interval into pieces of length at most
+\(d/\epsilon\) and apply the defining limit to each piece, using
+strict increase and continuity of \(Y\). In particular
+\(|x-X_0|\le d+\epsilon(y-Y_0)\). Lemma~\ref{lem:sector} bounds
+\(|S(r)|\) by \(C e^{C\sqrt r}\), with a constant for this fixed
+initial line. The bottom derivative \(P_x(z,Y_0)\) is bounded for
+\(z\ge\alpha\). By \eqref{eq:transport-kernel},
+\[
+ |J(x,y)|\le C(1+y)^2\exp\big(C\sqrt y+
+            2\sqrt{C_0(d+\epsilon y)y}\big).
+\]
+On the other hand \(P(x,y)\ge c\sqrt y\,e^{(1-\epsilon)y}\) for
+large \(y\), by the same displacement bound. Choose
+\(2\sqrt{C_0\epsilon}<1-\epsilon\), possible even with \(C_0=5/4\).
+Then \(J/P\to0\) uniformly for \(y\ge Y(t)\) as \(t\to\infty\), and
+\(P_y/P=1+1/(2(x+y))\to1\) uniformly there.
+
+\emph{An integral bound for repeated substitutions.}
+Use \(T=Y(t)\) as parameter and put \(\xi(T)=X(t)\). For \(s\ge0\)
+define
+\[
+ \mathcal U_s(T)=\frac{R_y(t,T+s)}{P(\xi(T),T+s)},\qquad
+ b_s(T)=\frac{(P_y+J)(\xi(T),T+s)}{P(\xi(T),T+s)} .
+\]
+Thus \(f(T):=\mathcal U_0(T)=g(t)/D(t)\) with
+\(D(t)=P(X(t),Y(t))\). The initial line estimate gives
+\(b_s(T)\to1\) uniformly in \(s\) as \(T\to\infty\).
+It also bounds \(b_s\) uniformly for all \(T\ge Y_0,\ s\ge0\),
+since for bounded \(T+s\) only a compact set is involved.
+In \eqref{eq:transport-identity} substitute \(r=Y(q)\), so
+\(dr=p(q)\,dq\) even when \(p\) has zeros. We obtain
+\[
+ \mathcal U_s=b_s+\mathcal K_s f,\qquad f=b_0+\mathcal K_0 f.
+\]
+With \(a=T+s-r\) and \(u=\xi(T)-\xi(r)\), the operator
+\(\mathcal K_s\) integrates over \(Y_0\le r\le T\) with kernel
+\[
+ -\sqrt{\frac{\xi(r)+r}{\xi(T)+T+s}}\ e^{-a+u}
+      K_y(\xi(T),T+s;\xi(r),r).
+\]
+The displacement \(u\) is now signed. By
+\eqref{eq:transport-displacement}, \(|u|\le d+\epsilon a\).
+
+In a product of \(j\ge1\) kernels for
+\(\mathcal K_s\mathcal K_0^{j-1}\) the incident amplitude ratios
+telescope. If \(r_j\) is the last ordinate and \(A=T+s-r_j\)
+is the sum of the \(j\) increments \(a_i\), the net displacement
+has magnitude at most \(d+\epsilon A\). The remaining square root
+is bounded by \(C_1=(1+d/(\alpha+Y_0))^{1/2}\), since
+\(\xi(r_j)+r_j-\xi(T)-T-s\le d\).
+By \eqref{eq:transport-kernel} the absolute product is at most
+\[
+ C_1 e^d\prod_{i=1}^j M(a_i),\qquad
+ M(a)=e^{-(1-\epsilon)a}B(d+\epsilon a,a).
+\]
+The change to the increments has absolute Jacobian one.
+Enlarging their ranges to independent half-lines yields, in the
+supremum norm on any finite initial interval,
+\begin{equation}\label{eq:transport-iterate}
+ \sup_{s\ge0}\|\mathcal K_s\mathcal K_0^{j-1}\|
+ \le C_1 e^d\kappa^j,\qquad \kappa=\int_0^\infty M(a)\,da .
+\end{equation}
+For sufficiently small \(\epsilon\), the bound
+\(M(a)\le C(1+a)e^{-a/2+C\sqrt a}\) follows from
+\eqref{eq:transport-kernel}, uniformly for late \(h_0\).
+Dominated convergence as \(C_0\to1\) and \(\epsilon\to0\),
+followed by termwise integration, gives
+\[
+ \lim_{\epsilon\downarrow0}\lim_{h_0\to\infty}\kappa
+   =\sum_{j=0}^\infty\frac{d^{j+1}}{(j+1)!}=e^d-1<1 .
+\]
+Choose \(\epsilon\) small and then \(h_0\) sufficiently late for
+\(\kappa<1\) and \eqref{eq:transport-displacement}.
+On each finite initial interval, \(f\) is continuous and bounded.
+Thus the last term in
+\[
+ \mathcal U_s=b_s+\sum_{i=1}^{j-1}\mathcal K_s\mathcal K_0^{i-1}b_0
+                        +\mathcal K_s\mathcal K_0^{j-1}f
+\]
+tends to zero there. The resulting series has a uniform tail bound
+on all \(T\ge Y_0,\ s\ge0\) by \eqref{eq:transport-iterate} and the
+uniform bound on \(b_0\).
+
+\emph{Signs on bounded windows.}
+Truncate the series at \(j\) substitutions and restrict each
+increment to \(a\le L\), with \(j,L\) fixed. All wall ordinates
+used then lie in \([T-jL,T]\). By \eqref{eq:transport-window} the
+oscillation of \(\xi\) on this whole interval is at most \(d\) for
+all sufficiently large \(T\). Subtract its minimum on this interval
+to obtain coordinates \(0\le x,x'\le d\) for the two ends of
+each step. We use the translated coordinates only in the following
+approximation, in which \(u=x-x'\).
+
+On these windows the square root in each kernel tends uniformly to
+one, since the ordinates tend to infinity, \(\xi\ge\alpha\) and the
+increments and displacements are bounded. Likewise \(c\to1\) on
+the corresponding rectangles. In the differentiated series giving
+\eqref{eq:transport-kernel} we can therefore replace \(c\) by one
+with uniformly vanishing error, by the summable majorant for bounded
+increments. Differentiating the constant coefficient series
+\(\sum_{i\ge0}(-ua)^i/(i!)^2\) shows that the full signed kernel of
+\(\mathcal K_s\) differs by \(o(1)\) from
+\[
+          e^{-a+u}u\Phi(au),\qquad
+          \Phi(w)=\sum_{i=0}^\infty\frac{(-w)^i}{i!(i+1)!}.
+\]
+This approximation uses the actual displacements on the window.
+No convergence of the translated coordinates is required.
+
+Start with the constant one. At each step integrate the preceding
+function against the approximate kernel and add one to the result.
+We claim that at any ordinate with translated coordinate \(x\)
+the value always lies in
+\[
+ [c_d,H(x)],\qquad H(x)=1+x e^x,\qquad
+ c_d=1-H(d)(1-e^{-d})-d e^{d-2/d}>0 .
+\]
+Indeed \(c_d=e^{-d}-d(e^d-1)-d e^{d-2/d}\) decreases with \(d\)
+and is positive at \(3/5\) by \(e^{3/5}<1.825\) and
+\(e^{-10/3}<1/25\), both from the exponential series.
+For \(w\ge0\) the circle integral used in
+Proposition~\ref{prop:record-sign} gives
+\[
+ \Phi(w)=\int_0^1\frac1{2\pi}\int_0^{2\pi}
+       \cos(2\sqrt{wr}\cos\theta)\,d\theta\,dr,\qquad
+       |\Phi(w)|\le1,\quad \Phi(w)\ge1-w/2 .
+\]
+For \(u>0\), using the inductive upper bound,
+\[
+ u e^u H(x-u)\le e^x\big(u+u(x-u)\big)\le x e^x
+\]
+because \(u\le d<1\). Thus the positive contribution is at most
+\(x e^x\) after integrating \(e^{-a}\). A negative contribution
+from these steps requires \(a>2/d\), so its total magnitude is at
+most \(d e^d e^{-2/d}\). For \(u=-v<0\) the kernel is nonpositive.
+The function \(v e^{-v}\Phi(-av)\) increases on \([0,d]\), since
+\(d<1\) and the series for \(\Phi(-av)\) has nonnegative
+coefficients in \(v\). The magnitude of this contribution is at most
+\[
+ H(d)\int_0^\infty e^{-a-d}d\,\Phi(-ad)\,da=H(d)(1-e^{-d}).
+\]
+This proves the claim even if each step integrates over only a
+subset of the nonnegative increments.
+
+To transfer the bounds, first take \(j\) large for the uniform series
+tail. Then take \(L\) large to discard increments exceeding \(L\)
+in the finitely many remaining terms, using the integrable product
+majorant above. This includes \(s>L\), when the first increment is
+already too large. Finally let \(T\to\infty\). For the retained terms
+the replacement of \(b_s,b_0\) by one and of each kernel by the
+displayed approximation costs uniformly \(o(1)\). The truncated sum
+can now be evaluated from the innermost step outward with one common
+translation throughout the window. The preceding induction yields
+\[
+ \liminf_{T\to\infty}\inf_{s\ge0}\mathcal U_s(T)\ge c_d,\qquad
+ \limsup_{T\to\infty}\sup_{s\ge0}\mathcal U_s(T)\le H(d).
+\]
+When \(\Omega=0\), we may let \(d\downarrow0\) to obtain uniform
+convergence to one. Moving the initial line in this argument does
+not change the continued field.
+
+\emph{The record argument.}
+We detail the passage to the lower side to account for any large
+velocities. By \eqref{eq:transport-displacement} and \(Y=X+2h\),
+\[
+ \frac{2(t-q)-d}{1+\epsilon}\le Y(t)-Y(q)
+ \le\frac{2(t-q)+d}{1-\epsilon}.
+\]
+Thus the integral of \(p\) on each late unit interval is bounded above
+and bounded away from zero. Also \(h+\alpha\le F(h)\le Y(h)\le Ch\).
+Increase \(h_0\) so that \(g\) has the proved positive bounds relative
+to \(D\), and take \(y_0=Y(h_0)\). Then \(D(q)/D(t)\le C e^{-2(t-q)}\)
+for \(h_0\le q\le t\) and this ratio has a uniform positive lower bound
+on the last unit interval.
+
+Use Lemma~\ref{lem:lower-record} with its lower kernel \(K_q\).
+At a record of \(X+\sigma\log h\), \(0<\sigma\le1\), a reverse
+displacement satisfies \(0<X(q)-X(t)\le\sigma\log(t/q)\).
+By \eqref{eq:kernel-reverse}, for \(h_0\ge1\) the possible negative
+contribution to \eqref{eq:lower-kernel} from \(q<t-L\) is bounded by
+\(CD(t)e^{-L}\), summing the bound \(CD(t)p(q)e^{-(t-q)}\) over unit
+intervals. For \(t-L\le q\le t\), \(t>2L\), the reverse displacement
+is at most \(2\sigma L/t\) and \(Y(q)-y\le Ct\) when
+\(y_0\le y\le Y(q)\). The kernel series gives
+\(|K_q(X(t),y)-1|\le e^{C'\sigma L}-1\) for these reverse terms.
+Forward kernels are at least one. Choose \(L>1\) large enough that
+the early bound is less than half the integral of \(pg\) on the last
+unit interval, then \(\sigma\) small enough that recent kernels are
+at least \(1/2\). If \(Y^{-1}(y)<t-L\), the last unit interval
+dominates. Otherwise the integral is strictly positive for \(y<Y(t)\)
+by strict increase of \(Y\). Hence \(R(t,y)<0\) below the graph down
+to \(y_0\). For records of \(X\) this follows directly from
+Lemma~\ref{lem:lower-record}. The regular first-attainment argument
+at the end of Proposition~\ref{prop:record-sign} applies verbatim
+since \(X\ge\alpha\) and the same analytic projections are used.
+\end{proof}
+
+\begin{remark}[An example outside the speed tests]\label{rem:transport-spikes}
+In Remark~\ref{rem:spikes} replace the multiplier \(1/10\) of
+\(\psi/(4+h^2)\) by \(3/10\). The bound for the relative perturbation
+is now at most \(3\pi/10<1\), and the factor at \(h=iz\) is still
+positive and analytic for \(|z|\le1\). Hence \(X>0\), \(X\to0\),
+and we obtain a regular analytic obstacle as before. The derivative
+formula gives \(X'\ge-3/10+O(h^{-2})\), infinitely many turns and
+unbounded positive velocities. Thus \eqref{eq:transport-window} holds
+and \(Y\) eventually increases.
+
+In fact \eqref{eq:speed-increments} fails. On \([H,H+1]\) remove
+the intervals where \(\operatorname{dist}(h^2,2\pi\mathbb Z)
+\le H^{-1/2}\). There are \(O(H)\) such intervals of length
+\(O(H^{-3/2})\). On the rest the denominator
+\(1-2r\cos(h^2)+r^2\) is bounded below by \(c/H\), whereas
+\(1-r^2=O(H^{-2})\). Thus \(v\to-3/10\) uniformly on this remainder.
+At that velocity \(A_1+1/(z_*B_1)-2=13/8+100/217-2>0\).
+The same expression is at least \(-2\) on the removed intervals
+for large \(H\). Its integral on each such unit interval therefore
+has a positive lower bound. This remains true after any fixed dilation,
+by the change of height variable and by testing intervals of the
+correspondingly dilated length.
+\end{remark}
+
+\begin{remark}[Nonvanishing oscillation]\label{rem:transport-oscillation}
+Consider
+\[
+ F(h)=\sqrt{1+h^2}\left(1+\frac{1+\cos(4h)}{4\sqrt{4+h^2}}\right).
+\]
+The real wall encloses the region \(|z|<1,\ \rho^2<F(iz)^2\) in
+cylindrical coordinates. The factor in parentheses at \(h=iz\) is
+positive and analytic on \([-1,1]\), so the squared radius is
+analytic with simple zeros at the two poles. This gives a smooth
+analytic obstacle with connected exterior. We have \(X>0\) and
+\[
+ X(h)=\tfrac14(1+\cos(4h))+o(1),\qquad
+ X'(h)=-\sin(4h)+o(1).
+\]
+Thus \(Y\) is eventually strictly increasing and \(\Omega=1/2\).
+Indeed the oscillation is at most \(1/2+o(1)\), and consecutive
+maxima and minima of the cosine occur a bounded distance apart in
+the \(Y\) coordinate. Each late period has an interval of fixed
+positive length on which \(X'<-3/4\). There \(A_1\ge3\), so
+\eqref{eq:speed-increments} fails, as does \eqref{eq:speed-range}.
+The displacement condition applies, and \(X>0\) gives the start in
+Corollary~\ref{cor:simple}.
+\end{remark}

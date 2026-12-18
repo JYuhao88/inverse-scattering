@@ -1,0 +1,6 @@
+'InverseScattering.RadialTraceFlux.ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.RadialTraceFlux.mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.RadialTraceFlux.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.RadialTraceFlux.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.RadialTraceFlux.inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.RadialTraceFlux.outer' depends on axioms: [propext, Classical.choice, Quot.sound]

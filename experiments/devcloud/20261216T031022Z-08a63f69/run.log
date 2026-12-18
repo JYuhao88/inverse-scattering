@@ -1,0 +1,9 @@
+Source HEAD f25306b2657aaafd714737b93e3ab6bff9fd50fd plus the synchronized working tree
+VM-208-8-tencentos
+Wed Dec 16 03:10:49 UTC 2026
+python experiments/certify_screen_spheroid.py
+J0 12/5 normalized lower bound 608149/244140625
+J2 128/25 normalized lower bound 10431409850243767870869242181791/6432635927922092378139495849609375
+spherical j1 4 normalized lower bound 105026923/1206079875
+spherical j3 139/20 normalized lower bound 46087480416278730571091097180909911045562903390097/28878109891192599600955392000000000000000000000000000
+All rational sign and spectral inequalities passed.

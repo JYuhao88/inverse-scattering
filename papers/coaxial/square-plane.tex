@@ -1,0 +1,122 @@
+\subsection{Continuation of the squared horizontal coordinate}
+\label{sec:square-plane}
+
+A real horizontal coordinate can cease to exist on the imaginary
+axis. Its square may still continue. In that case the complex
+distance roots can pass through the usual cut.
+
+\begin{proposition}\label{prop:square-plane}
+Take the enclosures in Proposition~\ref{prop:hull-plane} and
+assume $L\subset\{z<0,\ |x|<R\}$ for some $R>0$.
+At an exposed point assume that a smooth wall curve has the full
+Taylor series of $(h(z),0,z)$, where $h$ is an even real analytic
+germ and $h(0)>0$. Suppose $h^2$ admits analytic continuation
+along the positive imaginary axis. Denote its value at $iq$
+by $T(q)$. If $T(q)\ge0$ for $0\le q\le R$, then the data differ
+at every positive wavenumber and every real incident direction.
+\end{proposition}
+
+\begin{proof}
+Assume equality. Choose the compact neighborhood for the source
+in the previous proof inside $\{z<-\delta,\ |x|<R\}$ for some
+$\delta>0$. The germ $T$ is real on the real $q$-axis and stays
+real by continuation. Lift the path to
+\[
+              X(q)=(b(q),0,iq),\qquad b(q)^2=T(q).
+\]
+Start at $b(0)=h(0)$ and take the conjugate path as well.
+The zeros of $T$ are isolated. At a zero of even order the local
+square root is analytic with a sign fixed by the incoming arc.
+At a zero of odd order $m$ at $q_0$, use $q=q_0+\tau^2$. Then
+$b$ is $\tau^m$ times an analytic unit. The two real arcs in $q$
+lift to arcs through zero in the complex $\tau$-disk.
+The identity theorem in that disk propagates a zero through the
+turn provided the source kernels stay analytic there.
+
+For $q>0$ and real $b$ the squared distances to all source points
+have positive imaginary parts. For imaginary $b$ with $T(q)<0$,
+write $X=iB$ with $B$ real. Then $|B|\ge q>R$ and
+\[
+               \Re (X-y)^2=|y|^2-|B|^2<0 .
+\]
+Thus on the upper path all squared distances avoid the
+nonnegative real axis for $q>0$. Use the root with positive
+imaginary part, which agrees with the initial principal root
+just above zero. On the lower path take conjugate roots.
+The strict margins on compact subarcs and the positive distances
+at the initial point justify local holomorphic integration,
+including at every turn. The Taylor series assumption now gives
+zeros along both lifted paths.
+
+If $T(q)\ge0$ for arbitrarily large $q$, the roots there are
+again the principal ones. The compactness in
+Proposition~\ref{prop:lowered} gives a contradiction.
+Otherwise take $X=iB$ as above with $|B|\to\infty$.
+Writing the upper root as $u+iv$ gives
+\[
+         v^2=u^2+|B|^2-|y|^2\ge |B|^2-R^2.
+\]
+Consequently, for fixed $k$ the potential has modulus at most
+\[
+ \frac{\|\mu\|_{\rm TV}}{4\pi\sqrt{|B|^2-R^2}}\,
+       \exp\big(-k\sqrt{|B|^2-R^2}\big)
+           =o\big(e^{-k|B|}\big).
+\]
+The incident wave has modulus $e^{-kd\cdot B}\ge e^{-k|B|}$.
+This contradicts the upper zero alone.
+\end{proof}
+
+\paragraph{A finite turn on a closed analytic wall.}
+Consider the entire function of $t$
+\[
+ H(t)=\frac{\sin\sqrt t-\sqrt t\cos\sqrt t}{(\sqrt t)^3}
+     =\frac12\int_0^1(1-s^2)\cos(s\sqrt t)\,ds .
+\]
+Let $r_1$ be the first positive zero of $H(r^2)$.
+For sufficiently small $\epsilon>0$ the equation
+\[
+                     H(|x|^2)=\epsilon\cos z
+\]
+defines a closed analytic radial graph near $|x|=r_1$.
+Indeed, the positive radial zeros are simple by the formula
+above. They form an infinite sequence by the alternating signs
+at the positive integer multiples of $\pi$ in the radial variable.
+For any prescribed finite number of these spheres the implicit
+function theorem gives simultaneous nested graphs.
+
+On the first graph take the meridian with $x_2=0$, $x_1>0$
+near the equator. Write $x_1=h(z)$. Its continued square is
+\[
+                T(q)=q^2+H^{-1}(\epsilon\cosh q),
+\]
+where the inverse starts just below $r_1^2$ and continues
+towards $-\infty$. To see that it exists, $H'(t)<0$ for $t\le0$
+by the integral. For $0<r\le r_1$, the function $g(r)=H(r^2)$
+satisfies $(r^4g')'=-r^4 g$, so $g'<0$ through the first zero.
+Also $H(-q^2)$ tends to infinity.
+
+The ratio $H(-q^2)/\cosh q$ decreases from $1/3$ to zero with
+strictly negative derivative for $q>0$. In the integral each
+factor $\cosh(sq)/\cosh q$ with $0\le s<1$ has this derivative
+sign and tends to zero. Consequently $T$ is positive up to a
+unique simple zero $Q_\epsilon$, then negative. Here
+$H(-Q_\epsilon^2)/\cosh Q_\epsilon=\epsilon$ and
+$Q_\epsilon\to\infty$ as $\epsilon\downarrow0$. The horizontal
+coordinate itself cannot continue analytically through that zero.
+For instance, one can fix $R>r_1$, choose $\epsilon$ so that
+$Q_\epsilon>R$, and compare the first wall with any admissible
+obstacle compactly contained inside it in $\{z<0,\ |x|<R\}$.
+Only the meridian jet is needed on the outer wall. Smooth
+changes elsewhere can destroy both symmetry and convexity
+while preserving enclosure and exposure.
+
+The field
+\[
+       (x_1+i x_2)\big(H(|x|^2)-\epsilon\cos z\big)
+\]
+solves the Helmholtz equation at wavenumber one by the same
+radial equation. Its two real components are independent and
+vanish on all the chosen walls. This checks that complete complex
+zeros of entire solutions permit the finite turn. The term
+$(x_1+i x_2)\cos z$ grows along horizontal rays, so the field
+fails the plane wave plus outgoing condition.

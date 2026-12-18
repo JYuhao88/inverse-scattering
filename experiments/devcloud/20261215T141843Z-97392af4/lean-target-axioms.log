@@ -1,0 +1,3 @@
+'InverseScattering.section_one_le_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.section_count_jensen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.section_interval_count_jensen' depends on axioms: [propext, Classical.choice, Quot.sound]

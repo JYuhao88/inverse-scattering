@@ -1,0 +1,9 @@
+{
+  "verification_report": {
+    "summary": "The proof passes sequential verification. The three cited signed facts were read and support the specific flux-index, modal-envelope, smooth-squeeze, and trial-space/spectral-count inputs used here; their statements contain no prohibited conditional narrowing. The finite negative witness on a complement of the continuation space gives the stated uniform gap by compactness, including on closed parameter subsets. The nonanalytic-wall argument correctly applies the equal-dimension hypothesis of Malgrange's theorem, confirmed in [Baouendi–Rothschild, p. 82](https://mathweb.ucsd.edu/~lrothsch/Reprints/Images%20of%20real%20hypersurfaces%20%201992.pdf#page=8). For the prolate case, the angular projection and incident-series estimates give sufficient modal decay; the radial reduction of order and angular analytic bounds justify the logarithmic coefficient and its uniqueness argument. The weighted DtN estimate is consistent with [Baskin–Spence–Wunsch, Theorem 1.4](https://arxiv.org/pdf/1504.01037), whose geometric hypotheses hold for a spheroid. The separated equations and Bessel decay agree with [DLMF §30.13](https://dlmf.nist.gov/30.13) and [DLMF §10.17](https://dlmf.nist.gov/10.17). The transverse-incidence purely imaginary phase is correctly handled using outgoing uniqueness and the positive high-mode radial energy. The full-circle averaging domain and escaping path justify the obstruction for an off-center probe ball. Finally, the stated ellipsoid example has three negative trials, enclosing-ball index four, and phase codimension two, so the criterion applies throughout the specified band using one physical traveling incidence. No critical errors, gaps, or hard-prohibition violations were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct",
+  "repair_hints": ""
+}

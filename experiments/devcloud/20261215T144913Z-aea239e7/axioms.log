@@ -1,0 +1,19 @@
+'InverseScattering.ProjectionProfile.Comparison.wronskian_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InverseScattering.ProjectionProfile.Comparison.wronskian_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InverseScattering.ProjectionProfile.Comparison.ratio_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ProjectionProfile.Threshold.tail_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ProjectionProfile.Threshold.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ProjectionProfile.Comparison.threshold_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InverseScattering.ProjectionProfile.Comparison.missing_volume' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InverseScattering.ProjectionProfile.Comparison.missing_volume_at_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InverseScattering.ProjectionProfile.Comparison.height_le' depends on axioms: [propext, Classical.choice, Quot.sound]

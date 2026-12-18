@@ -1,0 +1,5 @@
+import InverseScattering.AxialMultiplicity
+#print axioms InverseScattering.AxialMultiplicity.disk_bound
+#print axioms InverseScattering.AxialMultiplicity.half_bound
+#print axioms InverseScattering.AxialMultiplicity.both_sides
+#print axioms InverseScattering.AxialMultiplicity.kernel_identity

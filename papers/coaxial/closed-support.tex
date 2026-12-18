@@ -1,0 +1,95 @@
+In Proposition~\ref{prop:forward-phase} one may first cancel the
+common polynomial factors of $P$ and $Q$. The reduced relation
+still holds on a sufficiently long positive tail, which suffices
+for the entire argument. In particular the two distinct roots in
+the nested case must survive this cancellation.
+
+\subsection{Small negative imaginary parts on closed surfaces}
+\label{sec:closed-support}
+
+We return to the notation and access condition of
+Proposition~\ref{prop:tilt}. Here we use the geometry of a complete
+surface near the point where the outgoing kernel grows fastest.
+
+\begin{proposition}\label{prop:closed-support}
+Suppose $T$ is a finite union of smooth compact surfaces without
+boundary. In case 2 of Proposition~\ref{prop:tilt} one may replace
+the sign condition on $Z_y$ by
+\[
+ D_Q=\max_{y\in T}(-\Im Z_y(Q))_+
+      =o\big(Q^{1/3}(\log Q)^{4/3}\big).
+\]
+The assumption $|\Im H(Q)|=o(\log Q)$ is retained. In particular,
+case 1 extends to $\phi=\pi/2$ on these surfaces, with the
+asymptotic formulas required only at $q=Q$.
+\end{proposition}
+
+\begin{proof}
+Write $Z_y=u+iv$ and $\sqrt{Z_y}=a+ib$, with $a>0$. We first
+show that $\min_T b\ge-o(\log Q)$. Work on a component attaining
+a negative minimum of $b$, if one exists. The ambient gradient
+of $v$ is $-2\Im X$, and the surface Hessian is $O(Q)$ because
+the surfaces are fixed. At the minimum of $b$ we have
+$0\le v+D_Q\le D_Q$. On the surface, Taylor expansion along a
+unit speed geodesic in the direction of steepest descent of $v$
+for length $(D_Q/Q)^{1/2}$ therefore gives
+\[
+                 |\nabla_T v|\le C\sqrt{QD_Q}.
+\]
+The bound also holds when the surface gradient is zero.
+
+If $|\Re H|\ge Q/2$, the surface normal at that point is within
+$o(1)$ of a vertical unit vector, since $\Im X=(\Im H,\varepsilon Q)$.
+Thus $|\nabla_T u|\ge c|\Re H|$ by projecting $2(y-\Re X)$.
+At this minimum $\nabla_T b=0$, so differentiation of
+$Z_y=(a+ib)^2$ gives
+\[
+ \frac{|b|}{a}=\frac{|\nabla_T v|}{|\nabla_T u|}
+        \le C\sqrt{D_Q/Q},\qquad 2a|b|\le D_Q .
+\]
+Consequently $|b|\le C D_Q^{3/4}Q^{-1/4}=o(\log Q)$.
+
+If $|\Re H|<Q/2$, then $u<0$ everywhere for large $Q$.
+Avoidance of the cut forces $v$ to have constant sign on each
+connected component. Its oscillation there is at least $cQ$,
+since the vertical coordinate has positive range on each
+closed surface and $|\Im H|=o(\log Q)$. A negative component
+would contradict $D_Q=o(Q)$. This proves the bound on $b$.
+
+Set $R=Q+|\Re H|$. In the noncritical regime
+$|X\cdot X|\ge cR^2$, the roots have modulus at least $c'R$,
+positive real part and imaginary part bounded below by
+$-o(\log Q)$. Thus their pairwise sums have modulus at least
+$c''R$, and the reflected product estimate in
+Proposition~\ref{prop:tilt} still gives $O_k(R^{-2})$.
+When $X\cdot X=o(R^2)$ the same chart estimate as there gives
+$\int_T |Z_y|^{-1/2}\,dS_y=O(Q^{-1/2})$, counting surfaces
+separately. If $d_3=0$, the original layer is now
+$O(Q^{-1/2+o(1)})$, too small for the incident wave. If $d_3\ne0$,
+the $o(Q)$ bound for the moduli of the roots suffices on both
+paths as before. These alternatives exhaust the subsequences.
+
+At $\phi=\pi/2$ the supporting inequality says
+$-\varepsilon s\ge0$. At $q=Q$ the expansion
+$Z_y=2Q\beta_y+D_y+O(\delta_Q)$ from case 1 has $D_y$ real,
+so $D_Q=O(\delta_Q)$. The required bound on $\Im H$ also follows.
+\end{proof}
+
+For example, take $T$ to be the unit sphere centered at $(0,0,-1)$,
+$\varepsilon=1$, $t=(16+q^2)^{1/2}$ and
+\[
+ H_1=t+t^{-1/3}-i\lambda q t^{-7/4},\qquad H_2=0,\qquad
+                         0<\lambda<1/16 .
+\]
+This comes from a real analytic germ by putting $q=-iz$.
+At $q>0$ a point with $\Im Z_y=0$ must satisfy
+$|s|=\lambda t^{-7/4}(t+t^{-1/3}-v_1)\le 2\lambda t^{-3/4}$.
+The sphere equation gives $|v_1|\le 2\sqrt\lambda\,t^{-3/8}
+<t^{-1/3}$. Hence $\Re Z_y\ge16-\lambda^2 q^2 t^{-7/2}>0$.
+At $q=0$ the real base point is off the sphere. Thus the access
+condition holds. At the top point $\Im Z_y$ is negative of order
+$Q^{1/4}$, and $D_Q=O(Q^{1/4})$ on the whole sphere.
+The new proposition applies although the old sign condition fails.
+For a surface with boundary the geodesic step at the minimum
+may be unavailable. In particular, applying this extension to
+a hidden wall subset requires a separate justification.

@@ -1,0 +1,6 @@
+'InverseScattering.PlaneSection.tangent_source' depends on axioms: [propext, Quot.sound]
+'InverseScattering.PlaneSection.tangential_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.PlaneSection.moving_term' depends on axioms: [propext, Quot.sound]
+'InverseScattering.PlaneSection.section_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.PlaneSection.ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.PlaneSection.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]

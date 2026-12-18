@@ -1,0 +1,569 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=28mm]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\numberwithin{equation}{section}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Cs}{\mathbb C^*}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\im}{\operatorname{Im}}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\rot}{R_\theta}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\title{Detecting rotational symmetry of a sound-soft obstacle\\from one plane wave}
+\author{Research draft for independent review for independent review}
+\date{18 December 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+We characterize rotational symmetry about a prescribed axis using
+the complex far field of a smooth three-dimensional sound-soft
+obstacle for one plane wave. The test uses two entire series formed
+from the positive and negative azimuthal orders of the spherical
+harmonic coefficients. A bound on the lower order of either series
+suffices. The threshold is one for nonaxial incidence and zero for
+axial incidence. Consequently a body of revolution under nonaxial
+incidence is determined among arbitrary smooth competitors, even
+if finitely many azimuthal orders are omitted. The proof follows a
+curve of common zeros of the total field and its reflection.
+Subharmonic envelopes control how fast its fibers can escape without
+any restriction on their cardinality.
+\end{abstract}
+
+\section{The measurement and the two assertions}
+Let $D\subset\R^3$ be a bounded connected domain with smooth boundary and
+connected exterior $X=\R^3\setminus\overline D$. Fix $k>0$ and $d\in S^2$.
+Write $U=p+V$ for the solution of
+\[
+ (\Delta+k^2)U=0\quad\text{in }X,\qquad U|_{\partial D}=0,\qquad
+ p(x)=e^{ikd\cdot x},
+\]
+where $V$ is outgoing with leading term $e^{ikr}A(\omega)/r$ at
+$x=r\omega$. All data are complex. We use the standard exterior
+Dirichlet theory, Rellich's lemma and interior analyticity
+\cite{CK}. No restriction on the interior spectrum is imposed.
+
+Fix a line $L$ and take an origin $c$ on it. For measurements in the
+old coordinates multiply the far field by $e^{ik(\omega-d)\cdot c}$
+before expressing it in the new frame. This also normalizes the
+incident phase at $c$. Choose axes with $L$ the third axis and
+$d=(a,0,b)$, $a\ge0$. Both $a=0$ and $b=0$ are allowed.
+Use orthonormal spherical harmonics with
+$Y_{\ell m}(\rot\omega)=e^{im\theta}Y_{\ell m}(\omega)$, where
+$\rot$ rotates around $L$. Write $A_{\ell m}$ for the coefficients.
+
+For a fixed $D_0>0$ put
+\[
+ b_m=\sup_{\ell\ge |m|}\frac{\ell!\,|A_{\ell m}|}{D_0^{\ell+1}},
+ \qquad
+ E_\pm(T)=e+\sum_{j\ge1} b_{\pm j}T^j .
+\]
+When the two series are entire, write
+\[
+          \sigma_\pm=\liminf_{T\to\infty}
+                     \frac{\log\log E_\pm(T)}{\log T}.
+\]
+These are their lower orders, with value zero for polynomials.
+
+\begin{theorem}\label{thm}
+The obstacle is invariant under every $\rot$ if and only if for some
+$D_0$ all $b_m$ are finite, both series are entire and
+\begin{equation}\label{mix}
+ \min(\sigma_+,\sigma_-)\ \le\
+ \begin{cases}1,&a>0,\\0,&a=0.\end{cases}
+\end{equation}
+Any fixed finite set of azimuthal orders $m$ can be left out.
+In the nonaxial case the criterion implies the stronger bound
+\begin{equation}\label{strong}
+     |A_{\ell m}|\le \frac{C^{\ell+1}}{\ell!\,|m|!}.
+\end{equation}
+In the axial case all orders $m\ne0$ then vanish.
+\end{theorem}
+
+The growth test concerns only one of the two series, and only
+along a sequence of radii. For example, when $a>0$ the bounds
+$b_j\le(j!)^{-1+o(1)}$ and $b_{-j}\le e^{-j\sqrt{\log j}}$ suffice.
+Indeed for each $0<s<1$ the first bound gives
+$\log E_+(T)=O_s(1+T^{1/s})$ by splitting the sum at
+$e(2T)^{1/s}$ and using $j!\ge(j/e)^j$.
+
+\begin{corollary}\label{cor}
+Suppose $a>0$ and $D_1$ is invariant under rotations about $L$. If the far
+fields of $D_1,D_2$ agree for this single incidence except possibly
+in finitely many azimuthal orders, then $D_1=D_2$. In particular,
+for full data the competing obstacle need have no prescribed symmetry.
+\end{corollary}
+
+Borges and Lai \cite[Theorem 3.1]{BL} assume both obstacles have the
+same axis of rotation and compare the scattered fields on a surrounding
+surface. The step needed here is to infer the symmetry of the
+second obstacle from one column of the far field. Invariance results
+using simultaneous rotations of the observation and incident
+directions \cite{HD} use additional incident data. We give a direct
+comparison at the end, keeping track of the unbounded component of
+the common exterior. The proof leaves open uniqueness for axial incidence and
+the general problem for two obstacles with no symmetry assumption.
+
+\section{Two estimates on a large sphere}
+For $z=e^{i\theta}\in\Cs$ use $\cos\theta=(z+z^{-1})/2$ and
+$\sin\theta=(z-z^{-1})/(2i)$ to define $\rot$. Set
+$\Lambda(z)=1+|z|+|z|^{-1}$. Constants denoted by $C$ may increase.
+Separation of variables outside a large ball gives
+\begin{equation}\label{expand}
+ V(r\omega)= k\sum_{\ell=0}^\infty\sum_{m=-\ell}^{\ell}
+ i^{\ell+1}h_\ell^{(1)}(kr) A_{\ell m}Y_{\ell m}(\omega).
+\end{equation}
+The normalization follows from the outgoing asymptotic for each
+fixed degree. The finite sum \cite[Eq.~10.49.6]{DLMF} reads
+\[
+ h_\ell^{(1)}(t)=(-i)^{\ell+1}\frac{e^{it}}t
+ \sum_{p=0}^\ell c_{\ell p}(i/t)^p,\qquad
+ c_{\ell p}=\frac{(\ell+p)!}{2^p p!(\ell-p)!}.
+\]
+Here $c_{\ell\ell}=(2\ell-1)!!$, with $(-1)!!=1$, and
+\[
+ \frac{c_{\ell,\ell-j}}{c_{\ell\ell}}
+ =\frac1{j!}\prod_{q=0}^{j-1}\frac{2(\ell-q)}{2\ell-q}
+ \le\frac1{j!}.
+\]
+For fixed $t>0$ the sum divided by its last term tends to $e^{-it}$
+as $\ell\to\infty$ by dominated convergence. Thus for fixed large
+$B>0$ and all sufficiently large $\ell$,
+\[
+ |kh_\ell^{(1)}(kB)|\ge (2\ell-1)!!/[2B(kB)^\ell].
+\]
+For every complex $r$ with $|r|\ge R>0$, majorizing the polynomial
+at $1/(kR)$ by the same coefficient inequality gives
+\begin{equation}\label{hankel}
+ |kh_\ell^{(1)}(kr)|\le \frac{e^{kR-k\im r}}{|r|}
+                       \frac{(2\ell-1)!!}{(kR)^\ell}.
+\end{equation}
+
+\paragraph{Necessity in Theorem~\ref{thm}.}
+The lower bound and $\|V(B\,\cdot)\|_{L^2(S^2)}<\infty$ already give
+$|A_{\ell m}|\le C^{\ell+1}/\ell!$ for every obstacle. This absorbs
+any finite set of omitted orders upon increasing $D_0$, which
+only decreases the other coefficients $b_m$. For a rotationally
+invariant obstacle the bounded map taking Dirichlet data on $\partial D$
+in $H^{1/2}$ to the outgoing solution on the sphere of radius $B$
+in $L^2$ commutes with real rotations about $L$. The data
+$-p(\rot x)$ are holomorphic in $z\in\Cs$ with norm bounded by
+$C\exp(C\Lambda)$, as is seen by taking one spatial derivative.
+On $|z|=(1+|m|)^{\pm1}$, with sign chosen according to $m$,
+Cauchy's formula bounds the norm of the Laurent coefficient by
+$C^{|m|+1}/|m|!$. The same bound holds for the $m$th azimuthal
+projection of $V(B\,\cdot)$. Use \eqref{expand} and the lower
+bound once more to obtain \eqref{strong}, hence \eqref{mix}
+for $a>0$. If $a=0$, uniqueness of the direct problem gives
+invariance of the field and only order zero remains.
+
+\paragraph{Complex rotation under the coefficient bound.}
+For complex $x$ take $r^2=x\cdot x$ with the bilinear dot product and
+$\omega=x/r$. On $\omega\cdot\omega=1$, $|\omega|\le3$,
+the polynomial extensions satisfy $|Y_{\ell m}(\omega)|\le C_0^{\ell+1}$.
+Indeed the addition formula extended to the pair
+$(\omega,\overline\omega)$ gives
+$\sum_m |Y_{\ell m}(\omega)|^2=(2\ell+1)P_\ell(|\omega|^2)/(4\pi)$,
+and the Legendre recurrence gives the bound.
+
+Assume that both series are entire and all $b_m$ finite.
+Multiply each summand of \eqref{expand} by $z^m$. For $|z|\ge1$
+take any auxiliary radius $h\in[h_0,|r|]$ with $h_0$ large.
+By \eqref{hankel} at $R=h$ and $(2\ell-1)!!/\ell!\le 2^\ell$,
+each term in modulus is bounded by
+\[
+     C |r|^{-1}\exp(kh-k\im r)\, b_m(C_1/h)^\ell |z|^m.
+\]
+Choose $h_0>2C_1$. Sum first over $\ell\ge |m|$ and use
+$|z|^m\le 1$ for $m<0$. This gives the continuation
+$\mathcal V$ of the scattered field under rotation with
+\begin{equation}\label{far}
+ |\mathcal V(x,z)|\le C |r|^{-1}\exp(kh-k\im r)\,E_+(C|z|/h)
+                                  \qquad (|z|\ge1).
+\end{equation}
+For $|z|\le1$ replace $E_+$ by $E_-$ and $|z|$ by $1/|z|$.
+In particular the series converges normally on compact subsets with
+$|r|>h_0$, $|\omega|<3$, $z\in\Cs$.
+The restriction on $|\omega|$ applies before rotation. For real $x$
+far away we use the positive branch of $r$. There the sum agrees with
+$V(\rot x)$ for real $\theta$.
+
+\section{Continuing the angle through the physical exterior}
+
+\begin{lemma}\label{prop}
+Let $U$ be real analytic in a connected real open set $X\subset\R^3$.
+At each point consider the germ $U(\rot x)$ at $\theta=0$. Suppose
+that in one complex ball centered at a point of $X$ this germ extends
+jointly holomorphically to all complex $\theta$, with period $2\pi$.
+Then such an extension exists locally at every real point of $X$,
+including joint holomorphic dependence along any compact path in $X$. For a real rotation arc starting at
+zero and staying in $X$, the continuation equals the physical value.
+\end{lemma}
+
+\begin{proof}
+Along a compact path choose a finite chain of complex balls centered
+on the path, of common radius $\delta$, with consecutive centers
+less than $\delta$ apart. The initial ball lies in the given ball.
+Choose $\delta$ small enough for holomorphic extensions of $U$ on
+neighborhoods of all the balls of radius $4\delta$. These extensions
+agree on overlaps by uniqueness from real open sets. For a sequence of
+holomorphic functions $g_j$ bounded by $M_j$ on those larger balls
+and by $b_j\le M_j$ on the initial small ball, the bound on the final
+small ball is
+\[
+                  M_j (b_j/M_j)^\alpha,\qquad \alpha>0
+\]
+with $\alpha$ independent of $j$. Apply the three-circles theorem on
+complex lines through each center at radii $\delta,2\delta,4\delta$.
+Each step halves the exponent.
+
+Take $g_j=\partial_\theta^j U(\rot x)|_{\theta=0}/j!$.
+A uniform small angular disk gives $M_j=C^{j+1}$ by Cauchy estimates.
+On the initial ball $b_j^{1/j}\to0$, by entireness and compactness
+after shrinking the ball. The propagated estimate gives locally
+normal convergence of the Taylor series for all complex angles.
+Periodicity propagates by the identity theorem applied to the
+difference of values at angles separated by $2\pi$. The Taylor
+coefficients at zero determine every resulting extension uniquely.
+The identity on a real arc follows by real analytic continuation
+along that arc.
+
+\end{proof}
+
+\section{An upper envelope on the common zero set}
+
+Let $\Omega\subset\C$ be connected and open. Let $H,J$ be holomorphic
+on $\Omega\times\Cs$ with no common zero at $z=1$ for any $\lambda$.
+Write $Y$ for the reduced one-dimensional part of their common
+zero set. It is closed and has discrete fibers $Y_\lambda$, since
+no component can be vertical. We use local parametrization of
+analytic curves \cite[Ch.~I]{Dem}.
+
+\begin{lemma}\label{envelope}
+Suppose $u$ is continuous on $Y$, subharmonic on each local
+parametrized branch and tends to $-\infty$ at both angular ends
+locally uniformly in $\lambda$. Then
+\[
+             U(\lambda)=\sup_{z\in Y_\lambda}u(\lambda,z)
+\]
+is subharmonic, allowing the value $-\infty$ on empty fibers and the
+identically $-\infty$ function. The same conclusion holds for $u$
+equal to a fixed constant near both ends if that constant is included
+in the supremum.
+\end{lemma}
+
+\begin{proof}
+First take the constant case. Near any base point it suffices to
+keep a compact annulus in $z$. Choose its boundary circles free of
+fiber points over the base point. Shrinking the base disk, compactness
+and local parametrization leave only finitely many finite projections.
+Away from their critical and singular values the maximum of the
+constant and the finitely many branch values is subharmonic. It
+extends continuously through the exceptional values by the local
+parametrizations, hence remains subharmonic. For the first assertion
+apply this argument to $\max(u,-M)$ with floor $-M$ and take the
+decreasing limit as $M\to\infty$.
+\end{proof}
+
+Suppose $\Omega$ is invariant under conjugation and contains a full
+exterior annulus. Suppose also that
+$J(\lambda,z)=\overline{H(\bar\lambda,1/\bar z)}$ and that for every
+compact angular annulus there are no common roots there for all
+sufficiently large $|\lambda|$.
+If $Y$ is nonempty its projection is dense in $\Omega$. Indeed,
+apply Lemma~\ref{envelope} to $\log|z/(z-1)^2|$. The envelope is
+finite somewhere, so cannot equal $-\infty$ on an open subset.
+
+The reflection preserves $Y$ and exchanges the two angular ends.
+Consequently on a sufficiently large exterior annulus the function
+\[
+ u(\lambda)=\sup_{z\in Y_\lambda,\ |z|>1} -\log|z|
+\]
+is finite somewhere. There are no roots near the unit circle, so
+Lemma~\ref{envelope} on the outer part of the curve shows that $u$
+is negative and subharmonic. Its circular maximum
+$M(t)=\max_{|\lambda|=\exp t}u(\lambda)$ is finite and convex
+for large $t$, by comparison with radial harmonic functions.
+In fact a value $-\infty$ on a whole circle would allow arbitrarily
+negative boundary bounds on that circle, forcing $u=-\infty$
+on a neighboring annulus. The slopes of $M$ are nondecreasing
+and nonpositive, hence bounded for large $t$. Define
+\begin{equation}\label{moderate}
+ Z(R)=\exp(-M(\log R))
+     =\min\{|z|:(\lambda,z)\in Y,\ |\lambda|=R,\ |z|>1\}.
+\end{equation}
+The minimum is attained by closedness and the gap around $|z|=1$.
+Thus $Z$ is continuous and nondecreasing, tends to infinity and
+satisfies $Z(R)\le R^B$ for some $B>1$. Also, for each fixed $D>1$
+and large $R$,
+\begin{equation}\label{ratio}
+                      Z(R/D)\ge c_D Z(R)
+\end{equation}
+by the bounded slopes.
+
+\section{A constraint on the lower order}
+
+\begin{proposition}\label{phase}
+Retain the assumptions of Section~4. Suppose $Y\ne\varnothing$.
+On a full exterior annulus times $\Cs$ suppose there is a
+holomorphic phase $w$ with uniform estimates
+\[
+ w=\begin{cases}
+ \lambda(1-a(z+z^{-1})/2)+O(\Lambda),&0<a\le1,\\
+ \lambda+O(1),&a=0 .
+ \end{cases}
+\]
+For $|z|\ge1$ and all $h_0\le h\le|\lambda|/2$ assume
+\begin{equation}\label{err}
+ |e^{-ik\lambda}H-e^{-ikw}|
+      \le C|\lambda|^{-1} e^{Ch} E_+(C|z|/h).
+\end{equation}
+There are $C_*,c_*>0$ such that for all sufficiently large $R$,
+\begin{equation}\label{cost}
+ \log E_+\big(C_* Z(R)/R\big)\ge c_*
+ \begin{cases}R Z(R),&a>0,\\ R,&a=0.\end{cases}
+\end{equation}
+In particular $\sigma_+>1$ if $a>0$, and $\sigma_+>0$ if $a=0$.
+\end{proposition}
+
+\begin{proof}
+Take fixed constants $D>1$, $K>1$ and $0<\tau<1/(2D)$, to be
+specified. Write $Z=Z(R)$. On the part of the curve where
+\[
+            R/D\le|\lambda|\le DR,\qquad 1<|z|\le KZ ,
+\]
+use \eqref{err} with $h=\tau R$. At these roots we have
+\begin{equation}\label{oneside}
+       k\im w\le C+C\tau R +\log E_+(C KZ/(\tau R)).
+\end{equation}
+We take $C_*=CK/\tau$ and show that failure of \eqref{cost}
+at an arbitrarily large $R$ is impossible for small fixed $c_*$.
+
+\paragraph{Nonaxial incidence.}
+As $|z|$ tends uniformly to infinity on the outer part of $Y$,
+there are $c_1,C_1>0$ independent of $D,K,\tau$ with
+\[
+            c_1|\lambda||z|\le |w|\le C_1|\lambda||z|.
+\]
+Choose $D$ large, then $K>4D^2$ and any admissible $\tau$.
+If \eqref{cost} fails, use \eqref{ratio} to bound
+$|w|\ge c_1c_D RZ/D$. By \eqref{oneside}, for sufficiently small
+$c_*$ and large $R$ we get $\im w\le |w|/2$. This single upper
+bound keeps $iw$ off the negative real axis, and the principal
+square root satisfies
+\[
+       \tfrac12\sqrt{c_1|\lambda||z|}
+            \le\re\sqrt{iw}\le\sqrt{C_1|\lambda||z|}.
+\]
+On the parameter annulus put
+\[
+ V_R(\lambda)=\max\left\{-\tfrac12\sqrt{c_1DRZ},
+    \ \sup_{z\in Y_\lambda,\ 1<|z|\le KZ} -\re\sqrt{iw}\right\}.
+\]
+The floor strictly dominates near $|z|=KZ$ since $K>4D^2$.
+Extending by the floor beyond this circle, Lemma~\ref{envelope}
+gives subharmonicity. The bounds can be used up to both boundary
+circles by continuity on the finitely many local branches that
+remain after truncation.
+
+On $|\lambda|=DR$ we have $|z|\ge Z(DR)\ge Z$, so $V_R$ equals
+its floor. On the inner circle $V_R\le0$. Radial harmonic comparison
+then gives $V_R\le-\tfrac14\sqrt{c_1DRZ}$ on $|\lambda|=R$.
+But the minimizing root in \eqref{moderate} gives a point on this
+circle where $V_R\ge-\sqrt{C_1 R Z}$. Taking $D>16C_1/c_1$
+gives the contradiction.
+
+\paragraph{Axial incidence.}
+Take $D=3$. On $|\lambda-iR|<R/8$ we have $\im w\ge R/2$ for large
+$R$. Under failure of \eqref{cost}, \eqref{oneside} excludes every
+root there with $1<|z|\le KZ$ if $\tau$ and $c_*$ are sufficiently
+small. Hence $u(R\xi)+\log Z\le-\log K$ on $|\xi-i|<1/8$.
+On $1/3\le|\xi|\le3$ the same function is at most $-\log c_3$
+by \eqref{ratio}. Remove the closed disk $|\xi-i|\le1/16$ and use
+the harmonic function equal to one on the disk boundary and zero
+on the other two circles. It has a positive minimum on the remaining
+part of the unit circle, including the two endpoints. Comparison
+with the harmonic interpolant of the two constant bounds now
+gives a strictly negative upper bound on the entire unit circle
+if $K$ is sufficiently large, contrary to \eqref{moderate}.
+The choices of $D,K,\tau,c_*$ in both cases are independent of $R$.
+
+Finally, $T=C_*Z(R)/R$ must tend to infinity by \eqref{cost}.
+Continuity makes it attain all sufficiently large values. Since
+$T\le C_*R^{B-1}$, the two bounds in \eqref{cost} give respectively
+$\sigma_+\ge1+2/(B-1)$ and $\sigma_+\ge1/(B-1)$.
+\end{proof}
+
+\section{A transverse boundary patch gives a common curve}
+
+\begin{proof}[Proof of sufficiency in Theorem~\ref{thm}]
+Assume the coefficient criterion. Reversing the angular parameter
+if necessary, take $\sigma_+$ to be the smaller lower order.
+By \eqref{far}, the rotated total field is holomorphic for all
+complex angles over a complex ball around a distant real point.
+Lemma~\ref{prop} gives
+its continuation $f(x,z)$ locally along the whole exterior.
+Suppose that $D$ fails to be invariant. The infinitesimal rotation
+must then be transverse to $\partial D$ somewhere. Indeed if tangent
+everywhere, its flow on the compact boundary is the ambient rotation
+by uniqueness, preserving the unbounded complementary component
+and hence the obstacle.
+
+From a transverse boundary point rotate a small amount into the
+fluid. By the implicit function theorem there is an open ball of
+real exterior points $x$ for which a short real rotation arc reaches
+the boundary and stays in the exterior before that endpoint.
+The angle of contact varies smoothly on this ball. By the last
+assertion of Lemma~\ref{prop} and continuity up to the boundary,
+$f(x,z)$ vanishes at the corresponding unit complex number $z$.
+
+Choose a continuous path in $X$ starting inside this ball at
+$\lambda=1$, and equal to $\lambda e_1$ for all sufficiently large
+real $\lambda$. Such a path exists by connectedness. It has positive
+distance from the obstacle. Subtract $\lambda e_1$ and use $1/\lambda$
+as parameter on $[0,1]$, assigning value zero at $0$. Uniform real
+polynomial approximation gives a path
+\[
+                    \xi(\lambda)=\lambda e_1+P(1/\lambda)
+\]
+which stays in $X$ and starts with a nontrivial interval in the ball.
+Here $P$ is a real vector polynomial. This construction allows
+the path to pass around obstructions to a straight ray.
+
+On a narrow complex neighborhood of any compact real segment of
+the path form $H(\lambda,z)=f(\xi(\lambda),z)$. At infinity use
+\[
+ r=\lambda\sqrt{\xi(\lambda)\cdot\xi(\lambda)/\lambda^2}
+       =\lambda+O(1),\qquad \xi(\lambda)/r\longrightarrow e_1,
+\]
+with square root tending to $1$. For all large $|\lambda|$ define
+$H=p(\rot\xi(\lambda))+\mathcal V(\xi(\lambda),z)$ using
+\eqref{far}. Join this exterior annulus to a thin symmetric tube about
+a real segment reaching into it. The overlap can be chosen connected
+and meeting the positive real axis. The extensions agree there by
+the identity theorem, first in $z$ and then in $\lambda$.
+On the resulting conjugation-invariant domain put
+\[
+          J(\lambda,z)=\overline{H(\bar\lambda,1/\bar z)},\qquad
+          w=\lambda-d\cdot\rot\xi(\lambda).
+\]
+These functions are holomorphic. Since $P$ is real, the reflection
+of $w$ is $w$. For $a>0$ its expansion follows from
+$\xi=\lambda e_1+O(1)$ and for $a=0$ it equals $\lambda+O(1)$.
+Since $r=\lambda+O(1)$, \eqref{far} gives \eqref{err}.
+On any compact angular annulus, fixing $h$ gives
+\[
+ e^{-ik\lambda}H=e^{-ikw}+O(|\lambda|^{-1}),\qquad
+ e^{ik\lambda}J=e^{ikw}+O(|\lambda|^{-1})
+\]
+by reflection. The two exponentials have reciprocal moduli, so
+there are no common roots there for large $|\lambda|$.
+
+Delete the parameters where $H(\lambda,1)=J(\lambda,1)=0$.
+They form a discrete set since $|H(\lambda,1)|\to1$ on the
+positive real ray. The remaining parameter domain is connected,
+invariant under conjugation and contains a full exterior annulus.
+On the initial real interval the contact points are common zeros of
+$H$ and $J$, since $|z|=1$. Shrink that interval to avoid the deleted
+parameters. The graph of contact contains nonisolated common zeros
+in the domain, so the local dimension of the common zero set is at
+least one. It is at most one since $H$ is nontrivial, and there are
+no vertical components. This gives a nonempty $Y$, contradicting
+Proposition~\ref{phase}.
+\end{proof}
+
+\section{Comparison in one high azimuthal order}
+\begin{proposition}\label{comp}
+Suppose $a>0$ and both obstacles satisfy the criterion of
+Theorem~\ref{thm}. Let $R_*$ be the maximum
+distance from $L$ on their closed union. Agreement of the coefficients
+for one fixed $m$ with $|m|\ge k R_*$ and every $\ell\ge|m|$ implies
+$D_1=D_2$.
+\end{proposition}
+
+\begin{proof}
+Both obstacles are rotationally invariant by Theorem~\ref{thm}.
+Write $X_j$ for their exteriors, $G$ for the unbounded component of
+$X_1\cap X_2$, and $u_{jm}$ for the $m$th azimuthal projection of
+$U_j$, including its angular factor. These projections solve the
+Helmholtz equation in $X_j$ and vanish on $\partial D_j$. Rellich's
+lemma applied to the difference of the projected scattered fields
+and unique continuation give $u_{1m}=u_{2m}$ on $G$.
+
+If the obstacles differ, after relabeling $X_1\cap D_2$ is nonempty
+by smoothness. It lies in the bounded open set
+$W=X_1\setminus\overline G$. We have $\rho<R_*$ throughout $W$,
+since every point with $\rho>R_*$ belongs to $G$ and $W$ is open.
+On $\partial W\cap\partial D_1$ the projection $u_{1m}$ vanishes.
+The rest of $\partial W$ lies in $X_1\cap\partial G\subset\partial D_2$,
+so equality from $G$ gives the same conclusion there.
+
+The projection cannot vanish throughout $W$. Otherwise unique
+continuation in $X_1$ would make the entire incident projection
+\[
+                i^m J_m(ka\rho)e^{im\phi+ikb x_3}
+\]
+outgoing. An entire outgoing Helmholtz solution is zero, whereas
+this mode is nontrivial for $a>0$. Hence $|u_{1m}|^2$ has a positive
+maximum in $W$. This point is off the axis since $m\ne0$. There
+$\partial_\phi u_{1m}=im u_{1m}$ gives
+\[
+ \Delta |u_{1m}|^2
+   =2\big(|\nabla u_{1m}|^2-k^2|u_{1m}|^2\big)
+   \ge 2(m^2/\rho^2-k^2)|u_{1m}|^2>0 ,
+\]
+contradicting the maximum. This also covers $|m|=kR_*$.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor}]
+The coefficient criterion passes from $D_1$ to $D_2$ by the finite
+omission clause of Theorem~\ref{thm}. There are arbitrarily large
+matching orders, so Proposition~\ref{comp} applies.
+\end{proof}
+
+\paragraph{How many coefficients enter the symmetry test?}
+For $a>0$ and fixed $c_0>0$, one may form both series using only
+$|m|\le\ell\le c_0 |m|\log(2+|m|)$. To see this, restore the
+missing coefficients using the usual degree bound and increase
+$D_0$ so that they contribute at most $e^{-\ell/c_0}$ to each
+supremum. If $a>0$ this is at most $1/|m|!$, which adds at most
+exponential growth. If $a=0$, use instead the wider band
+$|m|\le\ell\le |m|\log^2(2+|m|)$. The restored tail then has order
+zero since its coefficients are eventually below $(|m|!)^{-s}$
+for every fixed $s>0$. These changes preserve the respective
+lower order tests along the same sequences. Proposition~\ref{comp}
+still uses one complete matching order.
+
+\paragraph{Research and writing disclosure.}
+OpenAI Codex and collaborating AI agents developed the arguments,
+searched for counterexamples and related literature, drafted the
+text and performed internal reviews. The results are research
+claims awaiting independent human verification. No external peer
+review or formal verification of the analytic proof is claimed.
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{BL} C. Borges and J. Lai.
+\href{https://arxiv.org/abs/2005.01541}{Inverse scattering reconstruction
+of a three dimensional sound-soft axis-symmetric impenetrable object}.
+Inverse Problems 36 (2020), 105005.
+\bibitem{CK} D. Colton and R. Kress.
+\textit{Inverse Acoustic and Electromagnetic Scattering Theory}.
+Fourth edition, Springer, 2019, Chapters 2--3.
+\bibitem{Dem} J.-P. Demailly.
+\href{https://www-fourier.univ-grenoble-alpes.fr/~demailly/manuscripts/sheaves.pdf}{Complex Analytic and Differential Geometry}.
+Chapter I, local structure and parametrization of analytic sets.
+\bibitem{DLMF} NIST Digital Library of Mathematical Functions.
+\href{https://dlmf.nist.gov/10.49}{Section 10.49, Explicit Formulas}.
+\bibitem{HD} T. Ha-Duong.
+\href{https://doi.org/10.1088/0266-5611/12/5/007}{An invariance theorem in acoustic scattering theory}.
+Inverse Problems 12 (1996), 627--632.
+\end{thebibliography}
+\end{document}

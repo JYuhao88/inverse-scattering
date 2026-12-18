@@ -1,0 +1,13 @@
+Source HEAD f25306b2657aaafd714737b93e3ab6bff9fd50fd plus the synchronized working tree
+VM-208-8-tencentos
+Tue Dec 15 23:26:50 UTC 2026
+lake build InverseScattering.OneSidedCurrent
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [1701/1707] Built InverseScattering.ChamberGround (2.3s)
+✔ [1702/1707] Built InverseScattering.FinitePullback (2.0s)
+✔ [1703/1707] Built InverseScattering.PairedPullback (2.4s)
+✔ [1704/1707] Built InverseScattering.UpperPoleWindow (2.1s)
+✔ [1705/1707] Built InverseScattering.ScreenMultiplicity (2.1s)
+✔ [1706/1707] Built InverseScattering.PhasePartition (3.1s)
+✔ [1707/1707] Built InverseScattering.OneSidedCurrent (3.2s)
+Build completed successfully (1707 jobs).

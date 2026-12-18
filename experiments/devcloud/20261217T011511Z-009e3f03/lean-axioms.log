@@ -1,0 +1,3 @@
+'InverseScattering.PhaseReadout.noCubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.PhaseReadout.quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.PhaseReadout.doubleCount' depends on axioms: [propext, Classical.choice, Quot.sound]

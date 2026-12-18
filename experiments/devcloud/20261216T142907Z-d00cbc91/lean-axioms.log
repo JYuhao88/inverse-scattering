@@ -1,0 +1,4 @@
+'InverseScattering.AxialMultiplicity.disk_bound' depends on axioms: [propext, Quot.sound]
+'InverseScattering.AxialMultiplicity.half_bound' depends on axioms: [propext, Quot.sound]
+'InverseScattering.AxialMultiplicity.both_sides' depends on axioms: [propext, Quot.sound]
+'InverseScattering.AxialMultiplicity.kernel_identity' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,719 @@
+\subsection{A reference ordinate with arbitrarily many reversals}
+\label{sec:drift-comparison}
+
+The sign of the derivative of the reference ordinate enters twice in
+Section~\ref{sec:paired-comparison}. It gives the orientation of the
+integral in \eqref{eq:pair-graph} and helps bound the variation of
+the exchanged field in \eqref{eq:pair-growth}. We give an alternative
+to both steps. We pass through each wall point a straight line of
+slope one and solve an auxiliary problem with zero data on that line.
+Differentiation with respect to the height of the wall point then
+eliminates its horizontal velocity.
+
+\begin{theorem}\label{thm:drift-comparison}
+Retain the geometric setup and the start conditions of
+Theorem~\ref{thm:main}, including \(\sup Y_B=\infty\).
+In place of the alternatives on the reference tail, assume
+\(b_A=\infty\), \(X_A\) bounded, and either
+\begin{equation}\label{eq:drift-small}
+ \limsup_{h\to\infty}X_A(h)-\liminf_{h\to\infty}X_A(h)<10^{-6}
+\end{equation}
+or
+\begin{equation}\label{eq:drift-window}
+ \lim_{a\to\infty}\ 
+ \sup_{\substack{t,q\ge a\\ |t-q|\le1}} |X_A(t)-X_A(q)|=0 .
+\end{equation}
+Then equal far fields imply \(A=B\). The same substitution in
+Corollary~\ref{cor:one-point} preserves its conclusion.
+\end{theorem}
+
+In particular, any finite limit of \(X_A\) suffices, with no rate
+of convergence or bound on the variation. In
+\eqref{eq:drift-window} the parameter is height. Subdividing an
+interval shows that the same limit holds with any fixed positive
+length in place of one.
+
+\subsubsection*{The auxiliary problem}
+
+Assume equality of the data. Write \(X=X_A,\ Y=Y_A=X+2h\),
+\(F=X+h\) and \(D(h)=\sqrt{F(h)}e^{2h}\). Use the prescribed
+reference start and continue the real parts \(R,R^*\) of the field
+and its transpose as in Section~\ref{sec:paired-comparison}.
+The initial donor construction, if needed, uses the primary field
+and the local zeros independently of any later comparison.
+Since \(Y(h)=2h+O(1)\) eventually exceeds the entire range of the
+wall abscissae, the only possible child at a late height is on the
+incoming ray. Thus the late path uses height itself, and the
+ordinary vertical line reaches the zero, by the proof of
+Lemma~\ref{lem:ray}. The same holds for the strip construction
+by Proposition~\ref{prop:strip}.
+
+Let \(I\) be a closed interval of length \(d>0\) containing all
+sufficiently late \(X(h)\). Under \eqref{eq:drift-small} choose
+\(d\le10^{-6}\). Take \(a_0\) so late that
+\[
+ b=Y(a_0)=\min_{q\ge a_0}Y(q)>2+\max_{z\in I}|z|.
+\]
+Such choices follow by minimizing on successive tails.
+Both fields extend to \(h\ge a_0,\ r\ge b\), where \(r\) is the
+ordinary ordinate. On each compact height interval starting at
+\(a_0\), use characteristic data on the initial vertical and on
+a common high horizontal line. The rectangle construction of
+Section~\ref{sec:lift} agrees with the old germs on the high strip
+and hence along each ordinary vertical down to its zero. The same
+uniqueness gives compatibility for different rectangles. In particular
+\[
+ R_{hr}=-X'(h)c(X(h),r)R,\qquad R(h,Y(h))=0,\qquad
+ c(z,r)=1+\frac1{4(z+r)^2}.
+\]
+
+Choose \(a>a_0\) so that \(Y(h)>b+d+4\) and \(X(h)\in I\)
+for \(h\ge a\). At each such \(h\) solve
+\begin{equation}\label{eq:drift-line}
+ \mathcal B_{zr}=-c\mathcal B,\qquad
+ \mathcal B(h,X(h),r)=R(h,r),\qquad
+ \mathcal B(h,z,z+2h)=0 .
+\end{equation}
+Use \(r\ge b\) and \(\min I\le z\le\max I+d\).
+The extra width permits a full interval of length \(d\) to the
+right of every \(X(h)\). All line ordinates exceed \(b\).
+Formula \eqref{eq:lift-strip} with oriented integrals gives
+\[
+ \mathcal B(h,z,r)=R(h,r)-R(h,z+2h)
+ -\int_{X(h)}^z\int_{z+2h}^r c(w,v)\mathcal B(h,w,v)\,dv\,dw .
+\]
+On compact height intervals take a finite top above all the line
+ordinates. Locally in \(h\), the formula admits a complex neighborhood
+of the rectangle and of the parameter. First give the vertical
+interval a small convex neighborhood, then restrict the neighborhoods
+of the horizontal interval and of \(h\) so that both moving limits
+stay in their respective neighborhoods and the pole is avoided.
+The ordered outer integrals give the majorant \(C^j/j!\) for the
+iterates on straight segments. This proves joint analyticity and
+justifies differentiation at fixed \(z,r\).
+
+Set \(W=-\mathcal B_h/2\), \(g(h)=R_r(h,Y(h))\). Then
+\begin{equation}\label{eq:drift-speed}
+ \begin{gathered}
+ W_{zr}=-cW,\qquad W(h,X(h),r)=g(h),\\
+ W(h,z,z+2h)=\mathcal B_r(h,z,z+2h),\\
+ \mathcal B(t,x,r)=\mathcal B(a,x,r)-2\int_a^t W(q,x,r)\,dq .
+ \end{gathered}
+\end{equation}
+Indeed, at \(z=X(h)\),
+\[
+ \begin{aligned}
+ R_h&=-(2+X')g-X'\int_Y^r c(X,v)R(h,v)\,dv,\\
+ \mathcal B_z&=-g-\int_Y^r c(X,v)R(h,v)\,dv .
+ \end{aligned}
+\]
+Their combination \(R_h-X'\mathcal B_z\) is \(-2g\).
+The moving straight line gives the other datum for \(W\).
+In the last identity of \eqref{eq:drift-speed} we may set \(x=X(t)\)
+after integrating. This requires no agreement of different auxiliary
+solutions at repeated abscissae. Use stars for the same construction
+with \(R^*\).
+
+\subsubsection*{Estimates on the line and above the wall}
+
+Write \(Y_q=Y(q)\). We use a half-width \(b_0=2\) under
+\eqref{eq:drift-small} and \(b_0=d+3\) under \eqref{eq:drift-window}.
+Put
+\[
+ T(q)=\max_{|r-Y_q|\le b_0}\bigl(|R_r(q,r)|+|R_{rr}(q,r)|\bigr)
+\]
+and define \(T^*\) in the same way. In the estimates below take
+\(\delta=|z-X(q)|\le d\) within the indicated horizontal domain.
+A constant with subscript \(d\) can depend on the width.
+Constants attached to a fixed initial line can also depend on the
+experiment.
+
+\begin{lemma}\label{lem:drift-traces}
+For all sufficiently late \(q\),
+\begin{equation}\label{eq:drift-positive}
+ \begin{gathered}
+ T(q)\le C_dD(q),\qquad T^*(q)\le C_a e^q,\qquad
+ R_r(q,r)>0\quad(r\ge Y_q-2),\\
+ 0.95D(q)\le g(q)\le1.05D(q),\qquad
+ W(q,z,Y_q)\ge0.9D(q)\quad(X(q)\le z\le X(q)+d).
+ \end{gathered}
+\end{equation}
+For each fixed \(\chi\ge b\),
+\begin{equation}\label{eq:drift-star}
+ \sup_{z\in I}\bigl(|W_z^*(q,z,\chi)|+
+       |\mathcal B_z^*(q,z,\chi)|+|g^*(q)|\bigr)\le C_\chi e^{3q/2}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+On \(|r-Y_q|\le b_0\), restrict the horizontal segment to the
+one from \(X(q)\) to \(z\). Its line ordinates belong to this
+vertical interval. The zero at \(Y_q\) bounds the initial data by
+\(b_0T(q)\). The integral equation and its vertical derivatives
+bound \(\mathcal B,\mathcal B_r,\mathcal B_{rr}\) by \(C_dT(q)\).
+For \(W\) the free term in the same equation is just
+\(\mathcal B_r(q,z,z+2q)\), since the initial vertical data are
+constant. In particular \(|W|\le C_dT(q)\). We have
+\[
+ W_r(q,z,r)=-\int_{X(q)}^z c(w,r)W(q,w,r)\,dw,\qquad
+ W_z+W_r=\mathcal B_{rr}\quad\text{on }r=z+2q ,
+\]
+the latter since \(\mathcal B_{zr}=0\) there. This bounds \(W_z\)
+on the line and then throughout the local rectangle by integration
+in \(r\).
+
+For the whole range \(r\ge b\), take characteristic data at
+\(X(q)\) and \(Y_q\). Both variables are ordered on iteration, with
+majorant \((2\delta|r-Y_q|)^j/(j!)^2\). Thus with
+\(E_r=\exp(3\sqrt{d|r-Y_q|})\) we have
+\begin{equation}\label{eq:drift-profile}
+ \begin{aligned}
+ |W|+(1+|r-Y_q|)^{-1}|W_z|&\le C_d T(q)E_r,\\
+ |W_r|+|W_{rr}|&\le C_d\delta T(q)E_r .
+ \end{aligned}
+\end{equation}
+For the second line use the formula for \(W_r\) and its derivative.
+The estimates also hold with stars.
+
+At fixed \(a\) the function \(\mathcal B(a,x,r)-P(x,r)\) and its
+first two vertical derivatives are \(O(C_a e^{C_a\sqrt r})\),
+uniformly for \(x\in I\), where
+\(P(x,r)=\sqrt{(x+r)/2}\,e^{r-x}\).
+Indeed apply Lemma~\ref{lem:sector} on the initial vertical and
+solve the characteristic equation for the difference using a fixed
+horizontal line. The same doubly ordered series and vertical
+differentiation give the assertion. For \(\mathcal B^*\) the whole
+function has this bound, since the exchanged incident term decays
+at large \(r\).
+
+Differentiate the last identity in \eqref{eq:drift-speed} once
+and twice in \(r\) and take \(x=X(t)\), \(|r-Y(t)|\le b_0\).
+Increase \(a\) as necessary so that
+\(D(q)/D(t)\le2e^{-2(t-q)}\) for \(a\le q\le t\).
+In fact, writing \(u=t-q\) and
+\(\delta_{tq}=|X(t)-X(q)|\), we have
+\[
+ \begin{aligned}
+ T(t)&\le \max_{|r-Y(t)|\le b_0}
+       (|P_r(X(t),r)|+|P_{rr}(X(t),r)|)+C_a e^{C_a\sqrt t}\\
+ &\quad + C_d\int_a^t \delta_{tq} T(q)
+                  e^{3\sqrt{d(b_0+d+2u)}}\,dq .
+ \end{aligned}
+\]
+For \(T^*\) omit the maximum and replace \(T(q)\) by \(T^*(q)\).
+Thus for \(T(t)/D(t)\) and \(e^{-t}T^*(t)\) the free terms are
+bounded and the nonnegative kernels are dominated by
+\begin{equation}\label{eq:drift-row}
+ C_d |X(t)-X(q)|\exp\bigl(-(t-q)+C_d\sqrt{1+t-q}\bigr).
+\end{equation}
+Here \(|r-Y_q|\le b_0+d+2(t-q)\).
+If the integral of either kernel over \(a\le q\le t\) is eventually
+at most \(1/2\), the corresponding function is bounded. Indeed
+take suprema on finite initial intervals, retaining the maximum on
+a fixed early interval. For \(T/D\) an eventual bound independent
+of the initial data then follows by taking the upper limit, since
+the contribution of any fixed early interval tends to zero.
+
+\emph{Small total oscillation.}
+We give the constants for \eqref{eq:drift-small}. In the local
+rectangle \(c\le2,\ |c_r|\le1\), the inner integral has length at
+most three and the operator norm is at most \(6d\). The free term
+for \(\mathcal B\) is at most \(3T\). Hence
+\[
+ |\mathcal B|\le4T,\quad
+ |\mathcal B_r|,|\mathcal B_{rr}|\le1.1T,\quad
+ |W|\le1.2T,\quad |W_z|\le9T .
+\]
+The last bound uses \(|W_r|\le2.4dT\) and the line identity,
+then a vertical integration of length at most three.
+On the full rectangle the same characteristic series gives
+\[
+ |W|\le1.2TE_r,\quad |W_r|\le2.4dTE_r,\quad
+ |W_r|+|W_{rr}|\le5dTE_r .
+\]
+For \(u,v\ge0\) one has
+\(e^{3\sqrt{d(3+2u+v)}}\le2e^{(u+v)/2}\).
+Thus the two kernel integrals above are bounded by
+\(40d\), using \(2\cdot5d\) from \eqref{eq:drift-speed} and the
+derivative bound, and integrating against \(2e^{-2u}\) or \(e^{-u}\).
+The sum of the absolute values of the first two vertical
+derivatives of \(P\) on this local interval is eventually below
+\(20D(t)\). The remaining initial contribution divided by \(D(t)\)
+vanishes, so \(T(t)\le50D(t)\) eventually.
+
+For \(r=Y(t)+s,\ s\ge-2\), the late part of the integral for
+\(R_r-P_r\) is now bounded by \(1000dD(t)e^{s_+/2}\), since
+\[
+ 2\cdot2.4\cdot50\cdot2\cdot2\int_0^\infty e^{-3u/2}\,du<1000,
+ \qquad s_+=\max(s,0).
+\]
+The initial line and any fixed early part contribute
+\(O(C_a e^{C_a\sqrt r})=o(D(t)e^{s_+/2})\) uniformly.
+Use \(P_r/P=1+1/(2(X(t)+r))\) and
+\(P(X(t),r)=D(t)e^s\sqrt{1+s/(2F(t))}\).
+These estimates give the asserted bounds for \(R_r\) and \(g\).
+Finally \(|W(q,z,Y_q)-g(q)|\le450dD(q)\) by the local bound
+for \(W_z\).
+
+\emph{Vanishing oscillation on fixed windows.}
+Under \eqref{eq:drift-window} the integral of \eqref{eq:drift-row}
+tends to zero by dominated convergence in \(u=t-q\).
+This gives the assertions about \(T,T^*\). Returning to
+\eqref{eq:drift-profile} with \(z=X(t)\) gives, for \(j=1,2\),
+\[
+ \sup_{s\ge-b_0}
+ \frac{|\partial_r^j(R(t,r)-P(X(t),r))|_{\,r=Y(t)+s}}
+      {D(t)e^{s_+}}\ \longrightarrow\ 0 .
+\]
+Indeed \(|r-Y_q|\le b_0+d+2u+s_+\), and
+\(\exp(3\sqrt{d s_+}-s_+)\) is bounded. Thus the integral term
+after division is controlled by the same integrable majorant
+in \(u\), with a factor \(|X(t)-X(t-u)|\) tending to zero.
+The initial term again vanishes uniformly. In particular
+\(R_r>0\) above \(Y(t)-2\) for late \(t\), \(g/D\to1\), and
+\(R(q,Y_q+v)/D(q)\to e^v-1\) in \(C^2\) on \([0,d]\).
+
+For the last assertion of \eqref{eq:drift-positive} the width
+\(d\) can now be large. Set \(u=z-X(q)\), \(v=r-Y_q\).
+On the full square \(0\le u,v\le d\), the coefficient tends
+uniformly to one. The integral equation for \(\mathcal B/D(q)\)
+and the formula for its first vertical derivative give uniform
+convergence of each to the corresponding limit for
+\[
+ \partial_u\partial_v B_\infty=-B_\infty,\qquad
+ B_\infty(0,v)=e^v-1,\qquad B_\infty(u,u)=0 .
+\]
+Indeed the series tails are bounded uniformly by the ordered
+integrals on this fixed square. Likewise \(W/D(q)\) converges
+uniformly to \(\partial_v B_\infty-B_\infty\). This function solves
+the constant coefficient equation and has the two limiting data
+in \eqref{eq:drift-speed}, namely one on \(u=0\) and
+\(\partial_v B_\infty\) on the diagonal. This argument uses the
+equation for \(W\) directly.
+
+The solution with characteristic data \(e^v-1\) on \(u=0\) and
+\(1-e^u\) on \(v=0\) is antisymmetric by uniqueness. Hence it
+vanishes on the diagonal and equals \(B_\infty\). In particular
+\[
+ \begin{aligned}
+ \partial_v B_\infty(u,0)&=1-\int_0^u(1-e^w)\,dw=e^u-u,\\
+ (\partial_v B_\infty-B_\infty)(u,0)&=2e^u-u-1\ge1 .
+ \end{aligned}
+\]
+This proves the required lower bound throughout the forward segment.
+
+In both cases \eqref{eq:drift-star} follows from the starred
+version of \eqref{eq:drift-profile} at \(r=\chi\), the estimate
+for \(T^*\) and differentiation in \(x\) in the last identity of
+\eqref{eq:drift-speed}. The factors polynomial in \(q\) and
+\(e^{C_d\sqrt q}\) are absorbed by the exponent gap.
+\end{proof}
+
+\subsubsection*{A sign at a cut and a bound for the horizontal integral}
+
+Use the kernel \(K(x,y;z,r)\) and the function \(L\) of
+Lemma~\ref{lem:pair-kernel}, writing \(K(z,r)\) when \(x,y\)
+are fixed. For \(x\in I,\ y\le Y_q,\ x+y>0,\ X(q)+y>0\) set
+\begin{equation}\label{eq:drift-kernel}
+ \mathcal W(q;x,y)=g(q)K(X(q),Y_q)
+       +\int_{X(q)}^x K(z,Y_q)W_z(q,z,Y_q)\,dz .
+\end{equation}
+By the characteristic rectangle formula
+\eqref{eq:pair-rectangle}, this is the value at \((x,y)\)
+for the constant datum \(g(q)\) on the initial vertical and
+the datum \(W(q,z,Y_q)\) on the top. Thus it equals \(W(q,x,y)\)
+when \(y\ge b\). For \(y<b\) this formula concerns only the
+auxiliary rectangle. Its four corner sums are positive.
+
+\begin{lemma}\label{lem:drift-cut}
+There is an integer \(\ell>1\) such that for all sufficiently
+late \(t\) with
+\begin{equation}\label{eq:drift-record}
+       t\max_{t-\ell\le q\le t}(X(q)-X(t))_+\le\eta,\qquad
+       \eta=10^{-3},
+\end{equation}
+we have
+\begin{equation}\label{eq:drift-sign}
+ \operatorname{sgn}R(t,y)=\operatorname{sgn}(y-Y(t))
+                  \qquad(y\ge b).
+\end{equation}
+Also, for fixed \(y_0>b,\ \chi>y_0+1\) and sufficiently late fixed
+\(h_0\), put \(x=X(t)\). Whenever \(0<y<y_0\) and
+\(X(q)+y>0\) throughout \([h_0,t]\), we have
+\begin{equation}\label{eq:drift-integral}
+ \int_{h_0}^t \mathcal W(q;x,y)\,dq
+          \ge c_1D(t)w_t,\qquad
+ w_t=L\big(1/(t\Sigma)\big),\quad \Sigma=x+y
+\end{equation}
+with \(c_1>0\) independent of \(t,y\).
+Under \eqref{eq:drift-small} one may take \(\ell=12\).
+\end{lemma}
+
+\begin{proof}
+Take \(q\) so late that Lemma~\ref{lem:drift-traces} applies and
+\(Y_q\le3q\). In the forward case \(x\ge X(q)\) and \(y\le Y_q\),
+\[
+                   \mathcal W(q;x,y)\ge0.9D(q).
+\]
+Indeed the rectangle equation from the top and the initial vertical
+has free term \(W(q,z,Y_q)\) and the double integral going to the
+right and down preserves nonnegativity. Iterate on this rectangle,
+which is compact for each choice of the parameters.
+
+First consider \(b\le y\le Y(t)-2\). In the reverse case
+\(x<X(q)\), \(y\le Y_q\), we have
+\(\Delta=(z-x)(Y_q-y)\ge0\) on the segment of integration, hence
+\(|K|\le1\). The integral term in \eqref{eq:drift-kernel} has
+magnitude at most \(C_d D(q)|x-X(q)|\) by the local bound on \(W_z\).
+Here the constant can be taken as \(450\) under
+\eqref{eq:drift-small}. For \(t-\ell\le q\le t\),
+\eqref{eq:drift-record} gives \(\Delta\le3\eta\) and
+\(\beta=\Delta/(\Sigma(z+Y_q))\le3\eta/4\).
+The integral formula \eqref{eq:pair-kernel} gives \(K\ge0.99\).
+Thus on this recent interval \(W(q,x,y)\ge0.75D(q)\)
+for all sufficiently late \(t\).
+
+If \(y>Y_q\) in the same range of observations, use
+\(y-Y_q\le2(t-q)+d\) in \eqref{eq:drift-profile}. On the recent
+interval under \eqref{eq:drift-window}, the horizontal distance
+\(|x-X(q)|\) tends uniformly to zero for fixed \(\ell\).
+The local bound on \(W_z\) at \(Y_q\) followed by integration
+of \(W_r\) now gives \(W(q,x,y)=g(q)+o(D(q))\).
+Under \eqref{eq:drift-small} take \(\ell=12\). The interval of
+vertical integration has length at most \(25\), and the error
+from this integration is at most
+\(25\cdot2.4\cdot50\cdot2dD(q)\). In both cases we again have
+\(W(q,x,y)\ge0.75D(q)\) on the recent interval.
+
+Use \eqref{eq:drift-speed} from a fixed sufficiently late \(a'\)
+in place of \(a\). By the preceding reverse bound and
+\eqref{eq:drift-profile} when \(y>Y_q\), the integral of the
+negative part of \(W\) over \([a',t-\ell]\) is at most
+\[
+ C_dD(t)\int_\ell^\infty e^{-2u+C_d\sqrt{1+u}}\,du .
+\]
+This is below \(0.05D(t)\) for large fixed \(\ell\).
+In the small oscillation case the negative part is at most
+\(120D(q)e^{(t-q)/2}\), giving \(160e^{-18}D(t)\) after integration.
+Finally \(\mathcal B(a',x,y)\le(e^{-2}+o(1))D(t)\) uniformly in
+the stated range, by the initial line estimate and \(y\le Y(t)-2\).
+Since
+\(\int_{t-1}^t D(q)\,dq\sim (1-e^{-2})D(t)/2\),
+the factor \(-2\) in \eqref{eq:drift-speed} gives \(R(t,y)<0\).
+Together with \eqref{eq:drift-positive} this proves
+\eqref{eq:drift-sign}.
+
+For \eqref{eq:drift-integral} choose \(h_0\) so late that
+\(Y_q\ge2\chi+2\max_{z\in I}|z|+1\) for \(q\ge h_0\).
+In the reverse case \(x<X(q)\), put \(\delta=X(q)-x\).
+For \(x\le z\le X(q)\) we have
+\[
+ \frac14\le\frac{Y_q-y}{z+Y_q}\le1,\qquad
+ |K(z,Y_q)|\le L\big((z-x)/(4\Sigma)\big)
+       \le \max\{1,2/\sqrt{t(z-x)}\}\,w_t
+\]
+for \(z>x\). The last inequality follows by comparing the
+integrands defining \(L\). Thus the magnitude of the integral
+term in \eqref{eq:drift-kernel} is bounded by
+\begin{equation}\label{eq:drift-pole}
+          C_dD(q)w_t\big(\delta+4\sqrt{\delta/t}\big).
+\end{equation}
+Again \(C_d=450\) suffices under \eqref{eq:drift-small}.
+If the first term is negative, then
+\(\delta(Y_q-y)>1/16\), so \(\delta>1/(48t)\) and the absolute
+kernel there is at most \(\sqrt{192}\,w_t\).
+For \(q\ge t-\ell\), we have instead
+\(\delta\le\eta/t,\ \Delta\le3\eta,\ \beta\le\eta/(t\Sigma)\)
+at the first term. Hence \(K(X(q),Y_q)\ge w_t/2\) and
+\eqref{eq:drift-pole} is \(o(D(q)w_t)\) uniformly.
+Including the forward case, the recent integrand is at least
+\(0.3D(q)w_t\) since \(0<w_t\le1\).
+
+The earlier negative contribution is bounded by
+\(C_d e^{-2\ell}D(t)w_t\), with a constant independent of \(\ell\).
+Under \eqref{eq:drift-small}, \eqref{eq:drift-pole} is eventually
+at most \(0.01D(q)w_t\) even over the early part, so the last bound
+holds with constant \(16\) and \(\ell=12\).
+In the window case first choose \(\ell\) large enough for both
+early bounds, then take \(t\) sufficiently large for all recent
+estimates. The last unit interval dominates, proving
+\eqref{eq:drift-integral}.
+\end{proof}
+
+\subsubsection*{Comparison at high and low ordinates}
+
+\begin{proof}[Proof of Theorem~\ref{thm:drift-comparison}]
+We first verify the continuation and path assertions needed from
+the proof of Proposition~\ref{prop:bounded-comparison}. Use
+Lemma~\ref{lem:route} for the pair of real high germs \((R,R^*)\).
+The parity test at a switch uses a nonzero odd part in at least
+one component and then identifies both. Two late reference visits
+\(t_1<t_2\) with the same projection have
+\[
+                Y(t_2)-Y(t_1)=2(t_2-t_1)>0 .
+\]
+The first component distinguishes them at the higher wall ordinate
+by \eqref{eq:drift-positive}. This comparison at equal abscissae
+suffices even when \(Y\) decreases on intervening intervals.
+The earlier compact path and the incoming ray on the bounded
+projection range are distinguished from late visits by uniform
+high positivity, by Lemma~\ref{lem:sector}. Thus the late chain
+is simple and may be cut at any sufficiently late \(t\) with
+\(X'(t)\ne0\).
+
+Fix any already continued compact comparison prefix. Cutting the
+reference sufficiently late precludes agreement on the final arc:
+the reference zero would be in the uniform high positivity region
+of the fixed prefix on this bounded projection range. Departure
+from the cut path is impossible by Lemma~\ref{lem:route}.
+This proves \eqref{eq:barrier} for each such prefix. If using the
+start \(\alpha+Y_B>0\), at a first failure of \eqref{eq:lift-P}
+the first minimum is at least \(\alpha\) by continuity, and the
+child minimum exceeds \(-\alpha\) by \eqref{eq:child-min} on the
+compact parameter interval. This excludes failure. Thus the
+comparison has all the required compact prefixes.
+
+If \(\sup X_B=\infty\), take the first regular attainment of a
+horizontal level above \(\sup X\), \(M_*\) and the threshold of
+Lemma~\ref{lem:high-growth}. We can avoid the critical values by
+a countable compact exhaustion. The comparison zero is reached by
+an ordinary vertical line by Lemma~\ref{lem:ray} or
+Proposition~\ref{prop:strip}. Fix the prefix and cut the reference
+late. Only the primary interval can give that germ, contradicting
+primary positivity at the zero. We may therefore take
+\(Q_B=\sup X_B<\infty\).
+
+Choose
+\[
+ y_0>\max\{b,Q_B,M_*\},\qquad
+ \chi>\max\{y_0+1,\sup X,1-\alpha\}.
+\]
+Choose \(h_0\) regular on the simple reference tail sufficiently
+late for Lemma~\ref{lem:drift-cut}. In particular \(\chi\) is fixed
+before \(h_0\). Both high germs continue down to the level \(\chi\)
+on compact paths starting from the incoming abscissa \(\chi\).
+Indeed solve a characteristic rectangle from a common high
+horizontal and the primary data on \(x=\chi\), using
+\eqref{eq:barrier}. On the reference tail this agrees with the
+extension down to \(b\) by uniqueness on ordinary vertical lines.
+
+If \eqref{eq:drift-record} holds for every sufficiently late height,
+the curves already have a common open arc in both coordinates.
+Choose a first geometric visit by \(B\) to an ordinate above
+\(y_0\) and the uniform high positivity threshold for the initial
+reference segment preceding this sign range and for its incoming
+ray on \([\alpha,Q_B]\). The vertical line at that visit and at
+nearby points reaches the comparison zero in ordinary coordinates.
+Fix this prefix before taking the reference cut. Near the visit,
+on a regular open arc avoiding the finitely many end levels of
+the cut path, the matching reference interval must be late.
+Equation \eqref{eq:drift-sign} forces equality of both coordinates.
+
+\emph{Arrival below \(y_0\).}
+Suppose there is no common open arc. For each sufficiently late
+regular cut \(t\) satisfying \eqref{eq:drift-record}, some compact
+comparison prefix reaches its end. Otherwise every prefix stays on
+the fixed cut chain and the same high visit argument contradicts
+uniform high positivity on the whole chain. A prefix leaving the
+chain must traverse the final interval arbitrarily close to the cut.
+Finiteness of its monotone pieces and continuity up to their ends
+give an actual arrival. At the first arrival put
+\[
+            x=X(t)=X_B(s_*),\qquad y=Y_B(s_*),\qquad
+            \Sigma=x+y=2J(s_*)>0 ,
+\]
+where \(s_*\) is the comparison parameter there. The arrival lies
+beyond any fixed initial prefix for sufficiently late cuts, by the
+same high positivity argument used for \eqref{eq:barrier}.
+If \(y\ge y_0\), descend the matching germs at arrival to that
+ordinate along ordinary vertical lines. Equation
+\eqref{eq:drift-sign} gives \(y=Y(t)\).
+Since \(g(t)>0\), the implicit function theorem gives the reference
+graph as the unique nearby zero of the first real component.
+Thus on the arriving side there is a common open arc, even if
+the comparison projection is stationary at arrival. Hence
+\(0<y<y_0\).
+
+We now use the rectangle and path cancellation in the proof of
+Proposition~\ref{prop:bounded-comparison} up to
+\eqref{eq:pair-rectangle} and the reduction of its two paths.
+We recall the relevant details since the levels \(Y(h_0)\) and
+\(\chi\) here differ. The horizontal path starts at the incoming
+abscissa \(\chi\) and ends at first arrival. In the ordered
+construction the vertical path is the earlier prefix to the child
+of that arrival. Its projections are positive by
+\eqref{eq:child-min}, the product lies in the propagated lower set,
+and its data at abscissa \(\chi\) come from the exchanged field.
+Use the ordered construction whenever \(X_B\ge0\) throughout or
+the start uses \(\alpha+Y_B>0\).
+
+If using strips for \(B\), some \(X_B\) is therefore negative and
+\eqref{eq:ordered} bounds \(Y_B\) away from zero after that visit,
+hence on the whole interval by compactness of the earlier part.
+The vertical path can be taken in fixed compact charts on the first
+part of the donor path. Indeed for \(\ell_*<\inf Y_B\) stop on
+the initial descent at a regular positive level below \(\inf Y_B\)
+and above \(\ell_*\), chosen below the donor radius. Otherwise
+use the attained positive minimum with the endpoint chart of
+Proposition~\ref{prop:strip}. An unattained descent infimum
+\(\ell_*\ge\inf Y_B\) would be positive and the descent would
+continue throughout the donor interval. This is impossible for
+\(B\) by the negative visit and for \(A\) by \eqref{eq:barrier}.
+For late cuts all paired excursions precede arrival. The strips
+through their last return include the first part of the donor
+path, and the later strips needed before arrival reach the
+ordinate \(y\) since their remaining prefix includes the arrival.
+The positivity required for the product follows from
+\eqref{eq:ordered}. As in the proof of \eqref{eq:pair-rectangle},
+one can fill from above and the data at abscissa \(\chi\) in
+these charts. This retains the first determination of the donor
+data at any repeated ordinate.
+
+In \eqref{eq:pair-rectangle}, opposite traversals on merged
+intervals cancel, since the paired data agree at the common level
+\(\chi\) and the differential can be integrated in the projection
+on each monotone piece. Every projection retained was visited by
+the corresponding path, so the corner inequalities persist.
+The reduced horizontal path has a fixed compact initial part
+followed by the simple reference arc from \(h_0\) to \(t\).
+In particular \(X(q)+y>0\) on that arc. The ordered vertical
+path reduces to an initial portion of the same chain, possibly
+stopping on the late reference arc. Only this construction can
+give a vertical path extending beyond fixed compact charts.
+These are precisely the reductions preceding \eqref{eq:pair-graph}.
+They use the high germs at \(\chi\) and simplicity of the tail.
+
+\emph{The horizontal term.}
+For the late part of the reduced horizontal path set
+\[
+ C(q)=\int_{X(q)}^x K(z,\chi)\mathcal B_z(q,z,\chi)\,dz .
+\]
+All \(z+y\) on the indicated segment are positive by the two
+endpoint inequalities. At fixed \(x,y,\chi\), differentiation gives
+\[
+ K(X(q),\chi)\frac{d}{dq}R(q,\chi)
+ =-C'(q)-2\left[g(q)K(X(q),\chi)
+       +\int_{X(q)}^x K(z,\chi)W_z(q,z,\chi)\,dz\right].
+\]
+The bracket is unchanged on replacing \(\chi\) by \(Y_q\).
+Indeed \(\partial_r(KW_z)=\partial_z(K_r W)\),
+\(K_r(x,r)=0\) and \(W(q,X(q),r)=g(q)\). The whole calculation
+takes place between two high horizontals. Since \(C(t)=0\),
+\begin{equation}\label{eq:drift-cancel}
+ \int_{h_0}^t K(X(q),\chi)\,dR(q,\chi)
+       =C(h_0)-2\int_{h_0}^t\mathcal W(q;x,y)\,dq .
+\end{equation}
+The differential on the left is along the actual path. The integral
+on the right has the positive lower bound
+\eqref{eq:drift-integral}. The endpoint \(C(h_0)\) is an integral
+with bounded density over part of the fixed horizontal interval
+\(I\) at \(\chi\).
+
+\emph{Choice of cuts and remaining terms.}
+Let \(\lambda=\limsup_{h\to\infty}X(h)\).
+Take \(s_j\to\infty\) with \(X(s_j)\to\lambda\). Starting at
+\(s_j\), whenever \eqref{eq:drift-record} with \(\eta/2\) fails,
+move back by at most \(\ell\) to increase the abscissa by more
+than \(\eta/(2s_j)\). We cannot reach \(s_j/2\) or earlier for
+large \(j\), since the gain would be at least \(\eta/(4\ell)\)
+at a height still at least \(s_j/2-\ell\). By boundedness the
+process stops. Perturb the stopping point to be regular while
+retaining \eqref{eq:drift-record} and changing the abscissa by
+less than \(s_j^{-2}\). This uses continuity of the moving maximum
+and the isolated zeros of \(X'\). Thus \(x\to\lambda\).
+
+If some fixed \(q\ge h_0\) satisfies \(X(q)<\lambda\), then
+\(X(q)+y>0\) bounds \(\Sigma\) away from zero along these cuts.
+Otherwise \(X\ge\lambda\) and \(X\to\lambda\) on this tail.
+The case \(X-\lambda=o(1/t)\) would give
+\eqref{eq:drift-record} at all late heights, already treated.
+In the remaining case start with \(X(s_j)-\lambda\ge4c_2/s_j\)
+for some \(c_2>0\). The construction gives \(x-\lambda\ge c_2/t\)
+along the cuts. Thus whenever needed we have the separation
+\eqref{eq:pair-separation} from any fixed finite set.
+Lemma~\ref{lem:pair-compact} bounds the corner, all fixed compact
+portions and \(C(h_0)\) by \(O(w_t)\). Indeed the projections are
+analytic and nonconstant in finitely many charts, with bounded
+data densities, and the sums with \(\chi\) are bounded away from
+zero. The ordered vertical path can be truncated at the first
+nonpositive projection if one occurs.
+
+It remains to bound the exchanged contribution if the vertical
+path can reach arbitrarily far on the reference tail. Then
+\(X\ge0\) on that tail. If \(\lambda>0\), \(x\) is bounded away
+from zero, and if \(\lambda=0\), the selection above gives
+\(x\ge c_2/t\). Hence \(w_t\) is bounded below and
+\[
+ k(z)=K(\chi,z),\qquad |k(z)|\le C(1+\log t)
+\]
+throughout the range of tail projections and between them.
+In fact \(\Delta\) is bounded and
+\(1+\beta=(\chi+y)(x+z)/(\Sigma(\chi+z))\ge c_3/t\).
+For any stopping height \(u\in[h_0,t]\), take \(z_0=X(h_0)\) and set
+\[
+ C^*(q)=\int_{X(q)}^{z_0} k(z)\mathcal B_z^*(q,z,\chi)\,dz .
+\]
+The same differentiation as in \eqref{eq:drift-cancel} gives
+\[
+ \begin{aligned}
+ \int_{h_0}^u k(X(q))\,dR^*(q,\chi)
+   ={}&-C^*(u)-2\int_{h_0}^u k(X(q))g^*(q)\,dq\\
+      &-2\int_{h_0}^u\int_{X(q)}^{z_0}
+                    k(z)W_z^*(q,z,\chi)\,dz\,dq .
+ \end{aligned}
+\]
+By \eqref{eq:drift-star} this is \(O((1+\log t)e^{3t/2})\),
+hence \(o(w_tD(t))\), uniformly in the stopping point.
+The estimate concerns the oriented integral and requires no
+bound on the total variation along the wall.
+
+In \eqref{eq:pair-rectangle} all remaining contributions are
+therefore \(o(w_tD(t))\), contradicting
+\eqref{eq:drift-cancel} and \eqref{eq:drift-integral}.
+This proves the existence of a common open arc in both coordinates.
+As in the conclusion of Theorem~\ref{thm:main}, the identity
+\(J(s)=F_A(H(s))\) extends back to the equator since \(b_A=\infty\).
+Thus the equatorial radii agree and Lemma~\ref{lem:contact} gives
+\(A=B\). Under the hypotheses of Corollary~\ref{cor:one-point}
+both starting germs and both sector estimates use the obstacle
+with the smaller radius, just as in that proof. Equality of the
+radii itself then gives the contradiction.
+\end{proof}
+
+\begin{remark}[Examples with unbounded velocities of both signs]
+For \(r_1=1,\ r_2=2\), take \(F_j(h)=\sqrt{r_j^2+h^2}+a(h)\).
+Two choices are
+\[
+ \begin{aligned}
+ a(h)&=\gamma(1+\sin(h^4)),\qquad 0<\gamma<5\cdot10^{-7},\\
+ a(h)&=1+\sin(\log(2+h^2))+\frac{1+\sin(h^4)}{1+h^2}.
+ \end{aligned}
+\]
+The first gives \eqref{eq:drift-small}. The second has limiting
+oscillation two and satisfies \eqref{eq:drift-window}, since the
+logarithmic phase has derivative tending to zero and the last
+summand tends uniformly to zero on tails. Both give positive
+abscissae, hence automatic starts, and \(Y_j\to\infty\).
+Along \(h^4=n\pi\) the derivative of the rapidly oscillating
+summand takes arbitrarily large values of both signs. Neither
+reference alternative of Theorem~\ref{thm:main} applies on this
+axis and equator, in either assignment.
+
+For the real walls add \(a(iz)\) to the two spherical radii
+\(\sqrt{r_j^2-z^2}\) with the same smooth nonnegative cutoff
+equal to one near zero and supported in \(|z|<1/4\).
+The added term is real and nonnegative there. These bodies are
+strictly nested, smooth and have connected exteriors. One may
+perturb each remaining spherical part by two sufficiently small
+positive smooth normal bumps supported on disjoint disks in
+\(|z|>r_j/2\) away from the poles, with nonparallel center directions.
+Choose bumps positive throughout their disks and flat at the
+edges. This preserves the bands and strict nesting, and the
+walls fail to be analytic at the edges. Any continuous group of
+rotations preserving such a wall fixes the sphere center, by
+overlap of unchanged spherical patches for rotations near the
+identity. Its identity component preserves each bump disk in
+radial projection, as a component of the set where the wall
+leaves the sphere. The two center directions exclude a
+nontrivial one-parameter rotation group.
+\end{remark}

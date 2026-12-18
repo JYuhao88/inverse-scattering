@@ -1,0 +1,67 @@
+Source HEAD f25306b2657aaafd714737b93e3ab6bff9fd50fd plus the synchronized working tree
+VM-208-8-tencentos
+Tue Dec 15 23:39:41 UTC 2026
+lake build InverseScattering.TwoHiddenModes
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [1701/1708] Built InverseScattering.ChamberGround (2.1s)
+✔ [1702/1708] Built InverseScattering.FinitePullback (1.9s)
+✔ [1703/1708] Built InverseScattering.PairedPullback (2.4s)
+✔ [1704/1708] Built InverseScattering.UpperPoleWindow (2.0s)
+✔ [1705/1708] Built InverseScattering.ScreenMultiplicity (1.0s)
+✔ [1706/1708] Built InverseScattering.PhasePartition (2.9s)
+✔ [1707/1708] Built InverseScattering.OneSidedCurrent (3.0s)
+✖ [1708/1708] Building InverseScattering.TwoHiddenModes (2.3s)
+trace: .> LEAN_PATH=/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/Cli/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/batteries/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/Qq/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/aesop/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/proofwidgets/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/importGraph/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/LeanSearchClient/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/plausible/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/mathlib/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/runs/20261215T233917Z-84656a7e/src/.lake/build/lib/lean /data/home/felixjjiang/research-compute/inverse-scattering/tools/lean-4.35.0-linux/bin/lean /data/home/felixjjiang/research-compute/inverse-scattering/runs/20261215T233917Z-84656a7e/src/InverseScattering/TwoHiddenModes.lean -o /data/home/felixjjiang/research-compute/inverse-scattering/runs/20261215T233917Z-84656a7e/src/.lake/build/lib/lean/InverseScattering/TwoHiddenModes.olean -i /data/home/felixjjiang/research-compute/inverse-scattering/runs/20261215T233917Z-84656a7e/src/.lake/build/lib/lean/InverseScattering/TwoHiddenModes.ilean -c /data/home/felixjjiang/research-compute/inverse-scattering/runs/20261215T233917Z-84656a7e/src/.lake/build/ir/InverseScattering/TwoHiddenModes.c --setup /data/home/felixjjiang/research-compute/inverse-scattering/runs/20261215T233917Z-84656a7e/src/.lake/build/ir/InverseScattering/TwoHiddenModes.setup.json --json
+info: InverseScattering/TwoHiddenModes.lean:50:10: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+error: InverseScattering/TwoHiddenModes.lean:48:4: unsolved goals
+case a
+V : Type u_1
+inst✝¹ : AddCommGroup V
+inst✝ : Module ℝ V
+Q : V → ℝ
+L R : V →ₗ[ℝ] ℝ
+gap : ∀ (z : V), L z = 0 → R z = 0 → Q z ≤ 0 → z = 0
+u v w : V
+hind : ∀ (a b : ℝ), a • u + b • v = 0 → a = 0 ∧ b = 0
+trial : ∀ (a b c : ℝ), Q (a • u + b • v + c • w) ≤ 0
+inj : ∀ (a b : ℝ), a * L u + b * L v = 0 → a * R u + b * R v = 0 → a = 0 ∧ b = 0
+hd : L u * R v - L v * R u ≠ 0
+a : ℝ := (L w * R v - L v * R w) / (L u * R v - L v * R u)
+b : ℝ := (L u * R w - L w * R u) / (L u * R v - L v * R u)
+⊢ -L w + L w * R v * L u * (R v * L u - L v * R u)⁻¹ - L w * L v * R u * (R v * L u - L v * R u)⁻¹ = 0
+info: InverseScattering/TwoHiddenModes.lean:53:10: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+error: InverseScattering/TwoHiddenModes.lean:51:4: unsolved goals
+case a
+V : Type u_1
+inst✝¹ : AddCommGroup V
+inst✝ : Module ℝ V
+Q : V → ℝ
+L R : V →ₗ[ℝ] ℝ
+gap : ∀ (z : V), L z = 0 → R z = 0 → Q z ≤ 0 → z = 0
+u v w : V
+hind : ∀ (a b : ℝ), a • u + b • v = 0 → a = 0 ∧ b = 0
+trial : ∀ (a b c : ℝ), Q (a • u + b • v + c • w) ≤ 0
+inj : ∀ (a b : ℝ), a * L u + b * L v = 0 → a * R u + b * R v = 0 → a = 0 ∧ b = 0
+hd : L u * R v - L v * R u ≠ 0
+a : ℝ := (L w * R v - L v * R w) / (L u * R v - L v * R u)
+b : ℝ := (L u * R w - L w * R u) / (L u * R v - L v * R u)
+⊢ R v * R w * L u * (R v * L u - L v * R u)⁻¹ - L v * R w * R u * (R v * L u - L v * R u)⁻¹ - R w = 0
+warning: InverseScattering/TwoHiddenModes.lean:64:2: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: InverseScattering/TwoHiddenModes.lean:64:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Some required targets logged failures:
+- InverseScattering.TwoHiddenModes
+error: build failed

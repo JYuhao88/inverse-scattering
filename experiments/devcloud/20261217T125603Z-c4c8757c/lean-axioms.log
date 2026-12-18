@@ -1,0 +1,5 @@
+'InverseScattering.CubicAxis.discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.CubicAxis.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.CubicAxis.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.CubicAxis.area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.CubicAxis.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

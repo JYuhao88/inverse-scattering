@@ -1,0 +1,3 @@
+'InverseScattering.PhaseQuotient.phasePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.PhaseQuotient.realColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.PhaseQuotient.residual' depends on axioms: [propext, Classical.choice, Quot.sound]

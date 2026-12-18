@@ -1,0 +1,4 @@
+'InverseScattering.ShellSplitting.momentDrop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ShellSplitting.crossTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ShellSplitting.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ShellSplitting.optical' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'InverseScattering.LocalFlux.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.LocalFlux.compare_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.LocalFlux.ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.LocalFlux.discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]

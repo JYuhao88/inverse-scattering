@@ -1,0 +1,507 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.04in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{xcolor}
+\definecolor{ink}{RGB}{18,66,88}
+\usepackage[colorlinks,linkcolor=ink,citecolor=ink,urlcolor=ink]{hyperref}
+\makeatletter
+\def\ps@draft{\def\@oddhead{\small\color{ink}Single-wave scattering by convex obstacles\hfil Internal draft \quad 18 December 2026}%
+\let\@evenhead\@oddhead\def\@oddfoot{\hfil\thepage\hfil}\let\@evenfoot\@oddfoot}
+\makeatother
+\pagestyle{draft}
+\setlength{\headheight}{15pt}
+\setlength{\emergencystretch}{1em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\bd}{\partial}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\inter}{\operatorname{int}}
+\newcommand{\ol}{\overline}
+\title{\bfseries\color{ink}One plane wave determines a smooth convex\\ sound-soft obstacle in three dimensions}
+\author{Working manuscript for independent verification}
+\date{18 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We give a proof of uniqueness within the class of smooth bounded convex
+obstacles at an arbitrary positive frequency and a prescribed incident
+direction. A surface integration by parts for two outgoing point sources
+gives a curvature bound for the real part of the exterior normal pairing.
+The bound is independent of the frequency. In a convex ring we integrate
+it over the level surfaces of the harmonic potential. For transversely
+intersecting obstacles we join complementary levels from the two difference
+regions. The angles at their common edge give a supporting plane for the
+union. This yields the same contradiction as in a ring. The argument
+allows flat portions of the boundaries. The case of a nonconvex obstacle
+remains open in this work.
+\end{abstract}
+
+\section{The experiment and the sign argument}
+Fix $k>0$ and $d\in S^2$. Write $p(x)=e^{ikd\cdot x}$. For a bounded
+smooth domain $D\subset\R^3$ with connected exterior let $u_D=p+V_D$
+solve $(\Delta+k^2)u_D=0$ there, with zero Dirichlet data and with
+$V_D$ satisfying the Sommerfeld radiation condition. Denote the coefficient
+of $e^{ik|x|}/|x|$ in $V_D$ by $a_D(\hat x)$. We use the standard direct
+scattering theory, Rellich's lemma and unique continuation as in \cite{ck}.
+
+\begin{theorem}\label{main}
+Let $D_1,D_2$ be bounded convex domains with $C^\infty$ boundaries in
+$\R^3$. If $a_{D_1}=a_{D_2}$ on $S^2$ for the above experiment, then
+$D_1=D_2$.
+\end{theorem}
+
+Local uniqueness at fixed energy and angle under a small volume condition
+was proved by Stefanov and Uhlmann \cite{su}. For a probabilistic approach
+see Liu \cite{liu}. Here both bodies are convex, their size and separation
+are unrestricted, and the direction is specified in advance.
+
+Where the scattered waves agree, denote their common value by $V$.
+The pure plane wave gives $|V|=1$ on both walls wherever this field reaches
+them. In a ring with harmonic potential $h$ equal to zero and one at the
+two ends, the boundary data give
+\[
+                 \int \nabla h\cdot\nabla(|V|^2-1)=0 .
+\]
+We prove that the integral is strictly negative by integrating over the
+levels of $h$. For crossing walls, two such integrals must first be combined.
+
+\section{A curvature bound for outgoing fields}
+
+Use the outer normal $n$ of a smooth convex body $C$, with
+$\Sigma=\bd C$ and $H=\dd n$. Both principal curvatures $\kappa_j$ are
+nonnegative. Write $\Phi_y(x)=e^{ik|x-y|}/(4\pi|x-y|)$.
+
+\begin{theorem}\label{sign}
+Suppose $V$ is outgoing and solves the Helmholtz equation outside $C$ and
+in a two-sided neighborhood of $\Sigma$. Then
+\begin{equation}\label{bound}
+ -\re\int_\Sigma \ol V\,\bd_n V\,\dd S
+       \ \ge\ \int_\Sigma \sqrt{\kappa_1\kappa_2}\, |V|^2\,\dd S .
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Cut $V$ off to zero inside $C$, keeping it unchanged near $\Sigma$ and
+outside. Applying $-\Delta-k^2$ to the cutoff field gives a smooth compactly
+supported source in $\inter C$. By outgoing uniqueness we may thus write
+$V(x)=\int\Phi_y(x)\,\dd\mu(y)$ near $\Sigma$ with $\mu$ supported on a
+compact subset of $\inter C$. The calculation works for any finite
+complex measure with such support.
+
+\paragraph{A tangential vector field.}
+For two sources $y,z$ put $r=|x-y|$, $s=|x-z|$, and decompose
+\[
+ (x-y)/r=P+c n,\qquad (x-z)/s=Q+b n .
+\]
+The tangent projections are $P,Q$. The cosines $c,b$ are uniformly positive
+by the supporting plane property and the distance of the sources from
+$\Sigma$. Identify a real orthonormal tangent frame with $\C$, with real
+inner product $v\cdot w=\re(v\bar w)$. Put
+\[
+ a=\frac{P}{1+c},\qquad f=\frac{Q}{1+b},\qquad w=a\bar f,\qquad
+ U=\frac{a}{1-w}+\frac{f}{1-\bar w}.
+\]
+Here $|a|,|f|\le\rho<1$. The expression transforms as a real vector under
+rotations and reflections of the frame. Indeed
+\[
+ U=\frac{bP+cQ}{1+cb-P\cdot Q},\qquad
+ c+P\cdot U=b+Q\cdot U=\re\frac{1+w}{1-w}.
+\]
+These formulas follow by substituting $P=2a/(1+|a|^2)$ and
+$c=(1-|a|^2)/(1+|a|^2)$ and their counterparts for $Q,b$.
+Writing $L=\Phi_y\ol{\Phi_z}$, we obtain
+\[
+ -\bd_n L=L(c/r+b/s-ik(c-b)),\qquad
+ \nabla_\Sigma L=L(ik(P-Q)-P/r-Q/s).
+\]
+Since $(P-Q)\cdot U=b-c$, integration by parts on the closed surface gives
+\begin{equation}\label{parts}
+ -\int_\Sigma\bd_n L\,\dd S
+ =\int_\Sigma L\left(\frac{c+P\cdot U}{r}+\frac{b+Q\cdot U}{s}
+                       -\operatorname{div}_\Sigma U\right)\dd S .
+\end{equation}
+
+\paragraph{The divergence.}
+At the point of calculation use a local orthonormal frame with vanishing
+connection coefficients there. Denote covariant differentiation in a
+tangent direction $v$ by $D_v$. Differentiating the decomposition gives
+\[
+ D_vP=\frac{v-P(P\cdot v)}{r}-cHv,\qquad
+ D_vc=-\frac{c}{r}(P\cdot v)+P\cdot Hv .
+\]
+Consequently
+\[
+ D_va=\frac{v-a^2\bar v}{2r}-\frac{Hv+a^2\ol{Hv}}{2}.
+\]
+The same formula holds for $f$ with $s$ in place of $r$. Differentiate
+$U$ and group conjugate terms in the real inner product to get
+\[
+ v\cdot D_v U=\re\frac{(\bar v+v\bar f^2)D_va+
+                           (v+\bar v a^2)\ol{D_v f}}{(1-w)^2}.
+\]
+Sum over orthonormal principal directions $e_1,e_2$ at this point. Since
+$\sum e_j^2=0$, the $1/r$ contribution to the divergence is
+$r^{-1}\re[(1-w^2)/(1-w)^2]$. The $1/s$ contribution has the same
+coefficient. These cancel both distance terms in \eqref{parts}.
+For $v=e_j$ the two curvature terms in the numerator are each
+$-\frac12\kappa_j(1+a^2\bar e_j^2)(1+\bar f^2 e_j^2)$. We conclude that
+\begin{equation}\label{kernel}
+ -\int_\Sigma \bd_n L\,\dd S
+ =\int_\Sigma L \sum_{j=1}^2\kappa_j
+    \re\frac{(1+a^2\bar e_j^2)(1+\bar f^2 e_j^2)}{(1-a\bar f)^2}\,\dd S .
+\end{equation}
+Only the rational factor is inside the real part.
+
+\paragraph{Positivity and the curvature weight.}
+At each point choose $e_1=1$, $e_2=i$. Use the notation $a_y=a$ and set
+\[
+ M_m^+=\int\Phi_y a_y^m\,\dd\mu(y),\qquad
+ M_m^-=\int\Phi_y \bar a_y^m\,\dd\mu(y).
+\]
+Both zeroth moments are $V$. Expand $(1-a\bar f)^{-2}$ as the absolutely
+convergent sum of $(m+1)(a\bar f)^m$. Integrate \eqref{kernel} against
+$\dd\mu(y)\,\dd\ol\mu(z)$. The real part of the rational kernel produces
+the average of two Hermitian squares. Explicitly, with
+\[
+ \mathcal Q(u,v)=\kappa_1|u+v|^2+\kappa_2|u-v|^2,
+\]
+we have
+\begin{equation}\label{squares}
+ -2\re\int_\Sigma\ol V\,\bd_nV\,\dd S
+    =\frac12\int_\Sigma\sum_{\sigma=\pm}\sum_{m\ge0}
+               (m+1)\mathcal Q(M_m^\sigma,M_{m+2}^\sigma)\,\dd S .
+\end{equation}
+The uniform bound $\rho<1$ justifies all interchanges. Principal frames
+can be chosen measurably. The sum is independent of the choice at umbilics.
+
+Write $A=\sqrt{\kappa_1}$ and $B=\sqrt{\kappa_2}$. We have
+\[
+ \mathcal Q(u,v)=2AB(|u|^2-|v|^2)+|(A-B)u+(A+B)v|^2 .
+\]
+Keep the even terms of \eqref{squares} with weights reduced to one.
+For each sign the differences telescope to $|V|^2$ since the moments
+decay geometrically. This proves \eqref{bound}.
+\end{proof}
+
+For a source at the center of a sphere of radius $R$, the normal derivative
+is $(ik-1/R)V$ on the sphere, and equality holds. In general any surface
+patch with positive Gaussian curvature on which $|V|$ is bounded below
+by a positive constant makes the left side of \eqref{bound} strictly positive.
+
+\section{Harmonic rings and nested obstacles}
+
+\begin{lemma}\label{ring}
+Let $I\Subset O$ be bounded smooth convex domains, and $0\in I$. Let $h$
+be harmonic in $O\setminus\ol I$ with values zero on the inner wall and
+one on the outer wall, extended by zero to $\ol I$. Then $x\cdot\nabla h>0$
+on the closed ring, using one-sided derivatives, and the sublevel bodies
+$\{h\le t\}$ are convex for $0<t<1$.
+\end{lemma}
+\begin{proof}
+The first assertion follows from Hopf's lemma, the strictly positive
+support distances from the origin and harmonicity of $x\cdot\nabla h$.
+The convexity assertion is classical, see e.g.\ \cite[Theorem 1.1]{glr}
+applied to $1-h$. We include a proof to specify the version needed here.
+
+If midpoint convexity of a sublevel fails, for sufficiently small
+$\epsilon>0$ the maximum over $x,y\in\ol O$ of
+\[
+ h(z)+\epsilon |z|^2-\max(h(x),h(y)),\qquad z=(x+y)/2,
+\]
+exceeds $\epsilon\max_{\ol O}|x|^2$. Thus neither endpoint is on the outer
+wall and $z$ lies in the open ring. By the first assertion we may assume
+$P=\nabla h(z)+2\epsilon z\ne0$. The endpoint values must agree, since
+otherwise moving the lower endpoint increases the expression. They
+are positive by convexity of $\ol I$. The multiplier rule under
+$h(x)=h(y)$ now gives
+\[
+ P/2=\lambda\nabla h(x)=(1-\lambda)\nabla h(y).
+\]
+Varying just $x$ in both gradient directions in the original maximum gives
+$0\le\lambda\le1$, with strict inequalities since $P\ne0$.
+Set $a=|\nabla h(x)|^{-1}$ and $b=|\nabla h(y)|^{-1}$. The three
+directions $(a e_j,b e_j)$ for a Cartesian basis are tangent to the
+constraint. The sum of the second derivatives of
+$h(z)+\epsilon |z|^2-\lambda h(x)-(1-\lambda)h(y)$ in those directions
+is nonpositive at a constrained maximum. Harmonicity gives
+$6\epsilon((a+b)/2)^2>0$, a contradiction. Continuity finishes the proof.
+\end{proof}
+
+Suppose that the obstacles are $I$ and $O$ as above and their far fields
+agree. Rellich's lemma and continuation in the exterior of $O$ imply
+$V=V_I=-p$ on both boundaries. Write $g=|V|^2-1$. Green's identity
+and the coarea formula give
+\begin{equation}\label{average}
+ 0=\int_{O\setminus\ol I}\nabla h\cdot\nabla g\,\dd x
+   =\int_0^1\int_{\{h=t\}}\bd_n g\,\dd S\,\dd t,\qquad
+ n=\nabla h/|\nabla h| .
+\end{equation}
+Every intermediate level bounds a smooth convex body strictly containing
+$\ol I$. The inner integral is nonpositive by Theorem~\ref{sign}. For
+small positive $t$, $|V|\ge1/2$ on the entire level by compactness.
+Each smooth closed convex surface has an open patch of positive Gaussian
+curvature. At a point farthest from an interior origin, comparison with
+the enclosing sphere bounds both principal curvatures below by the
+reciprocal radius. Hence the integral is strictly negative for small $t$,
+contradicting \eqref{average}.
+
+\section{The common exterior and contact}
+
+Assume that distinct $D_1,D_2$ have equal far fields. Put
+$K=\ol D_1\cap\ol D_2$. The common exterior is connected. Indeed,
+at any point strictly outside both bodies choose a strict separating
+plane for each. A line through the point parallel to both planes lies
+in the common exterior and reaches the exterior of a large ball.
+Consequently $V_{D_1},V_{D_2}$ agree there and define a single outgoing
+field $V$ on $\R^3\setminus K$. It and its first derivatives are locally
+bounded up to $K$ by the regularity of the original fields. If $K$ is
+empty, the entire outgoing solution is zero, which contradicts the
+boundary condition.
+
+We next exclude tangency. Here we record details since the gap between
+two tangent smooth graphs could vanish to infinite order.
+
+\begin{lemma}\label{contact}
+For distinct obstacles as above with equal far fields, the two boundaries
+cannot be tangent at a point in the closure of the common exterior.
+\end{lemma}
+\begin{proof}
+The real part $v$ of either total field is nontrivial, by its behavior at
+infinity. It has a finite nonzero leading Taylor term at every boundary
+point. To see this apply the boundary expansion of Kenig and Zhao
+\cite[Theorem 1.1]{kz} to $e^{ks}v(x)$ in a local smooth cylinder in four
+variables. The lift is harmonic with zero boundary data. The modified
+frequency at one sufficiently small fixed radius is finite. Indeed the
+numerator is finite by smoothness, and a vanishing denominator would give
+zero values on the spherical part of the shifted ball in the definition
+of the frequency, see \cite[(2.6) and Appendix A]{kz}. On the remaining
+boundary the data already vanish. The maximum principle and interior
+continuation would force the lift to vanish. The finite homogeneous
+leading term supplied by the expansion agrees with the one-sided Taylor
+term by smoothness. It is independent of $s$ and gives a nonzero harmonic
+homogeneous polynomial in space vanishing on the tangent plane.
+Compactness and persistence of a nonzero derivative give a uniform upper
+bound for these orders along either fixed wall.
+
+At a transverse intersection the fields have identical boundary jets
+from the common exterior wedge. The leading polynomial vanishes on both
+tangent planes. Its highest coefficient in the variable parallel to their
+intersection is a nonzero homogeneous harmonic polynomial in the other
+two variables, vanishing on the two lines. Thus the angle is an integer
+multiple of $\pi/m$ for some $m$ bounded by the uniform order bound.
+Transverse intersections cannot accumulate at a tangency.
+
+Use local graphs over a common plane near a tangency, with all transverse
+intersections excluded. For equal normals take both exteriors above the
+graphs. For opposite normals convexity puts the interiors on opposite
+sides of the common supporting plane, so the gap is exterior to both.
+If the graphs differ arbitrarily near the contact, choose a disk in the
+base where the order is strict, touching the equality set at a point of
+its rim. Such a disk is obtained by taking a nearby point in the open
+gap projection and its distance to the closed equality set. Write the
+graphs there as $z=f(x')<g(x')$. The real total field for the lower
+wall is defined throughout the gap and vanishes on both graphs. The
+upper value follows by taking limits from the common exterior. Therefore
+\[
+   \int_0^1\bd_z v(x',f(x')+\tau(g(x')-f(x')))\,\dd\tau=0 .
+\]
+Rescale at the rim contact with factor $\epsilon$ in a fixed direction
+strictly inside the tangent half-plane of the disk. Divide by
+$\epsilon^{m-1}$ for the order $m$ at this contact. The graphs have
+the same tangent plane, so the leading polynomial has vanishing vertical
+derivative on an open part of that plane. It already vanishes on the
+plane, and the vertical direction is transverse. Zero Cauchy data force
+the polynomial to vanish, a contradiction.
+
+Thus the graphs agree locally. For opposite normals such a point is
+inaccessible from the common exterior. For equal normals the locally
+coincident oriented patches form a relatively open and closed set on
+the first boundary, by continuity of the normals and the same argument
+at limit points. These points are accessible by the common outward
+normal ray. Connectedness of both convex boundaries gives equality.
+\end{proof}
+
+If the interiors are disjoint but $K$ is nonempty, a separating plane
+contains $K$. A boundary point of $K$ relative to that plane is accessible
+from its complement in the plane and is a tangency. If the interiors
+intersect, every common boundary point is accessible along a ray from a
+common interior point. By Lemma~\ref{contact} and the nested case, only
+a nonempty transverse intersection remains.
+
+\section{Complementary levels at a transverse edge}
+Put $E=\bd D_1\cap\bd D_2$, a compact smooth curve with finitely many
+components. Put $A=D_1\setminus\ol D_2$ and $B=D_2\setminus\ol D_1$.
+Translate a common interior point to the origin. In each difference
+region call the face on $K$ the inner face and the other one the outer
+face. Let $h_A,h_B$ be the bounded harmonic functions with respective
+values zero and one on the inner and outer open faces.
+
+\paragraph{Construction and convexity on each side.}
+Approximate $K$ from within by smooth convex bodies $K_j\subset\inter K$
+eventually containing every compact subset of $\inter K$. For instance,
+convolve its convex Lipschitz gauge
+$\gamma(x)=\inf\{s>0:x\in sK\}$ with a smooth mollifier and take levels
+below one by more than the uniform error, tending to one. Convexity and a
+strictly lower value at the origin ensure regular levels.
+
+Apply Lemma~\ref{ring} between $K_j$ and $D_1$. The potentials, extended
+by zero to $K_j$, have a subsequential smooth limit in $A$. The value on
+the outer open face follows by local boundary estimates. At an inner
+face point take an internally tangent closed ball in $K$, a positive
+distance from the outer wall. Slightly smaller concentric balls lie in
+$K_j$ for large $j$. The barrier $C(1-r/|x-c|)$ for the smaller ball of
+center $c$ and radius $r$ dominates the potential outside $K_j$ for a
+uniform $C$. Letting the radius increase to the tangent radius gives the
+zero boundary value. This constructs $h_A$, smooth up to the open faces.
+Uniqueness follows by comparing either sign of the difference with any
+positive multiple of $\int_E|x-y|^{-1}\,\dd\ell_y$, which tends uniformly
+to infinity at $E$. The same construction gives $h_B$.
+
+Along rays from the origin every nonempty difference interval joins the
+two open faces. Thus $x\cdot\nabla h_A$, nonnegative by passage to the
+limit, is positive by harmonicity and nonconstancy along each such ray.
+The same holds in $B$. For $0<t<1$ each of the sets
+\[
+ C_A(t)=K\cup\{x\in A:h_A(x)\le t\},\qquad
+ C_B(t)=K\cup\{x\in B:h_B(x)\le t\}
+\]
+is convex. Indeed the radial functions of the approximating sublevel
+bodies converge on each ray. In a difference interval this follows by
+strict radial monotonicity and interior convergence. On other rays the
+inner and outer radii squeeze the radius in question. Thus the gauges
+are pointwise limits of convex functions.
+
+\begin{lemma}\label{joined}
+For every $0<t<1$ the union $C(t)=C_A(t)\cup C_B(1-t)$ is convex.
+Its boundary away from $E$ consists of the levels $h_A=t$ and $h_B=1-t$.
+\end{lemma}
+\begin{proof}
+Fix $P\in E$. In a plane normal to the edge take polar angle $\theta$ so
+the two tangent half-spaces have cross sections $(0,\pi)$ and
+$(\alpha,\pi+\alpha)$, where $0<\alpha<\pi$. Along fixed directions $v$
+in the respective open wedges,
+\[
+ \lim_{\epsilon\downarrow0}h_A(P+\epsilon v)=1-\theta/\alpha
+ \quad (0<\theta<\alpha),\qquad
+ \lim_{\epsilon\downarrow0}h_B(P+\epsilon v)=(\theta-\pi)/\alpha
+ \quad (\pi<\theta<\pi+\alpha).
+\]
+Indeed interior estimates and constant-data boundary estimates away from
+the edge give bounded harmonic subsequential limits in the infinite
+straight wedges. To verify uniqueness, use cylindrical coordinates
+$(r,\theta,z)$ on $0<\theta<\alpha$ and $0<\beta<\pi/\alpha$.
+Both signs of the difference on $\epsilon<r<R$ are bounded above by
+\[
+ C\left((r/R)^\beta+(\epsilon/r)^\beta\right)
+       \cos(\beta(\theta-\alpha/2))+\delta\left(z^2+(R^2-r^2)/2\right).
+\]
+This function is harmonic, the cosine is bounded below by a positive
+constant, and for each $\delta>0$ the cylinder can be capped at sufficiently
+large $|z|$. Send $\delta$ and then $\epsilon$ to zero, then $R$ to infinity.
+
+The closed tangent cones of $C_A(t)$ and $C_B(1-t)$ at $P$ consequently
+have angular sections
+\[
+              [(1-t)\alpha,\pi],\qquad [\alpha,\pi+(1-t)\alpha].
+\]
+Indeed for directions off the original tangent planes and the displayed
+end rays, the limits decide membership of short rays. For the reverse
+inclusion it suffices by convexity to take directions towards interior
+points avoiding the original planes, then take closures. The axial
+component is arbitrary. The two sectors fill a half-plane, so the two
+bodies admit the same supporting plane at $P$.
+
+Their gauges agree at nonzero points exactly on rays through $E$.
+At each such point both gauges admit the same supporting linear function
+$x\mapsto n\cdot x/(n\cdot P)$ for the common supporting normal $n$.
+At zero take the zero function. Their minimum is convex. In fact on a
+segment where the same branch realizes the minimum at both endpoints,
+apply its convexity. Otherwise choose any intermediate point of equality.
+The common linear support puts its value below the endpoint chord.
+Apply the corresponding branch on each of the two subsegments. The
+minimum is the gauge of $C(t)$, proving convexity. The boundary description
+follows from radial monotonicity.
+\end{proof}
+
+\section{Flux through the joined levels}
+We finish the proof of Theorem~\ref{main}. Write $g=|V|^2-1$.
+On each difference region the field comes from a single original
+exterior problem. Hence $g$ vanishes on both faces by continuity and
+agreement on the common exterior. Near $E$, $g=O(\dist(x,E))$ and its
+gradient is bounded. Also $|\nabla h_A|,|\nabla h_B|$ in their respective
+regions are $O(1/\dist(x,E))$. By transversality a ball of radius a
+sufficiently small fixed multiple of the edge distance approaches at most
+one face. Rescaling and using the interior or constant-data boundary
+estimate proves the bound. These gradients are integrable.
+
+In $A$ test harmonicity against $g$ cut off to zero within distance
+$\epsilon$ of $E$ and unchanged past $2\epsilon$. The error is
+$O(\epsilon)$ since the transition region has volume $O(\epsilon^2)$
+and the cutoff gradient is $O(1/\epsilon)$. Consequently
+$\int_A\nabla h_A\cdot\nabla g=0$, and the same holds in $B$.
+Coarea on the two regions and the substitution $s=1-t$ in the second give
+\[
+ 0=\int_0^1 F(t)\,\dd t,\qquad F(t)=
+ \int_{\{h_A=t\}}\bd_{n_A}g\,\dd S+
+ \int_{\{h_B=1-t\}}\bd_{n_B}g\,\dd S .
+\]
+Both normals point along the respective gradients and out of $C(t)$.
+Reversing the parameter does not reverse the spatial normal.
+
+For fixed $t$, approximate $C(t)$ from outside by smooth convex bodies
+strictly containing it. Mollify its gauge as above and take levels
+above one by more than the uniform error, tending to one. The resulting
+surfaces converge smoothly on compact patches away from $E$, since the
+gauge is smooth near such rays by radial transversality. Their radial
+graphs are uniformly Lipschitz by common inner and outer balls. The
+directions meeting $E$ have spherical measure zero. Boundedness of
+$\nabla g$ and dominated convergence in radial coordinates now give
+convergence of the integrals of $\bd_n g$ to $F(t)$.
+
+Each approximating body contains $K$ in its interior. Thus
+Theorem~\ref{sign} applies on every approximating wall, and $F(t)\le0$.
+To retain strictness, choose a compact positive-area patch of positive
+Gaussian curvature on $\bd D_1$, away from $E$. Such a patch exists by
+the enclosing sphere argument. It lies on the outer face of $A$ or the
+inner face of $B$, after shrinking. As $t\uparrow1$, the corresponding
+level in Lemma~\ref{joined} converges smoothly there to the patch by Hopf's
+lemma and local boundary regularity. For $t$ sufficiently close to one
+it therefore has a positive-area patch with positive curvature and
+$|V|\ge1/2$. Now fix $t$ and pass to the outer approximations. On this
+patch the strictly positive contribution in \eqref{bound} persists by
+$C^2$ convergence. Thus $F(t)<0$ on an interval, a contradiction.
+This proves Theorem~\ref{main}.\hfill$\square$
+
+\paragraph{Scope and verification.}
+Convexity enters the source projections, the signs of the curvatures,
+and the construction of the surfaces. The argument gives no comparison
+with an arbitrary nonconvex body. AI systems substantially contributed
+to the mathematical ideas, proofs, adversarial checks and writing of
+this manuscript. Four polynomial identities in the curvature calculation
+were checked separately in Lean 4. The analytic and geometric arguments
+are presented as written proofs. Independent human review and a full
+literature comparison are pending.
+
+\begin{thebibliography}{9}
+\bibitem{ck} D. Colton and R. Kress,
+\href{https://doi.org/10.1007/978-3-030-30351-8}{\emph{Inverse Acoustic
+and Electromagnetic Scattering Theory}}, fourth edition, Springer.
+\bibitem{glr} A.-K. Gallagher, J. Lebl and K. Ramachandran,
+\href{https://arxiv.org/abs/1710.00280}{Convexity of level lines of
+Martin functions and applications}, arXiv:1710.00280.
+\bibitem{kz} C. Kenig and Z. Zhao,
+\href{https://arxiv.org/abs/2107.06324}{Expansion of harmonic functions
+near the boundary of Dini domains}, arXiv:2107.06324.
+\bibitem{liu} H. Liu,
+\href{https://arxiv.org/abs/2408.10132}{Solving Schiffer's problem in
+inverse scattering theory almost surely}, arXiv:2408.10132.
+\bibitem{su} P. Stefanov and G. Uhlmann,
+\href{https://www.math.purdue.edu/~stefanop/publications/obst.pdf}{Local
+uniqueness for the fixed energy fixed angle inverse problem in obstacle
+scattering}, Proc. Amer. Math. Soc. \textbf{132} (2004), 1351--1354.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,21 @@
+Source HEAD f25306b2657aaafd714737b93e3ab6bff9fd50fd plus the synchronized working tree
+VM-208-8-tencentos
+Wed Dec 16 18:52:44 UTC 2026
+python experiments/optical_joint.py
+angular envelopes in thousandths [(2430, 586), (2450, 714), (2500, 880), (2600, 1092), (2800, 1401), (3200, 1904), (4000, 2792)]
+checking 3/5 for capacity > 77/125
+Traceback (most recent call last):
+  File "/data/home/felixjjiang/research-compute/inverse-scattering/runs/20261216T185222Z-80fc698e/src/experiments/optical_joint.py", line 90, in <module>
+    cover(0, 0, 0, n, 0)
+  File "/data/home/felixjjiang/research-compute/inverse-scattering/runs/20261216T185222Z-80fc698e/src/experiments/optical_joint.py", line 87, in cover
+    cover(i, j, k, half, depth+1)
+  File "/data/home/felixjjiang/research-compute/inverse-scattering/runs/20261216T185222Z-80fc698e/src/experiments/optical_joint.py", line 87, in cover
+    cover(i, j, k, half, depth+1)
+  File "/data/home/felixjjiang/research-compute/inverse-scattering/runs/20261216T185222Z-80fc698e/src/experiments/optical_joint.py", line 87, in cover
+    cover(i, j, k, half, depth+1)
+  [Previous line repeated 19 more times]
+  File "/data/home/felixjjiang/research-compute/inverse-scattering/runs/20261216T185222Z-80fc698e/src/experiments/optical_joint.py", line 82, in cover
+    require(side > 1, ("unresolved box", u, x, z, n))
+  File "/data/home/felixjjiang/research-compute/inverse-scattering/runs/20261216T185222Z-80fc698e/src/experiments/optical_joint.py", line 13, in require
+    raise ArithmeticError(message)
+ArithmeticError: ('unresolved box', 1179519, 1505735, 2170751, 4194304)

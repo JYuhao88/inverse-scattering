@@ -1,0 +1,649 @@
+\subsection{Bounded comparison abscissae}\label{sec:paired-comparison}
+
+Assume the reference hypothesis of case 2 and the start conditions
+of Theorem~\ref{thm:main}. Consider equal data with
+\[
+                   Q_B:=\sup X_B<\infty,\qquad \sup Y_B=\infty .
+\]
+A traversal of a given part of the reference path by the comparison
+path may occur at a low ordinate, even if the latter path reaches
+arbitrarily high ordinates. We shall use the values of the field on
+two intersecting characteristics to test the zero at such a visit.
+This requires following the field with the two variables exchanged
+as well as the original field.
+
+We can assume that \(X=X_A\) is bounded. Indeed, if it is unbounded
+above, cut at a sufficiently late regular horizontal record with
+abscissa greater than \(Q_B+1\). A short final arc is inaccessible to
+the positive comparison arc by projection, and to the incoming ray
+by Lemma~\ref{lem:high-growth} at the reference zero. Thus
+Lemma~\ref{lem:route} confines every compact comparison prefix to
+this fixed cut path. On the abscissa range \([\alpha,Q_B]\) of the
+positive comparison arc, all its possible reference visits have a
+uniform threshold for nonvanishing at high ordinates, by
+Lemma~\ref{lem:sector}. Take a first geometric visit by \(B\) to an
+ordinate above this threshold, \(Q_B\) and \(M_*\). The ordinary
+vertical line reaches its zero by Lemma~\ref{lem:ray} or
+Proposition~\ref{prop:strip}. Perturbing within the prefix to avoid
+the finitely many end levels gives the same contradiction on an
+open arc.
+
+Write \(Y=Y_A,\ F=F_A,\ p=Y'\) and \(D(t)=\sqrt{F(t)}e^{2t}\).
+On the reference tail we use height \(t\) itself. There
+\(Y(t)=2t+O(1)\) is strictly increasing, \(p\ge0\), and
+\begin{equation}\label{eq:pair-mass}
+  c_1\le\int_{t-1}^t p(q)\,dq\le c_2,\qquad
+  |X'|\le p+2,\qquad
+  g(t):=R_y(t,Y(t))\asymp D(t)
+\end{equation}
+with positive constants. The integral bounds follow from boundedness
+of \(X\) for the upper bound and from \eqref{eq:speed-mass},
+\eqref{eq:speed-range} or \eqref{eq:transport-displacement} for the
+lower bound. The estimate for \(g\) and positivity of \(R\) strictly
+above the graph follow from Proposition~\ref{prop:weighted-sign} or
+Proposition~\ref{prop:transport-sign}.
+
+\subsubsection*{A kernel up to the positive side of the pole}
+
+For observation point \((x,y)\) and integration point \((z,r)\) put
+\[
+ \Sigma=x+y,\qquad \Sigma_0=z+r,\qquad
+ \Delta=(z-x)(r-y),\qquad \beta=\frac{\Delta}{\Sigma\Sigma_0}.
+\]
+We require all four sums \(\Sigma,\Sigma_0,z+y,x+r\) to be positive.
+In particular \(1+\beta=(z+y)(x+r)/(\Sigma\Sigma_0)>0\).
+Use the Riemann function \(K=K(x,y;z,r)\) specified by
+\[
+ K_{zr}=-c(z,r)K,\qquad K(x,y;x,r)=K(x,y;z,y)=1 .
+\]
+The integrations along either coordinate can have either orientation.
+The characteristic integral equation gives uniqueness on each
+rectangle. In the notation of \eqref{eq:kernel-volterra},
+\(K(x,y;X(q),Y(q))=K_q(x,y)\) on the domain of that equation, as
+also follows from the symmetry below.
+
+\begin{lemma}\label{lem:pair-kernel}
+On the indicated domain,
+\begin{equation}\label{eq:pair-kernel}
+ K(x,y;z,r)=\frac2\pi\int_0^{\pi/2}
+     \frac{\cos(2\sqrt{\Delta}\cos\theta)}
+          {\sqrt{1+\beta\sin^2\theta}}\,d\theta .
+\end{equation}
+The numerator is interpreted by its power series in \(\Delta\).
+Write \(L(\beta)\) for the same integral with numerator one.
+It is decreasing, and
+\[
+ L(b)\asymp\frac{\log(2+b)}{\sqrt{1+b}}\quad(b\ge0),\qquad
+ L(b)\le C\left(1+\log\frac1{1+b}\right)\quad(-1<b<0).
+\]
+For \(\Delta\le0\), \(K\ge1\). For \(\Delta\ge0\),
+\(|K|\le L(\beta)\), and for \(0\le\Delta\le1/16\),
+\(K\ge L(\beta)/2\). On each bounded range of \(\Delta\),
+\(|K|\le C L(\beta)\).
+\end{lemma}
+
+\begin{proof}
+Near \(\Delta=\beta=0\) the integral has the expansion
+\[
+ \sum_{n,m\ge0} C_{nm}(-\Delta)^n(-\beta)^m,\qquad
+ C_{nm}=\frac{(1/2)_m^2}{n!\,m!\,(n+m)!},
+\]
+where \((a)_j\) is the rising factorial. Indeed the normalized
+integral of \(\cos^{2n}\theta\sin^{2m}\theta\) is
+\((1/2)_n(1/2)_m/(n+m)!\). With \(k=n+m\),
+\[
+ \partial_{xy}(\Delta^k\Sigma^{-m})
+ =k(k-m)\Delta^{k-1}\Sigma^{-m}
+  +km\Sigma_0\Delta^{k-1}\Sigma^{-m-1}
+  +m(m+1)\Delta^k\Sigma^{-m-2}.
+\]
+The first two terms shift the indices using
+\[
+ (k+1)(n+1)C_{n+1,m}=C_{nm},\qquad
+ (k+1)(m+1)C_{n,m+1}=(m+1/2)^2 C_{nm}.
+\]
+Together with the last term they give the multiplier
+\(-1-1/(4\Sigma^2)\). Interchanging the two points gives the
+equation in \(z,r\). The integral is real analytic on the convex
+domain of the four strict inequalities, so these identities extend
+throughout. The characteristic values are immediate.
+For \(b\ge0\) compare \(\sin\theta\) with \(\theta\) to integrate
+the bound. For \(b<0\) reflect about \(\pi/4\) and factor out
+\((1+b)^{-1/2}\), giving \((1+b)^{-1/2}L(-b/(1+b))\).
+The remaining estimates follow from the numerator in
+\eqref{eq:pair-kernel}.
+\end{proof}
+
+\begin{lemma}\label{lem:pair-late}
+Fix a sufficiently late \(h_1\) with \(y_0=Y(h_1)>\max(Q_B,M_*)\)
+and \(\alpha+y_0>1\). There are an integer \(\ell>1\) and
+\(\eta>0\) such that the following holds at every sufficiently late
+\(t\) satisfying
+\begin{equation}\label{eq:pair-late}
+       t\max_{t-\ell\le q\le t}(X(q)-X(t))_+\le\eta .
+\end{equation}
+Put \(x=X(t)\). For \(h_1\le u<t,\ 0<y\le Y(u)\) with
+\(X(q)+y>0\) throughout \([u,t]\), the integral
+\[
+ I(u,t,y)=\int_u^t p(q)g(q)K(x,y;X(q),Y(q))\,dq
+\]
+is strictly positive. If \(u\le t-1\), then
+\begin{equation}\label{eq:pair-lower}
+ I(u,t,y)\ge c_3 D(t) W_t,\qquad
+                 W_t=L\big(1/(t\Sigma)\big)
+\end{equation}
+with \(c_3>0\) independent of \(y,u,t\).
+In particular \(\operatorname{sgn} R(t,y)=\operatorname{sgn}(y-Y(t))\)
+for \(y\ge y_0\).
+\end{lemma}
+
+\begin{proof}
+All four sums are positive. On the graph,
+\(\Sigma_0=2F(q)\asymp q\) and \(0\le r-y<\Sigma_0\).
+During the last \(\ell\) units, when \(\Delta>0\),
+\[
+           \Delta\le C\eta,\qquad \beta\le\eta/(t\Sigma).
+\]
+Thus for all sufficiently small \(\eta>0\) the kernel is at least
+\(W_t/2\) there, including the case \(\Delta\le0\).
+Anywhere on the integration interval a negative kernel requires
+\(\Delta>1/16\), whence \(\beta\ge c_4/(t\Sigma)\) with \(c_4>0\).
+By Lemma~\ref{lem:pair-kernel} its negative part is at most \(C W_t\),
+using \(L(cb)\asymp L(b)\) for fixed \(c>0,\ b\ge0\).
+These constants are independent of \(\ell\). Since
+\(D(q)/D(t)\le C e^{-2(t-q)}\) and this ratio is bounded below on
+the last unit, \eqref{eq:pair-mass} bounds the total adverse
+contribution by \(C e^{-2\ell}D(t)W_t\). Choosing \(\ell\) large
+gives \eqref{eq:pair-lower}. For \(u>t-1\) use strict increase of
+\(Y\). Taking \(u=Y^{-1}(y)\) on the tail for \(y_0\le y<Y(t)\)
+and using \eqref{eq:lower-kernel} proves the sign below the graph.
+\end{proof}
+
+\subsubsection*{The field with exchanged variables}
+
+For each path continue both primary fields \(V(x,y)\) and
+\(V^*(x,y)=V(y,x)\), and denote their real parts along the path
+by \(R,R^*\), adding the wall subscript when needed. Both zero
+graphs are available for each field by evenness of the local
+meridian. In Proposition~\ref{prop:propagate} the second solution
+is obtained simply by interchanging the two parameters of \(W\).
+For Proposition~\ref{prop:strip} use the same donor and charts for
+both solutions, including the same choices at contacts.
+Lemma~\ref{lem:sector} applies to \(V^*\) after subtraction of
+\(\sqrt{(x+y)/2}\,e^{x-y}\). In its proof the squared distances on
+the initial vertical line have the sign of \(z_s\) reversed, so
+the same choice of a large initial abscissa works. The exchanged
+incident term decays at large positive ordinates. In particular on
+any fixed compact part of either path the whole \(R^*\) and its
+first two vertical derivatives are \(O(\exp(C\sqrt y))\) for
+large \(y\).
+
+\begin{lemma}\label{lem:pair-growth}
+For \(h_0\) sufficiently late and fixed, put \(\chi=Y(h_0)\).
+On the reference path, with \(g^*(t)=R_y^*(t,Y(t))\), there is a
+\(\kappa>0\) such that
+\begin{equation}\label{eq:pair-growth}
+ |g^*(t)|+\int_{h_0}^t|\partial_q R^*(q,\chi)|\,dq
+                   \le C e^{(2-\kappa)t}\qquad(t\ge h_0).
+\end{equation}
+The second term uses the extension of
+Lemma~\ref{lem:vertical-extension}.
+\end{lemma}
+
+\begin{proof}
+First consider \eqref{eq:speed-increments} or
+\eqref{eq:speed-range}. Use the weighted energy of
+Proposition~\ref{prop:weighted-sign} with \(W=R^*\), \(u=W_y\)
+and the same \(\tau\) as there. Now \(W(t,Y(t))=0\) and
+\(u_t=-X'cW\). The sector bound justifies all integrations and
+differentiations as before. In \eqref{eq:weighted-evolution} the
+forcing terms are absent. By \eqref{eq:extra-square} and
+\eqref{eq:weighted-trace},
+\[
+ |g^*|^2\le E,\qquad
+ E'\le (2A+C|X'|/F^2)E,\qquad A=\tau p+(-X')_+/\tau .
+\]
+Under \eqref{eq:speed-increments}, for some \(\delta>0\),
+\(\int_s^t A\le(2-\delta)(t-s)+O(1)\) on the tail.
+Under \eqref{eq:speed-range}, \(A\le3/2\), since for \(X'<0\)
+it is at most \(2\tau+1-\tau^2\). Also \(|X'|/F^2\) is integrable
+by \eqref{eq:pair-mass}. Gronwall's inequality gives the desired
+bound for \(g^*\).
+
+Under \eqref{eq:transport-window} write \(v=Y(t)\),
+\(\xi(v)=X(t)\), \(G(v)=g^*(t)\) and \(v_0=Y(h_0)\). Apply the
+first rectangle identity in Section~\ref{sec:transport} directly
+to \(R^*\). Differentiate in the observation ordinate at fixed
+\(t\), then evaluate at \(v\). This gives
+\[
+ \begin{split}
+ G(v)&=I_0(v)-\int_{v_0}^v
+                K_y(\xi(v),v;\xi(r),r)G(r)\,dr,\\
+ I_0(v)&=R_y^*(h_0,v)+\int_{v_0}^v
+           K_y(\xi(v),v;\xi(v_0),r)R_y^*(h_0,r)\,dr .
+ \end{split}
+\]
+The substitution \(r=Y(q)\) only uses \(dr=p(q)\,dq\).
+By \eqref{eq:transport-kernel}, boundedness of \(X\) and the
+initial line estimate, \(|I_0(v)|\le C e^{C\sqrt v}\).
+Fix \(\Omega<d<3/5\) and \(d/\log 2<\sigma<1\). In the norm
+\(\sup_{v_0\le v\le b} e^{-\sigma v}|G(v)|\) on any finite
+interval, \eqref{eq:transport-displacement} and
+\eqref{eq:transport-kernel} bound the integral operator by
+\[
+               \int_0^\infty e^{-\sigma a} B(d+\epsilon a,a)\,da .
+\]
+For \(\epsilon=0,\ C_0=1\) this equals \(e^{d/\sigma}-1<1\)
+by termwise integration. By the exponential majorant in
+\eqref{eq:transport-kernel}, first choosing \(\epsilon>0\) small
+and then \(h_0\) sufficiently late preserves a strict bound below
+one. Consequently \(|g^*(t)|\le C e^{\sigma Y(t)}\le C'e^{2\sigma t}\).
+
+Finally, the identity \eqref{eq:lower-kernel} uses no positivity
+of the trace in its derivation. The ordered series for its kernel,
+with bounded horizontal displacement, gives
+\[
+ \sup_{\chi\le r\le Y(t)} |R^*(t,r)|
+      \le C e^{C\sqrt t}\int_{h_0}^t p(q)|g^*(q)|\,dq .
+\]
+By \eqref{eq:vertical-parameter},
+\[
+ \partial_t R^*(t,\chi)=-p(t)g^*(t)
+              +X'(t)\int_\chi^{Y(t)}c(X(t),r)R^*(t,r)\,dr .
+\]
+Use \eqref{eq:pair-mass} on successive unit intervals. Decreasing
+the positive exponent gap if necessary absorbs the polynomial
+factors and \(e^{C\sqrt t}\), giving \eqref{eq:pair-growth}.
+\end{proof}
+
+\subsubsection*{Integration near the pole}
+
+The positive lower bound in \eqref{eq:pair-lower} contains a
+factor \(W_t\) which can tend to zero. We retain this factor when
+estimating the contributions from the initial parts of the paths.
+
+\begin{lemma}[Compact arcs near the pole]\label{lem:pair-compact}
+Fix \(\chi>0\) and finitely many compact analytic arcs of the
+form \((\zeta(v),\chi)\) or \((\chi,\zeta(v))\), called horizontal
+or vertical respectively, with \(\chi+\zeta>0\) and \(\zeta\)
+nonconstant. Let the finite set \(\mathcal E\) contain zero, all horizontal
+critical values and the negatives of all vertical critical values,
+including those at endpoints. For \(t\to\infty\) take bounded
+observation coordinates \(x,y\) with \(\Sigma=x+y>0\) and
+\(x+\chi,y+\chi\) bounded away from zero on the positive side.
+Assume either that \(\Sigma\) is bounded away from zero or that
+\[
+             \operatorname{dist}(x,\mathcal E)\ge c_5/t
+                              \quad(c_5>0).
+\]
+Then \(K(x,y;\chi,\chi)\) and the integral of \(|K(x,y;z,r)|\,dv\)
+over the admissible part of each arc are
+\(O(W_t)\), where \(W_t=L(1/(t\Sigma))\). The admissible part
+consists of the points with all four corner sums positive.
+\end{lemma}
+
+\begin{proof}
+Write
+\[
+ w=\zeta(v)+y\quad\text{on a horizontal arc},\qquad
+ w=\zeta(v)+x\quad\text{on a vertical arc}.
+\]
+Then \(w>0\) on the part in question, \(\Delta\) is bounded and
+\(1+\beta\asymp w/\Sigma\) since the other cross sum and \(\Sigma_0\)
+are bounded above and away from zero.
+First suppose \(t\Sigma\ge\varepsilon>0\), so \(W_t\) is bounded
+below. The kernel is bounded by \(C(1+\log^+(1/w))\).
+This has uniformly bounded integral. In fact for some \(\nu>0\),
+\[
+        |\{v:|\zeta(v)-a|<b\}|\le C b^\nu
+                   \qquad(a\in\mathbb R,\ 0<b<1).
+\]
+Near a critical point of order \(k\), the inverse density on each
+side is bounded by \(C|\zeta-\zeta_c|^{1/k-1}\), with \(\zeta_c\)
+the critical value. The estimate follows by a finite subdivision
+and also covers one-sided endpoints.
+
+When \(s=t\Sigma<\varepsilon\) for large \(t\), we can use the
+separation from \(\mathcal E\).
+Choose \(c_6>0\) sufficiently small and then \(\varepsilon\)
+sufficiently small compared with \(c_6\). Whenever \(0<w<c_6/t\),
+the projection \(\zeta\) is at distance at least \(c_6/t\) from
+its own critical values. Indeed on a horizontal arc
+\(\zeta-x=w-\Sigma\), and on a vertical arc \(\zeta+x=w\).
+Consequently \(|\zeta'|\ge c_7/t\), by the finite orders of the
+critical points. On each monotone piece we may use \(u=tw\) with
+\(|dv|\le C|du|\). Since \(1+\beta\asymp u/s\), the absolute
+kernel integral in this region is bounded by
+\[
+ \begin{aligned}
+ &C\int_0^{C_1s} (1+\log^+(s/u))\,du
+ +C\int_{C_1s}^{c_6}\sqrt{s/u}\,\log(2+u/s)\,du\\
+ &\hspace{30mm}\le C'\sqrt{s}\log(2+1/s)\asymp W_t .
+ \end{aligned}
+\]
+Here \(C_1\) is fixed large enough for \(\beta\) to be comparable
+to \(u/s\) in the second integral, and \(C_1\varepsilon<c_6\).
+Where \(w\ge c_6/t\), we have \(\beta\ge c_8/s\) after a further
+decrease of \(\varepsilon\). The bound \(C W_t\) holds pointwise
+there by Lemma~\ref{lem:pair-kernel}. The corner \(K(x,y;\chi,\chi)\)
+satisfies the same bound, as both cross sums there are bounded
+away from zero.
+\end{proof}
+
+\subsubsection*{Reaching a late reference visit}
+
+\begin{proposition}\label{prop:bounded-comparison}
+Under the reference hypothesis of case 2 and the start conditions
+of Theorem~\ref{thm:main}, suppose \(\sup X_B<\infty\) and
+\(\sup Y_B=\infty\). Equal data imply that the two zero curves
+agree in both coordinates on an open arc.
+\end{proposition}
+
+\begin{proof}
+Suppose there is no such arc. By \eqref{eq:barrier} and its proof,
+all compact comparison prefixes are available. Whenever \(X_B\ge0\)
+throughout, choose the ordered construction, which then satisfies
+\eqref{eq:lift-P} by \eqref{eq:child-min}. Also use it if the
+start was obtained from \(\alpha+Y_B>0\). In the remaining cases
+keep the given start. Thus if we use the strip construction on
+\(B\), some \(X_B\) is strictly negative.
+
+\emph{A common level.}
+Use Lemma~\ref{lem:route} for the pair of high germs \((R,R^*)\).
+In its proof a nonzero odd part means one in at least one component.
+The same parity argument forces the common refinements at two
+distinct switches to have odd exponents on both sides. Continuation
+then identifies both components. The incoming germs agree by the
+primary equality in both orders of the variables.
+
+The reference path is simple in the resulting chain from some
+fixed height onwards. Indeed on the ordinary tail two different
+visits with the same abscissa cannot even have equal functions of
+the high ordinate. At the higher wall ordinate one first component
+vanishes and the other is strictly positive, since \(Y\) is strictly
+increasing there. The fixed compact part preceding this tail, and
+the incoming ray on the bounded range of reference abscissae, have
+a uniform threshold for positivity at high ordinates. Thus every
+sufficiently late reference visit is distinct from all other visits
+at its abscissa. In particular we may cut at any sufficiently late
+point with \(X'\ne0\). A retracing on the late part of a cut path
+would give two visits with identical germs on an open interval.
+
+Take \(h_1,y_0,\ell,\eta\) as in Lemma~\ref{lem:pair-late}.
+Choose \(h_0>h_1\) on the simple reference tail, regular for the
+horizontal projection and sufficiently late for
+Lemma~\ref{lem:pair-growth}. Take
+\[
+             \chi=Y(h_0)>\max\{y_0+1,\sup X,Q_B,M_*,1-\alpha\}.
+\]
+From the point of abscissa \(\chi\) on each incoming ray we may
+continue both high germs down to the ordinary ordinate \(\chi\)
+along any compact prefix. In fact take \(b\) above the common high
+threshold on the prefix. Solve the characteristic problem with data
+on \(y=b\) and on the incoming line \(x=\chi\), down to \(y=\chi\).
+The sum of the projections is positive on the whole rectangle by
+\eqref{eq:barrier}. The characteristic integrals of
+Section~\ref{sec:lift} give analytic solutions in the path charts.
+They agree with the old germs on the common high strip, and hence
+wherever the same vertical continuation from above was already
+available. This also gives consistency for different \(b\) and
+prefixes. On the reference tail this agrees with the extension of
+Lemma~\ref{lem:vertical-extension} down to \(\chi\).
+Consequently agreement of high germs on an open projected interval
+gives agreement at \(\chi\) as well. Below \(\chi\) we keep track of
+the path of continuation.
+
+\emph{A first arrival.}
+Cut the reference path at any sufficiently late regular \(t>h_0\).
+Some compact comparison prefix must reach the cut end of the chain.
+Otherwise every prefix stays in the fixed chain by
+Lemma~\ref{lem:route}, and the first geometric visits to arbitrarily
+high ordinates contradict uniform nonvanishing on this chain as at
+the start of this subsection. More explicitly, choose such a visit
+after fixing the cut and use an adjacent open arc avoiding the
+finitely many end levels. If its prefix leaves the chain, it must
+first agree with the final reference interval arbitrarily close to
+the cut. The finite decomposition into monotone pieces on a compact
+prefix and continuity up to their ends give an actual arrival.
+Take the first one, denoted by \(p_*\). In the ordered construction
+this is a point of the normalized arc. Before arrival the comparison
+path moves continuously in the chain and has to traverse every
+interval from the incoming point of abscissa \(\chi\) to the cut.
+
+Conversely, any fixed initial comparison prefix can be excluded
+from the final reference arc by taking \(t\) sufficiently late.
+Agreement there would force a zero above the high nonvanishing
+threshold of that fixed prefix. This includes the incoming ray
+on the bounded range in question. In particular \(p_*\) lies on
+the positive comparison arc, and for a strip construction we may put
+it beyond the fixed initial segment containing all excursions onto
+the second part of the vertical path.
+
+Write
+\[
+                x=X(t)=X_B(s_*),\qquad y=Y_B(s_*),\qquad
+                \Sigma=x+y=2J(s_*)>0 ,
+\]
+where \(s_*\) is the original parameter at \(p_*\).
+At a cut satisfying \eqref{eq:pair-late} we must have
+\begin{equation}\label{eq:pair-foot}
+                              0<y<y_0 .
+\end{equation}
+Indeed if \(y\ge y_0\), the comparison line descends in the ordinary
+coordinate to its zero, since \(y_0>Q_B,M_*\). The matching high
+functions at the cut agree by continuity from the arriving arc.
+Descending to \(y\) and using Lemma~\ref{lem:pair-late} gives
+\(y=Y(t)\). Since \(g(t)>0\), the implicit function theorem makes
+the reference graph the only local zero of its real part. On a
+one-sided open portion just before arrival both coordinates must
+therefore agree, including when the comparison projection is
+stationary at arrival. This contradicts our assumption.
+
+We shall also use the following consequence. If
+\eqref{eq:pair-late} holds at \emph{every} sufficiently late
+reference height, the desired open arc already follows. In this
+case first fix the initial reference segment up to the start of
+this sign range. Take a first geometric visit by \(B\) to a level
+above \(y_0\) and above the nonvanishing threshold of that segment
+and the incoming ray in the bounded projection range. Now fix
+this comparison prefix and cut so late that it cannot reach the
+final arc. Near the high visit its ordinary zeros must match a
+late reference interval, after avoiding the finite end levels.
+The sign on every such interval gives equality of both coordinates.
+
+\emph{The rectangle at the low foot.}
+Fix a cut satisfying \eqref{eq:pair-late}. Let \(\mathcal H\)
+be the horizontal comparison path from the incoming point of
+abscissa \(\chi\) up to \(p_*\), with projected coordinate \(z\).
+We specify a vertical path \(\mathcal V\) from ordinate \(\chi\)
+to the zero at \(y\), with projected coordinate \(r\).
+
+For the ordered construction \(\mathcal V\) is the prefix from
+the same incoming point to \(\phi(p_*)\). If this child lies on
+the ray it still follows the starting point since \(y<\chi\).
+By Proposition~\ref{prop:propagate} the product of the paths
+is contained in the lower set generated by the foot. Condition
+\eqref{eq:lift-P} gives \(z+r>0\) throughout. By
+\eqref{eq:child-map} and \eqref{eq:child-min} the vertical path is
+an earlier horizontal prefix, all of whose projections are positive.
+On \(x=\chi\) the field along it is the exchanged field
+\(R_B^*(\,\cdot\,,\chi)\).
+
+For the strip construction the vertical path is a portion of a
+\emph{fixed compact} path. To see this, choose a negative value
+\(X_B(s_-)\). By \eqref{eq:ordered}, \(Y_B\) is bounded below by
+\(-X_B(s_-)>0\) from \(s_-\) onwards. Including the earlier compact
+part gives \(Y_B\ge\eta_0>0\) throughout.
+If \(\ell_*<\eta_0\), use a donor with initial infimum \(\ell_*\)
+and stop on its descent at a regular level strictly between
+\(\max(0,\ell_*)\) and \(\min(\eta_0,E_d)\), where \(E_d\) is
+the donor radius. If \(\ell_*\ge\eta_0\) and the initial descent
+attains \(\ell_*\), use the endpoint chart in the proof of
+Proposition~\ref{prop:strip} down to this positive level, even
+if \(Y_B\) never attains it. In the contact case use the donor
+of the contact test. A descent with infimum \(\ell_*\ge\eta_0\)
+that does not attain it would continue throughout the donor
+interval. This is impossible for \(B\) by its negative abscissa,
+and for \(A\) it would give \(\alpha=\ell_*>0\), contradicting
+\eqref{eq:barrier} for \(B\).
+
+Thus the first part of the donor path down from \(\chi\) is covered
+by finitely many fixed compact analytic charts. Use just its initial
+portion down to \(y\). At arrival the foot is on this first part.
+For early paired contacts the receiving strips through the last
+return used the entire vertical path, so in particular they
+supply its first part. This holds for both
+\eqref{eq:paired-range} and \eqref{eq:donor-path}. On every
+subsequent strip before arrival the running lower ordinate is at
+most \(y\) since the prefix includes \(s_*\). The order condition
+\eqref{eq:ordered} gives \(z+r\ge z+y>0\) there and throughout
+the preceding positive arc. On the incoming ray the data at
+\(x=\chi\) come from the donor square. On \(E_B\le x\le\chi\)
+one can take the common root refinement of that square and the
+characteristic solution from above. Agreement on the high strip
+continues to the low edge in these charts. In particular the use
+of the first part here does not identify the two possible values
+at an ordinate also visited on the second part.
+
+In both constructions the paths give a solution on their product.
+Equivalently one may solve on the rectangle with top above the
+whole compact prefix and left side on the incoming line \(x=\chi\).
+The sum of the projections stays positive, and on the original
+region connected to the high strip the solutions agree by
+analytic continuation. This gives the requisite solution also
+when a high characteristic had to be extended down to \(\chi\).
+
+Let \(R_{\mathcal H}\) and \(R_{\mathcal V}\) be the data on
+\(r=\chi\) and \(z=\chi\), respectively, and \(R_0\) the real
+part of the primary solution at \((\chi,\chi)\). In the following
+integrals \(K(z,r)=K(x,y;z,r)\). All four corner sums are positive
+since the two paths include their endpoints. The zero at the
+opposite corner gives
+\begin{equation}\label{eq:pair-rectangle}
+ 0=K(\chi,\chi)R_0+
+    \int_{\mathcal H}K(z,\chi)\,dR_{\mathcal H}
+   +\int_{\mathcal V}K(\chi,r)\,dR_{\mathcal V}.
+\end{equation}
+Indeed, write \(U\) temporarily for the field on the rectangle in
+path parameters \(a,b\) with projections \(z(a),r(b)\). For
+\(\mathcal K(a,b)=K(z(a),r(b))\) the form
+\(\mathcal K U_a\,da+\mathcal K_b U\,db\) is closed, since the
+two mixed equations have the same coefficient
+\(-z'(a)r'(b)c(z(a),r(b))\). This includes stationary points of
+either projection. Integrating around the rectangle and integrating
+by parts on \(z=\chi\) gives \eqref{eq:pair-rectangle}, using
+\(K(x,r)=K(z,y)=1\).
+
+\emph{Cancellation on the chain.}
+In the horizontal integral we may replace the comparison path by
+the reference chain from the same incoming point to the cut, with
+retracings deleted. In the ordered case the vertical integral
+likewise uses an initial portion of that reduced chain, with data
+from the second component. Its unreduced path is a prefix of the
+horizontal path up to first arrival, so its reduced endpoint cannot
+lie beyond the cut. Indeed on each merged interval both
+components agree at level \(\chi\). On strictly monotone subarcs
+use the projection as integration variable. Opposite traversals of
+the same subinterval cancel. The endpoint integrals converge since
+the data have bounded variation in compact analytic charts.
+Equivalently the primitive of each weighted differential along a
+chain is single valued, by accumulating from its initial end.
+Every projection retained in this reduction was actually visited
+by the relevant comparison path. Thus all required strict
+inequalities for the kernel persist. No positivity condition on a
+discarded reference detour is needed.
+
+The reduced horizontal path consists of a fixed compact path up to
+\(h_0\) followed by the entire reference arc \(h_0\le q\le t\) in
+height order. Indeed the latter arc is simple, and every visit
+on it is distinct from any earlier one. Increasing the cut cannot
+alter the reduced path up to \(h_0\). In particular
+\(X(q)+y>0\) throughout this arc. Its integral equals
+\begin{equation}\label{eq:pair-graph}
+ \int_{h_0}^t K(X(q),\chi)\,\partial_q R(q,\chi)\,dq
+          =-\int_{h_0}^t p(q)g(q)K(X(q),Y(q))\,dq .
+\end{equation}
+Apply the same closed form between \(r=\chi\) and \(r=Y(q)\).
+On the graph \(R=0\) and \(\partial_q R(q,Y(q))=-p(q)g(q)\),
+where the partial derivative holds the ordinate fixed. At \(q=h_0\)
+the side has zero length, and at \(q=t\) the vertical term vanishes
+since \(K_r(x,r)=0\). By \eqref{eq:pair-foot} and
+Lemma~\ref{lem:pair-late} with \(u=h_0\), the right side of
+\eqref{eq:pair-graph} is at most \(-c_3D(t)W_t\).
+
+\emph{Choice of cuts.}
+We arrange that the remaining integrals are small even if
+\(\Sigma=x+y\) tends to zero. Let
+\(\lambda=\limsup_{t\to\infty} X(t)\). We can choose regular cuts
+tending to infinity with \(x\to\lambda\) and \eqref{eq:pair-late}.
+Start at \(s_j\to\infty\) with \(X(s_j)\to\lambda\).
+Whenever \eqref{eq:pair-late} with \(\eta/2\) fails, move back
+by at most \(\ell\) to a point where \(X\) has increased by more
+than \(\eta/(2s_j)\). For large \(j\) we cannot reach \(s_j/2\)
+or earlier. This would give a gain at least \(\eta/(4\ell)\)
+at a height still at least \(s_j/2-\ell\), contradicting the
+limsup. The process stops in finitely many steps by boundedness.
+Perturb the stopping point by an arbitrarily small amount to make
+it regular, using continuity of the moving maximum to retain
+\eqref{eq:pair-late}. We may keep the change in \(X\) below
+\(s_j^{-2}\).
+
+If \(X(q)<\lambda\) for some fixed \(q\ge h_0\), then
+\(X(q)+y>0\) for our late cuts by the preceding traversal.
+Thus \(\Sigma\) is bounded below by a positive constant.
+Otherwise \(X\ge\lambda\) on this tail and \(X\to\lambda\).
+If \(X-\lambda=o(1/t)\), all sufficiently late heights satisfy
+\eqref{eq:pair-late}, a case already settled by high comparison
+visits. In the remaining case start the construction with
+\(X(s_j)-\lambda\ge4c_5/s_j\) for some \(c_5>0\). It then gives
+\(x-\lambda\ge c_5/t\) along the chosen cuts. In summary, either
+\(\Sigma\) is bounded away from zero, or for any fixed finite
+nonempty set \(\mathcal E\subset\mathbb R\) we have eventually
+\begin{equation}\label{eq:pair-separation}
+              \operatorname{dist}(x,\mathcal E)\ge c_{\mathcal E}/t
+                       \qquad(c_{\mathcal E}>0).
+\end{equation}
+
+\emph{A vertical path reaching the late tail.}
+Only in the ordered construction can the reduced vertical path
+require more than a fixed compact part of the reference path.
+Even there, if \(X(q)<0\) at some fixed \(q\ge h_0\), the vertical
+path cannot pass that visit, since all its projections are
+positive. Otherwise \(X\ge0\) on the tail. For \(\lambda>0\)
+we then have \(x\) bounded away from zero, and for \(\lambda=0\)
+the preceding choice gives \(x\ge c_5/t\). In either case
+\(\Sigma\ge c_6/t\) and \(W_t\) is bounded below by a positive
+constant. For \(K(\chi,r)\) on this path the projection \(r\)
+is positive and bounded, \(\Delta\) is bounded, and
+\[
+           1+\beta=\frac{(\chi+y)(x+r)}{\Sigma(\chi+r)}
+                                 \ge c_7/t .
+\]
+Here we used \(y<y_0\) and boundedness of \(x\).
+Lemma~\ref{lem:pair-kernel} gives a bound \(C(1+\log t)\).
+The integral over any part of the reference tail used by this
+vertical path is therefore at most
+\[
+       C(1+\log t)e^{(2-\kappa)t}=o(W_tD(t))
+\]
+in absolute value, by \eqref{eq:pair-growth}.
+
+\emph{The compact parts.}
+All remaining arcs lie in a fixed finite collection of compact
+analytic charts, even when the vertical path stops inside a chart.
+Each varying projection is nonconstant, and the data differential
+has bounded density in the chart parameter. For horizontal
+projections \(z\) we have \(z\ge\alpha\), and on the vertical
+portions used \(r>0\). In the ordered case we may truncate the
+reduced reference path for the vertical integral at the first
+nonpositive projection if it has one. Thus the fixed arcs may be
+taken with \(z+\chi\) or \(r+\chi\) bounded away from zero.
+Apply Lemma~\ref{lem:pair-compact} with the finite set of critical
+values specified there, using \eqref{eq:pair-separation} when
+needed. It gives \(O(W_t)\) for the corner and all these integrals,
+uniformly in the stopping point.
+
+Thus all terms in \eqref{eq:pair-rectangle} other than
+\eqref{eq:pair-graph} have sum \(o(W_tD(t))\) along these cuts.
+This contradicts \eqref{eq:pair-lower} and proves the proposition.
+\end{proof}

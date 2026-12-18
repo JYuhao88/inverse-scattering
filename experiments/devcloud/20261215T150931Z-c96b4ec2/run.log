@@ -1,0 +1,80 @@
+Source HEAD f25306b2657aaafd714737b93e3ab6bff9fd50fd plus the synchronized working tree
+VM-208-8-tencentos
+Tue Dec 15 15:09:58 UTC 2026
+lake build InverseScattering.QuarterCell
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✖ [2804/2804] Building InverseScattering.QuarterCell (2.7s)
+trace: .> LEAN_PATH=/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/Cli/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/batteries/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/Qq/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/aesop/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/proofwidgets/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/importGraph/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/LeanSearchClient/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/plausible/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/mathlib/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/runs/20261215T150931Z-c96b4ec2/src/.lake/build/lib/lean /data/home/felixjjiang/research-compute/inverse-scattering/tools/lean-4.35.0-linux/bin/lean /data/home/felixjjiang/research-compute/inverse-scattering/runs/20261215T150931Z-c96b4ec2/src/InverseScattering/QuarterCell.lean -o /data/home/felixjjiang/research-compute/inverse-scattering/runs/20261215T150931Z-c96b4ec2/src/.lake/build/lib/lean/InverseScattering/QuarterCell.olean -i /data/home/felixjjiang/research-compute/inverse-scattering/runs/20261215T150931Z-c96b4ec2/src/.lake/build/lib/lean/InverseScattering/QuarterCell.ilean -c /data/home/felixjjiang/research-compute/inverse-scattering/runs/20261215T150931Z-c96b4ec2/src/.lake/build/ir/InverseScattering/QuarterCell.c --setup /data/home/felixjjiang/research-compute/inverse-scattering/runs/20261215T150931Z-c96b4ec2/src/.lake/build/ir/InverseScattering/QuarterCell.setup.json --json
+error: InverseScattering/QuarterCell.lean:41:4: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (∫ (x : ℝ) in a..b, deriv f x ^ 2 - (f ^ 2) x) + ∫ (x : ℝ) in a..b, deriv (fun i => g i * (f i * f i)) x
+in the target expression
+  ∫ (x : ℝ) in a..b, (deriv f x + g x * f x) ^ 2 =
+    (∫ (x : ℝ) in a..b, deriv f x ^ 2 - f x ^ 2) + ∫ (x : ℝ) in a..b, deriv (fun i => g i * (f i * f i)) x
+
+f : ℝ → ℝ
+a b : ℝ
+g : ℝ → ℝ
+hf : AbsolutelyContinuousOnInterval f a b
+hD : IntervalIntegrable (fun x => deriv f x ^ 2) volume a b
+hg : ContDiffOn ℝ 1 g (uIcc a b)
+hode : ∀ x ∈ uIcc a b, HasDerivAt g (1 + g x ^ 2) x
+hG : AbsolutelyContinuousOnInterval (fun i => g i * (f i * f i)) a b
+hE : IntervalIntegrable (fun x => deriv f x ^ 2 - (f ^ 2) x) volume a b
+⊢ ∫ (x : ℝ) in a..b, (deriv f x + g x * f x) ^ 2 =
+    (∫ (x : ℝ) in a..b, deriv f x ^ 2 - f x ^ 2) + ∫ (x : ℝ) in a..b, deriv (fun i => g i * (f i * f i)) x
+error: InverseScattering/QuarterCell.lean:94:19: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ∫ (x : ℝ) in 0..π / 2, deriv f x ^ 2 - (f ^ 2) x
+in the target expression
+  (∫ (x : ℝ) in 0..π / 2, deriv f x ^ 2 - f x ^ 2) + f t ^ 2 / (sin t * cos t) =
+    (∫ (x : ℝ) in 0..t, deriv f x ^ 2 - f x ^ 2) + sin t / cos t * f t ^ 2 +
+      ((∫ (x : ℝ) in t..π / 2, deriv f x ^ 2 - f x ^ 2) + (0 - -(cos t / sin t * f t ^ 2)))
+
+f : ℝ → ℝ
+t : ℝ
+hf : AbsolutelyContinuousOnInterval f 0 (π / 2)
+hD : IntervalIntegrable (fun x => deriv f x ^ 2) volume 0 (π / 2)
+ht : t ∈ Ioo 0 (π / 2)
+hmem : t ∈ uIcc 0 (π / 2)
+hL : uIcc 0 t ⊆ uIcc 0 (π / 2)
+hR : uIcc t (π / 2) ⊆ uIcc 0 (π / 2)
+hc : ∀ x ∈ uIcc 0 t, cos x ≠ 0
+hs : ∀ x ∈ uIcc t (π / 2), sin x ≠ 0
+hE : IntervalIntegrable (fun x => deriv f x ^ 2 - (f ^ 2) x) volume 0 (π / 2)
+htr : sin t / cos t + cos t / sin t = 1 / (sin t * cos t)
+left :
+  ∫ (x : ℝ) in 0..t, (deriv f x + sin x / cos x * f x) ^ 2 =
+    (∫ (x : ℝ) in 0..t, deriv f x ^ 2 - f x ^ 2) + sin t / cos t * f t ^ 2
+right :
+  ∫ (x : ℝ) in t..π / 2, (deriv f x - cos x / sin x * f x) ^ 2 =
+    (∫ (x : ℝ) in t..π / 2, deriv f x ^ 2 - f x ^ 2) + (0 - -(cos t / sin t * f t ^ 2))
+⊢ (∫ (x : ℝ) in 0..π / 2, deriv f x ^ 2 - f x ^ 2) + f t ^ 2 / (sin t * cos t) =
+    (∫ (x : ℝ) in 0..t, deriv f x ^ 2 - f x ^ 2) + sin t / cos t * f t ^ 2 +
+      ((∫ (x : ℝ) in t..π / 2, deriv f x ^ 2 - f x ^ 2) + (0 - -(cos t / sin t * f t ^ 2)))
+error: InverseScattering/QuarterCell.lean:104:39: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (∫ (x : ℝ) in 0..π / 2, deriv f x ^ 2 - f x ^ 2) + f t ^ 2 / (sin t * cos t)
+in the target expression
+  0 ≤ f t ^ 2 / (sin t * cos t) + ∫ (x : ℝ) in 0..π / 2, deriv f x ^ 2 - f x ^ 2
+
+f : ℝ → ℝ
+t : ℝ
+hf : AbsolutelyContinuousOnInterval f 0 (π / 2)
+hD : IntervalIntegrable (fun x => deriv f x ^ 2) volume 0 (π / 2)
+ht : t ∈ Ioo 0 (π / 2)
+⊢ 0 ≤ f t ^ 2 / (sin t * cos t) + ∫ (x : ℝ) in 0..π / 2, deriv f x ^ 2 - f x ^ 2
+error: InverseScattering/QuarterCell.lean:126:6: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ∫ (x : ℝ) in 0..π / 2, deriv f x ^ 2 - (f ^ 2) x + V x * f x ^ 2
+in the target expression
+  0 ≤ ∫ (x : ℝ) in 0..π / 2, deriv f x ^ 2 - f x ^ 2 + V x * f x ^ 2
+
+f V : ℝ → ℝ
+hf : AbsolutelyContinuousOnInterval f 0 (π / 2)
+hD : IntervalIntegrable (fun x => deriv f x ^ 2) volume 0 (π / 2)
+hV : ∀ x ∈ Ioo 0 (π / 2), 0 ≤ V x
+hw : IntervalIntegrable (fun x => V x * (sin x * cos x)) volume 0 (π / 2)
+hp : IntervalIntegrable (fun x => V x * f x ^ 2) volume 0 (π / 2)
+hm : 1 ≤ ∫ (x : ℝ) in 0..π / 2, V x * (sin x * cos x)
+E : ℝ := ∫ (x : ℝ) in 0..π / 2, deriv f x ^ 2 - f x ^ 2
+⊢ 0 ≤ ∫ (x : ℝ) in 0..π / 2, deriv f x ^ 2 - f x ^ 2 + V x * f x ^ 2
+Some required targets logged failures:
+- InverseScattering.QuarterCell
+error: build failed

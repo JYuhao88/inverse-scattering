@@ -1,0 +1,296 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=28mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\Sph}{\mathbb S^2}
+\setlength{\emergencystretch}{2em}
+\title{Phase level sets of a plane wave\\with an outgoing perturbation}
+\author{Research draft for independent review}
+\date{18 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+In three dimensions let a total field be the sum of a plane wave and
+a nonzero outgoing Helmholtz solution. We prove that a nonconstant
+quotient of two local Helmholtz solutions whose differential is parallel
+to the differential of the total phase must be a fractional linear
+function of the conjugate field divided by the field. The two comparison
+solutions need only exist on a ball. We continue a one-variable
+Schwarzian derivative using a finite span of analytic functions in
+coordinates adapted to the phase. Two complex zeros in the far region
+then force this derivative to vanish.
+\end{abstract}
+
+\section{The local comparison}
+
+Let $k>0$, $d\in\Sph$ and let $E\subset\R^3$ be a connected open
+set containing the exterior of a ball. Write $L=\Delta+k^2$ and assume
+\[
+ U(x)=e^{ikd\cdot x}+S(x),\qquad LS=0\ \text{in }E ,
+\]
+where $S$ is outgoing in the Sommerfeld sense and is not identically
+zero. In particular this holds for the total field of any nonempty
+bounded sound-soft obstacle with connected exterior. Write
+$R=\bar U/U$ on the real domain where $U\ne0$.
+
+\begin{theorem}\label{thm}
+Let $V,W$ be linearly independent complex solutions of $Lv=0$
+on an open ball $B\subset E$. Suppose
+\begin{equation}\label{parallel}
+ \dd(W/V)\wedge\dd R=0
+\end{equation}
+on a nonempty open subset where the quotients are defined.
+Then there are complex constants $a,b,c,e$ with $ae-bc\ne0$ such that
+\[
+              W(c\bar U+eU)=V(a\bar U+bU)\quad\text{on }B .
+\]
+\end{theorem}
+
+On a region where $U\ne0$ the identity $R=e^{-2i\arg U}$ explains
+the level sets in the title. For real $V,W$, condition \eqref{parallel}
+can be checked by comparing directions of two real gradients.
+Changing either pair of solutions by an invertible constant matrix
+preserves the condition. No global branch of the phase is used.
+The modulus data in the phase retrieval problem of Jaming and
+P\'erez-Esteva \cite{JP} give a different comparison.
+
+The assumption on $S$ matters. Take $S=0$, $d=e_3$ and $0<\mu<k$.
+The two solutions
+\[
+ e^{i\sqrt{k^2-\mu^2}\,x_1}\cos(\mu x_3),\qquad
+ e^{i\sqrt{k^2-\mu^2}\,x_1}\sin(\mu x_3)
+\]
+have quotient $\tan(\mu x_3)$ in the order $W/V$. This quotient
+satisfies \eqref{parallel} and lacks the period $\pi/k$ shared by
+all fractional linear functions of $R$.
+
+\section{A scalar quantity that continues}
+
+Use local complexifications, with $U^*(X)=\overline{U(\bar X)}$,
+$R=U^*/U$ and $q=\nabla R\cdot\nabla R$. All dot products are bilinear.
+In real space at infinity,
+$R=e^{-2ikd\cdot x}(1+O(|x|^{-1}))$ and
+$\nabla R=R(-2ikd+O(|x|^{-1}))$ by the outgoing representation.
+Thus $q$ does not vanish identically on any open ball, by real
+analyticity after clearing denominators.
+
+Near a general point in \eqref{parallel} use $s=R$ as the first
+holomorphic coordinate. The other two partial derivatives of $W/V$
+vanish by \eqref{parallel}, so $W/V=g(R)$ for a holomorphic germ $g$.
+By independence we can take $g'\ne0$ there. Set
+\[
+ m=(g')^{-1/2},\qquad
+ \Lambda=\frac{m''}{m}
+ =-\frac12\left(\frac{g'''}{g'}-\frac32\left(\frac{g''}{g'}\right)^2\right),
+ \qquad h=\frac{V}{U m(R)} .
+\]
+The equations for $RU$ and $g(R)V$ give
+\[
+ 2\nabla R\cdot\nabla U+(\Delta R)U=0,\quad
+ 2\nabla R\cdot\nabla V+
+       \big(\Delta R+q(g''/g')(R)\big)V=0 .
+\]
+Substitution, followed by the equation for $V$, yields
+\begin{equation}\label{transport}
+ T h=0,\qquad
+ \Lambda(R)=-\frac{\Delta h+2U^{-1}\nabla U\cdot\nabla h}{qh},
+ \qquad T=q^{-1}\nabla R\cdot\nabla .
+\end{equation}
+In particular the coefficients on the right do not involve division by
+$U^*$.
+
+\begin{lemma}\label{cont}
+Suppose $U,U^*$ are holomorphic along a complex path from the initial
+germ and $Uq$ never vanishes there. Then $\Lambda$ admits analytic
+continuation along the image of this path under $R$.
+\end{lemma}
+
+\begin{proof}
+Since $TR=1$, holomorphic flow coordinates give product boxes
+$D\times Y$ with coordinates $(s,y_1,y_2)$ such that $s=R$ and
+$T=\partial_s$. We take $D$ to be a disc and $Y$ a polydisc.
+For functions $f$ of $y$ alone, write
+\[
+ -q^{-1}(\Delta+2U^{-1}\nabla U\cdot\nabla)f
+       =\sum_{1\le|\alpha|\le2} b_\alpha(s,y)\partial_y^\alpha f .
+\]
+All five coefficients are holomorphic in the box. By \eqref{transport},
+for fixed $y$ in a small starting box the germ of $\Lambda$ belongs to
+the complex linear span of the five functions $b_\alpha(\,\cdot\,,y)$.
+
+
+Suppose this span condition holds in part of a box, on a smaller
+product for a dense open set of its transverse parameters. Fix one
+such parameter and use its linear combination to extend $\Lambda$
+to all of $D$. Let $p$ be the largest dimension of the span as $y$
+ranges over $Y$. Take the Taylor coefficients at a fixed centre in
+$D$ as rows of a matrix with five columns. Its rank equals the
+dimension of the span. Upon adjoining the column for $\Lambda$, all
+minors of size $p+1$ vanish for the original dense set of parameters,
+by the identity theorem in $s$. They vanish throughout $Y$ by the
+identity theorem in $y$. Thus the span condition holds on the dense
+open set where the original rank is $p$. This also covers $p=0$.
+
+In a small overlap of two boxes the change of transverse coordinates
+is independent of $s$, since both pairs are constant along $T$. At
+each fixed transverse point the chain rule gives an invertible
+triangular change of the first and second derivatives, with coefficients
+independent of $s$. Thus the two spans agree on the overlap. Repeating
+the argument along a finite chain of boxes proves the lemma. There is
+no need to continue $h$ from box to box.
+\end{proof}
+
+\section{Two properties of the far region}
+
+For complex displacements we specify the continuation used here.
+By the exterior Green representation on a fixed enclosing sphere,
+$S$ is a superposition of outgoing fundamental solutions and their
+source normal derivatives. Its far field $A$ is nonzero somewhere
+by Rellich's lemma. For $X=rn+Z d$, $n\in\Sph$, $r>0$ large,
+$|Z|\le C\log r$ and source points $\xi$ on the fixed sphere, the
+branch of distance positive at real points satisfies
+\begin{equation}\label{dist}
+ \sqrt{(X-\xi)\cdot(X-\xi)}
+       =r+(n\cdot d)Z-n\cdot\xi+O((1+|Z|)^2/r).
+\end{equation}
+The expansion follows from the binomial series and holds in bounded
+complex neighbourhoods after including the added displacement in the
+linear term. Its $X$ gradient is $n+O((1+|Z|)/r)$. In the kernel
+$e^{ik\sqrt{(X-\xi)^2}}/(4\pi\sqrt{(X-\xi)^2})$, factoring out
+$e^{ik(r+(n\cdot d)Z)}/r$ leaves the far-field integrand with
+additive error $O((1+|Z|)^2/r)$. The same estimate holds after a
+source normal derivative. For $U^*$ the scattered term uses the
+opposite sign of $i$ and the conjugate amplitude.
+
+\begin{lemma}\label{log}
+A continuation of the initial germ $\Lambda$ at $s=1$ admits
+continuation along every path in $\C^*$ from $1$.
+\end{lemma}
+
+\begin{proof}
+Take a real unit vector $n\perp d$. On each fixed bounded $Z$ disc,
+\[
+ R(rn+Zd)=e^{-2ikZ}+O(r^{-1}),\qquad
+ \nabla R=-2ikd\,e^{-2ikZ}+O(r^{-1}).
+\]
+No nonvanishing condition on $A(n)$ is needed here. For all sufficiently
+large $r$ there is a unique root $Z(r)=O(r^{-1})$ of $R=1$ near
+zero. It varies continuously by the implicit function theorem.
+
+Join the initial point to one of these roots in the domain of the
+complexified fields, avoiding $U U^*=0$ and $q=0$. To justify this
+connection, take overlapping complex neighbourhoods along a compact
+real path in $E$ to the far region, followed by the tube from
+\eqref{dist}. The germs agree in the overlaps by analytic uniqueness.
+In each ball one can avoid the zero sets of the finitely many
+nontrivial holomorphic functions, clearing denominators first.
+Indeed, between good points one can detour around the isolated zeros
+on their complex line. Good points are dense in the overlaps.
+Lemma~\ref{cont} now supplies a germ at $1$. Moving out along the
+roots $Z(r)$ preserves that very germ, since the image path is constant.
+
+For a prescribed path in $\C^*$ starting at $1$, lift it first under
+$Z\mapsto e^{-2ikZ}$ starting at zero. This lift is bounded. Choose a
+disc containing it with room to spare and then choose $r$ sufficiently
+large. On circles of a fixed small radius about the lifted points the
+exponential stays a uniform positive distance from its respective
+central values. Rouch\'e's theorem gives a unique nearby root of the
+perturbed equation for each target value. These roots vary continuously
+and start at $Z(r)$. Along the lifted path $Uq\ne0$, so
+Lemma~\ref{cont} applies.
+\end{proof}
+
+\begin{lemma}\label{zero}
+There is a point in the complexified far region where
+$U^*=0$, $U\ne0$ and $q\ne0$.
+\end{lemma}
+
+\begin{proof}
+Choose $n$ with $A(n)\ne0$ and $c=n\cdot d\in(-1,1)$.
+Take arbitrarily large positive $r$ such that
+$\overline{A(n)}e^{-ik(1-c)r}=-|A(n)|$. Put
+\[
+ Z=-iy/k,\qquad y_0=\frac{\log(r/|A(n)|)}{1-c}.
+\]
+For bounded complex $y-y_0$, formula \eqref{dist} gives
+\[
+ \frac{U^*(X)}{e^{-ikd\cdot X}}=1-e^{(1-c)(y-y_0)}
+             +O((\log r)^2/r),\qquad
+ \frac{U(X)}{e^{ikd\cdot X}}=1+O(r^{-2}).
+\]
+The first error bound is additive even at cancellation. Rouch\'e's
+theorem gives a zero of $U^*$ at $y=y_0+o(1)$. At that zero,
+differentiating the incident term and the kernel gives
+\[
+ e^{ikd\cdot X}\nabla U^*(X)=-ik(d-n)+o(1).
+\]
+The bilinear square of the limit is $-2k^2(1-c)\ne0$. Since
+$\nabla R=\nabla U^*/U$ there, the claim follows.
+\end{proof}
+
+
+\section{Proof of Theorem~\ref{thm}}
+
+By Lemma~\ref{log} and the monodromy theorem there is an entire
+function $F(w)$ on the logarithm plane representing $\Lambda(e^w)$,
+with the chosen germ at $w=0$. The initial germ can be recovered
+by reversing the path to $s=1$.
+
+Join the base point of Lemma~\ref{log} to the zero of
+Lemma~\ref{zero} by a path avoiding $UU^*=0$ and $q=0$ up to the
+endpoint. The connection uses the same overlapping balls as before,
+and the final segment may be radial in the local coordinate $R$.
+Since $Uq\ne0$ even at the endpoint, Lemma~\ref{cont} gives a
+holomorphic germ $H$ at zero. Thus $F(w)=H(e^w)$ on an open subset
+of a sufficiently far left half-plane, and hence throughout that
+half-plane. By analytic uniqueness $F$ is $2\pi i$-periodic on
+$\C$. Consequently $\Lambda$ is single-valued on $\C^*$ and extends
+holomorphically at zero.
+
+Exchange $U$ and $U^*$ near the original point, using $t=1/s$.
+The new germ $\tilde g(t)=g(1/t)$ gives
+\[
+ \tilde m(t)=\mathrm{const}\cdot t\,m(1/t),\qquad
+ \widetilde\Lambda(t)=t^{-4}\Lambda(1/t).
+\]
+The conjugate of the point in Lemma~\ref{zero} has $U=0$,
+$U^*\ne0$ and $\nabla(1/R)\cdot\nabla(1/R)\ne0$. Lemma~\ref{cont}
+uses only the two Helmholtz equations, so we can apply it to the
+exchanged pair along a path to this point. The expression on the
+right is already single-valued for $t\ne0$, and thus must extend at
+zero. We obtain $\Lambda(s)=O(|s|^{-4})$ at infinity. Liouville's
+theorem gives $\Lambda=0$. Now $m''=0$ and $g'=m^{-2}$, so $g$
+is fractional linear with nonzero determinant. Clearing denominators
+and applying analytic uniqueness on $B$ proves the theorem.
+\hfill$\square$
+
+\begin{corollary}
+If the two quotients in Theorem~\ref{thm} are algebraically dependent
+over $\C$, they are related by a fractional linear transformation.
+\end{corollary}
+\begin{proof}
+Both are nonconstant. Away from the discriminant of an irreducible
+polynomial relation, implicit differentiation gives \eqref{parallel}.
+\end{proof}
+
+\paragraph{Scope and disclosure.}
+The comparison requires a differential identity on an open set.
+A pair of zero boundary traces alone does not supply that identity.
+The inverse obstacle problem for an arbitrary single incidence remains
+outside the conclusion. OpenAI Codex developed the argument, performed
+internal adversarial checks and drafted this text. The proof awaits
+independent human review.
+
+\begin{thebibliography}{1}
+\bibitem{JP}
+P. Jaming and S. P\'erez-Esteva,
+\emph{The phase retrieval problem for solutions of the Helmholtz equation},
+\href{https://arxiv.org/abs/1703.03742}{arXiv:1703.03742}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,29 @@
+Source HEAD f25306b2657aaafd714737b93e3ab6bff9fd50fd plus the synchronized working tree
+VM-208-8-tencentos
+Tue Dec 15 15:59:42 UTC 2026
+lake build InverseScattering.RadiationTree
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✖ [502/502] Building InverseScattering.RadiationTree (1.1s)
+trace: .> LEAN_PATH=/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/Cli/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/batteries/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/Qq/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/aesop/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/proofwidgets/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/importGraph/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/LeanSearchClient/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/plausible/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/mathlib/.lake/build/lib/lean:/data/home/felixjjiang/research-compute/inverse-scattering/runs/20261215T155919Z-7f8d8eda/src/.lake/build/lib/lean /data/home/felixjjiang/research-compute/inverse-scattering/tools/lean-4.35.0-linux/bin/lean /data/home/felixjjiang/research-compute/inverse-scattering/runs/20261215T155919Z-7f8d8eda/src/InverseScattering/RadiationTree.lean -o /data/home/felixjjiang/research-compute/inverse-scattering/runs/20261215T155919Z-7f8d8eda/src/.lake/build/lib/lean/InverseScattering/RadiationTree.olean -i /data/home/felixjjiang/research-compute/inverse-scattering/runs/20261215T155919Z-7f8d8eda/src/.lake/build/lib/lean/InverseScattering/RadiationTree.ilean -c /data/home/felixjjiang/research-compute/inverse-scattering/runs/20261215T155919Z-7f8d8eda/src/.lake/build/ir/InverseScattering/RadiationTree.c --setup /data/home/felixjjiang/research-compute/inverse-scattering/runs/20261215T155919Z-7f8d8eda/src/.lake/build/ir/InverseScattering/RadiationTree.setup.json --json
+error: InverseScattering/RadiationTree.lean:28:9: unexpected token ':'; expected identifier
+warning: InverseScattering/RadiationTree.lean:46:64: This simp argument is unused:
+  Option.mem_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hi, true_and, List.mem_flatMap, Option.mem_toList]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+error: InverseScattering/RadiationTree.lean:56:14: Invalid field `include`: The environment does not contain `InverseScattering.RadiationTree.Search.include`, so it is not possible to project the field `include` from an expression
+  s
+of type `Search Node Body`
+error: InverseScattering/RadiationTree.lean:62:13: Invalid field `cover`: The environment does not contain `InverseScattering.RadiationTree.Search.cover`, so it is not possible to project the field `cover` from an expression
+  s
+of type `Search Node Body`
+error: InverseScattering/RadiationTree.lean:62:31: Tactic `rcases` failed: `x✝ : ?m.35` is not an inductive datatype
+error: InverseScattering/RadiationTree.lean:68:13: Invalid field `cover`: The environment does not contain `InverseScattering.RadiationTree.Search.cover`, so it is not possible to project the field `cover` from an expression
+  s
+of type `Search Node Body`
+error: InverseScattering/RadiationTree.lean:68:31: Tactic `rcases` failed: `x✝ : ?m.52` is not an inductive datatype
+Some required targets logged failures:
+- InverseScattering.RadiationTree
+error: build failed

@@ -1,0 +1,4 @@
+'InverseScattering.TiltFlux.kernel' depends on axioms: [propext, Quot.sound]
+'InverseScattering.TiltFlux.mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.TiltFlux.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.TiltFlux.wall' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,14 @@
+{
+  "verification_report": {
+    "summary": "The geometry, continuation construction, and local transfer calculation were checked in textual order. The proof fails the mandatory reference requirement at its introduction of the physical scattering field and its analytic boundary germ. The rejection concerns the submitted justification, not a demonstrated counterexample to the statement.",
+    "critical_errors": [
+      {
+        "location": "2. Construct the specific continuation — opening paragraph",
+        "issue": "Hard Prohibition P5: vague gesture at classical result without specific citation. The proof invokes 'standard uniqueness, Green representation and analytic Dirichlet boundary regularity for the exterior Helmholtz problem' without a signed fact_id, a specific external paper/theorem citation, or a self-contained derivation. These are substantive inputs: they identify the rotationally invariant physical solution, justify its single-layer representation, and provide the analytic equatorial germ whose continuation is central to the conclusion. Naming these general results and the equation does not supply the specific citations required by P5. No external-paper citation is supplied here for the required reference comparison."
+      }
+    ],
+    "gaps": []
+  },
+  "verdict": "wrong",
+  "repair_hints": "Replace the opening appeal in Step 2 with specific signed facts or precise external paper and theorem references, or supply the corresponding proofs. State the versions used: existence and uniqueness of the outgoing exterior Dirichlet solution for every real k>0; its representation as the incident wave plus a single layer with the stated kernel and an integrable boundary density; and analytic extension of the homogeneous-Dirichlet total field across the analytic boundary near the equator. Check their domain, boundary, and radiation hypotheses against the constructed obstacle."
+}

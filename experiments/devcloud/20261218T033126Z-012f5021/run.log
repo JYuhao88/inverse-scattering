@@ -1,0 +1,8 @@
+Source HEAD f25306b2657aaafd714737b93e3ab6bff9fd50fd plus the synchronized working tree
+VM-208-8-tencentos
+Fri Dec 18 03:31:51 UTC 2026
+python experiments/certify_confocal_branch.py
+Traceback (most recent call last):
+  File "/data/home/felixjjiang/research-compute/inverse-scattering/runs/20261218T033126Z-012f5021/src/experiments/certify_confocal_branch.py", line 2, in <module>
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'

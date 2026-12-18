@@ -1,0 +1,4 @@
+'InverseScattering.PlaneCount.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.PlaneCount.withException' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.PlaneCount.phaseDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.PlaneCount.allPhases' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,16 @@
+Source HEAD f25306b2657aaafd714737b93e3ab6bff9fd50fd plus the synchronized working tree
+VM-208-8-tencentos
+Wed Dec 16 00:19:01 UTC 2026
+lake build InverseScattering.PocketVolume
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [1705/1714] Built InverseScattering.ChamberGround (2.1s)
+✔ [1706/1714] Built InverseScattering.FinitePullback (1.9s)
+✔ [1707/1714] Built InverseScattering.PairedPullback (2.4s)
+✔ [1708/1714] Built InverseScattering.UpperPoleWindow (2.1s)
+✔ [1709/1714] Built InverseScattering.ScreenMultiplicity (2.0s)
+✔ [1710/1714] Built InverseScattering.PhasePartition (2.0s)
+✔ [1711/1714] Built InverseScattering.OneSidedCurrent (3.0s)
+✔ [1712/1714] Built InverseScattering.TwoHiddenModes (2.1s)
+✔ [1713/1714] Built InverseScattering.AdaptiveSign (1.9s)
+✔ [1714/1714] Built InverseScattering.PocketVolume (1.9s)
+Build completed successfully (1714 jobs).

@@ -1,0 +1,4 @@
+'InverseScattering.WallSilhouette.twoReadings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.WallSilhouette.firstModes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.WallSilhouette.frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.WallSilhouette.directional' depends on axioms: [propext, Classical.choice, Quot.sound]

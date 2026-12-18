@@ -1,0 +1,5 @@
+import InverseScattering.ConvexRadiation
+#print axioms InverseScattering.ConvexRadiation.phase
+#print axioms InverseScattering.ConvexRadiation.distance
+#print axioms InverseScattering.ConvexRadiation.curvature
+#print axioms InverseScattering.ConvexRadiation.evenMoment

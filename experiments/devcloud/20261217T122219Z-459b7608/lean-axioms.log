@@ -1,0 +1,3 @@
+'InverseScattering.DriftDiameter.diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.DriftDiameter.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.DriftDiameter.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

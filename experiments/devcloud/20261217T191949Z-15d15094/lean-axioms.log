@@ -1,0 +1,3 @@
+'InverseScattering.AngularTrace.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.AngularTrace.term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.AngularTrace.trace' depends on axioms: [propext, Classical.choice, Quot.sound]

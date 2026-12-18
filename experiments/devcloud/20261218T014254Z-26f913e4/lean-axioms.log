@@ -1,0 +1,6 @@
+'InverseScattering.CapPressure.graph_terms' depends on axioms: [propext, Quot.sound]
+'InverseScattering.CapPressure.second_derivative' depends on axioms: [propext, Quot.sound]
+'InverseScattering.CapPressure.real_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.CapPressure.complex_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.CapPressure.exponential_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.CapPressure.two_columns' depends on axioms: [propext, Classical.choice, Quot.sound]

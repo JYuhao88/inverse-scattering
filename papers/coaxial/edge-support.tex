@@ -1,0 +1,245 @@
+\subsection{Cancellation at exposed crossings}\label{sec:edge-support}
+
+The hidden source of Section~\ref{sec:hidden} has additional structure
+along its edges. We exploit both faces at once and measure the
+negative part separately on the edges.
+
+\begin{proposition}\label{prop:edge-support}
+Suppose every point of $\partial G$ on both walls is a transverse
+intersection. Take $T=K_0$ in Proposition~\ref{prop:tilt}, with the
+same access condition, and assume that the germ $\gamma$ agrees
+to all orders with a smooth wall curve at an exposed point.
+Write $E_0$ for the set of intersections on $\partial G$, with
+a maximum over the empty set interpreted as zero.
+If along a sequence $Q\to\infty$ we have $|\Im H(Q)|=o(\log Q)$ and
+\[
+ D_Q=\max_{y\in T}(-\Im Z_y(Q))_+
+         =O\big(Q^{1/3}(\log Q)^{4/3}\big),\qquad
+ D_E=1+\max_{y\in E_0}(-\Im Z_y(Q))_+=O((\log Q)^2),
+\]
+then the data differ for every fixed $k>0$ and every incident direction.
+In particular the endpoint $\phi=\pi/2$ in case 1 of
+Proposition~\ref{prop:tilt} is allowed with the expansions at $q=Q$
+alone. There is no transversality requirement on hidden intersections.
+\end{proposition}
+
+\begin{proof}
+Suppose the data agree. Use the physical fields and $W$ of
+Section~\ref{sec:hidden} at frequency $k$. The public double points
+form finitely many smooth closed curves. Indeed they form a compact
+set, and locally the wedge outside both obstacles is connected and
+meets $G$, so the whole local intersection curve is public. The
+remainder of each wall is locally either exposed or hidden off
+these curves. Thus $T$ consists of smooth compact faces, counted on
+each original wall, with one face from each wall ending at every
+public edge. With normals pointing out of the solids, the source of
+$W=p-V$ on each face is the physical normal derivative of that
+wall's total field. This follows by applying Green's formula to the
+two zero extensions and to the extension from $G$. The exposed
+terms cancel and the edges have zero area. In particular, hidden
+overlaps keep both terms. We may assume $T$ is nonempty since
+otherwise the incident wave vanishes on the exposed patch.
+
+Put $K=T\cup(\overline D_1\cap\overline D_2)$. The boundary of the
+closed intersection lies in $T$, and the cut is avoided for every
+$y\in K$. In fact the real points on the cut for $X=A+iB$ form
+the closed disk
+\[
+             (y-A)\cdot B=0,\qquad |y-A|\le |B|.
+\]
+It starts at a point outside the intersection and varies continuously
+along the path, so it cannot enter without touching $T$. In
+particular all principal roots are available on $K$. The minimum
+of the affine function $\Im Z_y$ on $K$ occurs on $T$. As in
+Proposition~\ref{prop:tilt} the exposed real germ gives $p=V$ at
+$X(Q)$ and at its reflection, using the same densities.
+
+Write $Z_y=u+iv$ and $\sqrt{Z_y}=a+ib$, where $a>0$, and set
+$D=1+D_Q$ and $R=Q+|\Re H(Q)|$. We first dispose of
+$|X\cdot X|/R\to\infty$ on any subsequence. Then
+$Z_y=X\cdot X+O(R)$ uniformly. If $|\Im(X\cdot X)|/R\to\infty$
+the sign of $v$ must be positive. Otherwise pass to a subsequence
+with $|\Im(X\cdot X)|=O(R)$, so $|u|/R\to\infty$ with constant
+sign. For $u>0$, $b\ge-D/(2\sqrt u)$. For $u<0$, $v$ has constant
+nonzero sign on each connected component of $T$. If $R/Q$ is
+unbounded pass to a subsequence tending to infinity, which gives
+$u>0$. Otherwise, each component with positive vertical range
+has oscillation of $v$ at least $cQ$. Such a component cannot
+have negative sign. Every component has positive vertical range,
+since it contains either a closed surface or two transverse faces.
+Thus in all cases under consideration $b\ge-o(1)$ on $T$.
+
+If $|X\cdot X|\ge c R^2$, the pairwise sums of roots have
+modulus at least $c'R$, by the same quadrant estimate as in
+Proposition~\ref{prop:closed-support}. Hence the product of the layer
+values is $O_k(R^{-2})$, contrary to the incident product of modulus
+one. If $|X\cdot X|=o(R^2)$, then $R\asymp Q$ and all root moduli
+are $o(Q)$. For $d_3\ne0$ one incident value grows exponentially
+in $Q$, too fast for either layer. For $d_3=0$ the lower bound on
+$b$ and $|Z_y|/R\to\infty$ give $V(X)=O_k(Q^{-1/2})$, whereas
+$\log |p(X)|=o(\log Q)$.
+
+We are left with $|X\cdot X|=O(R)$, hence $|\Re H|/Q\to1$ and
+$|Z_y|\le C Q$. The chart
+estimate in Proposition~\ref{prop:tilt} gives
+$\int_T|Z_y|^{-1/2}\,dS_y=O(Q^{-1/2})$, so the same exponential
+comparison handles $d_3\ne0$.
+For $d_3=0$ we claim
+\begin{equation}\label{eq:edge-min}
+                        b\ge-C(D^{3/4}Q^{-1/4}+\sqrt{D_E})\quad\hbox{on }K .
+\end{equation}
+A negative minimum occurs on $T$. Indeed $\nabla_y b$ is nonzero
+where $b<0$ in the interior, by differentiating the square root:
+a zero gradient would give $A-y=(a/b)B$ and hence
+$Z_y=(a+ib)^2 |B|^2/b^2$. This would give $|b|=|B|\ge Q$,
+impossible since $|Z_y|=O(Q)$.
+Write $y_*$ for a minimum point with $b<0$. First suppose
+$v(y_*)<-D_E$. This point is interior to a face. Along the steepest
+descent geodesic for $v$ on that face the second derivative is
+$O(Q)$. If $|\nabla_T v|>C\sqrt{QD}$ for sufficiently large $C$,
+then for a length $\sqrt{D/Q}$ the function decreases strictly.
+Meeting an edge before the end violates the edge bound, and the full
+step violates $v\ge-D$. Thus $|\nabla_T v|\le C\sqrt{QD}$. The face
+normal is close to vertical, hence $|\nabla_T u|\ge c Q$.
+As in Proposition~\ref{prop:closed-support},
+$|b|/a=|\nabla_T v|/|\nabla_T u|$ by stationarity of $b$.
+Together with $2a|b|\le D$ this proves the first term of
+\eqref{eq:edge-min}.
+
+Now suppose $-D_E\le v(y_*)<0$. If $y_*$ is interior to a face and
+$|\nabla_T v|\le c_1Q$ with $c_1$ small, the same ratio is bounded
+and $2a|b|\le D_E$ suffices. Otherwise, at an interior minimum,
+follow the steepest descent geodesic of $v$. Its derivative stays
+below $-c_1 Q/2$ up to a fixed small length or the first edge.
+Since $D=o(Q)$, an edge must intervene, and since $v\ge-D_E$
+there, the length traveled is at most $2D_E/(c_1Q)$.
+Thus in the remaining cases we have a negative value at an edge,
+possibly starting there.
+
+At an edge point the tangential gradient of $v$ on at least one
+of the two faces has length at least $cQ$, by uniform transversality
+and $\nabla v=-2B$. If the derivative along the edge has magnitude
+at least $cQ/2$, take the increasing direction on the edge.
+Otherwise one inward conormal derivative has magnitude at least
+$cQ/2$. At the edge point just found, such a derivative must
+be positive for large $Q$. Indeed, all second derivatives in fixed
+charts are $O(Q)$, and a negative derivative of this size would
+give $v<-D$ after a short fixed step. Hence following
+the increasing direction on the edge or into that face reaches
+$v=0$ in length $O(D_E/Q)$. There the cut condition gives $u>0$.
+Since $|\nabla u|=O(Q)$ in the collar, $u(y_*)\ge-C D_E$.
+The identity $2b^2=|Z_y|-u$ now gives \eqref{eq:edge-min}.
+
+It remains to overcome polynomial growth, possibly with a large
+power depending on $k$. The following use of the physical densities
+is essential to the argument. In an edge chart take the two signed
+distances $s_i$, positive outside the solids, and an edge coordinate.
+Extend the two exterior fields smoothly through their respective
+walls, calling the extensions $E_i$. Only finite regularity of
+arbitrarily high prescribed order $m$ is needed: on $s_i<0$ take
+a linear combination of the values at $-j s_i$, $1\le j\le m+1$,
+with the other coordinates fixed. Matching derivatives through
+order $m$ is an invertible Vandermonde system. The two fields agree
+in the local positive quadrant, so their jets agree along the edge.
+
+In the negative quadrant take
+\[
+ E=E_2+\chi\big(s_1^2/(s_1^2+s_2^2)\big)(E_1-E_2),
+\]
+where $\chi$ is smooth, one near zero and zero near one.
+Each derivative of the cutoff costs at most one inverse power of
+the distance to the edge. Taylor's formula for the difference thus
+gives a $C^m$ extension up to the edge. On each face all its jets
+through this order agree with those of the corresponding physical
+field. This property is preserved by a partition of unity. Take a
+smooth cutoff $\psi$ supported in this collar and equal to one in a
+smaller collar of the edges. For $\Phi=e^{ik\sqrt{Z_y}}/(4\pi\sqrt{Z_y})$
+and the physical densities $q_i$, Green's formula gives
+\[
+ \sum_i\int_{\text{hidden face of }i}\psi \Phi q_i\,dS
+        =\int_{D_1\cap D_2}\Phi(\Delta+k^2)(\psi E)\,dy .
+\]
+Indeed the two normal directions are the outward normals of the
+intersection there, $E$ has zero trace and the kernel solves the
+equation throughout the collar in the closed intersection. The
+integration only uses the local wedges. In the smaller collar the
+volume density extends by zero with $m-2$ continuous derivatives
+since the physical jets satisfy the equation. In the transition
+region we retain the smooth face as a boundary. The remaining
+surface densities $(1-\psi)q_i$ have support away from all edges.
+
+On each surface chart choose a coordinate $u_1$ with
+$|\partial_{u_1} Z_y|\ge cQ$. Such charts exist uniformly after
+passing to a subsequence on which $\Re H/Q$ converges, since
+the gradients of the real and imaginary parts divided by $Q$ tend
+to two independent vectors. In the volume use an interior coordinate
+or, near a face in the transition region, a tangential coordinate
+continued into the volume. A partition of unity suffices. Every
+fixed number of derivatives of $1/\partial_{u_1} Z_y$ is $O(1/Q)$.
+All integrations by parts in $u_1$ are free of boundary terms.
+
+Let $P_0(Z)=e^{ik\sqrt Z}/\sqrt Z$ and choose successive primitives
+$P_j'=P_{j-1}$ on the slit plane. For $j\ge1$ one can take
+\[
+                  P_j(Z)=e^{ik\sqrt Z}p_{j-1}(\sqrt Z)
+\]
+with $p_{j-1}$ a polynomial of degree $j-1$. Indeed the first
+polynomial is $2/(ik)$, and the next solves
+$p_j'+ikp_j=2r p_{j-1}(r)$ in the variable $r$. At each step use
+$P_{j-1}(Z_y)=\partial_{u_1}P_j(Z_y)/\partial_{u_1}Z_y$.
+Thus $n$ steps give a bound
+\[
+          |V(X)|\le C_{k,n} Q^{-n}Q^{(n-1)/2}\exp\big(Ck(D^{3/4}Q^{-1/4}+\sqrt{D_E})\big).
+\]
+Here $m$ may be chosen larger than $n+2$ and the bound on the
+primitives is needed only on $K$. Since the exponent is $O_k(\log Q)$,
+choose a fixed $n$ making this $O_k(Q^{-1})$. This contradicts
+$\log|p(X)|=o(\log Q)$ for $d_3=0$.
+
+At $\phi=\pi/2$ the expansion in Proposition~\ref{prop:tilt} gives
+$D_Q=O(\delta_Q)$ directly at the endpoint. This proves the last
+assertion.
+\end{proof}
+
+The cancellation uses equality in the unbounded common exterior
+only. Bounded densities on unrelated faces need not supply the
+matching edge jets used in this proof.
+
+\paragraph{An edge at the logarithmic scale.}
+Start with the open unit balls centered at $(-1,0,0)$ and
+$(0,0,-1)$. Their boundaries cross transversely at the origin
+and along the rest of the intersection circle. Modify the second
+obstacle away from the first, using only the half-space $y_1>0$,
+to put an exposed graph near $(a,0,0)$, $a>5$, with section
+\[
+ h_1(z)=\sqrt{a^2-z^2}
+       -\lambda\,\frac{z\log^2(1-z^2)}{1-z^2},\qquad h_2(z)=0 .
+\]
+For example, attach a unit ball centered at $(a-1,0,0)$ by a thin
+smooth tube along an embedded arc in $y_1>0$, entering the two
+balls normally and avoiding the target patch. The arc can run below
+the plane $y_3=0$. Round the two joins in small disjoint collars.
+Near the rightmost point of the added ball, add
+$h_1(z)-(a-1+\sqrt{1-z^2})$ to its first graph coordinate
+using a smooth cutoff in $(y_2,z)$ equal to one near zero. This
+gives a smooth embedded wall with connected exterior. The two
+portions of the walls outside the opposite solid are each connected
+and exposed, as is seen by following their exterior collars to the
+far left and far right respectively. The hidden set is still the
+boundary of the original lens, contained in $y_1,y_3\le0$.
+
+Take $\varepsilon=1$, $t=\sqrt{a^2+q^2}$ and
+$L=\lambda q\log^2(1+q^2)/(1+q^2)$, so $H_1=t-iL$.
+Fix $\lambda>0$ small enough that $L<a/2$ for every $q\ge0$.
+On the lens,
+\[
+ \Re Z_y=a^2-L^2-2t y_1+|y|^2>0,\qquad
+ \Im Z_y=-2L(t-y_1)-2q y_3.
+\]
+Thus $D_Q\sim8\lambda\log^2 Q$, with the leading order already
+attained at the origin. There
+$\Im\sqrt{Z_0}\sim-2\sqrt\lambda\log Q$.
+A bound using just the worst exponential and an $O(Q^{-1/2})$
+integral estimate need not tend to zero for large fixed $k$.
+Proposition~\ref{prop:edge-support} distinguishes the two obstacles
+at every positive frequency.

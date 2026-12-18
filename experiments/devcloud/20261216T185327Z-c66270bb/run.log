@@ -1,0 +1,8 @@
+Source HEAD f25306b2657aaafd714737b93e3ab6bff9fd50fd plus the synchronized working tree
+VM-208-8-tencentos
+Wed Dec 16 18:53:50 UTC 2026
+python experiments/optical_joint.py
+angular envelopes in thousandths [(2430, 586), (2450, 714), (2500, 880), (2600, 1092), (2800, 1401), (3200, 1904), (4000, 2792)]
+checking 121/200 for capacity > 307/500
+verified box counts by depth [0, 0, 16, 181, 1100, 3418, 5147, 7142, 8703, 8038, 2320, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+total 36065 upper bound 8141/5000 capacity strictly above 307/500

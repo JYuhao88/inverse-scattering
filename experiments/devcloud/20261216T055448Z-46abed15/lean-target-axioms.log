@@ -1,0 +1,2 @@
+'InverseScattering.linearIndependent_of_dominant_atom_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.finite_dominant_atoms_and_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]

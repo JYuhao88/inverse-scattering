@@ -1,0 +1,10 @@
+Source HEAD f25306b2657aaafd714737b93e3ab6bff9fd50fd plus the synchronized working tree
+VM-208-8-tencentos
+Tue Dec 15 21:18:32 UTC 2026
+python experiments/optical_strength.py
+verified two ratios
+verified angular variance
+verified source strength
+verified 761 /1000, boxes by depth [0, 0, 2, 22, 52, 131, 365, 1333, 1364, 1667, 2028, 2325, 1068, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+verified 756 /1000, boxes by depth [0, 0, 15, 177, 759, 2238, 5730, 12740, 17367, 24167, 34045, 47760, 66191, 89674, 115239, 132016, 109574, 20062, 0, 0, 0, 0, 0, 0, 0]
+verified capacity > 151/250

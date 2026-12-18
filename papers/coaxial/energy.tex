@@ -1,0 +1,832 @@
+\section{Signs of the continued field on vertical lines}\label{sec:energy}
+
+We work with the reference obstacle, suppressing its subscript.  We use
+the continuation along the oriented arc, including the incoming ray.
+On each compact part of the arc there is a common upper half-line in
+the ordinary coordinate \(y\).  In a local arc parameter \(t\), with
+horizontal projection \(\xi(t)\), the complex field satisfies
+\[
+ (V_y)_t=-\xi'(t)c(\xi(t),y)V,\qquad
+ c(x,y)=1+\frac{1}{4(x+y)^2},\qquad
+ P(x,y)=\sqrt{(x+y)/2}\,e^{y-x}.
+\]
+We write \(R=\Re V\) on the branch in use.  All derivatives in the
+parameter are taken at fixed \(y\), unless we differentiate an expression
+already evaluated on the wall.  We use Lemma~\ref{lem:sector} for the
+bound \(O(\exp(C\sqrt y))\) on \(V-P\) and its first two \(y\)-derivatives
+on each such compact part.  Constants in this bound may depend on the
+part chosen.
+
+In each of the regimes considered below \(Y=X+2h\) eventually increases
+strictly to infinity.  It then exceeds all previous values of \(X\) on
+the actual wall, since \(X(q)<Y(q)\) for \(q>0\) and the initial part
+has bounded projection. In Proposition~\ref{prop:strip} we also
+take the tail above \(M_*\), beyond every excursion onto the second
+part of the vertical path. By that proposition or Lemma~\ref{lem:ray}
+the late arc uses \(h\) itself as parameter.
+On it the continuation is defined on the ordinary
+half-lines \(y\ge Y(h)\) with \(V(h,Y(h))=0\).  We first estimate
+the primary field and construct an extension below the zero graph.
+
+\begin{lemma}[The primary branch at large abscissae]\label{lem:high-growth}
+Write \(V_{\rm pr}=P+\mathcal B\) for the primary branch.
+For \(y\ge x\) and \(x\) sufficiently large,
+\[
+ |\mathcal B(x,y)|/P(x,y)\le C/x .
+\]
+Moreover, on \(G\le y\le 2G\), \(G\ge x\), the five quantities
+\(
+ |\mathcal B|,|\mathcal B_x|,|\mathcal B_y|,
+ |\mathcal B_{yy}|,|\mathcal B_{xy}|
+\)
+are bounded, respectively, by the corresponding entries of
+\[
+ C x^{-1/2} e^{C\sqrt{G/x}}
+   \left(1,\sqrt{G/x},\sqrt{x/G},x/G,1\right).
+\]
+\end{lemma}
+
+\begin{proof}
+In the outgoing single layer, absorb the constant factor and the
+physical normal derivative into a finite complex measure on the compact
+wall.  For a source \((r\cos\theta,r\sin\theta,z_s)\) the kernel is
+\[
+ S e^{2i\ell},\qquad S=\frac{\sqrt{(x+y)/2}}{\ell},\qquad
+ \ell^2=xy-r\cos\theta(x+y)+r^2+z_s^2+i(y-x)z_s ,
+\]
+with the principal square root.  Uniformly for \(y\ge x\gg1\),
+\(\Re(\ell^2)\ge xy/2\), \(|\ell|\asymp\sqrt{xy}\) and
+\(|\Im\ell|\le C\sqrt{y/x}\), the last estimate following from
+\(2\Re\ell\,\Im\ell=(y-x)z_s\).  Thus
+\[
+ \frac{|\mathcal B|}{P}
+ \le \frac{C}{\sqrt{xy}}\exp(C\sqrt{y/x}-(y-x))\le \frac{C'}x ,
+\]
+since \(\sqrt{y/x}\le 1+\sqrt{y-x}\) for \(x\ge1\).
+Differentiation of the affine dependence of \(\ell^2\) on each
+variable gives
+\[
+ |\ell_x|\le C\sqrt{y/x},\quad
+ |\ell_y|\le C\sqrt{x/y},\quad
+ |\ell_{yy}|\le C\sqrt{x}\,y^{-3/2}.
+\]
+Also \(|S|\le Cx^{-1/2}\) and
+\(|S_x/S|,|S_y/S|,|S_{yy}/S|\) are bounded by \(C/x,C/y,C/y^2\),
+respectively, by logarithmic differentiation.  These estimates justify
+differentiation locally under the integral and give the stated bounds
+through order two in \(y\).  For the mixed derivative use
+\(\mathcal B_{xy}=-c\mathcal B\) for the integrated field.
+\end{proof}
+
+\begin{lemma}[Continuation below a rising graph]\label{lem:vertical-extension}
+Let \(\xi\) be \(C^1\) and let \(S\) be continuous and increasing on
+\([a,b]\), with \(\xi(t)+S(a)>0\) throughout.  Suppose \(V\) is given
+and continuous for \(y\ge S(t)\), analytic in \(y\) up to the graph, with zero graph
+value and the mixed equation above in integrated form.  Then \(V\)
+extends to \(y\ge S(a)\), analytically in \(y\) for each \(t\), with
+continuous \(V,V_y,V_{yy}\) and
+\[
+ (V_y)_t=-\xi'cV,\qquad
+ (V_{yy})_t=-\xi'(c_yV+cV_y).
+\]
+If \(S\) is \(C^1\), then
+\begin{equation}\label{eq:vertical-parameter}
+ V_t(t,y)=-S'(t)V_y(t,S(t))
+          -\xi'(t)\int_{S(t)}^y c(\xi(t),r)V(t,r)\,dr .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Put \(\varphi(y)=V(a,y)\).  On any rectangle with top above \(S(b)\)
+solve
+\[
+ V(t,y)=\varphi(y)-\varphi(S(t))
+       -\int_a^t \xi'(q)\int_{S(t)}^y c(\xi(q),r)V(q,r)\,dr\,dq .
+\]
+The inner integral is oriented.  The \(j\)-fold iterated integral
+operator in the supremum norm is bounded by \(C^j(b-a)^j/j!\) by the
+ordering of the \(q\)'s.  This proves existence, uniqueness and
+compatibility as the rectangle grows.  On \(y\ge S(t)\) all integrals
+use only the given region because \(S(q)\le S(t)\) for \(q\le t\).
+There the same identity follows by integrating first the equation for
+\(V_y\) and then the zero graph condition.  For a fixed finite rectangle,
+\(\varphi\) extends holomorphically to a thin convex complex rectangle
+around its vertical interval, by compactness and uniqueness of local
+extensions.  Shrink it to keep \(\xi(q)+r\ne0\).  The same iteration
+with straight complex segments in \(r\) converges locally uniformly,
+so the extension is analytic in \(y\) across the graph.
+Differentiation gives
+\(
+ V_y(t,y)=\varphi'(y)-\int_a^t\xi'(q)c(\xi(q),y)V(q,y)\,dq
+\)
+and the two mixed identities.  Differentiating the original integral
+at fixed \(y\) gives \eqref{eq:vertical-parameter} when \(S\) is \(C^1\).
+\end{proof}
+
+\subsection{A final increasing branch with arbitrary speed}
+
+\begin{proposition}\label{prop:finite-sign}
+Suppose \(X=F-h\) changes direction only finitely many times and
+\(X(h)\to+\infty\) as \(h\uparrow b\), allowing \(b=\infty\).
+On the final increasing branch let \(h=L(x)\) invert \(x=X(h)\), and put
+\[
+ G(x)=x+2L(x),\qquad D(x)=\sqrt{x+L(x)}\,e^{2L(x)}.
+\]
+Write \(V(x,y)\) for the field on this branch in the horizontal
+coordinate \(x\).  Then
+\begin{equation}\label{eq:finite-trace}
+ \liminf_{x\to\infty}\frac{R_y(x,G(x))}{D(x)}\ge \frac23 .
+\end{equation}
+If \(b<\infty\), the quotient tends to \(2\).
+For some \(x_1\) the same branch extends vertically to the whole quadrant
+\(x\ge x_1,\ y\ge G(x_1)\) and satisfies
+\[
+ \operatorname{sgn} R(x,y)=\operatorname{sgn}(y-G(x)).
+\]
+\end{proposition}
+
+\begin{proof}
+\emph{Initial data from the oriented arc.}
+The compact initial part of the lifted arc has only finitely many
+turns of its nonconstant analytic projection.  Include the incoming
+primary ray and split the arc at every change of direction.  The
+first and last monotone pieces extend to \(+\infty\) in projection.
+Choose a regular \(x_0\) on the last piece larger than all finite turning
+values and the equatorial radius, sufficiently large for
+Lemma~\ref{lem:high-growth} and for the ordinary vertical half-lines.
+Take \(a<\inf X\).  All portions projecting into \([a,x_0]\) are compact,
+so fix a common high region \(y\ge y_*\) with \(a+y_*>0\) and
+\(y_*>G(x_0)\).  For the real parts \(R_j\) on the monotone pieces set
+\[
+ m(x,y)=\sum_{j:\ x\text{ in the open projection of piece }j}
+            \epsilon_j R_j(x,y),
+ \qquad
+ \epsilon_j=\begin{cases}1&\text{on increasing pieces},\\
+                         -1&\text{on decreasing pieces}.\end{cases}
+\]
+At turning values define the sum by continuity.  Each pair entering
+or leaving there has opposite signs and equal limiting values, also
+for both vertical derivatives.  This works pairwise even at coincident
+turning values.  On a monotone piece integrate
+\((R_y)_t=-\xi'cR\) in its arc parameter and substitute \(x=\xi(t)\)
+in the integral.  The same argument applies to \(R_{yy}\).
+No division by \(\xi'\) is needed at stationary points.
+Adding and joining the integral identities across the turning values gives
+\[
+ (m_y)_x=-cm,\qquad (m_{yy})_x=-c_y m-cm_y ,
+\]
+including at the exceptional values by continuity.  The sum vanishes
+at \(a\), and at \(x_0\) it is precisely \(R-\Re V_{\rm pr}\).
+
+For \(N>y_*\) consider \(J_N=\int_{y_*}^N(m_y^2+m_{yy}^2)\,dy\).
+Differentiation and integration by parts give
+\[
+ J_N'=[-c(m^2+m_y^2)]_{y_*}^N
+     +\int_{y_*}^N \big(c_y(m^2+m_y^2)-2c_y m m_{yy}\big)\,dy .
+\]
+The top term is nonpositive, the bottom term is bounded on the compact
+horizontal interval, and \(c_y=-1/(2(x+y)^3)<0\).
+Since \(|m(x,y)|\le C+\sqrt{y-y_*}\sqrt{J_N(x)}\),
+\[
+ \int_{y_*}^N |c_y m|^2\,dy
+ \le C(1+J_N)\int_0^\infty \frac{1+r}{(a+y_*+r)^6}\,dr .
+\]
+Thus \(J_N'\le C(1+J_N)\) and \(J_N(a)=0\).  Gronwall's inequality
+bounds \(J_N(x_0)\) independently of \(N\).  Monotone convergence and
+regularity on the remaining finite interval down to \(G(x_0)\) give
+\begin{equation}\label{eq:finite-initial}
+ \partial_y^j(R-\Re V_{\rm pr})(x_0,\cdot)
+       \in L^2(G(x_0),\infty),\qquad j=1,2 .
+\end{equation}
+
+\emph{The moving graph and its reflected exponential.}
+The inverse \(L\) is increasing and locally absolutely continuous.
+On compact subintervals only finitely many stationary points occur.
+At a point of order \(m\) the derivative of the inverse off its
+critical value \(x_*\) is \(O(|x-x_*|^{1/m-1})\) by factoring the
+analytic unit.  This is integrable, so the fundamental theorem on the
+regular intervals extends across their endpoints.  The integrated
+equations on the final piece therefore permit
+Lemma~\ref{lem:vertical-extension} with \(\xi(x)=x\), \(S=G\), on
+every finite interval starting at \(x_0\).
+
+On \(y\ge G(x)\) put \(s=y-G(x)\), \(T=x+L(x)\), and set
+\[
+ Q=\sqrt{(x+y)/2}\,e^{4L(x)-(y-x)}
+   =D e^{-s}\sqrt{1+s/(2T)},\qquad
+ P=D e^s\sqrt{1+s/(2T)}.
+\]
+Choose a smooth \(\chi_0\) equal to one for arguments at most \(5/4\)
+and zero for arguments at least \(2\).  With \(\chi=\chi_0(y/G(x))\)
+and \(\beta=\Re\mathcal B\), define
+\[
+ W=R-P-\beta+Q+\chi\beta,\qquad u=W_y,\qquad u_G=u(x,G(x)).
+\]
+Then \(W(x,G)=0\) and \(u_G=R_y(x,G)-2D\).  By
+\eqref{eq:finite-initial} the functions \(u,u_y\) on \(x=x_0\) have
+finite squared integrals, since \(Q\) decays and the cutoff has bounded
+support there.  Both \(P\) and \(e^{-4L}Q\) solve the homogeneous
+mixed equation.  At almost every \(x\) we therefore have
+\begin{align}
+ u_x&=-cW+f+r,\qquad f=-4L'D e^{-s},\label{eq:cut-evolution}\\
+ r&=4L'(Q_y+D e^{-s})
+       +\chi_{xy}\beta+\chi_y\beta_x+\chi_x\beta_y .\notag
+\end{align}
+The differentiated equation is
+\((u_y)_x=-c_y W-cu+f_y+r_y\).  These identities hold in the
+absolutely continuous sense in \(x\) on compact rectangles, with
+bounds \(C(1+L')\) there, by the mixed identities of
+Lemma~\ref{lem:vertical-extension} and the explicit correction terms.
+
+\emph{Error estimates.}
+Use \(L^2\)-norms on \(G(x)\le y<\infty\).  We claim that
+\begin{equation}\label{eq:cut-error}
+ \mathcal R(x)=\|r\|_2+\|r_y\|_2,\qquad
+ \int_{x_0}^{b_1}\mathcal R(x)\,dx=o(D(b_1))
+          \quad (b_1\to\infty).
+\end{equation}
+The factor \(\sqrt{1+s/(2T)}\) differs from one by at most \(s/(4T)\)
+and its first two derivatives in \(s\) are bounded by \(C/T\).
+Consequently the first term of \(r\) contributes at most \(CL'D/T\)
+to \(\mathcal R\).  Since \(D'\ge2L'D\) almost everywhere and
+\(T\to\infty\), splitting its integral at a fixed large abscissa
+proves the claim for this term.
+
+For the rest, on the transition interval \(5G/4\le y\le 2G\),
+\[
+ |\partial_y^j\chi|\le C G^{-j},\qquad
+ |\partial_x\partial_y^j\chi|\le C G'G^{-j-1}
+ \quad (0\le j\le2).
+\]
+The \(y\)-derivative of the three cutoff terms is
+\[
+ \chi_{xyy}\beta+2\chi_{xy}\beta_y+\chi_{yy}\beta_x+
+ \chi_y\beta_{xy}+\chi_x\beta_{yy}.
+\]
+Applying Lemma~\ref{lem:high-growth} and multiplying the pointwise
+bounds by \(C\sqrt G\) bounds the contribution to \(\mathcal R\) by
+\[
+ C e^{C\sqrt{G/x}}\sqrt{G/x}
+ \left(\frac{G'}{G^2}+\frac{\sqrt{G/x}}G
+                 +\frac{G'}G\sqrt{x/G}+\frac1G\right)
+ \le C e^{C\sqrt{G/x}}\left(\frac1x+\frac{G'}G\right).
+\]
+As \(G/x=1+2L/x\) and \(x_0\ge1\), the exponential is at most
+\(C'e^{2L}\).  The integral is bounded by
+\(C e^{2L(b_1)}(1+\log G(b_1))=o(D(b_1))\), using
+\(T\le G\le 2T\).  This proves \eqref{eq:cut-error} even if \(G/x\)
+is unbounded.
+
+\emph{Energy at a finite top.}
+Fix \(b_1>x_0\) and \(N\ge G(b_1)+1\).  For \(x_0\le x\le b_1\)
+let
+\[
+ E_N(x)=\int_{G(x)}^N(u^2+u_y^2)\,dy .
+\]
+At either endpoint \(|u|\le C\sqrt{E_N}\), by taking a point no larger
+in modulus than the root-mean-square on the adjacent unit interval
+and integrating \(u_y\) from that point.  Use
+\eqref{eq:cut-evolution} and integrate in \(y\) to obtain
+\begin{align*}
+ E_N'={}&-G'(u_G^2+u_y(x,G)^2)+[-c(W^2+u^2)]_G^N\\
+ &+\int_G^N \big(c_y(W^2+u^2)-2c_y W u_y\big)\,dy\\
+ &+2\int_G^N \big(u(f+r)+u_y(f_y+r_y)\big)\,dy .
+\end{align*}
+The energy is absolutely continuous.  Indeed the integrand is continuous
+with an \(x\)-derivative bounded on the finite rectangle by an integrable
+multiple of \(1+L'\).  Integrating on the common vertical segment and
+using continuity on the moving end segment gives the displayed derivative
+almost everywhere.  Since \(W(x,G)=0\),
+\[
+ |W(x,y)|\le\sqrt{y-G}\sqrt{E_N},\qquad
+ \|c_yW\|_{L^2(G,N)}^2
+   \le C E_N\int_0^\infty\frac{s}{(x+G+s)^6}\,ds\le Cx^{-4}E_N.
+\]
+The top term and the \(c_y\) terms multiplying squares are nonpositive.
+At the lower end \(c(x,G)-G'=-2L'+O(x^{-2})\).  Using the trace bound,
+\begin{equation}\label{eq:cut-energy}
+ E_N'\le Cx^{-2} E_N-2L'u_G^2+C\mathcal R\sqrt{E_N}
+                   +2\int_G^N (u f+u_y f_y)\,dy .
+\end{equation}
+The absolute value of the last term is at most \(CL'D\sqrt{E_N}\).
+Divide by \(2\sqrt{1+E_N}\) and apply Gronwall's inequality, using
+\(x^{-2}\in L^1(x_0,\infty)\), \eqref{eq:cut-error} and
+\(2L'D\le D'\).  We obtain
+\begin{equation}\label{eq:cut-coarse}
+ \sqrt{E_N(x)}\le C D(x)
+\end{equation}
+with a constant independent of \(N,b_1\).
+
+\emph{A strict trace bound.}
+As \(f_{yy}=f\), the last term of \eqref{eq:cut-energy} is exactly
+\[
+ 2[u f_y]_G^N=8L'D\big(e^{-(N-G)}u(x,N)-u_G\big).
+\]
+At the lower end the two terms combine to
+\[
+ -2L'u_G^2-8L'Du_G=-2L'(u_G+2D)^2+8L'D^2 .
+\]
+Integrate first over \([x_0,b_1]\).  The absolute top contribution is
+bounded pointwise by \(CL'D^2 e^{-(N-G)}\) by \eqref{eq:cut-coarse}
+and the endpoint trace.  This is dominated by an integrable function
+on the fixed interval and tends to zero as \(N\to\infty\).
+Using monotone convergence for the energy and denoting its limit by
+\(E\), we find
+\[
+ E(b_1)\le E(x_0)+\int_{x_0}^{b_1}
+   \big(C x^{-2}D^2+C\mathcal R D+8L'D^2\big)\,dx .
+\]
+The first integral is \(o(D(b_1)^2)\) by the integrable tail of
+\(x^{-2}\) and \(D\uparrow\infty\).  The second has the same bound
+by \eqref{eq:cut-error}.  Since \((D^2)'\ge4L'D^2\),
+\(\limsup_{x\to\infty}E(x)/D(x)^2\le2\).
+Only a first power of \(L'\) was integrated.  At each fixed \(x\),
+\(u\in L^2(G,\infty)\) admits a sequence of tops \(N\to\infty\)
+with \(u(x,N)\to0\).  Expanding
+\(\int_G^N(u_y+u)^2\,dy\ge0\) along this sequence yields \(u_G^2\le E(x)\).
+We can now retain the full lower endpoint quadratic. Put
+\(z=\limsup_{x\to\infty}E(x)/D(x)^2\le 2\).
+For \(\sqrt z<r<2\) the trace satisfies \(|u_G|\le rD\) eventually.
+On this interval the lower endpoint contribution is bounded above
+by \((8r-2r^2)L'D^2\), the maximum on the allowed trace range.
+The omitted compact interval contributes \(o(D(b_1)^2)\).
+Using \((D^2)'\ge4L'D^2\) again and then letting \(r\downarrow\sqrt z\)
+gives \(z\le 2\sqrt z-z/2\), hence \(z\le16/9\).
+For finite \(b\), \(L'\) is integrable. Splitting off a compact
+interval and using monotonicity of \(D\) on the tail shows
+\(\int_{x_0}^{b_1}L'D^2\,dx=o(D(b_1)^2)\), so \(z=0\).
+Both assertions follow from \(R_y(x,G)=2D+u_G\).
+
+\emph{Both sides of the graph.}
+Take \(x_1\) so that \(g(x)=R_y(x,G(x))>0\) for \(x\ge x_1\).
+Write \(A=G^{-1}\).  Integrating the equation for \(R_y\) horizontally
+and then integrating vertically gives, for \(y\ge G(x)\),
+\[
+ R(x,y)=\int_{G(x)}^y
+ \left(g(A(r))+\int_x^{A(r)} c(z,r)R(z,r)\,dz\right)dr .
+\]
+For \(G(x_1)\le y\le G(x)\) the identity is
+\[
+ R(x,y)=-\int_y^{G(x)}g(A(r))\,dr+
+         \int_y^{G(x)}\int_{A(r)}^x c(z,r)R(z,r)\,dz\,dr .
+\]
+In each formula the integral operator preserves nonnegativity.
+Iterations stay between the graph and the two coordinate lines
+through \((x,y)\).  On this compact set, if its width and height are
+\(d_1,d_2\), the \(j\)-th remainder is bounded by
+\(\sup |R|(\sup c\,d_1d_2)^j/j!\) because the ordinates are ordered.
+The first term has the required strict sign off the graph and the
+iterates preserve it.  This proves the quadrant assertion.
+\end{proof}
+
+\subsection{Weighted energy without a bound on the number of turns}
+
+Suppose now \(b=\infty\), \(\alpha=\inf X>-\infty\).  Put
+\[
+ v=X',\quad p=Y'=2+v,\quad n=\max\{-v,0\},\quad
+ A_1=p/4+4n,\quad B_1=1+p/4+3n,\quad z_*=\frac{14}{15}.
+\]
+We will use the following condition on increments.  Eventually \(p\ge0\)
+and for some \(\eta>0\)
+\begin{equation}\label{eq:speed-increments}
+ \delta(H)=\sup_{t\ge s\ge H}
+ \int_s^t\left(A_1+\frac{1}{z_* B_1}-2+\eta\right)\,dh
+ \ \longrightarrow\ 0\qquad(H\to\infty).
+\end{equation}
+The supremum includes arbitrarily short intervals.  In particular, for
+all sufficiently late \(t\ge s\ge H\),
+\begin{align}
+ \int_s^t A_1\,dh&\le 2(t-s)+\delta(H),\notag\\
+ \int_s^t p\,dh&\le 8(t-s)+4\delta(H),\qquad
+ \int_s^t n\,dh\le (t-s)/2+\delta(H)/4 .\label{eq:speed-mass}
+\end{align}
+These follow by discarding nonnegative terms.
+
+An alternative hypothesis is that for some fixed \(0<\tau\le 1/5\),
+\begin{equation}\label{eq:speed-range}
+           -\tau\le v\le 3/(2\tau)-2\qquad\text{eventually}.
+\end{equation}
+For example, \(\tau=1/5\) permits speeds from \(-1/5\) to \(11/2\).
+Under this hypothesis \(p\) is eventually bounded above and away from
+zero.  Since \(Y'(0)=1\)
+and \(Y\) is analytic, \(p\ge0\) eventually implies strict increase
+there.  Also \(Y\ge 2h+\alpha\).
+
+\begin{proposition}\label{prop:weighted-sign}
+Set \(D(h)=\sqrt{F(h)}\,e^{2h}\) and \(g(h)=R_y(h,Y(h))\).
+Under either \eqref{eq:speed-increments} or \eqref{eq:speed-range},
+for all sufficiently large \(h\),
+\[
+ R_y(h,y)>0\quad(y\ge Y(h)),\qquad
+ c_1D(h)\le g(h)\le c_2D(h)
+\]
+with fixed positive constants \(c_1,c_2\).  In particular \(R(h,y)>0\)
+for \(y>Y(h)\).
+\end{proposition}
+
+\begin{proof}
+We use \(X=X(h)\), \(Y=Y(h)\), \(F=X+h\), \(s=y-Y\) and write
+\[
+ Q=\sqrt{(X+y)/2}\,e^{4h-(y-X)}
+   =D e^{-s}\sqrt{1+s/(2F)}.
+\]
+Set \(W=R-P(X,y)+Q\), \(u=W_y\) and \(U=u(h,Y)\).
+Then \(W(h,Y)=0\), \(g=2D+U\), and the mixed equation gives
+\begin{align*}
+ u_h&=-v cW+f+r,\qquad f=-4D e^{-s},\qquad r=4Q_y-f,\\
+ (u_y)_h&=-v c_y W-v c u+f_y+r_y ,
+\end{align*}
+where \(c=c(X,y)\).  Indeed \(e^{-4h}Q\) is the pullback under
+\(x=X(h)\) of the homogeneous solution with reversed exponential.
+Use \(\tau=1/4\) for \eqref{eq:speed-increments} and the specified
+\(\tau\) for \eqref{eq:speed-range}. With \(a=1+2\tau\) and
+\(\rho=e^{-2\tau s}\), put
+\[
+ E=\int_Y^\infty \rho(a u^2+u_y^2)\,dy,\qquad
+ I=\int_Y^\infty \rho(a W^2+u^2)\,dy .
+\]
+On each compact interval of sufficiently late \(h\), the bound of
+Lemma~\ref{lem:sector} on \(V-P\) and its two vertical derivatives,
+together with the explicit decaying \(Q\), bounds \(W,u,u_y\) by
+\(C e^{C\sqrt y}\) for large \(y\).  The equations above give the same
+type of bound for \(u_h,(u_y)_h\), since \(v\) is bounded on this
+compact interval.  Thus \(E,I\) are finite, the integrands for
+differentiating \(E\) are locally uniformly dominated at infinity
+by \(C e^{-2\tau y+C\sqrt y}\), and all weighted top boundary terms
+below vanish.  Further, \(F\ge h+\alpha\) and differentiation of
+\(\sqrt{1+s/(2F)}\) as in the finite-branch calculation gives
+\[
+ |r|+|r_y|\le C(D/F)(1+s)e^{-s},
+ \qquad
+ \left(\int_Y^\infty\rho(r^2+r_y^2)\,dy\right)^{1/2}
+       \le C D/F .
+\]
+
+Write \(\int\) for \(\int_Y^\infty \cdot\,dy\) in the next calculation.
+As \(\rho_h=2\tau p\rho\), the moving endpoint and integration by
+parts give
+\begin{align}
+ E'={}&2\tau p E-p(aU^2+u_y(h,Y)^2)+v c(X,Y)U^2 \notag\\
+ &+v\int \rho(c_y-2\tau c)(aW^2+u^2)
+          -2v\int \rho c_y W u_y
+          -8DU+O(D\sqrt E/F).                         \label{eq:weighted-evolution}
+\end{align}
+In detail, the two products involving \(cWu\) and \(cuu_y\) give
+\(-v\int\rho c\,\partial_y(aW^2+u^2)\), whose lower boundary term
+is \(v c(X,Y)U^2\).  Since \(f_{yy}-2\tau f_y=af\),
+\[
+ 2\int\rho(a u f+u_y f_y)
+ =2[\rho u f_y]_Y^\infty=-8DU .
+\]
+The last error in \eqref{eq:weighted-evolution} follows by
+Cauchy--Schwarz.
+
+To control the term of changing sign in the interior, set
+\(w(s)=e^{-\tau s}W(h,Y+s)\).  Then \(w(0)=0,\ w'(0)=U\),
+\(e^{-\tau s}u=w'+\tau w\), and
+\(e^{-\tau s}u_y=w''+2\tau w'+\tau^2 w\).
+Expanding and integrating by parts yields
+\begin{align}
+ E-\tau^2 I
+ &=\int_0^\infty\big((w'')^2+(a+\tau^2)(w')^2\big)\,ds-2\tau U^2\notag\\
+ &=\int_0^\infty\big(w''+(1+\tau)w'\big)^2\,ds+(1-\tau)U^2 .
+                                                        \label{eq:extra-square}
+\end{align}
+Here \(\int_0^\infty w''w'\,ds=-U^2/2\),
+\(\int_0^\infty w''w\,ds=-\int_0^\infty(w')^2\,ds\),
+\(\int_0^\infty w'w\,ds=0\) and \(a+\tau^2=(1+\tau)^2\).
+Also, expanding the square on any shorter half-line gives
+\begin{equation}\label{eq:weighted-trace}
+ E\ \ge\ \int_{Y+s}^\infty\rho(a u^2+u_y^2)\,dy
+   = e^{-2\tau s}u(h,Y+s)^2+
+     \int_{Y+s}^\infty\rho(u_y+u)^2\,dy .
+\end{equation}
+
+Since \(X+y\ge2F\), we have \(|c-1|\le C F^{-2}\) and
+\(|c_y|\le C F^{-3}\).  By \eqref{eq:extra-square} and
+\eqref{eq:weighted-trace}, \(I\le E/\tau^2,\ U^2\le E\).  Thus
+replacing \(c\) by \(1\) and \(c_y\) by \(0\) throughout
+\eqref{eq:weighted-evolution} costs at most \(C|v|F^{-2} E\),
+including the product involving \(W u_y\).  The principal interior
+term \(-2\tau v I\) is nonpositive for \(v\ge0\).  For \(v<0\),
+\eqref{eq:extra-square} gives
+\[
+ 2\tau n I\le (2n/\tau)\big(E-(1-\tau)U^2\big).
+\]
+Put
+\[
+ A=\tau p+n/\tau,\qquad B=1+\tau p+(1/\tau-1)n.
+\]
+At \(\tau=1/4\) these are \(A_1,B_1\).
+Discarding \(-p u_y(h,Y)^2\) and using \(v-pa=-2-2\tau p\) now gives
+\[
+ E'\le 2A E-2B U^2-8DU
+       + C |v| F^{-2} E+C D\sqrt E/F .
+\]
+The two terms in \(U\) equal
+\(-2B(U+2D/B)^2+8D^2/B\).
+Set \(Z=E/(4D^2)\).  Since
+\((D^2)'/D^2=4+(1+v)/F\) and \(|v|\le p+2\), we obtain, uniformly
+for all sufficiently large \(h\),
+\begin{equation}\label{eq:weighted-normalized}
+ Z'\le 2\big((A-2)Z+1/B\big)
+            +C(1+p)(1+Z)/F .
+\end{equation}
+The constants may depend on \(\tau\). This retains the factor \(1+p\)
+even for very large positive velocities.
+
+Assume first \eqref{eq:speed-increments}.
+On any interval \([s,t]\subset[H,\infty)\) where \(Z\ge z_*\),
+divide \eqref{eq:weighted-normalized} by \(Z\) and integrate.
+By \eqref{eq:speed-increments}, \eqref{eq:speed-mass} and
+\(F\ge H+\alpha\),
+\begin{align*}
+ \log\frac{Z(t)}{Z(s)}
+ &\le -2\eta(t-s)+2\delta(H)
+         +\frac{C}{H+\alpha}\big(9(t-s)+4\delta(H)\big)\\
+ &\le -\eta(t-s)+C'\delta(H)
+\end{align*}
+for \(H\) large.  Consequently \(Z\) cannot stay above \(z_*\)
+indefinitely.  After a first point below \(z_*\), every later value
+above \(z_*\) is at most \(z_*\exp(C'\delta(H))\), by applying the
+estimate from the last crossing.  Letting \(H\to\infty\) yields
+\(\limsup Z\le z_*\).
+
+In this case
+\[
+ m_*:=\min_{s\ge0}e^{-s/2}\cosh^2s
+   =\frac{16}{15}(3/5)^{1/4}>\frac{14}{15},
+\]
+since the minimizer satisfies \(\tanh s=1/4\) and
+\((7/8)^4<3/5\).
+
+Now assume \eqref{eq:speed-range}.  For \(v\ge0\) we have
+\(0\le\tau p\le3/2\), so
+\((2-A)B=(2-\tau p)(1+\tau p)\ge5/4\).
+For \(v<0\) this product is a concave quadratic in \(n\) on
+\([0,\tau]\).  Its value at zero is at least two, and its value
+at \(\tau\) is \((1-\tau)^2(2+\tau-\tau^2)\ge32/25\).
+Thus whenever \(Z\ge5/6\), the main term in
+\eqref{eq:weighted-normalized} divided by \(Z\) is at most
+\(-2(5/4-6/5)/B\).  Both \(B\) and \(p\) are bounded and
+\(F\to\infty\), so \((\log Z)'\) has a strictly negative upper
+bound there for large \(h\).  This forces \(Z\) below \(5/6\)
+and prevents later upward crossings.  Moreover,
+\[
+ \min_{s\ge0}e^{-2\tau s}\cosh^2s
+ =\frac{\exp(-2\tau\operatorname{arctanh}\tau)}{1-\tau^2}
+ \ge e^{-1/12}>5/6
+\]
+by \(\operatorname{arctanh}\tau\le\tau/(1-\tau^2)\).
+
+In either case choose
+\(\limsup Z<z<\min_{s\ge0}e^{-2\tau s}\cosh^2s\le1\). Eventually
+\eqref{eq:weighted-trace} gives
+\(|u(h,Y+s)|\le 2D\sqrt z\,e^{\tau s}\) for every \(s\ge0\).
+Differentiating \(P-Q=2D\sqrt{1+s/(2F)}\sinh s\) shows that
+\((P-Q)_y\ge 2D\cosh s\).  Hence \(R_y>0\) on the whole upper
+half-line.  At \(s=0\) the two asserted constants can be taken as
+\(2(1-\sqrt z)\) and \(2(1+\sqrt z)\).
+\end{proof}
+
+\begin{proposition}[Two tests for the increment condition]\label{cor:speed-tests}
+Each of the following conditions implies \eqref{eq:speed-increments}.
+\begin{enumerate}
+ \item eventually \(-1/4\le v\le 13/3\),
+ \item \(X\) tends to a finite limit and eventually \(v\ge-1/4\).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+In the first case \(p>0\).  For \(-1/4\le v\le0\) we have
+\[
+ (2-A_1)B_1=(3/2-15n/4)(3/2+11n/4)\ge 315/256.
+\]
+For \(0\le v\le13/3\) the product equals
+\((2-p/4)(1+p/4)\ge155/144\).  Both minima follow by checking the
+endpoints of concave quadratics.  Both exceed \(1/z_*=15/14\), so
+compactness gives a uniform \(\eta>0\) making the integrand nonpositive.
+In the second case \(B_1\ge3/2+11n/4\) and \(0\le n\le1/4\), whence
+\[
+ A_1+\frac1{z_*B_1}-2-\frac v4
+ \le -\frac32+4n+\frac{15/14}{3/2+11n/4}
+ \le -\frac12+\frac{24}{49}=-\frac1{98}.
+\]
+The middle expression is increasing since its derivative is at least
+\(4-(15/14)(11/4)/(3/2)^2>0\).  With \(\eta=1/196\) the integral in
+\eqref{eq:speed-increments} is at most \((X(t)-X(s))/4\).
+The supremum of this upper bound tends to zero by the Cauchy criterion.
+\end{proof}
+
+\subsection{Propagation below the graph and record values}
+
+The following formula uses the horizontal displacement between the
+source and the observation point even if the intervening arc changes
+direction many times.
+
+\begin{lemma}[The lower side at horizontal records]\label{lem:lower-record}
+Let \(X\ge\alpha\) and \(Y=X+2h\) be \(C^1\) on a parameter interval
+starting at \(h_0\), with \(Y\) strictly increasing, \(p=Y'\ge0\) and
+\(y_0=Y(h_0)\) satisfying \(\alpha+y_0\ge1\).  Suppose the field on
+\(y\ge Y(h)\) has the mixed equation and zero graph data above, with
+\(g(h)=R_y(h,Y(h))>0\).  On the extension of
+Lemma~\ref{lem:vertical-extension}, for \(y_0\le y\le Y(t)\),
+\begin{equation}\label{eq:lower-kernel}
+ -R(t,y)=\int_{q_y}^t p(q)g(q)K_q(X(t),y)\,dq,\qquad q_y=Y^{-1}(y),
+\end{equation}
+where \(K_q\) is determined by
+\begin{equation}\label{eq:kernel-volterra}
+ K_q(x,y)=1+
+   \int_{X(q)}^x\int_y^{Y(q)} c(z,r)K_q(z,r)\,dr\,dz
+ \qquad(x\ge\alpha,\ y_0\le y\le Y(q)).
+\end{equation}
+In particular if \(X(t)=\max_{h_0\le q\le t}X(q)\), then
+\(R(t,y)<0\) for all \(y_0\le y<Y(t)\).
+\end{lemma}
+
+\begin{proof}
+For \(H=-R\) equation~\eqref{eq:vertical-parameter} reads
+\[
+ H_t(t,y)=p(t)g(t)+X'(t)\int_y^{Y(t)}c(X(t),r)H(t,r)\,dr .
+\]
+On compact ranges the \(j\)-th term obtained by iterating
+\eqref{eq:kernel-volterra} from \(1\) has absolute value at most
+\[
+ \frac{\big((5/4)|x-X(q)|(Y(q)-y)\big)^j}{(j!)^2}
+\]
+by ordering both coordinates, since \(1\le c\le5/4\).
+This gives existence, uniqueness and joint continuity in \(q,x,y\)
+on the stated domain.  The equation gives a continuous \(x\)-derivative.
+All terms are nonnegative for \(x\ge X(q)\), so \(K_q(x,y)\ge1\) there.
+
+At fixed \(y\), the integral on the right of \eqref{eq:lower-kernel}
+vanishes at \(t=q_y\).  Its \(t\)-derivative consists of \(p(t)g(t)\)
+and the integral obtained by differentiating \(K_q(X(t),y)\).
+For the latter term the domain is \(q_y\le q\le t,\ y\le r\le Y(q)\),
+equivalently \(y\le r\le Y(t),\ q_r\le q\le t\).  Fubini's theorem
+therefore gives exactly the displayed equation for \(H_t\), with the
+integral candidate in place of \(H\).  The supremum of the absolute
+difference at time \(t\) over \(y_0\le y\le Y(t)\) is bounded on each
+finite time interval by a constant times its integral from \(h_0\) to
+\(t\), by integrating the difference equation from \(q_y\).
+Gronwall's inequality proves \eqref{eq:lower-kernel}.
+No derivative of \(q_y\) has been used.  At a horizontal record
+all kernels in that formula are at least one, and
+\(\int_{q_y}^t p(q)\,dq=Y(t)-y>0\) for \(y<Y(t)\).
+\end{proof}
+
+\begin{proposition}[Vertical signs on open arcs]\label{prop:record-sign}
+Under the hypotheses of Proposition~\ref{prop:weighted-sign}, one may
+fix \(h_0\) arbitrarily far out and then choose \(\varepsilon>0\) so
+that, with \(y_0=Y(h_0)\),
+\begin{equation}\label{eq:record-sign}
+ \operatorname{sgn} R(t,y)=\operatorname{sgn}(y-Y(t))
+                  \qquad(y\ge y_0)
+\end{equation}
+at all sufficiently late record points of \(X(h)+\varepsilon\log h\)
+relative to \([h_0,t]\).  There are arbitrarily late open intervals
+of such points with \(X'\ne0,\ Y'>0\).  If \(\sup X=\infty\) the
+same conclusion holds on open intervals of records of \(X\) itself
+at arbitrarily large horizontal levels.
+\end{proposition}
+
+\begin{proof}
+Take \(h_0\ge1\) sufficiently large for
+Proposition~\ref{prop:weighted-sign} and Lemma~\ref{lem:lower-record}.
+We first bound the kernel when \(x<X(q)\).
+In coordinates \(a=X(q)-x,\ b=Y(q)-y\) write \(K=K_q(x,y)\).
+Equation~\eqref{eq:kernel-volterra} gives
+\[
+ K_{ab}=-(1+d)K,\qquad
+ d(a,b)=\frac{1}{4(X(q)+Y(q)-a-b)^2},
+ \qquad K(a,0)=K(0,b)=1 .
+\]
+For the equation with \(d=0\) the solution is
+\[
+ J(a,b)=\sum_{j=0}^\infty\frac{(-ab)^j}{(j!)^2}
+       =\frac1{2\pi}\int_0^{2\pi} e^{2i\sqrt{ab}\cos\theta}\,d\theta .
+\]
+The integral identity follows by expanding the two exponentials
+with exponents \(i\sqrt{ab}\,e^{\pm i\theta}\) and retaining the
+constant Fourier coefficient.  In particular \(|J|\le1\).  If
+\[
+ (J*f)(a,b)=\int_0^a\int_0^b J(a-u,b-v)f(u,v)\,dv\,du ,
+\]
+then \((\partial_a\partial_b+1)(J*f)=f\) by differentiation, using
+\(J_{ab}=-J\) and the constant axis values.  Since \(J*f\) vanishes
+on both axes, uniqueness of the rectangular integral equation gives
+\(K=J-J*(dK)\).  On any such rectangle \(0\le u\le a,\ 0\le v\le b\),
+\[
+ \int_0^b d(u,v)\,dv\le\frac1{4(X(q)+Y(q)-u-b)}\le\frac14 .
+\]
+Taking the supremum over the vertical interval and applying Gronwall
+in the horizontal variable yields
+\begin{equation}\label{eq:kernel-reverse}
+ |K_q(x,y)|\le \exp((X(q)-x)/4)\qquad (\alpha\le x<X(q)).
+\end{equation}
+
+After increasing \(h_0\), the integral of \(p\) on each unit interval
+in \([h_0,\infty)\) is bounded above and away from zero. Under
+\eqref{eq:speed-increments} this follows from \eqref{eq:speed-mass}
+and \(p\ge 2-n\). Under \eqref{eq:speed-range} it follows directly
+from the bounds on \(v\). These integral estimates and
+\(F\ge h+\alpha\) give \(F(h)\asymp h\) and \(Y(h)\le C h\) there.
+In particular
+\[
+ D(q)\le C D(t)e^{-2(t-q)}\quad(h_0\le q\le t),\qquad
+ D(q)\ge c_3D(t)\quad(t-1\le q\le t,\ q\ge h_0)
+\]
+for some \(c_3>0\).
+
+Let \(0<\varepsilon\le1\) and suppose \(t\) is a record for
+\(X+\varepsilon\log h\).  For \(h_0\le q\le t\) with \(X(q)>X(t)\),
+\[
+ X(q)-X(t)\le\varepsilon\log(t/q)\le\varepsilon(t-q)/h_0 .
+\]
+By \eqref{eq:kernel-reverse} and Proposition~\ref{prop:weighted-sign},
+the absolute value of the integrand of \eqref{eq:lower-kernel} at
+these \(q\)'s is bounded by \(C D(t)p(q)e^{-(t-q)}\).
+All other \(q\)'s contribute nonnegatively.  For an integer \(L>1\)
+the total possible negative contribution from \(q<t-L\) has magnitude
+at most \(C' D(t)e^{-L}\), by summing over unit intervals backwards
+from \(t-L\), using the same bound for a final partial interval.
+
+For \(t-L\le q\le t\) and \(t>2L\), any reverse displacement is at
+most \(2\varepsilon L/t\).  Since \(Y(q)-y\le Ct\), the series bound
+in Lemma~\ref{lem:lower-record} gives in this case
+\[
+ |K_q(X(t),y)-1|\le e^{(5/2)C\varepsilon L}-1 .
+\]
+For a given \(L\) this is at most \(1/2\) once \(\varepsilon\) is
+small enough.  Forward displacements already give \(K_q\ge1\).
+When \(q_y<t-L\) and the recent kernels are at least \(1/2\), the
+last unit interval contributes at least
+\[
+ \tfrac12 c_1 c_3 D(t)\int_{t-1}^t p(q)\,dq\ \ge\ c_4D(t)
+\]
+with \(c_4>0\) independent of \(L,\varepsilon\).
+Choose \(L\) first with \(C'e^{-L}<c_4\), then choose
+\(\varepsilon\) for the recent kernel estimate.
+If \(t-L\le q_y<t\), the entire integral is strictly positive
+because \(\int_{q_y}^t p>0\).  Thus \(R(t,y)<0\) below the graph,
+and Proposition~\ref{prop:weighted-sign} gives the other half of
+\eqref{eq:record-sign}.
+
+Finally \(X+\varepsilon\log h\) is unbounded above because \(X\ge\alpha\).
+Its derivative is analytic and not identically zero.  The same holds
+for \(X'\) and \(Y'\) by their values at zero.  Avoid the countable
+images under \(X+\varepsilon\log h\) of the zero sets of these three
+derivatives.  At the first attainment of any sufficiently high remaining
+level the derivative of the record function is positive.  It stays
+positive on a small interval there, and the earlier compact interval
+outside this neighborhood falls strictly short of the level.
+Shrinking the interval therefore gives an open interval of records
+with \(X'\ne0,\ Y'>0\).  For unbounded \(X\) the same argument with
+\(X\) in place of \(X+\varepsilon\log h\) uses
+Lemma~\ref{lem:lower-record} directly.
+\end{proof}
+
+\begin{remark}[Unbounded positive speeds on an analytic wall]\label{rem:spikes}
+The second test in Proposition~\ref{cor:speed-tests} allows infinitely
+many turns with arbitrarily large positive velocities.  For example, set
+\[
+ r=\frac{h^2}{4+h^2},\qquad
+ \psi(h)=\arctan\frac{r\sin(h^2)}{1-r\cos(h^2)},\qquad
+ F(h)=\sqrt{1+h^2}\left(1+\frac{\psi(h)}{10(4+h^2)}\right).
+\]
+For real \(h\ge0\) the denominator in the arctangent is positive and
+\(|\psi|<\pi/2\).  Thus
+\[
+ \frac{|F(h)-\sqrt{1+h^2}|}{\sqrt{1+h^2}-h}
+ \le \frac{\pi(1+h^2)}{10(4+h^2)}<1 ,
+\]
+so \(X>0\) and \(X\to0\).  The real obstacle is given by
+\(|z|<1,\ \rho^2<F(iz)^2\), where \(\rho\) here is the radial coordinate.
+For \(|z|\le1\), \(r(iz)\in[-1/3,0]\).  Hence the factor in parentheses
+is positive and analytic there, and the squared radius has simple zeros
+at the poles.  The wall is a compact connected analytic surface of
+revolution, regular at the poles by the implicit function theorem,
+with the stated mirror symmetry and connected exterior.
+
+Writing \(\theta=h^2\) and regarding the arctangent as a function of
+\(r,\theta\), direct differentiation gives
+\[
+ \psi_\theta=\frac12\left(\frac{1-r^2}{1-2r\cos\theta+r^2}-1\right),
+ \qquad
+ |\psi_r|=\frac{|\sin\theta|}{1-2r\cos\theta+r^2}\le\frac1{1-r^2}.
+\]
+Squaring the last inequality reduces it to
+\(((1+r^2)\cos\theta-2r)^2\ge0\).  Since \(r'=O(h^{-3})\) and
+\((1-r^2)^{-1}=O(h^2)\), we get
+\[
+ X'(h)=\frac{h\sqrt{1+h^2}}{10(4+h^2)}
+       \left(\frac{1-r^2}{1-2r\cos(h^2)+r^2}-1\right)+O(h^{-2}).
+\]
+The prefactor is less than \(1/10\) and tends to \(1/10\).
+The bracket is at least \(-1\), equals \(h^2/2\) when \(h^2=2j\pi\),
+and tends to \(-1\) along \(h^2=(2j+1)\pi\).  Thus \(X'\ge-1/8\)
+eventually, changes sign infinitely often and is unbounded above.
+A dilation by \(a>0\) replaces \(F(h)\) by \(aF(h/a)\) and preserves
+these properties.  Since the obstacle contains a ball about the origin,
+a sufficiently large dilation strictly contains its closure.
+\end{remark}

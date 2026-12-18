@@ -1,0 +1,4 @@
+'InverseScattering.ApertureModes.mode_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ApertureModes.resonant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ApertureModes.mode_removed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ApertureModes.prescribed' depends on axioms: [propext, Classical.choice, Quot.sound]

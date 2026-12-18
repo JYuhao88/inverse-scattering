@@ -1,0 +1,7 @@
+% AI-assisted internal review copy. The earlier entries are unchanged.
+\AddToHook{begindocument/before}{\date{18 December 2026}}
+\AddToHook{file/slice-band.tex/after}{%
+  \input{critical-band}\input{tilt-band}\input{forward-phase}%
+  \input{closed-support}\input{edge-support}\input{analytic-collar}%
+  \input{lowered-plane}\input{contact-plane}\input{hull-plane}}
+\input{coaxial-slice}

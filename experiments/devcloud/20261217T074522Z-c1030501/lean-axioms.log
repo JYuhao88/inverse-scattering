@@ -1,0 +1,3 @@
+'InverseScattering.RigidFlux.congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.RigidFlux.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.RigidFlux.discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]

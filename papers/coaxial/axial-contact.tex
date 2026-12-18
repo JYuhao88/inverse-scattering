@@ -1,0 +1,110 @@
+\subsection{Axial incidence and the symmetry of the two obstacles}
+\label{sec:axial-contact}
+
+\begin{corollary}\label{cor:axial-contact}
+Keep the geometric hypotheses of Theorem~\ref{thm:upper-contact},
+including approach from above at the same virtual height.
+Allow axial incidence. If at least one of $D,C$ fails to be invariant
+under all rotations about the chosen axis, equality still requires
+$r=-u$ near contact. Each of the two additional hypotheses in the
+theorem still implies unequal data.
+\end{corollary}
+
+We give the symmetry argument first. It uses only one traveling
+wave and works without analytic bands. Fix the origin on the axis,
+orient it along the incident direction and write $R_t$ for rotation
+by $t$. Write $k$ explicitly in the proof.
+
+\begin{lemma}\label{lem:azimuthal-finite}
+If the complex scattered far field for $e^{ikz}$ has only finitely
+many azimuthal orders, the obstacle is invariant under every $R_t$.
+\end{lemma}
+
+\begin{proof}
+Let $S$ be the occupied orders together with zero, and let $U$ be
+the total field. Outside a ball containing the obstacle the ordinary
+angular projections with weights $e^{-imt}$ vanish for $m\notin S$,
+by Rellich uniqueness applied to each outgoing projection. With
+$\mathcal X=x_1\partial_{x_2}-x_2\partial_{x_1}$ we therefore have
+$\prod_{m\in S}(\mathcal X-im)U=0$ there, hence throughout the
+connected exterior by analyticity. Put
+\[
+ U_m=\prod_{j\in S\setminus\{m\}}
+ \frac{\mathcal X-ij}{im-ij}\,U.
+\]
+By polynomial interpolation $\sum U_m=U$ and $\mathcal X U_m=imU_m$.
+The $U_m$ coincide with the usual projections outside the ball.
+Along any arc starting at $x$ and staying in the exterior,
+$U(R_t x)=\sum U_m(x)e^{imt}$.
+
+If some rotation changes the obstacle, an open set of exterior
+points rotates into its interior by a fixed angle, reversing the
+rotation if needed. Here we use that the smooth domain is the
+interior of its closure. Stop each arc at its first boundary point.
+Continuity and the zero trace give a unit-circle root of
+\[
+ P_x(T)=\sum_{m\in S}U_m(x)T^{m+N},\qquad
+ N=-\min S,\qquad M=\max S .
+\]
+For $M=N=0$ this would give $U=0$ on an open set, impossible at
+infinity. Otherwise $P_x$ and
+$Q_x(T)=\sum_{m\in S}\overline{U_m(x)}T^{M-m}$ have a common root.
+Their resultant, taken at degree $M+N$, vanishes on this open set
+and so on the entire exterior by real analyticity.
+
+Choose a ray $x=b\omega$ with $\mu=\omega_z$ and $|\mu|<1$,
+on which the far-field coefficients $a_m$ for the nonzero extreme
+orders do not vanish. Such a ray exists by angular analyticity.
+As $b\to\infty$,
+\[
+ U_0=e^{ik\mu b}+O(b^{-1}),\qquad
+ U_m=b^{-1} e^{ikb}(a_m+O(b^{-1}))\quad(m\ne0).
+\]
+Both polynomials then have full degree and nonzero constant terms.
+For every sufficiently large $b$ choose a common root with $|T|\ge1$,
+using conjugate reciprocity. In the Laurent equations
+$\sum U_m T^m=\sum\overline{U_m}T^{-m}=0$ the central terms force
+$|T|\to\infty$ and $M,N>0$.
+In the first equation the positive powers below $M$ contribute
+$o(|T|^M/b)$ and the negative powers are $O(1/b)$.
+Using the second equation in the same way gives
+\[
+ \frac{T^M}{b}=-\frac{e^{ik(\mu-1)b}}{a_M}+o(1),\qquad
+ \frac{T^N}{b}=-\frac{e^{-ik(\mu-1)b}}{\overline{a_{-N}}}+o(1).
+\]
+The moduli force $M=N$. Equality would then force convergence of
+$e^{2ik(\mu-1)b}$ along the full real tail, which is impossible.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:axial-contact}]
+For axial incidence the zero mode has a nonzero germ by the incident
+term on large equatorial circles. Suppose $r=-u$ fails as a germ.
+By \eqref{eq:upper-iterate} every sufficiently large $|m|$ has
+identically zero \emph{two-variable} germ $W$. Indeed for a nonzero
+germ the coefficient on the right has the opposite sign to that of
+the zero mode, since the order $L$ affects only a positive factor.
+
+For sufficiently small $u>0$ and $|r|$ near zero both coordinate
+changes have nonzero derivative. Continue the zero germ back along
+the descending charts
+of Theorem~\ref{thm:angle} to the primary quadrant. Inverting
+$x=T-h$, $y=T+h$ and restricting to $h=iz$ near a large real
+equatorial circle gives zero angular projection on an open set of
+physical points. The factor $\sqrt T$ does not vanish there. Thus
+the projection vanishes outside a ball by analyticity.
+In particular the scattered far field of $D$ has finite azimuthal
+support. Equality gives the same support for $C$, in the same
+coordinates. Lemma~\ref{lem:azimuthal-finite} forces both symmetries,
+a contradiction.
+
+Once $r=-u$ holds, the last paragraph of the proof of
+Theorem~\ref{thm:upper-contact} gives the first exclusion by
+geometry alone. For the second, the odd part vanishes for every
+mode, trivially so for an identically zero germ. Thus all modes
+continue to vanish on the outgoing reference leg as in
+Proposition~\ref{prop:low-order}.
+\end{proof}
+
+If both obstacles are globally invariant, the axial experiment
+has only the zero mode. The sign comparison above then gives no
+restriction on the reflected branch.

@@ -1,0 +1,3 @@
+'InverseScattering.AxialMomentTest.probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.AxialMomentTest.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.AxialMomentTest.windows' depends on axioms: [propext, Classical.choice, Quot.sound]

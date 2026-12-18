@@ -1,0 +1,309 @@
+\subsection{Removing a collar of the exposed edges}\label{sec:analytic-collar}
+
+We retain the notation of Proposition~\ref{prop:edge-support}.
+Suppose $T\ne\varnothing$, put
+\[
+  M=\{y\in T:\varepsilon y_3=\max_{w\in T}\varepsilon w_3\},
+                  \qquad E_* = M\cap E_0 ,
+\]
+and impose the following local condition at each point of $E_*$.
+In fixed Cartesian coordinates centered at the point, one of the
+walls has a smooth graph $(\sigma,\tau,f(\sigma,\tau))$ with its
+$\tau$ direction transverse to the other wall. For all sufficiently
+small real $\sigma$, the function $f(\sigma,\cdot)$ extends
+holomorphically to a common disk about zero, with a uniform bound.
+The choice of wall and coordinates can vary with the point.
+In particular, a real analytic wall on one side suffices.
+
+\begin{proposition}\label{prop:analytic-collar}
+Assume the transversality, exposed germ and access hypotheses of
+Proposition~\ref{prop:edge-support} and the local condition above.
+Suppose that along a sequence $Q\to\infty$ we have
+$|\Im H(Q)|=o(\log Q)$ and
+\[
+          D_Q=O\big(Q^{1/3}(\log Q)^{4/3}\big).
+\]
+Then the data differ at every fixed positive frequency for every
+incident direction. There is no separate bound on $D_E$.
+If $M\subset E_0$, the conclusion holds with just $D_Q=o(Q)$.
+\end{proposition}
+
+\begin{proof}
+Suppose the data agree. We first prove that the common field extends
+as a solution to an open neighborhood of $E_*$, vanishing on both
+walls there. Use the two exterior sides as the positive sides.
+The local positive quadrant is in $G$ by connectedness and exposure.
+After reversing $\tau$ if necessary, for arbitrarily small $\delta>0$
+there is a rectangle
+\[
+       [-\eta,\eta]\times[\delta,2\delta],\qquad \eta>0,
+\]
+on which the graph lies in the open exterior of the other obstacle.
+The total field of that obstacle is analytic there and has zero trace
+on the graph, by equality in the positive quadrant.
+
+Here is a justification of analyticity of such a smooth zero graph
+even at a critical zero. Choose a nontrivial real component of the
+field. Its first nonzero homogeneous term at the point is a harmonic
+polynomial $P_j$ vanishing on the tangent plane. In coordinates
+$(y,z)$ with that plane given by $z=0$, the polynomial
+$\partial_zP_j(y,0)$ is nonzero by the harmonic recurrence.
+In directions $y=t(1,s)$ with $s$ in a suitable closed interval of
+positive length, substitute $z=th$ into the field and divide by $t^j$.
+At $t=0$ the root $h=0$ is simple. The analytic implicit function
+theorem gives a uniform exponential bound on the coefficients of the
+graph on these lines. Its homogeneous Taylor term of degree $l$ at
+$(1,s)$ is a polynomial of degree at most $l$ in $s$. Interpolation
+at $l+1$ equally spaced points in the interval bounds all coefficients
+by $C^{l+1}$. Indeed the denominator at node $i$ is, in modulus,
+$(\text{length}/l)^l i!(l-i)!$, and the numerator has coefficient
+sum in absolute value at most exponential in $l$. Thus the Taylor
+series converges to a graph $z=g(y)$. The field restricted to this
+graph is analytic and flat. Divide out the largest power of $z-g(y)$
+from the field. If the smooth and analytic graphs differ on open
+sets accumulating at the point, the remaining factor restricted to
+the smooth graph vanishes on those sets. All derivatives then vanish
+at the point, so its restriction to the analytic graph vanishes
+identically, contrary to maximality. Analyticity in the original
+graph coordinates follows by the implicit function theorem.
+
+Take $8\delta$ smaller than the common disk radius. The cosine
+coefficients $a_j(\tau)$ of $f(\eta\cos t,\tau)$ are holomorphic
+and uniformly bounded in that disk. Continuity in real $\sigma$
+for complex $\tau$ follows from normal families and uniqueness on
+the real interval. On $[\delta,2\delta]$ we have
+$|a_j|\le C e^{-cj}$ by joint analyticity on the rectangle and a
+uniform complex strip in $t$. Interpolate each $a_j$ at $l+1$
+equally spaced points of this interval. For $|\tau|\le\delta/2$
+the node denominators just computed give the bound
+$C(5e)^l e^{-cj}$ on the interpolant. The Cauchy remainder on
+$|\zeta|=7\delta$ is $O(2^{-l})$, since each factor
+$|(\tau-\tau_i)/(\zeta-\tau_i)|$ is at most $1/2$.
+Taking $l=\lfloor c'j\rfloor$ with $c'>0$ small gives exponential
+decay there. The cosine series therefore extends to a strip about
+$t=\pi/2$, which proves joint analyticity across the edge.
+
+Analytic Dirichlet regularity \cite{MN,M} now extends the first
+field through its wall. Uniqueness in the other local exterior
+identifies the extension with the second field there. Denote the
+extension by $E$. These germs agree on overlaps after shrinking the
+neighborhood of $E_*$, since at each common edge point they agree in
+the positive quadrant. One may take a finite cover by smaller closed
+balls inside the extension balls and discard overlaps away from
+$E_*$ by shrinking the collar.
+
+Let $D=1+D_Q=o(Q)$ and $R=Q+|\Re H(Q)|$.
+Write $Z_y=u+iv$, $\sqrt{Z_y}=a+ib$ as before. First suppose
+$|X\cdot X|\ge cR^2$ on a subsequence. Since
+$|\Im (X\cdot X)|=o(R\log Q)$, the real parts $u$ have a common
+sign and $|u|\ge c'R^2$. For the positive sign all roots have
+$a\ge c''R$. For the negative sign $R=O(Q)$ and $v$ cannot be
+negative anywhere on $T$. Otherwise cut avoidance would give
+$v<0$ throughout one component, inconsistent with its positive
+vertical range and $v\ge-D$, as in
+Proposition~\ref{prop:edge-support}. In either case the pairwise
+root sums on $T$ have modulus bounded below by a positive multiple
+of $R$. The same product estimate on the two reflected paths
+contradicts equality of the data.
+
+Thus $X\cdot X=o(R^2)$, $|\Re H|/Q\to1$, and all root moduli
+are $o(Q)$. Pass to a subsequence with $\Re H/Q$ convergent.
+The chart estimate in Proposition~\ref{prop:tilt} and the exponential
+comparison on the two paths exclude $d_3\ne0$. Put
+$K=T\cup(\overline D_1\cap\overline D_2)$. Any limit of points of
+$K$ with $v<0$ belongs to $M$. To see this, $\min_K v\ge-D$,
+and uniformly on $K$,
+\[
+       (v(y)-v(w))/Q=-2\varepsilon(y_3-w_3)+o(1).
+\]
+Every maximizer of $\varepsilon y_3$ on $K$ lies on $T$.
+
+Choose a smooth cutoff $\psi$ equal to one near $E_*$, supported in
+the extension collar. Use the Green formula in the previous proof
+for the two face terms with factor $\psi$. The new volume density is
+\[
+                2\nabla\psi\cdot\nabla E+E\Delta\psi .
+\]
+It vanishes in a fixed neighborhood of $E_*$. The remaining surface
+densities vanish there as well. All remaining supports are in $K$.
+If $M\subset E_0$, eventually $v\ge0$ on these supports.
+The surface integral bound $O(Q^{-1/2})$ used above holds also in
+volume charts by integration in one coordinate with derivative
+of $u$ or $v$ of size at least $cQ$. This contradicts
+$\log |p(X)|=o(\log Q)$ and proves the last claim.
+
+For the general case use $D=O(Q^{1/3}(\log Q)^{4/3})$.
+If $|X\cdot X|/R$ is unbounded, the large-ratio argument of
+Proposition~\ref{prop:edge-support} applies to the original layers.
+In particular, when $u/R\to+\infty$ it gives
+$b\ge-D/(2\sqrt u)=-o(1)$ using this stronger bound on $D$.
+We are left with $|X\cdot X|=O(R)$. On all of $K$ we have
+$b\ge-C\sqrt D$ by \eqref{eq:edge-min}, since that estimate was
+proved before imposing the growth bound on $D_E$, and $D_E\le D$.
+
+We improve the estimate on the remaining supports.
+All their points with $v<0$ stay uniformly away from
+$E_0$, since any limiting edge point would lie in $E_*$. Near
+any possible limit we can work in fixed smooth two-dimensional
+charts in $K$. On an original face use the face itself, even
+at a hidden intersection. In the volume transition region use
+parallel interior slices of the smooth face, or interior disks.
+Here the cutoff is supported only in local transverse wedges.
+Away from the edge the wedge has at most one bounding face locally.
+We take smaller charts inside larger ones so all the points under
+consideration admit parameter disks of a uniform radius.
+
+In these coordinates first and second derivatives of $u,v$ are
+$O(Q)$. Where $v<0$, the lower bound $v\ge-D$ in the full chart
+gives $|\nabla v|\le C\sqrt{QD}$ by taking a step of length
+$\sqrt{D/Q}$ along the direction of steepest descent.
+Thus $|\nabla u|\ge cQ$, since the two scaled ambient gradients
+approach independent vectors and the chart has dimension two.
+At any such point in the smaller charts we must have $u>0$.
+Otherwise follow a straight coordinate segment decreasing $u$ at
+speed at least $cQ/2$ for a fixed short length. The sign $v<0$
+persists by cut avoidance as $u$ becomes strictly negative.
+At the end $u\le-c'Q$, whence $b^2\ge c'Q$, contradicting
+$b\ge-C\sqrt D$ with $b<0$.
+
+Now take a still smaller chart and start with $v=-V_0<0$.
+Follow the same descent direction for length
+$c_0 V_0/\sqrt{QD}$. For sufficiently small fixed $c_0$, Taylor's
+formula and $V_0\le D$ keep $v$ negative. The endpoint has $u>0$
+by the preceding argument. Consequently at the start
+\[
+     u\ge c V_0\sqrt{Q/D},\qquad
+     b^2=\frac{V_0^2}{2(|Z_y|+u)}\le C D^{3/2}Q^{-1/2}.
+\]
+All bounds are uniform by compactness. Thus $b\ge-C\log Q$
+on the remaining supports.
+
+For integration by parts one may split the remaining densities near
+$E_0$ and away from it. Near $E_0$ their supports stay away from
+$M$, so $v>0$ there for large $Q$ and the absolute integral is
+$O_k(Q^{-1/2})$. Away from $E_0$ use the same tangential and
+interior primitives as in Proposition~\ref{prop:edge-support}.
+Their estimates need the bound on $b$ only on the supports of the
+densities and their derivatives. Taking a sufficiently large fixed
+number of steps gives $O_k(Q^{-1})$ on this part. The resulting
+bound contradicts $\log|p(X)|=o(\log Q)$.
+\end{proof}
+
+\paragraph{A larger edge error.}
+Use the two-ball construction at the end of
+Section~\ref{sec:edge-support}, replacing the term subtracted from
+$\sqrt{a^2-z^2}$ by
+\[
+           \lambda z(1-z^2)^{\alpha/2-1},
+                   \qquad 1/3<\alpha<1 .
+\]
+Use the branch positive at zero for the power. The graph still
+passes through the prescribed point and is a small local perturbation
+for small positive $\lambda$. Now
+$L=\lambda q(1+q^2)^{\alpha/2-1}$ is bounded and tends to zero.
+The real part of $Z_y$ stays positive by the same formula.
+The unique point of $M$ is the origin, on the analytic crossing
+of the two spheres. Since $D_Q\sim 2\lambda Q^\alpha$, with the
+leading order already attained at the origin, both growth hypotheses
+of Proposition~\ref{prop:edge-support} fail. The last assertion of
+Proposition~\ref{prop:analytic-collar} applies.
+
+\newpage
+\begin{corollary}\label{cor:analytic-cap}
+Keep the hypotheses of Proposition~\ref{prop:analytic-collar},
+with $D_Q=o(Q)$ in place of its growth bound. At points of
+$M\setminus E_0$ suppose that each original wall contributing a
+hidden face there is real analytic locally. Then the same
+conclusion holds, with no restriction on the size of $M\setminus E_0$.
+\end{corollary}
+
+\begin{proof}
+Use the reduction in Proposition~\ref{prop:analytic-collar} to
+$X\cdot X=o(Q^2)$ and $d_3=0$, including the common analytic
+extension across $E_*$. Take
+\[
+ L=C\sqrt{Q+|X\cdot X|},\qquad n=\lfloor c_k Q/L\rfloor ,
+\]
+where $C\ge1$ is fixed large enough that $|\sqrt{Z_y}|\le L$ on
+$K$, and $c_k>0$ will be fixed sufficiently small. Then $n\to\infty$
+and uniformly on $K$,
+\[
+                         (-b)_+=o(n).
+\]
+Indeed if $|X\cdot X|=O(Q)$, \eqref{eq:edge-min} gives
+$(-b)_+=O(\sqrt D)=o(\sqrt Q)$. Otherwise take a subsequence on
+which $|X\cdot X|/Q\to\infty$. If $v<0$ somewhere on $K$, then
+$v=O(Q)$ throughout $K$, since its oscillation is $O(Q)$ and
+$v\ge-D$. Hence $|u|\ge cL^2$ everywhere. The negative sign would
+rule out negative $v$ on $T$ by the component argument above,
+and hence on $K$ by affinity. For the positive sign
+$(-b)_+\le CD/L=o(n)$. These alternatives exhaust subsequences.
+
+Use the same collar reduction, now with cutoffs depending on $n$.
+All cutoff supports and regions where the cutoffs equal one can
+be kept in fixed nested neighborhoods. Derivatives of order $j$
+through $n+2$ are bounded by $C(Cn)^j$. For a pair of concentric
+balls convolve the indicator of an intermediate ball with $n+2$
+smooth probability kernels of radius $\epsilon/(n+2)$, where
+$\epsilon$ is less than both margins. Put each derivative on a
+different kernel and use its first derivative bound in $L^1$.
+For a finite cover use the products $\chi_j\prod_{i<j}(1-\chi_i)$.
+The same bounds hold in fixed analytic coordinates. Indeed the
+chain rule in order $j$ costs at most
+\[
+ C^j j!\sum_{l=1}^j \binom{j-1}{l-1}(Cn)^l/l!
+                       \le (C'n)^j,\qquad 1\le j\le n+2 .
+\]
+This follows by expanding the inner Taylor series in the outer
+Taylor polynomial and counting compositions of $j$.
+
+Away from a fixed neighborhood of $M$ we have $v\ge cQ$
+for large $Q$, by the uniform formula for differences of $v$ and
+$D=o(Q)$. Thus $b\ge cQ/(2L)$. Even for the volume transition
+density, which is $O(n^2)$, the absolute integral is
+$O_k(Q^{-1/2})$ by the chart estimate and the exponential decay
+$\exp(-ckQ/(2L))$. This also handles all terms near edges outside
+the smaller collar if their supports stay away from $M$.
+
+
+The remaining supports can be treated in finitely many analytic
+charts away from all edges. Indeed a fixed neighborhood of $E_*$
+was removed. Near the remaining part of $M$ the surface densities
+are analytic by analytic Dirichlet regularity, and the volume term
+uses the analytic extension in a wedge. At an ordinary face in a
+volume chart take a tangential coordinate continued into the
+interior. Select a coordinate $s$ as in
+Proposition~\ref{prop:edge-support}, with $|\partial_s Z_y|\ge cQ$.
+In a fixed complex neighborhood of a smaller chart,
+$|1/\partial_s Z_y|\le C/Q$ by uniform analyticity of the scaled
+derivative. Use the cutoffs just constructed to split the terms
+among these charts. The starting density $f_0$, including all
+cutoffs and Jacobians, has $s$ derivatives through order $n$
+bounded by $Cn^2(Cn)^j$ in order $j$. For the recurrence
+\[
+       f_{l+1}=-\partial_s(f_l/\partial_s Z_y)
+\]
+we obtain $|\partial_s^j f_l|\le C n^2(C_1n)^j(C_2n/Q)^l$
+when $j+l\le n$. In the product rule, $h$ derivatives on the
+reciprocal cost $C^{h+1}h!/Q$. The sum is bounded using
+$\binom{j+1}{h}h!\le n^h$ and $C_1>2C$, followed by a sufficiently
+large $C_2$.
+
+Use the primitives $P_l$ from Proposition~\ref{prop:edge-support}.
+For a polynomial in the root variable take the sum of the absolute
+coefficients weighted by the corresponding powers of $L$.
+Differentiation on degrees at most $n$ has norm at most $n/L$.
+Choose $c_k$ so that $n/L\le k/2$. The inverse of
+$\partial+ik$ on these polynomials then has norm at most $2/k$
+by a finite geometric series. Since multiplication by twice the
+root costs $2L$, the polynomial in $P_n$ has norm at most
+$(4/k)^n L^{n-1}$. Integration by parts $n$ times without boundary
+terms therefore gives the bound
+\[
+             C n^2 L^{-1}(C_k n L/Q)^n e^{o(n)} .
+\]
+Choosing $c_k$ smaller if necessary makes this $O_k(Q^{-1/2})$,
+as $L\ge\sqrt Q$. Each choice of cutoffs gives an exact identity
+before estimation. The resulting decay contradicts
+$\log|p(X)|=o(\log Q)$.
+\end{proof}

@@ -1,0 +1,103 @@
+\subsection{Continuation through the highest plane}\label{sec:lowered}
+
+Use $T=K_0$ from Section~\ref{sec:hidden}, retaining every intersection.
+Choose coordinates so that $T\subset\{z\le0\}$ and put
+$M=T\cap\{z=0\}$. A constant phase due to translation may be
+removed from both fields. We work at any $k>0$.
+
+\begin{proposition}\label{prop:lowered}
+Suppose that each point of $M\cap\partial G$ is a transverse
+crossing satisfying the local graph condition of
+Section~\ref{sec:analytic-collar}. At $m\in M\setminus\partial G$
+assume local analyticity of each wall through $m$ for which the
+open upper half-ball is on its exterior side.
+No transversality is required below the plane.
+
+If the data agree, the field $W$ of Section~\ref{sec:hidden} on
+$z>0$ has a representation $p-\Phi_k*\mu$ with a smooth compact
+source supported in $z\le-\delta$ for some $\delta>0$. Put
+\[
+   F=p-\Phi_k*\mu,\quad \Phi_k(x)=e^{ik|x|}/(4\pi|x|),\qquad
+   X=(A,s+iq),\quad A\in\mathbb R^2,\quad s\ge0,\quad q\in\mathbb R .
+\]
+Using principal roots, the set of $(A,s,q)$ with
+$F(X)=F(\overline X)=0$ is compact.
+
+Consequently the data differ if one smooth wall curve based
+at an exposed point in the plane, or on either wall at a point of
+$M\cap\partial G$, has the Taylor series of a real analytic germ
+$(h(z),z)$ with $h$ even and $h(iq)$ admitting analytic
+continuation along $0\le q<\infty$. There is no cut avoidance
+condition on the original $T$.
+\end{proposition}
+
+\begin{proof}
+Assume equality. Recall that $W=U_1+U_2-U_G$ uses the three
+zero extensions, solves the equation off $T$, and equals the
+other physical field near an exposed point. We continue $W$
+from above across the plane. Near $m\in M\setminus\partial G$
+we have $U_G=0$, and the walls present there lie locally in $T$.
+The open upper half-ball therefore lies on just one side of each.
+Use zero on an interior side and analytic Dirichlet regularity on
+an exterior side. Walls absent at $m$ cause no difficulty.
+
+At $m\in M\cap\partial G$ both walls are present. The local double
+exterior wedge lies in $G$. The local argument at the start of
+the proof of Proposition~\ref{prop:analytic-collar} gives a single
+analytic solution $E$ extending both exterior fields and vanishing
+on both walls. That argument uses only the crossing at hand.
+The closed intersection of the solids is contained in $z\le0$
+since its boundary is a subset of $T$. On the upper half-ball
+$W=E+E-E$ in the double exterior and $W=E$ in the regions exterior
+to just one obstacle. Continuity gives $W=E$ throughout this
+half-ball. Thus the continued field has both zero traces.
+
+Balls centered on the plane agree on overlaps by continuation
+from above. Off $M$ use the existing solution. Taking a large disk
+in the plane and using compactness gives a uniform strip over that
+disk. Outside a smaller concentric disk already containing the
+horizontal projection of $T$ in its interior, the strip agrees
+with the existing field by continuation along vertical segments.
+We obtain a solution $\widetilde W$ on
+$\{z>-3\delta\}\cup\{|x|>R\}$ for a large $R$ and small $\delta>0$.
+Take a smooth cutoff $\chi$ zero near the compact complement
+and one outside a slightly larger compact neighborhood contained
+in $z<-\delta$. Then $\mu=(\Delta+k^2)(\chi\widetilde W)$ has the
+asserted support. Extending by zero in the cutoff region, we have
+$\chi\widetilde W=p-\Phi_k*\mu$ by whole-space outgoing uniqueness.
+
+Take $q\ge0$ by reflection. For $y=(v,t)$ on the new support,
+$Z_y=(X-y)^2$ has $\Im Z_y=2q(s-t)\ge2\delta q$ and is positive
+at $q=0$. The simultaneous zero set is closed. Suppose
+$L=|A|+s+q\to\infty$ on it. If $|X\cdot X|\ge cL^2$ on a
+subsequence, the first-quadrant roots have moduli at least $c'L$
+and differ by $O(1)$ by division by their sum. As in
+Proposition~\ref{prop:tilt}, the product of the two potentials
+has modulus $O_k(L^{-2})$, whereas the incident product has
+modulus one. Otherwise $X\cdot X=o(L^2)$, so $q$ is comparable
+to $L$ and $s=o(L)$. All roots have moduli $o(q)$ and at least
+$\sqrt{2\delta q}$. For $d_3\ne0$ the growing incident exponential
+on one path exceeds $\exp(o(q))$. For $d_3=0$ the first potential
+is $O(q^{-1/2})$ while the incident modulus is one.
+
+Finally the continued field vanishes on the stated wall at the
+base point and in a relative neighborhood there. Matching Taylor
+series gives a zero germ on the analytic curve. Since $h(iq)$
+is real by evenness and continuation, both reflected paths give
+zeros for all $q$, contradicting compactness.
+\end{proof}
+
+For instance take the solids
+\[
+      (x_1+1)^2+x_2^2+z^2/4<1,\qquad
+                  x_1^2+x_2^2+(z+1)^2<1 .
+\]
+Their union is star-shaped about a common interior point, so the
+common exterior is connected. The only point of $M$ is the origin,
+a transverse crossing. The first wall at $x_2=0$ gives
+$h_1(iq)=-1+\sqrt{1+q^2/4}$, strictly between zero and $q$ for
+$q>0$. The original cut disk contains the crossing at every
+positive height, and the initial germ itself is on the edge.
+Small smooth convex perturbations away from the origin preserving
+the strict height bound on the rest of the second wall are allowed.
+

@@ -1,0 +1,4 @@
+'InverseScattering.RulingSeparation.null_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.RulingSeparation.on_quadric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.RulingSeparation.separates_centers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.RulingSeparation.prefix_margin' depends on axioms: [propext, Classical.choice, Quot.sound]

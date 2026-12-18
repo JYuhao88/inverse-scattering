@@ -1,0 +1,20 @@
+Source HEAD f25306b2657aaafd714737b93e3ab6bff9fd50fd plus the synchronized working tree
+VM-208-8-tencentos
+Wed Dec 16 18:56:53 UTC 2026
+python experiments/optical_pair.py
+verified angular eigenvalue 0 in (333/500,6661/10000)
+verified angular eigenvalue 1 in (489/2000,1223/5000)
+verified angular eigenvalue 2 in (47/1250,377/10000)
+verified covariance
+verified angular residual
+verified large argument
+verified uniform sphere minorant
+verified weighted sphere minorant
+verified middle argument
+verified initial energy
+verified ordinary operator
+verified weighted operator
+verified capacity > 147/250
+angular boxes by depth [0, 43, 165, 315, 196, 231, 100, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+joint boxes by depth [0, 4, 19, 65, 182, 691, 2398, 2670, 3263, 4139, 4512, 2624, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+total 20567 energy <= 2029/1250 capacity > 77/125

@@ -1,0 +1,17 @@
+Source HEAD f25306b2657aaafd714737b93e3ab6bff9fd50fd plus the synchronized working tree
+VM-208-8-tencentos
+Tue Dec 15 21:07:06 UTC 2026
+python experiments/optical_spread.py
+verified angular eigenvalue 0 in (333/500,6661/10000)
+verified angular eigenvalue 1 in (489/2000,1223/5000)
+verified angular eigenvalue 2 in (47/1250,377/10000)
+verified covariance
+verified angular residual
+verified large argument
+verified uniform sphere minorant
+verified weighted sphere minorant
+verified middle argument
+verified initial energy
+verified ordinary operator
+verified weighted operator
+verified capacity > 147/250

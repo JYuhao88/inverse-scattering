@@ -1,0 +1,11 @@
+Source HEAD f25306b2657aaafd714737b93e3ab6bff9fd50fd plus the synchronized working tree
+VM-208-8-tencentos
+Tue Dec 15 16:00:22 UTC 2026
+lake env bash -ec 'lake build InverseScattering.RadiationTree && lake env lean experiments/devcloud/20261215T155919Z-7f8d8eda/RadiationTreeAudit.lean'
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [502/502] Built InverseScattering.RadiationTree (1.2s)
+Build completed successfully (502 jobs).
+'InverseScattering.RadiationTree.collect_succ' depends on axioms: [propext, Quot.sound]
+'InverseScattering.RadiationTree.sound' depends on axioms: [propext, Quot.sound]
+'InverseScattering.RadiationTree.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.RadiationTree.at_spectral_depth' depends on axioms: [propext, Classical.choice, Quot.sound]

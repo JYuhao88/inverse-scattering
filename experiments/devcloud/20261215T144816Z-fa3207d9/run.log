@@ -1,0 +1,10 @@
+Source HEAD f25306b2657aaafd714737b93e3ab6bff9fd50fd plus the synchronized working tree
+VM-208-8-tencentos
+Tue Dec 15 14:48:38 UTC 2026
+python experiments/certify_angular_rank.py
+First spherical Bessel roots, angular and radial tails, trace cap OK
+W = 21/10 heat gap below 6/25 sector energy above 9/50
+sector chord 841/1000 exceeds 21/25
+W = 103/50 heat gap below 41/200 sector energy above 41/200
+sector chord 12333/14000 exceeds 1751/2000
+Both strict rank and index tests OK

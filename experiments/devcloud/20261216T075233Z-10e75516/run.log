@@ -1,0 +1,10 @@
+Source HEAD f25306b2657aaafd714737b93e3ab6bff9fd50fd plus the synchronized working tree
+VM-208-8-tencentos
+Wed Dec 16 07:53:05 UTC 2026
+lake build InverseScattering.PhaseSampling
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+⚠ [863/863] Built InverseScattering.PhaseSampling (14s)
+warning: InverseScattering/PhaseSampling.lean:3:0: 'Mathlib.Data.Complex.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Complex.Basic
+Build completed successfully (863 jobs).

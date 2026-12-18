@@ -1,0 +1,3 @@
+'InverseScattering.AxialTransform.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.AxialTransform.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.AxialTransform.recover' depends on axioms: [propext]

@@ -1,0 +1,3 @@
+import InverseScattering.ChamberGround
+#print axioms InverseScattering.ChamberGround.weight
+#print axioms InverseScattering.ChamberGround.absoluteProbe

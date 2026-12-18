@@ -1,0 +1,143 @@
+\subsection{Tilted support and the limiting angle}\label{sec:tilt}
+
+We give a version of Proposition~\ref{prop:critical} that also applies
+to layers on portions of several walls. Let $T$ be the union of
+finitely many compact subsets of smooth surfaces. Let $V$ be a sum
+of outgoing single layers at frequency $k$ with bounded densities on
+these subsets, counted separately. Put $p(x)=e^{ikd\cdot x}$.
+Use the same coordinates as above.
+Take a real analytic germ $\gamma(z)=(h_1(z),h_2(z),z)$ and a sign
+$\varepsilon=\pm1$. Put
+\[
+ X(q)=\gamma(i\varepsilon q)=(H(q),i\varepsilon q),\qquad
+ Z_y(q)=(X(q)-y)\cdot(X(q)-y).
+\]
+Assume analytic continuation of $X$ along $q\ge0$ with
+$Z_y(q)\notin(-\infty,0]$ there for every $y\in T$. For even $h$
+it suffices that the real $H(q)$ stay at distance greater than $q$
+from $\{v:(v,0)\in T\}$. The empty section imposes no restriction.
+
+\begin{proposition}\label{prop:tilt}
+Under this access condition the germ of $(p-V)\circ\gamma$ is
+nonzero for every $k>0$ and every real incident unit vector $d$
+in either of the following cases.
+\begin{enumerate}
+\item For some $0\le\phi<\pi/2$ and $b,A\in\mathbb R$,
+\[
+ \beta_y=b-v_1-i\varepsilon s,\qquad
+ \Re(e^{-i\phi}\beta_y)\ge0\quad(y\in T),\qquad
+ 2A+v_2^2>0\quad(y\in T,\ \beta_y=0).
+\]
+For a sequence $Q\to\infty$, $X$ continues from $Q$ along
+$q=Qe^{i\theta}$, $0\le\theta\le\pi/2-\phi$, with
+\[
+ H_1=q+b+A/q+O(\delta_Q/Q),\qquad H_2=O(\delta_Q),
+ \qquad Q^{-1}\le\delta_Q=o(Q^{-1/2}\log Q)
+\]
+uniformly on these arcs.
+\item For some sequence $Q\to\infty$,
+$|\Im H(Q)|=o(\log Q)$ and $\Im Z_y(Q)\ge0$ for all $y\in T$.
+In particular, real $H(Q)$ and $-\varepsilon s\ge0$ on $T$
+suffice. There is no growth assumption on $\Re H(Q)$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+If the germ vanishes, $p(X)=V(X)$ along the real $q$ axis by
+continuation with principal roots. The same equality holds on the
+reflected path $\overline{X(q)}$, and also along the corresponding
+reflections of any further paths on which all the roots continue.
+Indeed these paths start on the same complexified real curve, and
+one continues the original identity separately on them. The roots
+on paired paths are conjugate. The outgoing kernel, incident wave
+and density in the identity are unchanged.
+
+In the first case set $\alpha=\theta+\phi$. On the arc,
+\[
+ Z_y=2q\beta_y+D_y+O(\delta_Q),\qquad
+ D_y=2A+(b-v_1)^2+v_2^2+s^2 .
+\]
+The same error bound holds after one source derivative. Stop at
+$\cos\alpha=M\delta_Q$ with $M$ a sufficiently large fixed constant.
+Near $\beta_y=0$ on $T$, compactness gives $D_y\ge c>0$, so
+$\Re(e^{-i\alpha} Z_y)\ge cM\delta_Q-C\delta_Q>0$ up to the stop.
+On the rest of $T$, $|\beta_y|$ is bounded below, hence
+\[
+       |\arg(e^{-i\alpha}Z_y)|\le\pi/2+C/Q .
+\]
+Thus $r_y=e^{i\alpha/2}\sqrt{e^{-i\alpha}Z_y}$ with the principal
+inner root continues the required branch. At $\theta=0$ it has
+positive real part since $\phi<\pi/2$ is fixed. The choices are
+locally uniform in the sources for each such path.
+
+Throughout the arc $\int |r_y|^{-1}\,dS_y=O(Q^{-1/2})$ on each
+source set. The real and imaginary parts of $e^{-i\phi}\beta_y$
+have orthonormal ambient gradients. As in the preceding proof,
+one of them gives a surface coordinate on each of finitely many
+small rectangles. The corresponding component of $e^{-i\alpha}Z_y$
+then has derivative $2Q+O(1)$ in that coordinate. Integrate the
+absolute value of this component to the power $-1/2$ on the whole
+rectangle to bound the integral on the subset.
+
+Since $|r_y|=O(\sqrt Q)$, the layer is bounded by
+$O(Q^{-1/2}\exp(C_k\sqrt Q))$ on either path. If $d_3\ne0$ the
+incident modulus grows at least as $\exp(c_k Q)$ on one of the two
+paths at the start of the arc. If $d_3=0$ and $d_1\ne0$, the same
+holds at a fixed interior angle. For $d_3=d_1=0$ use the original
+path at the stop. There $-C_M\delta_Q\le\arg r_y<\pi$, so
+$\Im r_y\ge-C'_M\sqrt Q\,\delta_Q$. The layer is
+$O(Q^{-1/2+o(1)})$ while the incident modulus tends to one.
+
+In the second case all principal roots $r_y$ at $Q$ are in the
+closed first quadrant. Let $R=Q+|\Re H(Q)|$. If
+$|X(Q)\cdot X(Q)|\ge c R^2$ on a subsequence for some $c>0$,
+then $|r_y|\ge c'R$ and
+\[
+        |r_y-r_{y'}|=\frac{|Z_y-Z_{y'}|}{|r_y+r_{y'}|}=O(1)
+        \qquad (y,y'\in T).
+\]
+The product of the two layer values at $X(Q)$ and its reflection
+is $O_k(R^{-2})$ in modulus. Indeed, the exponential factor in
+the double integral has modulus $\exp(k(\Im r_{y'}-\Im r_y))$.
+The corresponding incident product has modulus one.
+
+Otherwise $X(Q)\cdot X(Q)=o(R^2)$, so $|\Re H(Q)|/Q\to1$ and
+$|Z_y(Q)|=o(Q^2)$ uniformly. After passage to a subsequence fix
+the limit $a$ of $\Re H(Q)/Q$. Use $s$ and $v\cdot a$ as
+alternative chart coordinates, as in the first case.
+The appropriate imaginary or real component of $Z_y(Q)$ has
+derivative of magnitude at least $Q$ in the selected coordinate
+for large $Q$. Its range has length $O(Q)$, even if its center is
+large. The integral of $|t|^{-1/2}$ over any such interval is
+$O(\sqrt Q)$. This gives the same $O(Q^{-1/2})$ integral bound.
+When $d_3\ne0$, growth of the incident wave on one path contradicts
+the layer bound $\exp(o(Q))$. When $d_3=0$, the original layer
+is $O(Q^{-1/2})$ by the nonnegative imaginary parts of the roots,
+whereas $\log|p(X)|=o(\log Q)$.
+\end{proof}
+
+For the full wall of a fixed obstacle with the base point in its
+exterior, the compact frequency and finite derivative conclusion of
+Proposition~\ref{prop:critical} follows by the same finite subcover.
+For instance take $H_1=b+\sqrt{q^2+a^2}$, $a>0$, and
+$h_2(z)=\lambda z/(a^2-z^2)$ with $\lambda$ real and nonzero.
+With $v_1\le b$ and $|\lambda|<2a^2$ one has $\Re Z_y>0$ on the
+real axis, since $|\Im H_2|\le|\lambda|/(2a)<a$. Case 1 applies
+with $\phi=0$ despite the odd second component.
+
+There is also a direct application with $T=K_0$ from
+Section~\ref{sec:hidden}. No transversality hypothesis is needed.
+If the data agreed, form $W$ as there, with $k$ in place of $2$.
+The finite measure $\mu=(\Delta+k^2)W$ has bounded density with
+respect to the sum of the two wall area measures. Indeed, for
+tests supported in a small ball of radius $R$, the volume of the
+cutoff tube inside the ball is at most $C R^2\epsilon$ for
+$0<\epsilon<R$, by uniform local graph charts on the two walls.
+The same integration by parts, followed by $\epsilon\downarrow0$
+at fixed test, gives $|\mu|(B_R)\le C R^2$ by duality. Covering
+subsets of $K_0$ by balls now gives domination by a constant times
+two-dimensional Hausdorff measure there. Thus $W=p-V$ with the
+required bounded densities. At an exposed point $W$ is analytic
+and vanishes along the wall. Even a smooth wall curve with the
+same Taylor series as $\gamma$ would give zero germ on $\gamma$,
+contradicting Proposition~\ref{prop:tilt}.

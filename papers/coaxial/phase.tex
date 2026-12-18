@@ -1,0 +1,213 @@
+\section{A phase test on long strips}\label{sec:phase}
+
+A comparison can stay a positive distance from the minimum after
+switching sides. For this situation we use two fixed angular modes.
+The key point is that a field of small complex growth in two variables
+cannot follow the incident phase across a sufficiently narrow real
+strip. The strip can be traversed with reversals in either coordinate.
+
+\begin{lemma}\label{lem:phase}
+Fix $q_0\in\mathbb R$, $r>0$, $h>1/2$, $C>0$ and real $\lambda\ne0$.
+For arbitrarily large $L$ suppose $G_L$ is holomorphic on
+\[
+ |q-q_0|<r,\qquad |y-3L/2|<hL,\qquad
+ |G_L|\le C\exp(C\sqrt L)
+\]
+where the last inequality is the bound on this bidisk.
+There is a fixed $\delta>0$ such that, for all sufficiently large
+such $L$, no continuous real path in
+\[
+ |q-q_0|\le\delta,\qquad L\le y\le 2L
+\]
+joins the bottom to the top while satisfying
+$|G_L(q,y)-e^{i\lambda y}|\le 1/8$.
+\end{lemma}
+
+\begin{proof}
+If this fails, take $L\to\infty$ with paths in widths
+$\delta_L\to0$, $\delta_L>0$. Choose $1/2<h'<h$ and use
+Taylor coefficients at the center with Cauchy radii $r/2,h'L$.
+On $|q-q_0|\le2\delta_L$, $L\le y\le2L$, the two ratios are
+$\rho_L=4\delta_L/r\to0$ and $\sigma=1/(2h')<1$. Truncation at
+respective degrees
+\[
+ m=\left\lceil K\sqrt L/\log(1/\rho_L)\right\rceil,\qquad
+ n=\left\lceil K\sqrt L/\log(1/\sigma)\right\rceil
+\]
+has error at most
+$C e^{C\sqrt L}(\rho_L^{m+1}+\sigma^{n+1})/
+ ((1-\rho_L)(1-\sigma))$. Fix $K>C+1$. Thus $m=o(\sqrt L)$,
+$n=O(\sqrt L)$ and the polynomial $P$ has error less than $1/16$
+eventually.
+
+Keep a subpath meeting the bottom and top only at its ends.
+By uniform continuity, approximate it by a polygonal path in
+$|q-q_0|<2\delta_L$ with the same ends and with
+$|P-e^{i\lambda y}|<1/3$. Subdivision at intersections and deletion
+of loops give a simple polygonal arc in this set (overlapping edges
+can first be split at their endpoints). Close it by horizontal
+segments and the left side $q=q_0-2\delta_L$ of the enlarged
+rectangle. This is a Jordan polygon.
+
+We can perturb the coefficients arbitrarily little so that $P=A+iB$
+has only regular real zeros in the polygon, none on the three closing
+segments, and a nonzero resultant in $y$ of $A,B$ with degrees padded
+to $n$. Indeed the last condition is open dense by polynomial
+dependence and the example $A=y^n$, $B=1$. Then use a small constant
+translation avoiding the images of the segments and the critical
+values, by Sard's theorem. Keep $|P-e^{i\lambda y}|<1/2$ on the arc.
+
+Here is a count including possible coincident projections.
+The determinant of the map
+\[
+ (U,V)\longmapsto UA+VB,\quad
+ \deg_y U,\deg_y V<n,\qquad \deg_y(UA+VB)<2n
+\]
+in monomial bases is the resultant up to sign, of degree at most
+$2mn$ in $q$. At any fixed $q$ with $j$ distinct common real roots
+in the polygon the image vanishes at these roots. Both polynomials
+cannot vanish identically there by regularity. Thus $j\le n$ and
+evaluation gives $j$ independent linear constraints. A constant
+row transformation makes at least $j$ rows vanish at this $q$,
+so the determinant vanishes to order at least $j$. The total number
+of zeros inside is at most $2mn$.
+
+Each regular zero contributes index $1$ or $-1$ to the boundary
+winding, as follows by removing small circles and integrating
+$\operatorname{Im}(dP/P)$ on the remainder. On a straight closing
+segment the absolute net argument change is at most $\pi$ times
+the corresponding degree, by factoring the univariate polynomial.
+On the arc it is $|\lambda|L+O(1)$ since $P e^{-i\lambda y}$ stays
+in a disk about one of radius $1/2$. Consequently
+\[
+             |\lambda|L\le 4\pi mn+\pi(2m+n)+O(1)=o(L),
+\]
+a contradiction.
+\end{proof}
+
+\begin{theorem}\label{thm:phase}
+Take the physical band of $D$, the accessible Taylor data of $C$,
+and $F,H,J,x,l,X,Y$ as in Theorem~\ref{thm:angle}. Assume $F>0$
+is real analytic on $[0,b)$, and $x$ decreases strictly to its
+minimum $a$ of order $n$ at $Q\in(0,b)$, then increases strictly
+to $+\infty$. Assume
+\[
+      X\ge a,\qquad l(q)>-a,\qquad Y(s)>-a
+\]
+throughout, with $n/\gcd(n,j)$ odd at every contact of $X$ with
+$a$ of order $j$. The last two inequalities are automatic for
+$a\ge0$. No monotonicity of $l$ is required.
+
+Suppose that for $L_i\to\infty$ there are compact parameter
+intervals $I_i$ on which $Y$ traverses $[L_i,2L_i]$, staying
+in it, and
+\[
+               \sup_{s\in I_i}|X(s)-\xi|\longrightarrow0
+               \qquad\text{for some finite }\xi .
+\]
+Then the data differ for every one incident direction.
+In particular this holds if $Y\to\infty$ and $X$ has a finite limit.
+\end{theorem}
+
+\begin{proof}
+Assume agreement and orient the axis as in Theorem~\ref{thm:angle}.
+Use only $m=0,1$. We explain the low ordinate extension since $l$
+may now dip below $E$. On a fixed compact comparison prefix, the
+two real inverses with the primary ray attached require only a
+compact reference prefix. Both $l$ and $Y$ exceed $a$ by the
+positive height gap off the origin and by their initial values.
+Choose a regular level $r$ of the descent with
+\[
+         |a|<r<\min(E,\min l,\min Y)
+\]
+on these prefixes. Use only the interior of the initial descent
+in the donor square construction of Proposition~\ref{prop:strip}.
+With $D$ as donor this gives the extended
+primary square $[r,B]^2$ for arbitrarily large $B$, with finitely
+many signed odd roots below $E$. The construction uses just the two
+local zero graphs and the characteristic equation, so it applies with
+$c_m$ in place of $c$. Use the line $x=E$, $y\ge r$ as initial data.
+Resolve contacts of $l$ with vertical root centers by odd changes in
+$q$ as in that proof. Now the entire strip with bottom $r$ is
+available by \eqref{eq:lift-strip}, since the graph is above $r$
+and $x+r\ge a+r>0$. A finite top above the graph suffices at each
+step. The high germs agree on common prefixes by uniqueness,
+including for a lower choice of $r$.
+
+Follow the zeros as in Theorem~\ref{thm:return}, starting on the
+primary ray. The extra odd changes multiply the order of $x-a$
+by an odd number, preserving the condition on $n/\gcd(n,j)$ and
+the switch rule. Interior and vertical odd roots require at most
+further odd substitutions. Thus both zero identities hold on the
+same continuous lift. In the high strips in the statement the
+horizontal lifts converge uniformly, on a subsequence, to one
+point of this ordered path. Indeed if $\xi>a$ each interval stays
+on one determination eventually, and if $\xi=a$ both inverses
+approach $Q$. For this bounded part of the lift one uses a single
+fixed choice of the low charts. Indeed, the relevant inverse images
+belong to a fixed compact reference prefix. Choose the low cutoff
+first on that prefix. If a preceding excursion requires a lower
+cutoff on a longer prefix, restrict the second construction to the
+fixed prefix and take a common odd root refinement. The initial
+line data and the zero graph agree there, so uniqueness on the
+successive strips gives the same high germ. Thus the earlier
+excursions impose no uniform complex radius requirement on the
+charts used outside this prefix.
+
+Write $q$ locally for the resulting real analytic coordinate,
+including any root change or ray chart, and $x=x(q)$. For each
+fixed mode the scattered part $S_m$ satisfies the bound in
+Lemma~\ref{lem:phase} with $h=3/5$ on a fixed complex $q$ disk
+about the limiting point. Indeed the $y$ disk lies for large $L$
+inside the sector of Lemma~\ref{lem:sector} since
+$\arcsin((3/5)/(3/2))<\pi/6$. The primary estimate on the starting
+vertical line is unchanged by the unit angular weight. For the last
+chart allow a short complex horizontal segment starting at its real
+center. The bottom data extend on a fixed disk by analyticity,
+$x'$ and $c_m$ stay bounded, and the same ordered double integrals
+converge there with the same growth bound. This proves joint
+holomorphy with uniform constants. For $d_z>0$ this bound on the
+real path already contradicts the incident lower bound of
+Theorem~\ref{thm:angle}.
+
+For $d_z=0$ choose the incident azimuth as origin and set
+$\beta=x+y$. Use $w=\sqrt{\beta}f_0(\beta)$ as in that theorem.
+For real $\beta\ge1$ the energy estimate there gives upper and
+strictly positive lower bounds on $|w-iw'|$, since $w$ is real.
+Moreover
+\[
+ \frac{d}{d\beta}\big[e^{-i\beta}(w-iw')\big]
+       =\frac{i e^{-i\beta}w}{4\beta^2}.
+\]
+It follows that $w-iw'=c_* e^{i\beta}+O(1/\beta)$ with $c_*\ne0$.
+The weighted incident coefficients satisfy
+\[
+ \sqrt2(P_0+P_1)=w-iw'+\frac{iw}{2\beta}.
+\]
+At simultaneous zeros the holomorphic function
+\[
+             G=-\frac{\sqrt2}{c_*}e^{-ix(q)}(S_0+S_1)
+\]
+therefore satisfies $G=e^{iy}+O(1/L_i)$ on the entire lifted
+crossing. The growth bound just proved applies to $G$.
+Lemma~\ref{lem:phase} with $\lambda=1$ gives a contradiction.
+\end{proof}
+
+\paragraph{A prescribed positive limiting displacement.}
+Keep $F$ of Section~\ref{sec:return}, $H(s)=s$, and put
+\[
+ J(s)^2=s^2+\frac{(1-s^2/4)^2}{64(1+s^2)^2}
+ \left(1+\frac{M s^{2N}}{(1+s^2)^{N-1/2}}\right)
+\]
+for fixed $M>0$ and a sufficiently large positive even integer $N$.
+On the real wall, $s=iz$, the added term in parentheses is
+$M\sqrt{1-v}(v/(1-v))^N$ beyond one, with $v=z^2$.
+It tends to zero in $C^1[0,1/16]$. The strict derivative and
+separation bounds of Section~\ref{sec:return} and the negative
+squared radius at $v=1/16$ persist. The first two real poles
+therefore give a smooth strictly enclosing wall. On the virtual
+path $J-s$ has its only zero at $2$, of order two, and tends to
+$M/2048$. This gives a genuine switch and an arbitrarily prescribed
+positive limiting displacement in the original units. A dilation
+preserves the hypotheses, so the conclusion holds at every positive
+frequency.

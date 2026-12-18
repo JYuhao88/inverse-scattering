@@ -1,0 +1,133 @@
+\subsection{A carrier test from a single wall germ}\label{sec:carrier}
+
+Fix an incident wave. Call a compact set $L$ a carrier if the
+total field at infinity has a single-valued real analytic Helmholtz
+continuation $V$ to $\mathbb R^3\setminus L$. Only its unbounded
+component will matter. At a point $P\notin L$ on a physical wall
+we require access from the corresponding exterior. Precisely,
+$P$ must lie in the closure of the unbounded component of that
+exterior with $L$ removed. We allow the field at infinity to come
+from a second obstacle with the same data.
+
+\begin{proposition}\label{prop:carrier}
+Put $Y_E=\{z=0,\ \rho\ge E\}$. Assume $L\cap Y_E=\varnothing$.
+All the tests of Theorem~\ref{thm:hidden} apply to the two prescribed
+profiles if their bands are zeros of $V$ near one point each.
+In particular, such zeros follow from matching the full wall jets
+as in that theorem at two points with the access just specified.
+The two walls may be the same. For a test giving a contradiction,
+no carrier of these data can satisfy the hypotheses.
+\end{proposition}
+
+\begin{proof}
+Near an accessible wall point, a small exterior half-box is
+connected and misses $L$. It intersects the indicated unbounded
+component and lies in it. Thus $V$ coincides on the half-box with
+the physical total field, by equality near infinity and unique
+continuation. It vanishes on the wall there. Replacement by an
+analytic graph with the same Taylor series gives an analytic
+zero patch, just as in Theorem~\ref{thm:hidden}.
+
+For the general assertion choose a smooth cutoff $\chi$ vanishing
+near $L$ and equal to one outside a small bounded neighborhood of
+$L$ whose closure misses $Y_E$. Extend $\chi V$ by zero near $L$.
+At our normalization $k=2$,
+\[
+ \mu=(\Delta+4)(\chi V),\qquad
+          \chi V=p-\Phi*\mu .
+\]
+Indeed $\mu$ is a smooth compactly supported density and the
+difference of the two expressions for the field is entire and
+outgoing. The density satisfies
+$\operatorname{supp}\mu\cap Y_E=\varnothing$.
+Both patches remain zeros after shrinking. Angular analyticity
+extends them to full bands. The proof of Theorem~\ref{thm:hidden}
+from the source-free strip onwards uses only these zeros, that
+support condition, the finite total variation and the physical
+incident and outgoing fields at infinity. In particular, the
+branch of the square root is fixed on the same primary quadrant.
+\end{proof}
+
+\begin{corollary}\label{cor:one-torus-point}
+Let $\Sigma$ denote the analytic torus
+\[
+  (\rho-A+c z^2)^2+z^2=b^2,\qquad
+       c>1/(2b)>0,\qquad A>cb^2+b .
+\]
+Use $E=A-b$, $R=A+b$. Suppose a smooth physical wall at one
+point $P\in\Sigma$ has the full Taylor series of $\Sigma$ in
+common local graph coordinates. No carrier disjoint from $Y_E$
+can admit access at $P$ if the component of $\Sigma\setminus L$
+containing $P$ meets both equatorial circles.
+\end{corollary}
+
+\begin{proof}
+The restriction of $V$ to $\Sigma$ vanishes near $P$ by the
+half-box and Taylor argument. It vanishes on the whole indicated
+component by real analytic continuation on the surface. The
+two equatorial points so obtained need not be physical wall
+points. The two virtual radii are
+\[
+ A+cq^2-\sqrt{b^2+q^2},\qquad A+cq^2+\sqrt{b^2+q^2}.
+\]
+The first starts at $A-b>0$ with derivative zero and has second
+derivative at least $2c-1/b>0$. Subtracting
+$q$ therefore gives a unique quadratic minimum on $q\ge0$.
+Adding $q$ gives an increasing function. The second radius minus
+$q$ is strictly above the first minimum and the second radius
+plus $q$ is unbounded. Proposition~\ref{prop:carrier} and part~1
+of Theorem~\ref{thm:hidden} give the contradiction for any
+incident direction.
+\end{proof}
+
+\paragraph{A nested application with the inner wall across the plane.}
+Take an outer obstacle with the jet of $\Sigma$ at a lowest point
+$P$ of $\Sigma$ and of the obstacle. Its downward ray is exterior.
+Allow any admissible changes away from that point. For example,
+one can deform the original solid torus by small smooth outward
+bumps at both equators, moving both circles into the interior.
+Choose a smooth inner solid compactly inside the outer one,
+above $z=0$ except for a unique lowest point at $\rho=A$, $z=0$.
+Require a real analytic wall near that point alone. A small ball
+tangent there, with smooth changes away from its bottom, suffices.
+All obstacles retain connected interior and exterior.
+
+Translate the inner solid down by any sufficiently small positive
+distance. The two data differ for every positive frequency and
+every incident direction. Indeed, the inner field has a carrier
+strictly above the plane, as shown below. Under equality of data
+this would give a carrier for the outer field as well. The lower
+half of $\Sigma$ joins $P$ to both circles away from that carrier.
+The downward ray gives access, contradicting
+Corollary~\ref{cor:one-torus-point}. The similarity scaling to
+$k=2$ preserves the torus inequalities, with $c$ scaling inversely
+to length. In this example the original hidden wall meets $Y_E$
+after translation. The section condition on $K_0$ fails in these
+coordinates.
+
+For completeness, the permissible translation can be chosen
+independently of the frequency. On a fixed small exterior chart
+at the bottom lift the total field $u$ to the harmonic function
+$e^{kx_4}u(x)$ in four dimensions. Take the closed subspace
+of $C^{2,1/2}$ on the closed exterior chart times a closed interval
+consisting of harmonic functions with zero trace on the analytic
+wall part. Analytic boundary regularity \cite{MN,M} gives each
+member a holomorphic extension at the marked point with $x_4=0$.
+For each positive integer $m$, the members admitting an extension
+bounded by $m$ on the polydisk of radius $1/m$ form a closed set
+by normal families. Here one may start at large $m$ so the real
+overlap is one local exterior patch. These sets cover the space.
+By Baire one has interior, and subtraction and scaling give a
+common extension radius for the whole space. The physical lifts
+belong to this space by local smooth boundary regularity on a
+slightly larger patch. At $x_4=0$ the extension still solves the
+Helmholtz equation by analytic continuation.
+
+Take a small open ball about the bottom within this common
+neighborhood. Removing the ball from the closed inner solid
+gives a compact carrier. The extended and exterior fields agree
+on their overlap. The remaining compact set has strictly positive
+minimum height by uniqueness of the lowest point. A downward
+translation smaller than this height and the nesting clearance
+preserves the desired conditions. Translating the field introduces
+only the usual constant incident phase correction.

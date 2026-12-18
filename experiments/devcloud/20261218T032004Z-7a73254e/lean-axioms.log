@@ -1,0 +1,6 @@
+'InverseScattering.TwistedRim.radial_denominators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.TwistedRim.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.TwistedRim.drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.TwistedRim.symmetric_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.TwistedRim.first_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.TwistedRim.tuned_residual' depends on axioms: [propext, Classical.choice, Quot.sound]

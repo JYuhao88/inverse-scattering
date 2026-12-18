@@ -1,0 +1,4 @@
+'InverseScattering.ProbeMoment.correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ProbeMoment.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ProbeMoment.evenFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ProbeMoment.lastLayer' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'InverseScattering.CurvaturePowers.meanGauss' depends on axioms: [propext]
+'InverseScattering.CurvaturePowers.curvatureJet' depends on axioms: [propext]
+'InverseScattering.CurvaturePowers.coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.CurvaturePowers.twoCircles' depends on axioms: [propext]

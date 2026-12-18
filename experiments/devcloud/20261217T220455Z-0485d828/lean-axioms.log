@@ -1,0 +1,3 @@
+'InverseScattering.ContactSignTransfer.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ContactSignTransfer.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ContactSignTransfer.agree' depends on axioms: [propext, Classical.choice, Quot.sound]

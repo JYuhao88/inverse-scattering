@@ -1,0 +1,228 @@
+\section{Nested pairs with reversals of virtual height}\label{sec:example}
+
+Here we work in physical lengths, before the common dilation by $k/2$.
+All examples meet case 1, whose assumptions are invariant under this
+dilation. Put
+\[
+ L(u)=(1+u^2)(1+u^2/2)^2,\qquad
+ F_A(h)=\sqrt{L(h)},\qquad
+ H(s)=s(1-s^2/16+s^4/768).
+\]
+The inner body is $|z|<1$, $\rho^2<L(iz)$. The reference abscissa
+$X_A=F_A-h$ stays positive and tends to infinity. It is strictly
+convex since both factors of $F_A=\sqrt{1+h^2}(1+h^2/2)$ are
+positive, increasing and strictly convex for $h>0$.
+As $F_A'(0)=0$ and $F_A'(1)>1$, its unique minimum abscissa is
+$\alpha=X_A(h_*)$ for $0<h_*<1$, and $\alpha<1$.
+
+The height $H$ is positive for $s>0$. Its derivative is
+$1-3v+5v^2/3$ with $v=s^2/16$. This has two simple positive
+zeros, the first with $v>1/4$. Since $H(2)>1$ there is a unique
+$s_*\in(0,2)$ with $H(s_*)=h_*$. For small $\varepsilon>0$ take
+\[
+ J(s)=\sqrt{L(H(s))+\varepsilon(s^2-s_*^2)^2}.
+\]
+The abscissa satisfies $J-H\ge X_A(H)\ge\alpha$, with equality
+precisely at $s_*$. It decreases strictly to this point, since on
+$0<s<s_*$ the added correction
+$\varepsilon(s^2-s_*^2)^2/(J+F_A(H))$ is decreasing. Equivalently,
+$J'<F_A'(H)H'<H'$ there by differentiation. Both obstacles thus
+have the same first minimum below the inner equatorial radius.
+At each positive turn of $H$, $J'=2\varepsilon s(s^2-s_*^2)/J\ne0$.
+The initial height graph has a genuine square-root singularity
+at the first turn. Nevertheless the two coordinates continue
+analytically in $s$ and $Y_B=J+H$ tends to infinity.
+
+For the real wall let $Z(t)=t(1+t^2/16+t^4/768)$ and prescribe
+\[
+ z=Z(t),\qquad \rho^2=L(iZ(t))+\varepsilon(t^2+s_*^2)^2.
+\]
+Use the interval between the first zeros on either side of zero,
+with the strict radial inequality for the interior. The function
+$Z$ is an odd increasing analytic diffeomorphism. At $\varepsilon=0$
+the positive endpoint $Z(t)=1$ is a simple zero with negative
+derivative. For small positive $\varepsilon$ the zero moves outwards
+and remains simple, and the squared radius stays strictly larger
+than that of $A$ throughout $|z|\le1$. This gives a regular compact
+analytic boundary including its poles, with connected interior and
+exterior, and $\overline A\subset B$. Taking $t=-is$ recovers the
+claimed germs. Theorem~\ref{thm:main} separates this pair at every
+positive frequency for the axial incidence. Reversing the common
+axis gives the same conclusion for the opposite axial incidence in
+a separate experiment.
+
+\subsection*{A low characteristic when the path condition fails}
+
+We now put the reference wall on the outside. This example uses
+\eqref{eq:ordered} while \eqref{eq:lift-P} fails on $A$. The comparison
+wall cannot be continued as a height graph with unbounded ordinate.
+The scale convention is the same as above.
+
+We first check where the path condition fails for an auxiliary polynomial
+profile, then modify it to close the real wall analytically.
+Put $a=2+1/500$, $r=2+1/200$, and define
+\[
+ \begin{aligned}
+ M(w)&=(w^3-8w^2+15w-4)/4,& N(w)&=(w-1)^2(w-4)^2,\\
+ F_A(h)&=a+M(h^2)+N(h^2),& D(h)&=Y_A(h)-a .
+ \end{aligned}
+\]
+We have $D(h)=(h-2)^2K(h)$, where
+\[
+ K(h)=(h+1)^2\big[(h^2+2h-1)/4+(h-1)^2(h+2)^2\big].
+\]
+For $0\le h\le1/2$ the squared product in brackets is at least one,
+and thereafter the first term is positive. For $h\ge2$ the factors
+increase, with $K(2)=639/4$. Thus $h-D(h)\le2+1/639$ on the entire
+half-line by maximizing a quadratic. This proves $F_A>0$. Also
+$K(r)<200$ by substitution, so $D(r)<1/200$. The polynomial $X_A$
+has finitely many turns and tends to infinity. Its initial descent
+ends at $X_A(1)=a$. Indeed for $0\le w\le1$,
+\[
+ M'(w)-1/2=(1-w)(13-3w)/4,\qquad N'(w)\le-18(1-w),
+\]
+so $X_A'(h)\le h-1$ up to $h=1$. Moreover
+\[
+ X_A(h)-a=(h-1)^2(h+2)^2 Q(h),\qquad
+ Q(h)=(h^2-2h-1)/4+(h+1)^2(h-2)^2 .
+\]
+On $[1,11/10]$, $Q>2$ and $Q'>-6$. Hence $X_A$ increases
+strictly from its quadratic minimum there to above $a+D(r)$.
+
+We check the actual child in \eqref{eq:lift-P}. For $0<h<2$ use
+the ray whenever $Y_A(h)\ge E_A=a+15$. Otherwise the child is
+the unique $u\in(0,1)$ with $X_A(u)=Y_A(h)$. It is earlier, by
+strict descent and $Y_A(h)>X_A(h)$ when $h\le1$, and by $u<1$
+when $h>1$. Repeat the rule for this child. The chain is finite
+by Lemma~\ref{lem:chains}. Each inverse is regular, including the
+joint with the ray in the coordinate $E_A-X_A(u)$. At $h=2$ the
+child reaches $u=1$, itself regular as a chain parameter since
+$Y_A(1)=a+2$ lies strictly between $a$ and $E_A$. The local equation
+\[
+ (u-1)^2(u+2)^2 Q(u)=(h-2)^2 K(h)
+\]
+continues the incoming branch to $u>1$, by taking the two positive
+unit square roots with matching signs. Returning to $u<1$ would
+switch analytic branches. The increasing inverse just proved covers
+the rest up to $h=r$, with its descendants on the preceding arc.
+Thus the parent parameter reaches $r$ without reversing. At this
+first visit $t$ the child prefix includes $u=1$, whence
+\[
+ m(t)+m(\phi(t))\le X_A(r)+X_A(1)=2a+D(r)-2r<0 .
+\]
+
+For $B$ use $H$ and $Z$ from the preceding example but set
+\[
+ J(s)=\tfrac14\sqrt{1+s^2}\,(1+s^4/192).
+\]
+We have $H(s)\ge s/4$ and $X_B(s)>s^3/16-3s/4\ge-1$.
+Consequently \eqref{eq:ordered} holds for $v\ge2$ since
+$Y_B(v)\ge v/2$. For $0\le u\le v\le2$ use $H'\ge17/48$.
+There $J'<(9/40)(13/12)+3/32=27/80<17/48$. Thus the initial
+descent reaches $X_B(2)=13\sqrt5/48-37/24<-1/4$, whereas the two
+infima of $Y$ are $a$ and $1/4$. In particular reversing the order
+in \eqref{eq:ordered} would fail. We have $Y_B\to\infty$.
+At the first turn of $H$, $J'>0$, so the graph fixed by the germ
+cannot pass that point analytically. Both coordinates stay bounded
+before it. This also rules out using $B$ as the reference graph.
+
+For the actual reference profile replace $F_A$ by
+\[
+ \widetilde F_A=F_A\sqrt{1+\delta g^2},\qquad
+       g(h)=hN(h^2),\qquad \delta=3200^{-2}.
+\]
+It remains positive. The projections differ from the polynomial
+ones by terms of order at least four at $1$ and $2$. The reference
+abscissa tends to infinity with only finitely many turns, since
+its derivative is algebraic and eventually positive.
+For $0\le h\le1$ we have $F_A'\le h$, $F_A<19$, $g'\le N(h^2)$
+and $N(h^2)^2\le256(1-h^2)^4\le512(1-h)$. Thus
+\[
+ \widetilde F_A'\le h+20\delta hN(h^2)^2
+                    \le h+10240\delta(1-h)<1\qquad(h<1).
+\]
+On $1<h\le11/10$ both $g$ and $g'$ are positive, so the outgoing
+abscissa still increases strictly. On $[2,r]$ we have $N(h^2)<1$,
+$F_A<1$, hence $0\le\widetilde F_A-F_A<5\delta<10^{-6}$.
+The ordinate still has its unique minimum $a$ at $2$.
+The outgoing child inverse reaches beyond $a+18/100$, while the
+new ordinate on $[2,r]$ is at most $a+1/200+10^{-6}$.
+The same signed crossing at $2$ therefore applies and the upper bound
+for the sum at $r$ increases by less than $10^{-6}$. This preserves both
+the failure of \eqref{eq:lift-P} and the low start supplied by $B$.
+
+The real reference body is given by
+\[
+   |z|<2,\qquad \rho^2<F_A(iz)^2\big(1-\delta z^2 N(-z^2)^2\big).
+\]
+Here $F_A(iz)=a+15+145z^2/4+31z^4+39z^6/4+z^8$.
+The function $zN(-z^2)=z(z^2+1)^2(z^2+4)^2$ has positive
+derivative and value $3200$ at $2$. For $B$ take $|t|<1$,
+$z=Z(t)$ and $\rho^2<(1-t^2)(1+t^4/192)^2/16$.
+The squared radii are positive in the interior with simple endpoint
+zeros. These disk sections give bounded connected bodies with
+analytic boundaries and connected exteriors. Since $Z(1)<3/2$,
+$|zN(-z^2)|\le(3/4)3200$ on $|z|\le3/2$, and the radius of
+$B$ is less than one, we have $\overline B\subset A$.
+The two equatorial radii differ, so Theorem~\ref{thm:main}
+distinguishes the bodies at every positive frequency for axial
+incidence. The example compares the two starts of this theorem.
+
+\subsection*{Different starts for the two walls}
+
+Keep the last reference body $A$, so that its initial descent ends at
+$a=\min Y_A$ and \eqref{eq:lift-P} fails on the reference path.
+For a new comparison body take
+\[
+ \begin{aligned}
+ H(s)&=s-s^3/16+s^5/768,\\
+ p(s)&=\tfrac12+(40+500s^2)(s^2-4/25)^2,\\
+ J(s)&=\sqrt{1+16s^2}\,p(s),\qquad s\ge0 .
+ \end{aligned}
+\]
+Then $H(s)\ge s/4$ and $X_B>0$. Indeed, up to $s^2=48$ we have
+$H(s)\le s$ and $J(s)>2s$. Thereafter
+$H(s)<2s^5$ and $J(s)>500s^7$. Hence $B$ satisfies
+\eqref{eq:lift-P} by \eqref{eq:child-min}, and $Y_B$ tends to infinity.
+Since $E_B=381/250<a$, the primary quadrant of $B$ already
+supplies the line $x=E_A$, $y\ge a$ for the start on $A$.
+
+There is no common low start. In fact
+$p'(s)=3000s^3(s^2-4/25)$ and at $s=1/10$,
+\[
+ J'=\frac{(8/5)(121/80)-(9/20)(29/25)}{\sqrt{29/25}}
+ >1\ge H'.
+\]
+The first reversal of $X_B$ occurs before this point. Up to that
+reversal $X_B\ge p(1/10)-1/10=113/80$, whereas
+$Y_B(2/5)\le\sqrt{89}/10+2/5<113/80$. Thus neither descent
+goes below all the ordinates of $B$. Exchanging the roles of
+the walls does not give an unbounded reference graph on this
+continuation. The first positive zero of $H'$ lies between $2$ and
+$3$, where $J'>0$, and both projections stay bounded up to it.
+
+For the physical wall use $|t|<1/4$ and
+\[
+ z=t+t^3/16+t^5/768,\qquad
+ \rho^2<(1-16t^2)
+       \left[\tfrac12+(40-500t^2)(t^2+4/25)^2\right]^2 .
+\]
+The height is strictly increasing. The bracket is positive and
+decreases with $t^2$, so the squared radius has simple endpoint
+zeros. Substitution of $t=-is$ gives the stated germ. This analytic
+body lies strictly inside $A$, since $|z|<1/3$, its radius is
+at most $381/250$, and the radius of $A$ exceeds ten throughout
+that height interval. As before, common scaling preserves the
+comparisons. Hence one axial plane wave distinguishes the two
+bodies at every positive frequency.
+
+\input{paired}
+\input{turns}
+
+\paragraph{Limits of the comparison.}
+The sign proof uses the axial incident term in the circular mean.
+The continuation can fail when a required rectangle reaches
+$x+y=0$, even if the meridian radius stays positive. We have not
+shown that a general smooth obstacle admits either starting germ,
+or that a matching obstacle must have an unbounded continued
+ordinate. The theorem gives no exclusion for such pairs.

@@ -1,0 +1,8 @@
+Using CPython 3.12.13 interpreter at: tools/python/bin/python
+Resolved 2 packages in 299ms
+Downloading sympy (6.0MiB)
+ Downloaded sympy
+Prepared 2 packages in 294ms
+Installed 2 packages in 61ms
+ + mpmath==1.3.0
+ + sympy==1.14.0

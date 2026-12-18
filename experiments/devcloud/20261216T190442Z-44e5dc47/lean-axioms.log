@@ -1,0 +1,3 @@
+'InverseScattering.WallVariance.onePoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.WallVariance.twoPoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.WallVariance.rangeResidual' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+Source HEAD f25306b2657aaafd714737b93e3ab6bff9fd50fd plus the synchronized working tree
+VM-208-8-tencentos
+Tue Dec 15 17:37:24 UTC 2026
+lake build InverseScattering.TiltedAxialBarrier
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [1994/1995] Built InverseScattering.AxialSourceBarrier (4.8s)
+✔ [1995/1995] Built InverseScattering.TiltedAxialBarrier (2.4s)
+Build completed successfully (1995 jobs).

@@ -1,0 +1,3 @@
+'InverseScattering.PhaseRank.minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.PhaseRank.angular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.PhaseRank.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]

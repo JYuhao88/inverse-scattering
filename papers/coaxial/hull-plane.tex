@@ -1,0 +1,113 @@
+\subsection{A plane above the intersection of convex carriers}
+\label{sec:hull-plane}
+
+There is a geometric alternative to continuation through the highest
+hidden faces. We use the intersection principle for convex scattering
+support. See Potthast, Sylvester and Kusiak,
+\href{https://sites.math.washington.edu/~sylvest/papers/rangetest.pdf}{%
+\emph{A range test for determining scatterers with unknown physical
+properties}}, Section~3. We give the short gluing argument to specify
+which wall traces it preserves.
+
+Let $C_i$ be the closed convex hull of the closure of obstacle $i$,
+$i=1,2$, and let $C_0$ be the closed convex hull of $K_0$ from
+Section~\ref{sec:hidden}. Set
+\[
+                       L=C_0\cap C_1\cap C_2 .
+\]
+One may use larger compact convex enclosures in place of these hulls.
+
+\begin{proposition}\label{prop:hull-plane}
+Equality of the data at any one $k>0$ and real incident direction
+requires $L\ne\varnothing$. Suppose that in some orthonormal
+coordinates $L\subset\{z<0\}$. Suppose also that at an exposed point
+$(h(0),0)$ a smooth wall curve has the Taylor series of
+$(h(z),z)$, where $h$ is an even real analytic germ with values in
+$\mathbb R^2$ on the real axis. If $h$ admits analytic continuation
+along the entire positive imaginary axis, the data differ.
+The plane may intersect both solids and the hidden set $K_0$.
+\end{proposition}
+
+\begin{proof}
+Under equality use the two physical total fields off $C_1,C_2$
+and the field $W$ of Section~\ref{sec:hidden} off $C_0$.
+The same zero extension argument gives $(\Delta+k^2)W=0$ off
+$K_0$ at the present wavenumber. Each pair of these open domains
+has connected intersection. Indeed, at any point outside two
+compact convex sets take two strictly separating planes. A line
+through the point parallel to both planes escapes to infinity
+while avoiding the sets. An empty set imposes no constraint.
+The fields agree near infinity and thus glue to one field $V$ off
+$L$. If $L$ were empty, $V-p$ would be an entire outgoing solution
+and hence zero. This would contradict the sound-soft condition
+after continuation from infinity in either physical exterior.
+
+The glued field agrees with the physical value in $G\setminus L$,
+since each of the three fields used there does. Near the exposed
+point the entire patch is off $L$, and limits from the exterior
+side give $V=0$ on it. Thus the Taylor series assumption gives
+$V(h(z),z)=0$ as an analytic germ. No equality of the physical
+fields in bounded components of the common exterior was used.
+
+Choose $\delta>0$ with $L\subset\{z<-2\delta\}$. Multiply $V-p$
+by a smooth cutoff vanishing near $L$ and equal to one off a
+compact neighborhood in $z<-\delta$. Extend by zero and apply
+$\Delta+k^2$ to obtain a smooth compact source $\mu$. Whole-space
+outgoing uniqueness gives $V=p-\Phi_k*\mu$ for $z\ge0$.
+For $X=(A,iq)$ with $A$ real and $q>0$ the squared distances
+to the source have imaginary parts at least $2q\delta$.
+Principal roots therefore continue the integral along this path
+and along its conjugate. Evenness and reality of the germ imply
+that $h(iq)$ stays real by continuation along the axis. The two
+paths $(h(iq),\pm iq)$ give simultaneous zeros for arbitrarily
+large $q$. This contradicts the compactness argument of
+Proposition~\ref{prop:lowered}, which uses only the strict
+height gap for the new source.
+\end{proof}
+
+The same proof works for compact enclosures of the three original
+sets if the complement of each pairwise union is connected. One
+may also omit $C_0$ and use just the two physical enclosures,
+with the corresponding larger intersection in the hypothesis.
+
+\paragraph{Example with a sealed component.}
+Start with open unit balls centered at $0$ and
+\[
+ w=\big(\sqrt{2+\sqrt2-16/25},0,-4/5\big).
+\]
+Their boundaries meet with angle $3\pi/4$ between the outward
+normals. In $z\ge0$ their horizontal projections have radii at
+most $1$ and $3/5$, and their centers are more than $8/5$ apart.
+Thus the intersection of these two closed enclosures lies
+strictly below the plane.
+
+In the first ball excavate a narrow blind bore from a small
+opening about $w/|w|$ to a small chamber about $(1/2,0,0)$.
+The opening has closure strictly inside the second ball.
+For instance, follow the segment from the opening to the chamber
+and round the two joins, retaining a spherical belt of small
+radius $r$ about the chamber center. The excavation connects to
+the exterior of the first solid through the opening. In the
+presence of the second solid the part of the chamber outside
+that solid is sealed, since every exit from the first ball
+through the opening enters the second solid. Choose the chamber disjoint from
+the second closed ball. Each solid and its own exterior are connected.
+
+Near $(1,0,0)$ prescribe the first wall curve
+\[
+          h(z)=\left(\sqrt{1-z^2}
+                    \left(1-\frac{z^4}{2(1+z^4)}\right),0\right).
+\]
+This is a small inward modification on a sufficiently short real
+arc. Extend the displacement on the positive $x_1$ graph with
+a nonnegative smooth cutoff equal to one near the point.
+Since $|(1,0,0)-w|>1$, the positive vertical ray
+from this point lies in $G$ except at its base.
+One can indent the second ball away from the crossing, the
+opening and the prescribed arc, keeping the two enclosures.
+Both actual walls may be nonconvex. The plane test applies
+at every frequency and direction. In contrast, the disk at
+height zero centered at $h(iq)$ with radius $q$ contains the
+hidden belt point $(1/2,r,0)$ in horizontal coordinates for
+all large $q$, since $|h(iq)|/q\to1/2$. The original hidden
+set also extends above the plane.

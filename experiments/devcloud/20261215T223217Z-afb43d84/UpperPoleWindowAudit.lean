@@ -1,0 +1,5 @@
+import InverseScattering.UpperPoleWindow
+
+#print axioms InverseScattering.UpperPoleWindow.coefficient
+#print axioms InverseScattering.UpperPoleWindow.partialSum
+#print axioms InverseScattering.UpperPoleWindow.subtractLow

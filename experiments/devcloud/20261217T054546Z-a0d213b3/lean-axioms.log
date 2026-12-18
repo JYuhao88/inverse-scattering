@@ -1,0 +1,3 @@
+'InverseScattering.PressurePlane.stretches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.PressurePlane.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.PressurePlane.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
