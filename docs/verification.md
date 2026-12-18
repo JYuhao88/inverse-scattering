@@ -1,0 +1,58 @@
+# Verification and recovery · 验证与恢复
+
+[Home](../README.md) · [中文](../README.zh-CN.md) · [Proof guide](proof-guide.md) · [Research history](history.md)
+
+## Scope of mathematical checks
+
+The [experiment receipts](../experiments/devcloud/README.md) record both successful and failed runs. Read a receipt together with its exact source and assumptions. Selected examples follow.
+
+| Round | Evidence | Limit of the check |
+| --- | --- | --- |
+| 632 | [ConvexRadiation](../InverseScattering/ConvexRadiation.lean) · [build](../experiments/devcloud/20261217T161133Z-f01ee43e/run.log) · [axioms](../experiments/devcloud/20261217T161133Z-f01ee43e/lean-axioms.log) | Four scalar identities for phase, distance, a curvature polynomial and the even moments. The PDE and the geometric argument remain written proofs. |
+| 777 | [RadialTraceFlux](../InverseScattering/RadialTraceFlux.lean) · [proof](../notes/reassessment-149/radial-777.md) | Six finite steps in a conditional test for star-shaped walls. |
+| 819 | [Symbolic calculation](../experiments/certify_confocal_branch.py) · [argument](../notes/reassessment-149/band-819.md) | Exact rational algebra for a confocal branch. The receipt records earlier failed attempts and the correction. |
+
+Lean and mathlib are pinned by [lean-toolchain](../lean-toolchain), [lakefile.toml](../lakefile.toml) and [lake-manifest.json](../lake-manifest.json). Project-specific execution instructions are in [AGENTS.md](../AGENTS.md). The launcher presumes access to the research environment. Copies of dependency caches and remote environments are outside this backup. No new PDE verification or full build was performed during archiving.
+
+## What was saved
+
+The snapshot was read on **2026-12-18 at 11:43:21 UTC+8**. The file list and file contents were reread before sealing the snapshot. The live workspace remains independent.
+
+| Reference | Contents |
+| --- | --- |
+| [main](https://github.com/JYuhao88/inverse-scattering/tree/main) | Navigation and bilingual documentation on top of the snapshot. |
+| [snapshot-r821](https://github.com/JYuhao88/inverse-scattering/tree/snapshot-r821) | Commit `f396a2a7` with 15,129 research files, including the unmodified historical homepage and four locally ignored experiment JSON outputs. Its parent is the original [round 88 commit](https://github.com/JYuhao88/inverse-scattering/commit/f25306b2657aaafd714737b93e3ab6bff9fd50fd). |
+| [archive/archon-shell](https://github.com/JYuhao88/inverse-scattering/tree/archive/archon-shell) | Historical worktree tip `cf085438`. Its seven additional commits plus 185 original main commits preserve all 192 original reachable commits. |
+| [archive/checkpoints](https://github.com/JYuhao88/inverse-scattering/tree/archive/checkpoints) | 756 checkpoint directories with checksums and 35 supporting files. Repeated tar entries are deduplicated. Includes drafts, patches, manifests, selected typesetting artifacts and recovery code. |
+
+The snapshot includes local source files, the 26 saved PDFs, notes and experiment records. The four extra JSON outputs are `candidate.json`, `full_seed_results.json`, `pair_results.json` and `refined_pair.json` under `experiments/`. Local build trees (`.lake`), Python and Ruff caches, Git hooks, host configuration, reflogs and credentials are excluded from the copy procedure. Original commit author information, historical paths and internal calculation records are retained. Keep the repository private pending a separate publication review.
+
+## Recover an independent working copy
+
+Run the following from a new parent directory with authenticated GitHub access. Each clone uses a fresh directory. No existing workspace is modified.
+
+```sh
+gh repo clone JYuhao88/inverse-scattering research-copy -- --single-branch --branch main
+git -C research-copy fetch origin tag snapshot-r821
+git -C research-copy worktree add --detach ../round-821 snapshot-r821
+git -C research-copy fsck --full
+(cd round-821 && shasum -a 256 -c ../research-copy/docs/snapshot-r821.sha256)
+```
+
+The [SHA-256 manifest](snapshot-r821.sha256) covers the original **tag**, including its historical README. The main branch has a new homepage. For a full history clone, omit `--single-branch --branch main`.
+
+## Retrieve an older research checkpoint
+
+```sh
+gh repo clone JYuhao88/inverse-scattering saved-rounds -- --single-branch --branch archive/checkpoints
+(cd saved-rounds && shasum -a 256 -c SHA256SUMS)
+python3 saved-rounds/restore.py verify
+python3 saved-rounds/restore.py r821-20261218T034204Z saved-821 --exact
+(cd saved-821 && shasum -a 256 -c SHA256SUMS)
+```
+
+Use the [checkpoint IDs](https://github.com/JYuhao88/inverse-scattering/blob/archive/checkpoints/checkpoints.txt) and [archive instructions](https://github.com/JYuhao88/inverse-scattering/blob/archive/checkpoints/README.md) to select a different round. The archived timestamps are in UTC. Byte-for-byte gzip reconstruction was checked for all 756 groups on the capture machine. The uncompressed tar has its own digest for systems with a different zlib encoder.
+
+## 中文说明
+
+需要原始研究目录时，使用标签 `snapshot-r821`，再按上面的 SHA-256 清单逐文件验证。需要逐轮暂存记录时，使用 `archive/checkpoints` 分支的恢复脚本，在新的目录中恢复。归档包含旧工作树的独立提交历史和本地可见的研究记录。主会话仍在原目录运行，后续进展不会自动同步到本仓库。
