@@ -4,12 +4,14 @@
 
 **Open problem · Research snapshot through round 1541 · 24 December 2026**
 
-Can one sound-soft obstacle be distinguished from every other by illuminating it with a single plane wave? In three dimensions, fix any positive wavenumber $k$ and unit direction $d$. The measurement is the **complex far-field pattern in every observation direction**. The obstacles are bounded, connected, smooth domains with connected exteriors.
+Can one sound-soft obstacle be distinguished from every other by illuminating it with a single plane wave? In three dimensions, fix any positive wavenumber $`k`$ and unit direction $`d`$. The measurement is the **complex far-field pattern in every observation direction**. The obstacles are bounded, connected, smooth domains with connected exteriors.
 
-$$
-a_{D_1}(\omega;d,k)=a_{D_2}(\omega;d,k)\quad\text{for all }\omega\in S^2
+```math
+\begin{gathered}
+a_{D_1}(\omega;d,k)=a_{D_2}(\omega;d,k)\quad\text{for all }\omega\in S^2\\[2pt]
 \quad\Longrightarrow\quad D_1=D_2\;?
-$$
+\end{gathered}
+```
 
 The connected case remains open. The AI-assisted manuscripts await independent review. Lean verifies selected steps.
 
@@ -30,11 +32,11 @@ The connected case remains open. The AI-assisted manuscripts await independent r
 
 ### Latest candidate results
 
-Newtonian capacity is normalized by $\operatorname{cap}(\overline B_R)=R$. These arguments use computer-assisted estimates and still need independent mathematical review.
+Newtonian capacity is normalized by $`\mathrm{cap}(\overline B_R)=R`$. These arguments use computer-assisted estimates and still need independent mathematical review.
 
-- [1539](notes/reassessment-149/pair-1539.md) compares a single body satisfying $k\operatorname{cap}(\overline I)\le41/50$ with an arbitrary admissible competitor.
+- [1539](notes/reassessment-149/pair-1539.md) compares a single body satisfying $`k\mathrm{cap}(\overline I)\le41/50`$ with an arbitrary admissible competitor.
 - [1540](notes/reassessment-149/pair-1540.md) gives an explicit pressure gap from the full shell eigenspace for strictly nested pairs under the same inner-body hypothesis.
-- [1541](notes/reassessment-149/overlap-1541.md) covers non-containing pairs if $k$ times the capacity of the closed intersection together with the closure of all hidden fluid pockets is at most $2/3$. With no pockets the threshold is $89/100$.
+- [1541](notes/reassessment-149/overlap-1541.md) covers non-containing pairs if $`k`$ times the capacity of the closed intersection together with the closure of all hidden fluid pockets is at most $`2/3`$. With no pockets the threshold is $`89/100`$.
 
 ## A common reflector and the connected case
 
