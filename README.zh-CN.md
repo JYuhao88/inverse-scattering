@@ -2,13 +2,13 @@
 
 [English](README.md) · [原始问题](experiments/danus/single-wave-uniqueness/PROBLEM.md) · [证明导读](docs/proof-guide.md) · [论文目录](docs/papers.md) · [研究历史](docs/history.md) · [验证与恢复](docs/verification.md)
 
-**截至第 1537 轮，2026 年 12 月 24 日。一般情形仍未解决。**
+**截至第 1538 轮，2026 年 12 月 24 日。一般情形仍未解决。**
 
 给定任意波数 $k>0$ 和入射方向 $d$，用同一束平面波照射两个三维声软障碍物。两者均有界、连通、边界光滑且外域连通。如果所有观测方向上的复远场相同，两个障碍物是否一定相同？
 
 一个满足全部条件的反例即可否定命题。对事先固定的两个候选体，证明几乎每个方向能区分它们，仍留下特定方向恰好同测的可能。
 
-[最新登记](notes/reassessment-149/decision-1537.md) · [研究地图](RESEARCH_MAP.md) · [关键结果](KEY_RESULTS.md) · [未决问题](OPEN_GAPS.md) · [快照范围及在研稿](docs/verification.md)
+[最新登记](notes/reassessment-149/decision-1538.md) · [研究地图](RESEARCH_MAP.md) · [关键结果](KEY_RESULTS.md) · [未决问题](OPEN_GAPS.md) · [快照范围及在研稿](docs/verification.md)
 
 ## 一个共同反射体与两个实体分量
 

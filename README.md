@@ -2,7 +2,7 @@
 
 [中文导读](README.zh-CN.md) · [Problem statement](experiments/danus/single-wave-uniqueness/PROBLEM.md) · [Proof guide](docs/proof-guide.md) · [Manuscripts](docs/papers.md) · [Research log](docs/history.md) · [Verification and recovery](docs/verification.md)
 
-**Open problem · Research snapshot through round 1537 · 24 December 2026**
+**Open problem · Research snapshot through round 1538 · 24 December 2026**
 
 Can one sound-soft obstacle be distinguished from every other by illuminating it with a single plane wave? In three dimensions, fix any positive wavenumber $k$ and unit direction $d$. The measurement is the **complex far-field pattern in every observation direction**. The obstacles are bounded, connected, smooth domains with connected exteriors.
 
@@ -11,9 +11,9 @@ a_{D_1}(\omega;d,k)=a_{D_2}(\omega;d,k)\quad\text{for all }\omega\in S^2
 \quad\Longrightarrow\quad D_1=D_2\;?
 $$
 
-The connected case remains open. The AI-assisted manuscripts await independent review. Lean verifies selected steps. Drafts beyond the registered round appear in [the snapshot record](docs/verification.md).
+The connected case remains open. The AI-assisted manuscripts await independent review. Lean verifies selected steps.
 
-[Latest registered round](notes/reassessment-149/decision-1537.md) · [Research map](RESEARCH_MAP.md) · [Key results](KEY_RESULTS.md) · [Open gaps](OPEN_GAPS.md)
+[Latest registered round](notes/reassessment-149/decision-1538.md) · [Research map](RESEARCH_MAP.md) · [Key results](KEY_RESULTS.md) · [Open gaps](OPEN_GAPS.md)
 
 ## A common reflector and the connected case
 

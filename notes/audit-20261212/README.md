@@ -1,5 +1,7 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
+第 1538 轮　[单中心加权压力与任意法线再入](../reassessment-149/decision-1538.md) · [交接](../../CURRENT_STATE.md)
+
 第 1537 轮　[复非零分支的内球与接触角域](../reassessment-149/decision-1537.md) · [交接](../../CURRENT_STATE.md)
 
 第 1536 轮　[任意远端、完整压力的紧性与合法返回](../reassessment-149/decision-1536.md) · [交接](../../CURRENT_STATE.md)

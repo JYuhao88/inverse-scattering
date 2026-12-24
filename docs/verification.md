@@ -4,25 +4,18 @@
 
 ## 24 December 2026 · Public snapshot
 
-The workspace was read on **2026-12-24 13:49:06 UTC**. The [handoff](../CURRENT_STATE.md) records round 1537. The [SHA-256 manifest](snapshot-20261224.sha256) covers 18,972 research files, including code, experiment results, positive and negative checks, and the 26 PDFs. The workspace homepage is preserved as [README.round88.md](../README.round88.md). The public guides have their own Git history.
-
-**Working drafts · 在研稿** The files below were present after the latest registered round. They may change as the research continues.
-
-- [green-1538.md](../notes/reassessment-149/green-1538.md)
-- [shadow-1538.md](../notes/reassessment-149/shadow-1538.md)
-- [tube-1538.md](../notes/reassessment-149/tube-1538.md)
-- [wall-1538.md](../notes/reassessment-149/wall-1538.md)
+The workspace was read on **2026-12-24 13:52:18 UTC**. The [handoff](../CURRENT_STATE.md) records round 1538. The [SHA-256 manifest](snapshot-20261224.sha256) covers 18,974 research files, including code, experiment results, positive and negative checks, and the 26 PDFs. The workspace homepage is preserved as [README.round88.md](../README.round88.md). The public guides have their own Git history.
 
 The publication copy replaces machine identifiers, local home paths and temporary verifier addresses in 350 new records. All 367 entries in the new SHA256SUMS files matched before this step. We updated 62 checksum lists for the public copies. [Original and published digests](publication-changes.tsv) identify every such change. Source code, mathematical notes, proof statements and numerical results retain their original content. The archive omits build caches, private Git metadata and credentials.
 
 To verify the research files in a fresh directory, run
 
 ```sh
-git clone --branch snapshot-20261224 --single-branch https://github.com/JYuhao88/inverse-scattering.git inverse-scattering-20261224
+git clone --branch snapshot-r1538 --single-branch https://github.com/JYuhao88/inverse-scattering.git inverse-scattering-20261224
 (cd inverse-scattering-20261224 && shasum -a 256 -c docs/snapshot-20261224.sha256)
 ```
 
-本次公开快照登记到第 1537 轮。上列在研文稿尚未完成当轮登记。散列校验只检查文件完整性。Lean 模块、Danus 事实及计算机辅助步骤的适用范围请参照各轮的证据说明。
+本次公开快照登记到第 1538 轮。散列校验只检查文件完整性。Lean 模块、Danus 事实及计算机辅助步骤的适用范围请参照各轮的证据说明。
 
 ## Scope of mathematical checks
 
