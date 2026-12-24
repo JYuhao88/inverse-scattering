@@ -1,0 +1,21 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Tue Dec 22 16:10:41 UTC 2026
+python experiments/certify_collar.py bfbff160 c3e85593
+20261222T160412Z-bfbff160.txt guard [-0.2498882267956950064455956242184629658561167796784043347 +/- 3.17e-56] axis [12.5496944869484160283670897038247648903966424802539202969 +/- 5.64e-56] q [0.39561338656925677403484344771821272750191173889547101977 +/- 4.10e-57]
+Traceback (most recent call last):
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T161003Z-22837695/src/experiments/certify_collar.py", line 151, in <module>
+    ok = [run(s, par.d, par.index, par.M, par.N, par.T) for s in par.names]
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T161003Z-22837695/src/experiments/certify_collar.py", line 121, in run
+    R, ell, f, q, grad = data(name, d, index)
+                         ^^^^^^^^^^^^^^^^^^^^
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T161003Z-22837695/src/experiments/certify_collar.py", line 32, in data
+    assert guard > 0 and R > size
+           ^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Exit code 1
+4c48e80310f78f819fefddca4d3761da56c5309475de5bc7a946aa4f8f1a3b26  logs/run.log
+43a9752e6f21b6b17ed39a012f8ab7df25c1f1ff604bb8de0f628104be39d2f8  src/experiments/certify_collar.py
+44732857835690bc38ff31f152dc98731fd287fa01461c686c22b178b66d749e  src/experiments/devcloud/collar-1439/20261222T160412Z-bfbff160.txt
+1fe08ee1a60c092c11ea3bd1c37fd75819e2335319f4e8c44abf28da63739563  src/experiments/devcloud/collar-1439/20261222T160203Z-c3e85593.txt

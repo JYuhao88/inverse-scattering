@@ -1,0 +1,20 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Wed Dec 23 01:18:08 UTC 2026
+python experiments/joint_inner_proof.py
+axis 50b-4 [1.082360 +/- 2.71e-7] + [2.015199 +/- 5.18e-7]j [2.287473 +/- 4.05e-7] [0.3535368160339305156869252919711462688204735210 +/- 5.48e-47] [7.364842 +/- 8.16e-7]
+slope 50b-4 [22.503 +/- 4.31e-4] [433.90 +/- 6.22e-3]
+positive 14
+separation 26
+verified 50b-4 [1.0000000000000000000000000000000000000000000000000000e-6 +/- 8.72e-61] [2.227473 +/- 4.05e-7] 4 15 1
+axis 50b-0 [1.001982 +/- 3.15e-7] + [1.853438 +/- 1.90e-7]j [2.106941 +/- 1.66e-7] [0.1563925606714228321058881733155781283906647459 +/- 3.71e-47] [5.799276 +/- 5.90e-7]
+slope 50b-0 [23.587 +/- 1.56e-4] [472.80 +/- 4.01e-3]
+positive 17
+separation 30
+verified 50b-0 [1.0000000000000000000000000000000000000000000000000000e-6 +/- 8.72e-61] [2.046941 +/- 1.66e-7] 1 15 1
+complete ['50b-4', '50b-0']
+Exit code 0
+8297bc02d85964c50f7f459ce1969d2c9db506d6565cc75f56e8d15acf9963fb  logs/run.log
+d8f187499152c83e40e61f8c4b97928db3b0c52c62bbf695e0cb8b6a97cefcb0  src/experiments/joint_inner_proof.py
+1a5d01b19ec521f4efaf96085ca6e1049c2066e260f942a2eb048f6ee8310877  src/experiments/joint_inner.py
+5fd79b94a5efe45417df3864a59a9901d6bcce104767ea5d8d89702bba83f456  src/experiments/joint_tube.py

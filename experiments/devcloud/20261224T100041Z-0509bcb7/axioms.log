@@ -1,0 +1,4 @@
+'InverseScattering.OddPressureMoment.weightPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.OddPressureMoment.weightSucc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.OddPressureMoment.finitePrefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.OddPressureMoment.oddEscape' depends on axioms: [propext, Classical.choice, Quot.sound]

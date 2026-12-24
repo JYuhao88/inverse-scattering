@@ -1,0 +1,5 @@
+import InverseScattering.OddConvolution
+
+#print axioms InverseScattering.OddConvolution.reflected
+#print axioms InverseScattering.OddConvolution.upperEndpoint
+#print axioms InverseScattering.OddConvolution.lowerEndpoint

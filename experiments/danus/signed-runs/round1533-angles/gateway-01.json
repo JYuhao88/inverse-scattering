@@ -1,0 +1,35 @@
+{
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "Replace the phrase 'by finite test sequences and density' with a complete argument: approximate the rapidly decaying coefficient vector by finite-support tail vectors in the weighted norm, use the already stated boundedness of the restricted form, and pass the vanishing row identities to the limit (or cite a specific signed fact_id/external theorem).",
+    "verification_report": {
+      "summary": "The proof's main functional-analytic and Fourier/ODE argument is coherent, but the converse-zero step uses an unsupported density gesture. Under the strict verifier contract this is a critical Hard Prohibition P5 violation, so the proof is rejected.",
+      "critical_errors": [
+        {
+          "location": "Converse zero of Y₀ paragraph",
+          "issue": "Hard Prohibition P5: the statement that the recurrence rows imply the restricted form annihilates the vector 'by finite test sequences and density' is a vague appeal to a density argument without a specific signed fact_id or external citation. The proof must explicitly establish truncation/density in the weighted Hilbert space and continuity of the form, or cite an admissible specific result."
+        }
+      ],
+      "gaps": []
+    },
+    "undefined_symbols": [
+      "(s,t)",
+      "Q_{r₀}",
+      "Y_{m+1}",
+      "Y_{m+2}",
+      "Y_{m−2}",
+      "Y_{−m}",
+      "bY_{m−1}",
+      "x_m",
+      "x_m+x_{m+2}",
+      "x_{m+1}",
+      "x_{m+2}",
+      "x_{−m}"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": false,
+  "verification_id": "0d617086d1070ee2",
+  "verifier_dir": "/tmp/single-wave-review/danus-verifier-1xo_znqn"
+}

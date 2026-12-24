@@ -1,0 +1,18 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Tue Dec 22 23:48:32 UTC 2026
+python experiments/certify_oval_pressure.py
+bounds [456.272424137107665565051769260571658 +/- 3.25e-34] [2.26065622746380884078977230130040845e-11 +/- 3.58e-47] [377.433405188565888308435382200190939 +/- 6.07e-34] [2.66666406254434437152355040648259993e-21 +/- 6.52e-57] [1.52733564323802483138692004041993749e-9 +/- 3.02e-45]
+Traceback (most recent call last):
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T234752Z-0ffa4638/src/experiments/certify_oval_pressure.py", line 145, in <module>
+    if __name__=="__main__":run()
+                            ^^^^^
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T234752Z-0ffa4638/src/experiments/certify_oval_pressure.py", line 83, in run
+    coeff=trial(R,float(a),float(b),float(c),float(r),m,k,384)[0]
+                                 ^
+UnboundLocalError: cannot access local variable 'b' where it is not associated with a value
+Exit code 1
+627084564f8f9c2ad28ea07e3ac3e8450f9c087f7a014a486ed7468228b859f6  logs/run.log
+ac604aefbbe5c6f47fb980f69276b58d5df388d1a75414a9e7d1b28b98082edd  src/experiments/certify_oval_pressure.py
+ec4920aa1c25c8ab1a2c34fadbb7b9ea968827a66f5750adb389d2e5707cb933  src/experiments/oval_wall.py
+99c96c3d6e6e75468178c2c73ed210b89fc268d96579cfdf044ab6bcc4ff7d28  src/experiments/torus_pair.py

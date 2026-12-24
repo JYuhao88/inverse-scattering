@@ -1,0 +1,8 @@
+{
+  "verification_report": {
+    "summary": "The proof is sequentially valid. Rellich plus unique continuation yields equality on the common unbounded exterior; the zero extensions and the constructed pieces have the required Sobolev and locality properties; the cutoff identity gives the real flux; and the Helmholtz-ball minimization, spherical-harmonic energy formula, D_l >= D_0 comparison, and parallelogram argument establish the stated inequalities, including the stronger P-empty case. No critical errors or gaps were found.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct"
+}

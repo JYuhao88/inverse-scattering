@@ -1,0 +1,22 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Tue Dec 22 06:15:59 UTC 2026
+python experiments/certify_tangent_dual.py
+a [0.7048047052592302438244858 +/- 4.52e-26] b [6.987990012438816720749773 +/- 4.79e-25] c [-42.14097464977132216932571 +/- 4.67e-24]
+t 1.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 inverse bound [4.00732e+16 +/- 3.86e+10] defect [5.12760e-93 +/- 3.82e-99] tail feedback [0.00621422 +/- 1.44e-9]
+t 0.500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 inverse bound [2.76298e+16 +/- 4.13e+9] defect [6.27038e-95 +/- 3.47e-101] tail feedback [0.00621422 +/- 1.44e-9]
+both real pairs certified on finite rows, N 160
+[-0.95000 +/- 3e-10] [0.95000 +/- 3e-10] 1.0 0 peak [66059130.0090 +/- 2.35e-5] price [62.5701615497 +/- 4.74e-11] cross [8.33496e-15 +/- 2.61e-21] gain [66059067.44 +/- 1.14e-3]
+[-0.95000 +/- 3e-10] [0.95000 +/- 3e-10] 1.0 1 peak [92527801.7617 +/- 2.73e-5] price [265.249295056 +/- 4.76e-10] cross [2.82005e-12 +/- 1.38e-19] gain [92527536.51 +/- 2.44e-3]
+Traceback (most recent call last):
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T061519Z-340d7f35/src/experiments/certify_tangent_dual.py", line 56, in <module>
+    for (lo,q),rows in data.items():verify(lo,q,rows)
+                                    ^^^^^^^^^^^^^^^^^
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T061519Z-340d7f35/src/experiments/certify_tangent_dual.py", line 54, in verify
+    assert e<A("1e-13") and peak>0 and vmax[j]*fac+e>A('.001')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Exit code 1
+69fb555e05e0fd948b84364720b6903d832bdffcc39435202044f9e0307849f5  logs/run.log
+d1d6f390956c580157cb294ea5322df746895b701a1c2fed1acec301299acc8d  src/experiments/certify_tangent_dual.py
+7c3fddadcae7ffdcf866afe657928deba3b9fb8a8a3549b0db0a3f1e1f3a7862  src/experiments/certify_sphere_steer.py

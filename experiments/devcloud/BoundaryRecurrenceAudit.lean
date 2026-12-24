@@ -1,0 +1,6 @@
+import InverseScattering.BoundaryRecurrence
+
+#print axioms InverseScattering.BoundaryRecurrence.propagate
+#print axioms InverseScattering.BoundaryRecurrence.incompatible
+#print axioms InverseScattering.BoundaryRecurrence.initial_moment
+#print axioms InverseScattering.BoundaryRecurrence.next_moment

@@ -1,0 +1,3 @@
+'InverseScattering.StreamDegree.wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.StreamDegree.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.StreamDegree.mirror' depends on axioms: [propext, Classical.choice, Quot.sound]

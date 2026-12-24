@@ -1,0 +1,5 @@
+import InverseScattering.OddRadialFactor
+
+#print axioms InverseScattering.OddRadialFactor.coeff_ne_zero
+#print axioms InverseScattering.OddRadialFactor.commute_iterate
+#print axioms InverseScattering.OddRadialFactor.radial_nonzero

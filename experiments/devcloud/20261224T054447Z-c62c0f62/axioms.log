@@ -1,0 +1,4 @@
+'InverseScattering.JetWindow.stepRule' depends on axioms: [propext, Quot.sound]
+'InverseScattering.JetWindow.stepNe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.JetWindow.eliminate' depends on axioms: [propext, Quot.sound]
+'InverseScattering.JetWindow.window' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 189, in _run_module_as_main
+  File "<frozen runpy>", line 148, in _get_module_details
+  File "<frozen runpy>", line 112, in _get_module_details
+  File "$HOME/code/dev-local/research/math/danus-single-wave/danus/verify/__init__.py", line 9, in <module>
+    from .service import VerifyRequest, app
+  File "$HOME/code/dev-local/research/math/danus-single-wave/danus/verify/service.py", line 18, in <module>
+    from fastapi import FastAPI, HTTPException
+ModuleNotFoundError: No module named 'fastapi'

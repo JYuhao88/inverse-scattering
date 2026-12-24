@@ -1,0 +1,13 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Thu Dec 24 00:46:54 UTC 2026
+lake build InverseScattering.StreamDegree
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+⚠ [173/173] Built InverseScattering.StreamDegree (5.5s)
+warning: InverseScattering/StreamDegree.lean:38:5: Variable name `hq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (173 jobs).

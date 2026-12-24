@@ -1,0 +1,27 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Thu Dec 24 07:16:17 UTC 2026
+lake build InverseScattering.ShearGap
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✖ [908/908] Building InverseScattering.ShearGap (3.3s)
+trace: .> LEAN_PATH=$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/Cli/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/batteries/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/Qq/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/aesop/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/proofwidgets/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/importGraph/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/LeanSearchClient/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/plausible/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/mathlib/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/runs/20261224T071418Z-480a7a5d/src/.lake/build/lib/lean $HOME/research-compute/inverse-scattering/tools/lean-4.35.0-linux/bin/lean $HOME/research-compute/inverse-scattering/runs/20261224T071418Z-480a7a5d/src/InverseScattering/ShearGap.lean -o $HOME/research-compute/inverse-scattering/runs/20261224T071418Z-480a7a5d/src/.lake/build/lib/lean/InverseScattering/ShearGap.olean -i $HOME/research-compute/inverse-scattering/runs/20261224T071418Z-480a7a5d/src/.lake/build/lib/lean/InverseScattering/ShearGap.ilean -c $HOME/research-compute/inverse-scattering/runs/20261224T071418Z-480a7a5d/src/.lake/build/ir/InverseScattering/ShearGap.c --setup $HOME/research-compute/inverse-scattering/runs/20261224T071418Z-480a7a5d/src/.lake/build/ir/InverseScattering/ShearGap.setup.json --json
+error: InverseScattering/ShearGap.lean:12:4: failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Real.instDivInvMonoid', which is 'noncomputable'
+error: InverseScattering/ShearGap.lean:27:2: linarith failed to find a contradiction
+x y : ℝ
+h : 0 < x ^ 2 + y ^ 2
+hp : ∀ (a b : ℝ), 0 < a ^ 2 + b ^ 2 → 0 < (a + 2 * b) ^ 2 + b ^ 2 ∧ 0 < (a - 2 * b) ^ 2 + b ^ 2
+h₁ : 0 < (x + 2 * y) ^ 2 + y ^ 2
+h₂ : 0 < (x - 2 * y) ^ 2 + y ^ 2
+h₃ : 0 < x ^ 2 + (y + 2 * x) ^ 2
+h₄ : 0 < x ^ 2 + (y - 2 * x) ^ 2
+a✝ :
+  4 *
+      ((x + 2 * y) ^ 2 * ((x - 2 * y) ^ 2 + y ^ 2) + ((x + 2 * y) ^ 2 + y ^ 2) * (x - 2 * y) ^ 2 -
+          x ^ 2 * ((x + 2 * y) ^ 2 + y ^ 2) * ((x - 2 * y) ^ 2 + y ^ 2) / (x ^ 2 + (y + x * 2) ^ 2) -
+        x ^ 2 * ((x + 2 * y) ^ 2 + y ^ 2) * ((x - 2 * y) ^ 2 + y ^ 2) / (x ^ 2 + (y - x * 2) ^ 2)) <
+    ((x + 2 * y) ^ 2 + y ^ 2) * ((x - 2 * y) ^ 2 + y ^ 2)
+⊢ False
+failed
+Some required targets logged failures:
+- InverseScattering.ShearGap
+error: build failed

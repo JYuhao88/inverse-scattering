@@ -1,0 +1,13 @@
+{
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "ce6bcffd7e190524",
+    "undefined_symbols": [
+      "D_l+D_0",
+      "L+"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": true,
+  "verification_id": "33806247dab28650"
+}

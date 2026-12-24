@@ -1,0 +1,5 @@
+import InverseScattering.CriticalWallPressure
+
+#print axioms InverseScattering.CriticalWallPressure.trace_remainder
+#print axioms InverseScattering.CriticalWallPressure.critical_bound
+#print axioms InverseScattering.CriticalWallPressure.radial_test

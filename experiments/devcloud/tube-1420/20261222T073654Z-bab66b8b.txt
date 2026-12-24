@@ -1,0 +1,13 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Tue Dec 22 07:37:31 UTC 2026
+python experiments/certify_tube_phases.py
+N 8 TV [103510567.5281 +/- 4.42e-5] rate [1.570429154 +/- 5.25e-11] qUpper 1.900276175441072e-05 box radius 1e-34 residual below 1/4 radius
+N 16 TV [2.505613614464e+14 +/- 48.9] rate [1.703935870 +/- 4.74e-10] qUpper 1.007414488497135e-05 box radius 1e-34 residual below 1/4 radius
+N 24 TV [6.849589675481e+20 +/- 1.57e+7] rate [1.753505816 +/- 4.08e-10] qUpper 6.7729061519446196e-06 box radius 1e-34 residual below 1/4 radius
+N 32 TV [1.972234144390e+27 +/- 4.57e+14] rate [1.779912921 +/- 3.85e-10] qUpper 5.087625917012018e-06 box radius 1e-34 residual below 1/4 radius
+N 40 TV [5.847816619860e+33 +/- 4.29e+20] rate [1.796490635 +/- 4.39e-11] qUpper 4.067773717593837e-06 box radius 1e-34 residual below 1/4 radius
+N 48 TV [1.767428363031e+40 +/- 8.92e+26] rate [1.807941214 +/- 1.80e-11] qUpper 3.382233396015404e-06 box radius 1e-34 residual below 1/4 radius
+Exit code 0
+66f9fc954657bcc542fd1e7fee8b0418fd97d97f328e84ed4fd1261a08e7d975  logs/run.log
+eadb39cc606e1aeb5d0afe157164af67972221741a9d1c2c80c3c7a656abea51  src/experiments/certify_tube_phases.py

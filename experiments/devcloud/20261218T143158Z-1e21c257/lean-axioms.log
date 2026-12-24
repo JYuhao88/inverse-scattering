@@ -1,0 +1,4 @@
+'InverseScattering.ContactSector.shiftedTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ContactSector.narrowSector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ContactSector.nullProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ContactSector.criticalNormal' depends on axioms: [propext, Classical.choice, Quot.sound]

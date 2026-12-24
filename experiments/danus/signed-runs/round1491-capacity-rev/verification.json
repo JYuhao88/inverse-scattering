@@ -1,0 +1,8 @@
+{
+  "verification_report": {
+    "summary": "The proof is sequentially valid. The capacity argument, finite-degree spherical DtN estimates, spectral-gap compactness argument, complement coercivity, and final capacity-deficit estimate are consistent under the stated hypotheses. The cited Sobolev, trace, and Rellich results are identified explicitly, and no prohibited problem.md citation, unproved conditional premise, or vague classical-result gesture occurs.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct"
+}

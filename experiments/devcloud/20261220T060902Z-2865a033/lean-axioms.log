@@ -1,0 +1,2 @@
+'InverseScattering.BandEnergy.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.BandEnergy.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

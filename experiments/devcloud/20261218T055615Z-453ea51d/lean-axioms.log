@@ -1,0 +1,4 @@
+'InverseScattering.ResonantResponse.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ResonantResponse.coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ResonantResponse.pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ResonantResponse.transverse' depends on axioms: [propext, Classical.choice, Quot.sound]

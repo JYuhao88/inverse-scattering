@@ -1,0 +1,5 @@
+import InverseScattering.OrthogonalWall
+
+#print axioms InverseScattering.OrthogonalWall.fifthJet
+#print axioms InverseScattering.OrthogonalWall.noRoundNeighbor
+#print axioms InverseScattering.OrthogonalWall.hemisphereScale

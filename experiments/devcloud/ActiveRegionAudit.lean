@@ -1,0 +1,4 @@
+import InverseScattering.ActiveRegion
+
+#print axioms InverseScattering.component_injection_of_barrier
+#print axioms InverseScattering.same_farField_one_region

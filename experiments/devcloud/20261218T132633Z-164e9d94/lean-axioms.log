@@ -1,0 +1,3 @@
+'InverseScattering.ConjugateMultiplier.leadingMinor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ConjugateMultiplier.fastMode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ConjugateMultiplier.polarize' depends on axioms: [propext, Classical.choice, Quot.sound]

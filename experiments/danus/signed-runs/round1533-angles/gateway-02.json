@@ -1,0 +1,26 @@
+{
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "cff3f8a2c5726382",
+    "undefined_symbols": [
+      "(s,t)",
+      "N+",
+      "Q_{r₀}",
+      "Y_{m+1}",
+      "Y_{m+2}",
+      "Y_{m−2}",
+      "Y_{−m}",
+      "bY_{m−1}",
+      "x_m",
+      "x_m+x_{m+2}",
+      "x_{m+1}",
+      "x_{m+2}",
+      "x_{m+j}",
+      "x_{−m}"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": true,
+  "verification_id": "940cac6704e5078f",
+  "verifier_dir": "/tmp/single-wave-review/danus-verifier-ogw7b95a"
+}

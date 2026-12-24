@@ -1,0 +1,82 @@
+{
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "Supply a rigorous proof of the closed-loop identity: show that the closing endpoint is handled by an actual common-factor zero or prove a uniform holomorphic quotient estimate at that pair, write the exact integrated PDE identity around an arbitrary simple even cycle, and justify division by rho_j^2 and passage to the limit. Also explicitly construct the translating centers, prove the jet normalization and subsequential independence of P,D, justify the limit divisibility/reducedness claims, and provide the uniform implicit-function and final subsequence arguments.",
+    "verification_report": {
+      "summary": "The proof is not verified. Its contradiction depends on the closed-loop identity (7), but the path and divisibility argument given for that identity does not establish it; several preceding compactness, normalization, and implicit-function steps are also asserted without the estimates or constructions needed to make the argument complete.",
+      "critical_errors": [
+        {
+          "location": "Section 4, proof of the closed-loop assertion leading to (7)",
+          "issue": "The path construction assigns limiting coordinate values after deleting the last edge, but the two endpoint coordinates of the omitted closing edge need not form a point of the zero set of ~C_j. Divisibility of P_j and D_j by ~C_j therefore cannot be used at that pair to conclude that D_j/P_j tends to alpha(t), and the subsequent claim that the integrated identity leaves only the last edge and can be cancelled is not established. This unsupported assertion is the essential premise for (7) and the final contradiction."
+        },
+        {
+          "location": "Section 4, passage from the integrated PDE identities to the cycle identity",
+          "issue": "The proof says to cancel the last edge using a holomorphic quotient, divide by rho_j^2, and pass to the limit, but it gives no identity or uniform bound showing that the quotient is defined at the closing pair, that the relevant integrals are O(rho_j^2), or that the limiting terms cancel. Thus the claimed alternating-sum-zero statement does not follow from the displayed equations."
+        }
+      ],
+      "gaps": [
+        {
+          "location": "Section 2, translation to (a_j,b_j)",
+          "issue": "Existence of centers simultaneously making the two degree-(r-1) pure coefficients vanish is attributed to the implicit function theorem, but the coefficient map, its base point for each j, and the uniform neighborhood/convergence needed to apply the theorem are not specified or proved."
+        },
+        {
+          "location": "Section 2, rescaled row combinations and limits P,D",
+          "issue": "The assertion that the translated/scaled f_j,g_j can be combined with coefficients O(rho_j^{-v}) so as to yield two linearly independent polynomial limits is not justified in detail. In particular, the relation between jet normalization, the high-order tail estimate, and preservation of two independent limits is only asserted."
+        },
+        {
+          "location": "Section 2, vanishing of P and D on C and the reducedness claim",
+          "issue": "The passage from divisibility by ~C_j to vanishing of the subsequential limits on every regular point of C, and the statement \"H has no repeated factor, hence C also does\", require a local factorization/compactness argument that is not supplied."
+        },
+        {
+          "location": "Section 2, good case and uniform graph conclusion",
+          "issue": "The uniform implicit-function conclusion and the selection of the prescribed branches are summarized as a \"uniform implicit function theorem\" and a punctured-annulus separation argument without establishing a common neighborhood, root separation bounds, or convergence of all r graphs."
+        },
+        {
+          "location": "Section 3, the d=1 case",
+          "issue": "The formula C_{r-1}=-X_0 H_x-Y_0 H_y and the identification of the branch offsets with constants X_0,Y_0 are asserted from the asymptotic expansion without deriving how the inverse-root expansions for A and B force this exact homogeneous coefficient identity."
+        },
+        {
+          "location": "Section 5, use of (7) and final contradiction",
+          "issue": "All of the interpolation conclusion (9) and the contradiction with (4) depend on (7). Since (7) has not been proved, the final contradiction and hence the exclusion of the bad subsequence are unsupported."
+        },
+        {
+          "location": "Final paragraph",
+          "issue": "The compactness statement that failure of a uniform smaller disk yields a subsequence to which the preceding rescaling argument applies is only asserted; no precise failure property or diagonal/subsequence argument is given."
+        }
+      ]
+    },
+    "undefined_symbols": [
+      "C_{j,k}",
+      "C_{r-1}",
+      "C_{r-d}",
+      "C_{r-d}(1,t)",
+      "C_{r-d}(1,z)",
+      "C_{r-d}(x,y)",
+      "E_{\\lambda,z\\lambda}",
+      "E_{\\lambda\\mu}",
+      "I_A",
+      "I_A(x)",
+      "I_B",
+      "I_B(y)",
+      "L_1+O(t^n)",
+      "L_k+O(t^{n+k-1})",
+      "X_0+O(t^{-1})",
+      "Y_0+O(t^{-1})",
+      "a_j+",
+      "b_j+",
+      "b_{z\\lambda}",
+      "h_0h_r",
+      "h_{r-1}",
+      "mu_q",
+      "x_{z,j}(y)",
+      "y_{z\\lambda}",
+      "zX_0",
+      "{d}"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": false,
+  "verification_id": "d9a8e8c4e6e7e395",
+  "verifier_dir": "/tmp/single-wave-review/danus-verifier-y_vztvey"
+}

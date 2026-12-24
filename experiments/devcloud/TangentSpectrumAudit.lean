@@ -1,0 +1,5 @@
+import InverseScattering.TangentSpectrum
+
+#print axioms InverseScattering.TangentSpectrum.poleCoefficient
+#print axioms InverseScattering.TangentSpectrum.columnChange
+#print axioms InverseScattering.TangentSpectrum.rateGap

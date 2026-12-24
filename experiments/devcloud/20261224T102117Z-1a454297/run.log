@@ -1,0 +1,14 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Thu Dec 24 10:21:58 UTC 2026
+lake build InverseScattering.ContactFactorial
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✖ [766/766] Building InverseScattering.ContactFactorial (3.2s)
+trace: .> LEAN_PATH=$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/Cli/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/batteries/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/Qq/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/aesop/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/proofwidgets/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/importGraph/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/LeanSearchClient/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/plausible/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/mathlib/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/runs/20261224T102117Z-1a454297/src/.lake/build/lib/lean $HOME/research-compute/inverse-scattering/tools/lean-4.35.0-linux/bin/lean $HOME/research-compute/inverse-scattering/runs/20261224T102117Z-1a454297/src/InverseScattering/ContactFactorial.lean -o $HOME/research-compute/inverse-scattering/runs/20261224T102117Z-1a454297/src/.lake/build/lib/lean/InverseScattering/ContactFactorial.olean -i $HOME/research-compute/inverse-scattering/runs/20261224T102117Z-1a454297/src/.lake/build/lib/lean/InverseScattering/ContactFactorial.ilean -c $HOME/research-compute/inverse-scattering/runs/20261224T102117Z-1a454297/src/.lake/build/ir/InverseScattering/ContactFactorial.c --setup $HOME/research-compute/inverse-scattering/runs/20261224T102117Z-1a454297/src/.lake/build/ir/InverseScattering/ContactFactorial.setup.json --json
+error: InverseScattering/ContactFactorial.lean:17:9: unsolved goals
+case zero
+a x : ℕ
+⊢ a ! * (a + x)! ≤ a ! * (a + x)!
+Some required targets logged failures:
+- InverseScattering.ContactFactorial
+error: build failed

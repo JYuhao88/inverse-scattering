@@ -1,0 +1,7 @@
+'InverseScattering.ChamberSectors.variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ChamberSectors.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ChamberSectors.derivative_squared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ChamberSectors.curvature_squared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ChamberSectors.central_squared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ChamberSectors.imbalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ChamberSectors.averaged' depends on axioms: [propext, Classical.choice, Quot.sound]

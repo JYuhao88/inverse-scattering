@@ -1,0 +1,5 @@
+import InverseScattering.SphericalAperture
+
+#print axioms InverseScattering.SphericalAperture.firstMode
+#print axioms InverseScattering.SphericalAperture.secondMode
+#print axioms InverseScattering.SphericalAperture.realPole

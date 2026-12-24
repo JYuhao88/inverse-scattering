@@ -1,0 +1,24 @@
+Source HEAD f25306b2657aaafd714737b93e3ab6bff9fd50fd plus the synchronized working tree
+[compute-host]
+Fri Dec 18 10:08:19 UTC 2026
+python -c 'import os,shutil,hashlib; p=shutil.copyfile('"'"'/tmp/moments927-BhHvNmzV.cjs'"'"','"'"'moments927.cjs'"'"'); h=hashlib.sha256(open(p,'"'"'rb'"'"').read()).hexdigest(); print('"'"'SHA256'"'"',h); assert h=='"'"'c859606c80c62b8bdaa0cb5ef0fcea2a2605c61209d11a6fb0d7f973ce5875b7'"'"'; os.execvp('"'"'node'"'"',['"'"'node'"'"',p])'
+SHA256 c859606c80c62b8bdaa0cb5ef0fcea2a2605c61209d11a6fb0d7f973ce5875b7
+H_0 lowest term = 1 z^0
+H_1 lowest term = 3 z^1
+H_2 lowest term = 15 z^2
+H_3 lowest term = 105 z^3
+H_4 lowest term = 945 z^4
+H_5 lowest term = 10395 z^5
+H_6 lowest term = 135135 z^6
+H_7 lowest term = 2027025 z^7
+H_8 lowest term = 34459425 z^8
+L_0  order=0  count=1  min=3
+L_1  order=1  count=2  min=45
+L_2  order=2  count=4  min=1575
+L_3  order=3  count=7  min=99225
+L_4  order=4  count=11  min=9823275
+L_5  order=5  count=16  min=1404728325
+L_6  order=6  count=22  min=273922023375
+L_7  order=7  count=29  min=69850115960625
+L_*  order=4  count=32  min=275675400  after b^2=36+y
+PASS: eight positive adjacent determinants and Im m_8 < 0 for b >= 6.

@@ -1,5 +1,1433 @@
 # 三维声软障碍物单平面波唯一性研究审计
 
+第 1537 轮　[复非零分支的内球与接触角域](../reassessment-149/decision-1537.md) · [交接](../../CURRENT_STATE.md)
+
+第 1536 轮　[任意远端、完整压力的紧性与合法返回](../reassessment-149/decision-1536.md) · [交接](../../CURRENT_STATE.md)
+
+第 1535 轮　[任意双侧误差与完整室模的实际压力距离](../reassessment-149/decision-1535.md) · [交接](../../CURRENT_STATE.md)
+
+第 1534 轮　[实际方向的差室权与射线体积分](../reassessment-149/decision-1534.md) · [交接](../../CURRENT_STATE.md)
+
+第 1533 轮　[完整角矩最小值与变权公开片](../reassessment-149/decision-1533.md) · [交接](../../CURRENT_STATE.md)
+
+第 1532 轮　[非调和覆盖势与实际两壁的质量差](../reassessment-149/decision-1532.md) · [交接](../../CURRENT_STATE.md)
+
+第 1531 轮　[调和覆盖的阈值与相位抽样](../reassessment-149/decision-1531.md) · [交接](../../CURRENT_STATE.md)
+
+第 1530 轮　[负曲率薄壳与全波数出射收缩](../reassessment-149/decision-1530.md) · [交接](../../CURRENT_STATE.md)
+
+第 1529 轮　[任意参考平片与调和覆盖的正分解](../reassessment-149/decision-1529.md) · [交接](../../CURRENT_STATE.md)
+
+第 1528 轮　[凸体覆盖与两实际壁的通量收缩](../reassessment-149/decision-1528.md) · [交接](../../CURRENT_STATE.md)
+
+第 1527 轮　[单方向实帽响应与有限复段消元](../reassessment-149/decision-1527.md) · [交接](../../CURRENT_STATE.md)
+
+第 1526 轮　[指定完整光滑件与双触高频分离](../reassessment-149/decision-1526.md) · [交接](../../CURRENT_STATE.md)
+
+第 1525 轮　[无解析叶的真实角窗与高阶方向限制](../reassessment-149/decision-1525.md) · [交接](../../CURRENT_STATE.md)
+
+第 1524 轮　[独立叶的零长传输与物理二阶 Gevrey 界](../reassessment-149/decision-1524.md) · [交接](../../CURRENT_STATE.md)
+
+第 1523 轮　[单触压力失配与真壁横向 Gevrey 界](../reassessment-149/decision-1523.md) · [交接](../../CURRENT_STATE.md)
+
+第 1522 轮　[双材料角的有限标签、复轴接触零测和共同压力首项](../reassessment-149/decision-1522.md) · [交接](../../CURRENT_STATE.md)
+
+第 1521 轮　[有号复零曲线整支有界、单侧迹与赤道聚簇](../reassessment-149/decision-1521.md) · [交接](../../CURRENT_STATE.md)
+
+第 1520 轮　[真壁三阶障碍、端点退化与锁定撤束空层](../reassessment-149/decision-1520.md) · [交接](../../CURRENT_STATE.md)
+
+第 1519 轮　[精确内壁自动紧性、复交叉刚性与局部选弧](../reassessment-149/decision-1519.md) · [交接](../../CURRENT_STATE.md)
+
+第 1518 轮　[整圈几何退缩与三维内挖的压力要求](../reassessment-149/decision-1518.md) · [交接](../../CURRENT_STATE.md)
+
+第 1517 轮　[真束开口代价、双腔放大与三维静态极限](../reassessment-149/decision-1517.md) · [交接](../../CURRENT_STATE.md)
+
+第 1516 轮　[内压有符号弧与隐藏孔的任意大放大](../reassessment-149/decision-1516.md) · [交接](../../CURRENT_STATE.md)
+
+第 1515 轮　[光滑公图、单一高度与旋转体所有大角阶](../reassessment-149/decision-1515.md) · [交接](../../CURRENT_STATE.md)
+
+第 1514 轮　[有限标记管体与任意同测对手](../reassessment-149/decision-1514.md) · [交接](../../CURRENT_STATE.md)
+
+第 1513 轮　[第二件对临界树和球层的限制](../reassessment-149/decision-1513.md) · [交接](../../CURRENT_STATE.md)
+
+第 1512 轮　[内点撤束、穿透通道与有界投影孔](../reassessment-149/decision-1512.md) · [交接](../../CURRENT_STATE.md)
+
+第 1511 轮　[正轴长度的次线性界](../reassessment-149/decision-1511.md) · [交接](../../CURRENT_STATE.md)
+
+第 1510 轮　[任意固定对的全频横向范围](../reassessment-149/decision-1510.md) · [交接](../../CURRENT_STATE.md)
+
+第 1509 轮　[允许传播模的长接头与多权重谱计数](../reassessment-149/decision-1509.md) · [交接](../../CURRENT_STATE.md)
+
+第 1508 轮　[分离反射体的论文及增长远球的连接障碍](../reassessment-149/decision-1508.md) · [交接](../../CURRENT_STATE.md)
+
+第 1507 轮　[各方位公开根与三实球值整波的刚性](../reassessment-149/decision-1507.md) · [交接](../../CURRENT_STATE.md)
+
+第 1506 轮　[合并角矩与首幅退化](../reassessment-149/decision-1506.md) · [交接](../../CURRENT_STATE.md)
+
+第 1505 轮　[任意交角的反射与公开壁片覆盖](../reassessment-149/decision-1505.md) · [交接](../../CURRENT_STATE.md)
+
+第 1504 轮　[角频率失衡与二重夹层的常强度](../reassessment-149/decision-1504.md) · [交接](../../CURRENT_STATE.md)
+
+第 1503 轮　[旋转隐壁与真实公开零弧](../reassessment-149/decision-1503.md) · [交接](../../CURRENT_STATE.md)
+
+第 1502 轮　[双份流体的临界换号与链接数](../reassessment-149/decision-1502.md) · [交接](../../CURRENT_STATE.md)
+
+第 1501 轮　[首碰切割与反号实投影](../reassessment-149/decision-1501.md) · [交接](../../CURRENT_STATE.md)
+
+第 1500 轮　[到达角矩与三维交线亏格](../reassessment-149/decision-1500.md) · [交接](../../CURRENT_STATE.md)
+
+第 1499 轮　[三维小跳、低幂反模型与一列实场拼袋](../reassessment-149/decision-1499.md) · [交接](../../CURRENT_STATE.md)
+
+第 1498 轮　[任意面积幂分离与光滑填充排奇](../reassessment-149/decision-1498.md) · [交接](../../CURRENT_STATE.md)
+
+第 1497 轮　[第二轴谱位强制壁距与模数正下界](../reassessment-149/decision-1497.md) · [交接](../../CURRENT_STATE.md)
+
+第 1496 轮　[共振孔、真实压力与夹层返回](../reassessment-149/decision-1496.md) · [交接](../../CURRENT_STATE.md)
+
+第 1495 轮　[越球口袋的截面、共振与真实强度](../reassessment-149/decision-1495.md) · [交接](../../CURRENT_STATE.md)
+
+第 1494 轮　[两件都可任意大时的交集与口袋判据](../reassessment-149/decision-1494.md) · [交接](../../CURRENT_STATE.md)
+
+第 1493 轮　[真实压力三阶相容与固定异对有向矩](../reassessment-149/decision-1493.md) · [交接](../../CURRENT_STATE.md)
+
+第 1492 轮　[任意多处分离主体与粗返回壁](../reassessment-149/decision-1492.md) · [交接](../../CURRENT_STATE.md)
+
+第 1491 轮　[临界球屏的单件唯一性与出射逆界](../reassessment-149/decision-1491.md) · [交接](../../CURRENT_STATE.md)
+
+第 1490 轮　[同迹填充、连通返回与临界首模](../reassessment-149/decision-1490.md) · [交接](../../CURRENT_STATE.md)
+
+第 1489 轮　[单方包围半径提高至 53/20](../reassessment-149/decision-1489.md) · [交接](../../CURRENT_STATE.md)
+
+第 1488 轮　[互补散射弧、口袋延拓与角谱接续](../reassessment-149/decision-1488.md) · [交接](../../CURRENT_STATE.md)
+
+第 1487 轮　[刚体运动与带符号的压力](../reassessment-149/decision-1487.md) · [交接](../../CURRENT_STATE.md)
+
+第 1486 轮　[横向放置与真实梯度截断](../reassessment-149/decision-1486.md) · [交接](../../CURRENT_STATE.md)
+
+第 1485 轮　[全相质量下界与压力采样](../reassessment-149/decision-1485.md) · [交接](../../CURRENT_STATE.md)
+
+第 1484 轮　[球帽真实泄漏、符号失衡与高角逃逸](../reassessment-149/decision-1484.md) · [交接](../../CURRENT_STATE.md)
+
+第 1483 轮　[临界半球、隐藏室与极化压力](../reassessment-149/decision-1483.md) · [交接](../../CURRENT_STATE.md)
+
+第 1482 轮　[两参考体高频定理与压力互补行](../reassessment-149/decision-1482.md) · [交接](../../CURRENT_STATE.md)
+
+第 1481 轮　[单片调和与粗糙双壁](../reassessment-149/decision-1481.md) · [交接](../../CURRENT_STATE.md)
+
+第 1480 轮　[锁线非凸对、唯一轴与临界曲率](../reassessment-149/decision-1480.md) · [交接](../../CURRENT_STATE.md)
+
+第 1479 轮　[平行端掠射、局部连接与曲率](../reassessment-149/decision-1479.md) · [交接](../../CURRENT_STATE.md)
+
+第 1478 轮　[逐室角谱与单件贯通整数](../reassessment-149/decision-1478.md) · [交接](../../CURRENT_STATE.md)
+
+第 1477 轮　[内零点、无净距通量与贯通流](../reassessment-149/decision-1477.md) · [交接](../../CURRENT_STATE.md)
+
+第 1476 轮　[三外域实谱、体积收缩与固定螺距连通试验](../reassessment-149/decision-1476.md) · [交接](../../CURRENT_STATE.md)
+
+第 1475 轮　[单侧强度、临界空化、双相放大与真实周期](../reassessment-149/decision-1475.md) · [交接](../../CURRENT_STATE.md)
+
+第 1474 轮　[相反短扇、热迹、深区与电流弧](../reassessment-149/decision-1474.md) · [交接](../../CURRENT_STATE.md)
+
+第 1473 轮　[临界壁压、逐点真零迹、隐藏口袋与四域谱窗](../reassessment-149/decision-1473.md) · [交接](../../CURRENT_STATE.md)
+
+第 1472 轮　[固定尺度真件列和任意有限观测的精确匹配](../reassessment-149/decision-1472.md) · [交接](../../CURRENT_STATE.md)
+
+第 1471 轮　[小球极点的真实连通件，任意有限角精确与全角超代数小](../reassessment-149/decision-1471.md) · [交接](../../CURRENT_STATE.md)
+
+第 1470 轮　[两袋反号近根，真壁五次最优与正极小二次界](../reassessment-149/decision-1470.md) · [交接](../../CURRENT_STATE.md)
+
+第 1469 轮　[同点抵消后的单束五次下界，极限面源与口袋反模型](../reassessment-149/decision-1469.md) · [交接](../../CURRENT_STATE.md)
+
+第 1468 轮　[镜移两相谱界，口袋反号近模与撤束高频代价](../reassessment-149/decision-1468.md) · [交接](../../CURRENT_STATE.md)
+
+第 1467 轮　[有限端至多可数例外，正极小底端余量接触零](../reassessment-149/decision-1467.md) · [交接](../../CURRENT_STATE.md)
+
+第 1466 轮　[真实开放层势排除竖直零线，二重根混合弧有限长](../reassessment-149/decision-1466.md) · [交接](../../CURRENT_STATE.md)
+
+第 1465 轮　[有限端的局部幂率、共同根重数与小球承压](../reassessment-149/decision-1465.md) · [交接](../../CURRENT_STATE.md)
+
+第 1464 轮　[纯束零端的角导数与任意通道上的承压面积](../reassessment-149/decision-1464.md) · [交接](../../CURRENT_STATE.md)
+
+第 1463 轮　[极限双端内缩与粗内压方向](../reassessment-149/decision-1463.md) · [交接](../../CURRENT_STATE.md)
+
+第 1462 轮　[可测角集、单侧停振与公开壁的一个实相](../reassessment-149/decision-1462.md) · [交接](../../CURRENT_STATE.md)
+
+第 1461 轮　[任意相交对的一侧压力与出射能量](../reassessment-149/decision-1461.md) · [交接](../../CURRENT_STATE.md)
+
+第 1460 轮　[高频真路径与穿源角点复核](../reassessment-149/decision-1460.md) · [交接](../../CURRENT_STATE.md)
+
+第 1459 轮　[双壁极值、开柱闭端与十份候选排除](../reassessment-149/decision-1459.md) · [交接](../../CURRENT_STATE.md)
+
+第 1458 轮　[双柱变形、有限解析裂缝和北极原子排除远点](../reassessment-149/decision-1458.md) · [交接](../../CURRENT_STATE.md)
+
+第 1457 轮　[非圆二重谱真根与压力排除、内壁路长和粗极限正则性](../reassessment-149/decision-1457.md) · [交接](../../CURRENT_STATE.md)
+
+第 1456 轮　[同时锁模数与 Gram、真外圈紧性和单壁区间排除](../reassessment-149/decision-1456.md) · [交接](../../CURRENT_STATE.md)
+
+第 1455 轮　[任意大辅助测度的撤束与全遮蔽定位](../reassessment-149/decision-1455.md) · [交接](../../CURRENT_STATE.md)
+
+第 1454 轮　[已算双壁的解析排除、小压力撤束与固定内件](../reassessment-149/decision-1454.md) · [交接](../../CURRENT_STATE.md)
+
+第 1453 轮　[带预算联合下降、原子阻挡与交叉零室](../reassessment-149/decision-1453.md) · [交接](../../CURRENT_STATE.md)
+
+第 1452 轮　[全半径大圆环、退化壁有限接触与真实撤束代价](../reassessment-149/decision-1452.md) · [交接](../../CURRENT_STATE.md)
+
+第 1451 轮　[完整压力下降与正下确界反查](../reassessment-149/decision-1451.md) · [交接](../../CURRENT_STATE.md)
+
+第 1450 轮　[三重谱穿越与真实压力投影](../reassessment-149/decision-1450.md) · [交接](../../CURRENT_STATE.md)
+
+第 1449 轮　[单侧强紧性、固定极限上的全弧退化与物理压力延续](../reassessment-149/decision-1449.md) · [交接](../../CURRENT_STATE.md)
+
+第 1448 轮　[认证双壁邻域全部方向的辅助预算排除](../reassessment-149/decision-1448.md) · [交接](../../CURRENT_STATE.md)
+
+第 1447 轮　[辅助入射的真实成本、两类极限与单侧失紧](../reassessment-149/decision-1447.md) · [交接](../../CURRENT_STATE.md)
+
+第 1446 轮　[辅助壁稀疏检验、几何惩罚与高阶失控](../reassessment-149/decision-1446.md) · [交接](../../CURRENT_STATE.md)
+
+第 1445 轮　[双壁传到复轴、固定响应代价与有限轴距下降](../reassessment-149/decision-1445.md) · [交接](../../CURRENT_STATE.md)
+
+第 1444 轮　[双壁绕行、全方向代价与远轴驻点](../reassessment-149/decision-1444.md) · [交接](../../CURRENT_STATE.md)
+
+第 1443 轮　[真实截面、双模态门槛与远轴驻点](../reassessment-149/decision-1443.md) · [交接](../../CURRENT_STATE.md)
+
+第 1442 轮　[真实压力失相的代价与正极限](../reassessment-149/decision-1442.md) · [交接](../../CURRENT_STATE.md)
+
+第 1441 轮　[未改权真根共同下降与非星形压力排除](../reassessment-149/decision-1441.md) · [交接](../../CURRENT_STATE.md)
+
+第 1440 轮　[二重谱成立仍与指定单束分离](../reassessment-149/decision-1440.md) · [交接](../../CURRENT_STATE.md)
+
+第 1439 轮　[保两相撤束、弱紧化与三份谱隙证书](../reassessment-149/decision-1439.md) · [交接](../../CURRENT_STATE.md)
+
+第 1438 轮　[固定几何重配代价、双束转向和完整压力](../reassessment-149/decision-1438.md) · [交接](../../CURRENT_STATE.md)
+
+第 1437 轮　[真实压力检测、恰二重误报和全方向长环撤束](../reassessment-149/decision-1437.md) · [交接](../../CURRENT_STATE.md)
+
+第 1436 轮　[全空间相位的方向计数与实空间增长](../reassessment-149/decision-1436.md) · [交接](../../CURRENT_STATE.md)
+
+第 1435 轮　[长环上任意球面辅助与真实压力反查](../reassessment-149/decision-1435.md) · [交接](../../CURRENT_STATE.md)
+
+第 1434 轮　[外件自由的撤束障碍与固定旋转件的谱刚性](../reassessment-149/decision-1434.md) · [交接](../../CURRENT_STATE.md)
+
+第 1433 轮　[一壁自由的撤束下界与全投影反查](../reassessment-149/decision-1433.md) · [交接](../../CURRENT_STATE.md)
+
+第 1432 轮　[粗糙两件的高频判别与窄相位单件](../reassessment-149/decision-1432.md) · [交接](../../CURRENT_STATE.md)
+
+第 1431 轮　[近闭腔入口凸包、传递费用与最大值反模型](../reassessment-149/decision-1431.md) · [交接](../../CURRENT_STATE.md)
+
+第 1430 轮　[真实压力证书与杯形反模型](../reassessment-149/decision-1430.md) · [交接](../../CURRENT_STATE.md)
+
+第 1429 轮　[长圆管的定量代价和真实总场的无穷负平方](../reassessment-149/decision-1429.md) · [交接](../../CURRENT_STATE.md)
+
+第 1428 轮　[撤束成本在一处的跳跃及真实矢量传递](../reassessment-149/decision-1428.md) · [交接](../../CURRENT_STATE.md)
+
+第 1427 轮　[全部复平移矩与同步降本](../reassessment-149/decision-1427.md) · [交接](../../CURRENT_STATE.md)
+
+第 1426 轮　[指定方向的分带消元、有限表阈值和真实压力延续](../reassessment-149/decision-1426.md) · [交接](../../CURRENT_STATE.md)
+
+第 1425 轮　[无对称全三维二重谱与固定对的双程代价](../reassessment-149/decision-1425.md) · [交接](../../CURRENT_STATE.md)
+
+第 1424 轮　[单点穿轴、入射失去稠密和严格镜像排除](../reassessment-149/decision-1424.md) · [交接](../../CURRENT_STATE.md)
+
+第 1423 轮　[扩球最小补偿、固定异对与辅助碰轴](../reassessment-149/decision-1423.md) · [交接](../../CURRENT_STATE.md)
+
+第 1422 轮　[球内非零驻点、实际下降与入射失去紧性](../reassessment-149/decision-1422.md) · [交接](../../CURRENT_STATE.md)
+
+第 1421 轮　[固定非圆双壁、真实二重共振及指定原子的排除](../reassessment-149/decision-1421.md) · [交接](../../CURRENT_STATE.md)
+
+第 1420 轮　[远轴双环的真实位置、最低预算与最少纬度数](../reassessment-149/decision-1420.md) · [交接](../../CURRENT_STATE.md)
+
+第 1419 轮　[同测代价、双壁压力穿越、降本与相位反查](../reassessment-149/decision-1419.md) · [交接](../../CURRENT_STATE.md)
+
+第 1418 轮　[实控制、穿越非凸、三维复角估计与真实功率](../reassessment-149/decision-1418.md) · [交接](../../CURRENT_STATE.md)
+
+第 1417 轮　[双球联合真解、区间逆、三维刚性与独立路线](../reassessment-149/decision-1417.md) · [交接](../../CURRENT_STATE.md)
+
+第 1416 轮　[双支与交角、精确消行及临界反模型](../reassessment-149/decision-1416.md) · [交接](../../CURRENT_STATE.md)
+
+第 1415 轮　[有限轴距实返回、误差阶与一般异对](../reassessment-149/decision-1415.md) · [交接](../../CURRENT_STATE.md)
+
+第 1414 轮　[正鞍点、三维位置代价及一般功率](../reassessment-149/decision-1414.md) · [交接](../../CURRENT_STATE.md)
+
+第 1413 轮　[撤换辅助谱、全方向代价及几何失秩](../reassessment-149/decision-1413.md) · [交接](../../CURRENT_STATE.md)
+
+第 1412 轮　[北帽相消与固定带正驻点](../reassessment-149/decision-1412.md) · [交接](../../CURRENT_STATE.md)
+
+第 1411 轮　[轴向原子、极点与六盒排除](../reassessment-149/raypath-1411.md) · [证据及其余分支](../reassessment-149/decision-1411.md) · [交接](../../CURRENT_STATE.md)
+
+第 1410 轮　[固定对联合残差及精确对偶](../reassessment-149/dual-1410.md) · [负曲率双环与辅助预算](../reassessment-149/whole-1410.md) · [交接](../../CURRENT_STATE.md)
+
+第 1409 轮　[取舍与完整索引](../reassessment-149/decision-1409.md) · [收缩带](../reassessment-149/shrink-1409.md) · [真实射线](../reassessment-149/ray-1409.md) · [联合计算](../reassessment-149/numeric-1409.md) · [平移极限](../reassessment-149/orbit-1409.md) · [交接](../../CURRENT_STATE.md)
+
+第 1408 轮　[取舍和证据](../reassessment-149/decision-1408.md) · [近圆双环正下界](../reassessment-149/region-1408.md) · [真压力的交替代价](../reassessment-149/alternation-1408.md) · [纯束谱校正与求根](../reassessment-149/fit-1408.md) · [逆审和连续误差](../reassessment-149/rspec-1408.md) · [交接](../../CURRENT_STATE.md)
+
+第 1407 轮　[全题取舍与完整索引](../reassessment-149/decision-1407.md) · [远端延续](../reassessment-149/numeric-1407.md) · [四组端点与邻域的区间排除](../reassessment-149/spectrum-1407.md) · [全列近逆方案](../reassessment-149/cap-1407.md) · [真混束二阶控制](../reassessment-149/local-1407.md) · [三重穿越](../reassessment-149/second-1407.md) · [粗内件](../reassessment-149/weak-1407.md) · [外壁提取](../reassessment-149/outer-1407.md) · [固定对伸缩矩](../reassessment-149/generic-1407.md) · [交接](../../CURRENT_STATE.md)
+
+第 1406 轮　[全题战略重审](../reassessment-149/decision-1406.md) · [双壁与入射联合控制](../reassessment-149/steer-1406.md) · [联合复核与固定图](../reassessment-149/rsteer-1406.md) · [驻值复核与定量下降](../reassessment-149/rvalue-1406.md) · [整盘延续](../reassessment-149/build-1406.md) · [无根圆与可逆窗口](../reassessment-149/rbuild-1406.md) · [真压力判据](../reassessment-149/pure-1406.md) · [压力复核与横交](../reassessment-149/rpure-1406.md) · [公开棱单室估计](../reassessment-149/pivot-1406.md) · [原始矩阵与纯束](../reassessment-149/angle-1406.md) · [传播及角矩阵复核](../reassessment-149/rpivot-1406.md) · [失谐余维](../reassessment-149/shift-1406.md) · [失谐复核](../reassessment-149/rshift-1406.md) · [相邻级与幺正反模型](../reassessment-149/move-1406.md) · [口袋代数关系候选](../reassessment-149/cross-1406.md) · [交接](../../CURRENT_STATE.md)
+
+第 1405 轮　[全题取舍](../reassessment-149/decision-1405.md) · [远幅到全部通路](../reassessment-149/bridge-1405.md) · [并体复核](../reassessment-149/rbridge-1405.md) · [三档电导](../reassessment-149/cap-1405.md) · [电导复核](../reassessment-149/rcap-1405.md) · [双侧低容量谱限制](../reassessment-149/sieve-1405.md) · [纯束余场及窄带反查](../reassessment-149/full-1405.md) · [移动壁误差及容量邻域](../reassessment-149/exact-1405.md) · [误差复核与测度延拓](../reassessment-149/rexact-1405.md) · [隐藏压力传递](../reassessment-149/hidden-1405.md) · [极薄屏再生](../reassessment-149/clear-1405.md) · [同厚反射](../reassessment-149/mirror-1405.md) · [反射复核及非对称孔](../reassessment-149/rmirror-1405.md) · [有限孔起稿](../reassessment-149/few-1405.md) · [任意尺度光滑有限孔](../reassessment-149/jets-1405.md) · [有限孔复核](../reassessment-149/rjets-1405.md) · [交接](../../CURRENT_STATE.md)
+
+第 1404 轮　[全题取舍](../reassessment-149/decision-1404.md) · [旋转体附近与隐藏共振](../reassessment-149/rotation-1404.md) · [近球二重隐藏谱](../reassessment-149/hidden-1404.md) · [壳内任意阶与同步放大](../reassessment-149/close-1404.md) · [临界点多项式](../reassessment-149/critical-1404.md) · [单点正净空与连通线反查](../reassessment-149/wall-1404.md) · [宏观相位流](../reassessment-149/flow-1404.md) · [三稿复核](../reassessment-149/rflow-1404.md) · [任一实投影的节域矩阵](../reassessment-149/top-1404.md) · [平面同阶极点](../reassessment-149/exact-1404.md) · [交接](../../CURRENT_STATE.md)
+
+第 1403 轮　[全题取舍](../reassessment-149/decision-1403.md) · [任意微观几何接触](../reassessment-149/contact-1403.md) · [真压力定相](../reassessment-149/align-1403.md) · [移动根角尾](../reassessment-149/tail-1403.md) · [正角均值与线荷](../reassessment-149/angle-1403.md) · [首层深度方程](../reassessment-149/depth-1403.md) · [无连续轮廓排除](../reassessment-149/rough-1403.md) · [分散微球](../reassessment-149/construct-1403.md) · [相位球面纤维](../reassessment-149/top-1403.md) · [反向最小密度](../reassessment-149/cost-1403.md) · [逐阶翻号反查](../reassessment-149/op-1403.md) · [真实逐阶相位刚性](../reassessment-149/radial-1403.md) · [双侧符号计数](../reassessment-149/signs-1403.md) · [计数和相位复核](../reassessment-149/rsign-1403.md) · [交接](../../CURRENT_STATE.md)
+
+第 1402 轮　[全题取舍](../reassessment-149/decision-1402.md) · [最小额外入射能量](../reassessment-149/energy-1402.md) · [球均与实偶轴](../reassessment-149/rax-1402.md) · [稀疏读数和反查](../reassessment-149/ry-1402.md) · [延拓四类和穿棱](../reassessment-149/x-1402.md) · [转动通量及假阳性](../reassessment-149/flux-1402.md) · [通量审查](../reassessment-149/rflux-1402.md) · [环体临界代价](../reassessment-149/ring-1402.md) · [长闭管的真入射](../reassessment-149/c-1402.md) · [闭管复核](../reassessment-149/rc-1402.md) · [任意弯管补偿](../reassessment-149/bend-1402.md) · [峰值吸收](../reassessment-149/peak-1402.md) · [发送测度](../reassessment-149/send-1402.md) · [交接](../../CURRENT_STATE.md)
+
+第 1401 轮　[逆向审计](../reassessment-149/decision-1401.md) · [全室核和单对数下界](../reassessment-149/trace-1401.md) · [角平均及核计数](../reassessment-149/rtrace-1401.md) · [矩形截断](../reassessment-149/finite-1401.md) · [方向相对界](../reassessment-149/rfinite-1401.md) · [横交棱本质谱](../reassessment-149/edge-1401.md) · [多重近似模](../reassessment-149/redge-1401.md) · [模密度二审](../reassessment-149/rredge-1401.md) · [原始差奇异值首项](../reassessment-149/weyl-1401.md) · [计数余项](../reassessment-149/rweyl-1401.md) · [内切球复算](../reassessment-149/rball-1401.md) · [失谐闭包](../reassessment-149/x-1401.md) · [闭包复核](../reassessment-149/rx-1401.md) · [混合入射反查](../reassessment-149/n-1401.md) · [矩条件复核](../reassessment-149/rn-1401.md) · [无散比较](../reassessment-149/cal-1401.md) · [三列比较](../reassessment-149/c-1401.md) · [局部改壁复核](../reassessment-149/rcal-1401.md) · [交接](../../CURRENT_STATE.md)
+
+第 1400 轮　[全题取舍](../reassessment-149/decision-1400.md) · [全段真场及通量](../reassessment-149/peak-1400.md) · [端部全方向排除](../reassessment-149/end-1400.md) · [长连接降维与远屏](../reassessment-149/c-1400.md) · [主稿复核](../reassessment-149/rc-1400.md) · [逐段紧性](../reassessment-149/rpeak-1400.md) · [通量及有限截面](../reassessment-149/rflux-1400.md) · [任意接触](../reassessment-149/rtail-1400.md) · [两支及远屏复算](../reassessment-149/rend-1400.md) · [固定内件调谱和静能](../reassessment-149/n-1400.md) · [调谱复核](../reassessment-149/rn-1400.md) · [口袋与互易](../reassessment-149/x-1400.md) · [局部律复核](../reassessment-149/rx-1400.md) · [近接相容根有限](../reassessment-149/roots-1400.md) · [合并复核](../reassessment-149/rroots-1400.md) · [交接](../../CURRENT_STATE.md)
+
+第 1399 轮　[全题取舍](../reassessment-149/decision-1399.md) · [任意异对的室谱和直径](../reassessment-149/count-1399.md) · [计数审查](../reassessment-149/rcount-1399.md) · [逐段小容量](../reassessment-149/pressure-1399.md) · [逐段复核](../reassessment-149/rpressure-1399.md) · [无界漂移](../reassessment-149/drift-1399.md) · [同高复域](../reassessment-149/growth-1399.md) · [漂移复核](../reassessment-149/rdrift-1399.md) · [长连接与远屏](../reassessment-149/build-1399.md) · [增益](../reassessment-149/gain-1399.md) · [有限周期大环](../reassessment-149/cyclic-1399.md) · [核复核和有限点](../reassessment-149/rkernel-1399.md) · [周期能量复核](../reassessment-149/rcyclic-1399.md) · [整片锚定](../reassessment-149/energy-1399.md) · [光学反模型](../reassessment-149/opt-1399.md) · [两稿复核](../reassessment-149/rbuild-1399.md) · [增益和光学复核](../reassessment-149/rgain-1399.md) · [交接](../../CURRENT_STATE.md)
+
+第 1398 轮　[战略取舍](../reassessment-149/decision-1398.md) · [细柱独立证明稿](../reassessment-149/cylinder-1398.md) · [真压力](../reassessment-149/pressure-1398.md) · [前段复核](../reassessment-149/pcheck-1398.md) · [加权复核](../reassessment-149/rpressure-1398.md) · [全半径强制性](../reassessment-149/axial-1398.md) · [同高相减](../reassessment-149/local-1398.md) · [掠射复核与另证](../reassessment-149/raxial-1398.md) · [全部方向](../reassessment-149/uniform-1398.md) · [频率复算](../reassessment-149/runiform-1398.md) · [零片范围](../reassessment-149/rsmall-1398.md) · [实片复核](../reassessment-149/rgrowth-1398.md) · [室交换](../reassessment-149/global-1398.md) · [无零压力](../reassessment-149/build-1398.md) · [临界点复核](../reassessment-149/rbuild-1398.md) · [回返弧](../reassessment-149/return-1398.md) · [交叉复核](../reassessment-149/rlocal-1398.md) · [真单射反查](../reassessment-149/test-1398.md) · [交接](../../CURRENT_STATE.md)
+
+第 1397 轮　[战略重审](../reassessment-149/decision-1397.md) · [相位闭包](../reassessment-149/polar-1397.md) · [薄层传递](../reassessment-149/stack-1397.md) · [整组调节](../reassessment-149/ports-1397.md) · [复核与逐件投影](../reassessment-149/rstack-1397.md) · [联合复核与内点](../reassessment-149/rpolar-1397.md) · [对数截断](../reassessment-149/log-1397.md) · [全相位复算](../reassessment-149/rlog-1397.md) · [平方代价](../reassessment-149/cost-1397.md) · [正部应力](../reassessment-149/extra-1397.md) · [三射线定量](../reassessment-149/rquant-1397.md) · [紧源球与宽度](../reassessment-149/pressure-1397.md) · [球源复核](../reassessment-149/rpressure-1397.md) · [恰两个横交实现](../reassessment-149/global-1397.md) · [首触复核](../reassessment-149/rglobal-1397.md) · [沿程调节排除](../reassessment-149/build-1397.md) · [长管复核](../reassessment-149/rbuild-1397.md) · [交接](../../CURRENT_STATE.md)
+
+第 1396 轮　[战略重审](../reassessment-149/decision-1396.md) · [最小新增压力](../reassessment-149/minimum-1396.md) · [极值复核](../reassessment-149/rminimum-1396.md) · [任意重数闭包](../reassessment-149/open-1396.md) · [全角逆审](../reassessment-149/ropen-1396.md) · [二重调谐](../reassessment-149/resonant-1396.md) · [符号与压力极限](../reassessment-149/rresonant-1396.md) · [薄套同号](../reassessment-149/sign-1396.md) · [部分角集](../reassessment-149/pairs-1396.md) · [临界覆盖](../reassessment-149/joint-1396.md) · [真空与正界面](../reassessment-149/proof-1396.md) · [装配复核](../reassessment-149/rproof-1396.md) · [去尾反查](../reassessment-149/construct-1396.md) · [球冠零片](../reassessment-149/pole-1396.md) · [锥壁双端反射](../reassessment-149/rays-1396.md) · [双端复核](../reassessment-149/rrays-1396.md) · [变半径](../reassessment-149/rpole-1396.md) · [变半径复核](../reassessment-149/rtilt-1396.md) · [短段乘积棱](../reassessment-149/x-1396.md) · [交叉复核](../reassessment-149/rcx-1396.md) · [交接](../../CURRENT_STATE.md)
+
+第 1395 轮　[重审与淘汰](../reassessment-149/decision-1395.md) · [最小室](../reassessment-149/rooms-1395.md) · [室图复算](../reassessment-149/rrooms-1395.md) · [跨尺度](../reassessment-149/scales-1395.md) · [临界复核](../reassessment-149/rscales-1395.md) · [有限通量](../reassessment-149/filter-1395.md) · [通量复核](../reassessment-149/rfilter-1395.md) · [长管单束](../reassessment-149/beam-1395.md) · [曲线核](../reassessment-149/kernel-1395.md) · [强场](../reassessment-149/limits-1395.md) · [核与移动窗](../reassessment-149/rkernel-1395.md) · [强场复核](../reassessment-149/rlimits-1395.md) · [共焦控制](../reassessment-149/focus-1395.md) · [相干反模型](../reassessment-149/general-1395.md) · [共焦复核](../reassessment-149/rfocus-1395.md) · [相位复核](../reassessment-149/rgeneral-1395.md) · [大环代价](../reassessment-149/build-1395.md) · [固定参考对](../reassessment-149/rbuild-1395.md) · [公开半壁](../reassessment-149/x-1395.md) · [单点复核](../reassessment-149/rx-1395.md) · [自由延拓反查](../reassessment-149/free-1395.md) · [闭包复核](../reassessment-149/rclosure-1395.md) · [隐藏荷复核](../reassessment-149/rhidden-1395.md) · [内外截断复核](../reassessment-149/router-1395.md) · [交接](../../CURRENT_STATE.md)
+
+第 1394 轮　[全项目重审](../reassessment-149/decision-1394.md) · [双正质量反模型](../reassessment-149/phys-1394.md) · [模型复核](../reassessment-149/rphys-1394.md) · [两侧场闭包](../reassessment-149/closure-1394.md) · [唯一隐藏校正](../reassessment-149/hidden-1394.md) · [内侧截面](../reassessment-149/flux-1394.md) · [穿孔比较和复核](../reassessment-149/rflux-1394.md) · [外伸与容量](../reassessment-149/outer-1394.md) · [整断口与镜面](../reassessment-149/exact-1394.md) · [临界强收敛复核](../reassessment-149/rstrong-1394.md) · [手术复核](../reassessment-149/rhandles-1394.md) · [交接](../../CURRENT_STATE.md)
+
+第 1393 轮　[提取和反模型](../reassessment-149/decision-1393.md) · [固定内件加权极限](../reassessment-149/poisson-1393.md) · [两列提取](../reassessment-149/limit-1393.md) · [有符号缺陷](../reassessment-149/trace-1393.md) · [全角传递](../reassessment-149/hybrid-1393.md) · [横交棱无荷](../reassessment-149/edge-1393.md) · [平衡势提图](../reassessment-149/rharm-1393.md) · [临界二次权](../reassessment-149/rprod-1393.md) · [临界反查](../reassessment-149/rrprod-1393.md) · [单短孔](../reassessment-149/tunnel-1393.md) · [多支管](../reassessment-149/mixer-1393.md) · [支管复核](../reassessment-149/rmixer-1393.md) · [拓扑球补稿](../reassessment-149/handles-1393.md) · [交接](../../CURRENT_STATE.md)
+
+第 1392 轮　[战略结论](../reassessment-149/decision-1392.md) · [任意对通路](../reassessment-149/pass-1392.md) · [两件的线性判据](../reassessment-149/rcone-1392.md) · [全嵌套半正定判据](../reassessment-149/cone-1392.md) · [逐级有限检验](../reassessment-149/finite-1392.md) · [光滑跳面](../reassessment-149/wave-1392.md) · [向量复核](../reassessment-149/rwave-1392.md) · [一致内球](../reassessment-149/rcap-1392.md) · [无压力零点](../reassessment-149/cap-1392.md) · [全局小谱](../reassessment-149/graph-1392.md) · [临界窗](../reassessment-149/joint-1392.md) · [有符号真壁](../reassessment-149/beam-1392.md) · [临界误差](../reassessment-149/rapprox-1392.md) · [有向割](../reassessment-149/cut-1392.md) · [辅助控制](../reassessment-149/control-1392.md) · [联合可达](../reassessment-149/hyper-1392.md) · [双环穿孔](../reassessment-149/construct-1392.md) · [完整零阶复核](../reassessment-149/rpsd-1392.md) · [轴向复核](../reassessment-149/axisreview-1392.md) · [离轴分类](../reassessment-149/axisclass-1392.md) · [方位阶强化](../reassessment-149/rclass-1392.md) · [交接](../../CURRENT_STATE.md)
+
+第 1391 轮　[原题重审](../reassessment-149/decision-1391.md) · [开窗惯性](../reassessment-149/window-1391.md) · [三次首项](../reassessment-149/aperture-1391.md) · [正则化](../reassessment-149/approx-1391.md) · [实相压缩](../reassessment-149/co-1391.md) · [临界复核](../reassessment-149/rco-1391.md) · [全域误报](../reassessment-149/rate-1391.md) · [混合双环](../reassessment-149/pr-1391.md) · [混合复核](../reassessment-149/rpr-1391.md) · [整壁留数](../reassessment-149/psd-1391.md) · [通量复核](../reassessment-149/rpsd-1391.md) · [完整零阶](../reassessment-149/psdplus-1391.md) · [稀疏方位阶](../reassessment-149/sieve-1391.md) · [两球交圈](../reassessment-149/two-1391.md) · [平球](../reassessment-149/to-1391.md) · [二审更正](../reassessment-149/rto-1391.md) · [镜像证书](../reassessment-149/mir-1391.md) · [交接](../../CURRENT_STATE.md)
+
+第 1390 轮　[原题与淘汰表](../reassessment-149/decision-1390.md) · [删集与固定对](../reassessment-149/essential-1390.md) · [二次截面](../reassessment-149/rpert-1390.md) · [平片与球边](../reassessment-149/rflat-1390.md) · [实相判别](../reassessment-149/detect-1390.md) · [指定相位弧](../reassessment-149/fiber-1390.md) · [射影复核](../reassessment-149/rph-1390.md) · [去相位标签](../reassessment-149/rcount-1390.md) · [去实接触](../reassessment-149/rwall-1390.md) · [去射流](../reassessment-149/rrwall-1390.md) · [横交圈解析](../reassessment-149/x-1390.md) · [角点复核](../reassessment-149/rx-1390.md) · [单壁正交阻断](../reassessment-149/c-1390.md) · [反射复核](../reassessment-149/rc-1390.md) · [整压正输运](../reassessment-149/p-1390.md) · [包络复核](../reassessment-149/rp-1390.md) · [交接](../../CURRENT_STATE.md)
+
+第 1389 轮　[全题重审](../reassessment-149/decision-1389.md) · [压力最优值](../reassessment-149/values-1389.md) · [有限避壁球](../reassessment-149/balls-1389.md) · [可见壁与裂片](../reassessment-149/outer-1389.md) · [移动平面](../reassessment-149/parallel-1389.md) · [压力增量](../reassessment-149/field-1389.md) · [放大复核](../reassessment-149/rp-1389.md) · [场及有限检验](../reassessment-149/rfield-1389.md) · [曲率复核](../reassessment-149/rbend-1389.md) · [选球及恢复](../reassessment-149/rballs-1389.md) · [开口强制损失](../reassessment-149/atom-1389.md) · [指数复核](../reassessment-149/ratom-1389.md) · [无界复权](../reassessment-149/f-1389.md) · [复权复核](../reassessment-149/rf-1389.md) · [真横交全阶](../reassessment-149/x-1389.md) · [横交复核](../reassessment-149/rx-1389.md) · [固定开角](../reassessment-149/n-1389.md) · [斜率复核](../reassessment-149/rn-1389.md) · [交接](../../CURRENT_STATE.md)
+
+第 1388 轮　[全题重审](../reassessment-149/decision-1388.md) · [严格嵌套完整提取](../reassessment-149/all-1388.md) · [有限路复核](../reassessment-149/ra-1388.md) · [选面反查](../reassessment-149/rall-1388.md) · [去净空](../reassessment-149/rclear-1388.md) · [通路与权](../reassessment-149/pass-1388.md) · [整壁定位](../reassessment-149/rpass-1388.md) · [全阶升权](../reassessment-149/rgpass-1388.md) · [同频开帽判据](../reassessment-149/beam-1388.md) · [复权代价](../reassessment-149/rb-1388.md) · [复球面凸包](../reassessment-149/hull-1388.md) · [小球实源](../reassessment-149/real-1388.md) · [零域与全对](../reassessment-149/top-1388.md) · [选心复核](../reassessment-149/rcen-1388.md) · [非实绕数](../reassessment-149/cut-1388.md) · [方向与正面积](../reassessment-149/orientation-1388.md) · [边圈复核](../reassessment-149/ro-1388.md) · [双圈反查](../reassessment-149/rt-1388.md) · [非紧逆向](../reassessment-149/s-1388.md) · [横交完整压力](../reassessment-149/x-1388.md) · [频率方向复核](../reassessment-149/rx-1388.md) · [预算与精确命中](../reassessment-149/n-1388.md) · [正则性反查](../reassessment-149/rn-1388.md) · [交接](../../CURRENT_STATE.md)
+
+第 1387 轮　[全题重审](../reassessment-149/decision-1387.md) · [逐截面真接触](../reassessment-149/slice-1387.md) · [星形柱带](../reassessment-149/gate-1387.md) · [轴向补证](../reassessment-149/axial-1387.md) · [真实双端核](../reassessment-149/kernel-1387.md) · [全横频反射](../reassessment-149/reflection-1387.md) · [反射复核](../reassessment-149/rr-1387.md) · [核与截面复核](../reassessment-149/rg-1387.md) · [横交双壁整模](../reassessment-149/x-1387.md) · [相位反查](../reassessment-149/rx-1387.md) · [全角二阶检验](../reassessment-149/n-1387.md) · [压力复核](../reassessment-149/rn-1387.md) · [单端远枝](../reassessment-149/c-1387.md) · [临界四范数](../reassessment-149/rc-1387.md) · [交接](../../CURRENT_STATE.md)
+
+第 1386 轮　[全题取舍](../reassessment-149/decision-1386.md) · [外件提取](../reassessment-149/extract-1386.md) · [粗壁有限奇点](../reassessment-149/rz-1386.md) · [所有包围极限](../reassessment-149/rzg-1386.md) · [两件同时变化](../reassessment-149/moving-1386.md) · [粗壁接触](../reassessment-149/contact-1386.md) · [全局稳定](../reassessment-149/global-1386.md) · [全尺度紧性](../reassessment-149/willmore-1386.md) · [局部单束模](../reassessment-149/local-1386.md) · [相对能量](../reassessment-149/rw-1386.md) · [双球临界例](../reassessment-149/sharp-1386.md) · [任意目标凿腔](../reassessment-149/rs-1386.md) · [凸包体积缺失](../reassessment-149/x-1386.md) · [平面屏复核](../reassessment-149/rx-1386.md) · [完整增量与极小](../reassessment-149/n-1386.md) · [极锥复核](../reassessment-149/rn-1386.md) · [轴向间距](../reassessment-149/c-1386.md) · [长环势能](../reassessment-149/rc-1386.md) · [交接](../../CURRENT_STATE.md)
+
+第 1385 轮　[全题取舍](../reassessment-149/decision-1385.md) · [触轴与加权零迹](../reassessment-149/axislimit-1385.md) · [共振定位及粗壁提取](../reassessment-149/raxislimit-1385.md) · [球靶单束稳定](../reassessment-149/ball-1385.md) · [斜入射整面二分](../reassessment-149/cut-1385.md) · [交替峰](../reassessment-149/peak-1385.md) · [自由盘传播](../reassessment-149/path-1385.md) · [移动轴](../reassessment-149/rpath-1385.md) · [任意离轴退化](../reassessment-149/limit-1385.md) · [谱复核](../reassessment-149/rlimit-1385.md) · [长环管](../reassessment-149/tube-1385.md) · [双列](../reassessment-149/rtube-1385.md) · [全尾收容](../reassessment-149/poly-1385.md) · [加权核](../reassessment-149/rpoly-1385.md) · [矩复核与留数](../reassessment-149/rmoment-1385.md) · [宽度](../reassessment-149/width-1385.md) · [去镜盘](../reassessment-149/rw-1385.md) · [微分壁律间隙](../reassessment-149/n-1385.md) · [平衡势等价](../reassessment-149/sat-1385.md) · [实际谱窗](../reassessment-149/rn-1385.md) · [横交奇异谱](../reassessment-149/x-1385.md) · [最小室复核](../reassessment-149/rx-1385.md) · [交接](../../CURRENT_STATE.md)
+
+第 1384 轮　[全题重审与去留](../reassessment-149/decision-1384.md) · [真双环全尾消去](../reassessment-149/c-1384.md) · [实性排除一层](../reassessment-149/rc-1384.md) · [速率及指标](../reassessment-149/rate-1384.md) · [有限图度检验](../reassessment-149/degree-1384.md) · [度检验复核](../reassessment-149/rd-1384.md) · [异形近根修正](../reassessment-149/stability-1384.md) · [紧族复核](../reassessment-149/rstable-1384.md) · [射影接触与勘误](../reassessment-149/joint-1384.md) · [积分复核](../reassessment-149/rjoint-1384.md) · [局部壁律反查](../reassessment-149/n-1384.md) · [任意分布核](../reassessment-149/rn-1384.md) · [宽角与整壁反查](../reassessment-149/x-1384.md) · [宽角复核](../reassessment-149/rx-1384.md) · [交接](../../CURRENT_STATE.md)
+
+第 1383 轮　[全题重审与淘汰表](../reassessment-149/decision-1383.md) · [双模真孔与逐件唯一](../reassessment-149/through-1383.md) · [单件弱相最优代价](../reassessment-149/weak-1383.md) · [简单根与逐件唯一](../reassessment-149/sharp-1383.md) · [正则化与容量](../reassessment-149/cap-1383.md) · [实根复核](../reassessment-149/rcap-1383.md) · [两列可见极点](../reassessment-149/visible-1383.md) · [单列复核](../reassessment-149/rv-1383.md) · [两侧删一半次幂](../reassessment-149/joint-1383.md) · [刚体二阶谱](../reassessment-149/n-1383.md) · [指标复核](../reassessment-149/rn-1383.md) · [梯度全盘](../reassessment-149/x-1383.md) · [反向路与复核](../reassessment-149/rx-1383.md) · [子午双壁代价](../reassessment-149/c-1383.md) · [尖锐首项复核](../reassessment-149/rc-1383.md) · [交接](../../CURRENT_STATE.md)
+
+第 1382 轮　[合并反查与去留](../reassessment-149/decision-1382.md) · [跨频积分与正测度形导](../reassessment-149/tangent-1382.md) · [平方缺损及隐藏腔](../reassessment-149/atoms-1382.md) · [单孔最优宽度](../reassessment-149/peak-1382.md) · [加领真谱窗](../reassessment-149/rdtn-1382.md) · [一座固定双模核的定频闭包](../reassessment-149/realize-1382.md) · [弱列与真窗](../reassessment-149/row-1382.md) · [幺正反模型](../reassessment-149/real-1382.md) · [积分复核及速率](../reassessment-149/rtan-1382.md) · [缺损复核及薄层](../reassessment-149/ratoms-1382.md) · [构造复核及双相](../reassessment-149/rrealize-1382.md) · [交接](../../CURRENT_STATE.md)
+
+第 1381 轮　[路线取舍和反模型](../reassessment-149/decision-1381.md) · [未缩放外场的有限阶极限](../reassessment-149/ports-1381.md) · [消去单腔共振露出孔缘](../reassessment-149/lip-1381.md) · [匹配与真件应用](../reassessment-149/match-1381.md) · [固定对同频角谱](../reassessment-149/n-1381.md) · [未知整领及次数](../reassessment-149/x-1381.md) · [大环涡旋排除](../reassessment-149/construct-1381.md) · [口道核查](../reassessment-149/rp-1381.md) · [孔缘核查及小斜率加强](../reassessment-149/rlip-1381.md) · [同频及大环核查](../reassessment-149/rnc-1381.md) · [同调反查](../reassessment-149/rx-1381.md) · [交接](../../CURRENT_STATE.md)
+
+第 1380 轮　[战略及证明状态](../reassessment-149/decision-1380.md) · [逐项远场到解析整壁](../reassessment-149/close-1380.md) · [放大极限](../reassessment-149/bend-1380.md) · [可达盘及单号控制](../reassessment-149/disk-1380.md) · [球靶的隐藏双模](../reassessment-149/ball-1380.md) · [固定对校准重数](../reassessment-149/global-1380.md) · [X 的单侧追踪](../reassessment-149/cross-1380.md) · [任意密度长管接桥](../reassessment-149/construct-1380.md) · [几何与校准复核](../reassessment-149/rg-1380.md) · [单盘复核](../reassessment-149/rd-1380.md) · [另一切片证明](../reassessment-149/revbend-1380.md) · [接桥与追踪复核](../reassessment-149/rpair-1380.md) · [交接](../../CURRENT_STATE.md)
+
+第 1379 轮　[双向重审](../reassessment-149/decision-1379.md) · [固定单件全迹切锥](../reassessment-149/cone-1379.md) · [光学行的二阶尺度](../reassessment-149/revcone-1379.md) · [误差方向与细条](../reassessment-149/thin-1379.md) · [高频复算](../reassessment-149/micro-1379.md) · [弱极限](../reassessment-149/weak-1379.md) · [有限符号控制](../reassessment-149/exact-1379.md) · [纯束下逐级精确匹配](../reassessment-149/physical-1379.md) · [势与微球复核](../reassessment-149/revphysical-1379.md) · [涡圈收缩与通量集中](../reassessment-149/drop-1379.md) · [交接](../../CURRENT_STATE.md)
+
+第 1378 轮　[战略复查](../reassessment-149/decision-1378.md) · [从无旋生成整壁](../reassessment-149/phasegate-1378.md) · [一个波长内及奇点](../reassessment-149/revflux-1378.md) · [有限旋度检验](../reassessment-149/residue-1378.md) · [无权相位与集中](../reassessment-149/root-1378.md) · [双端延拓](../reassessment-149/joint-1378.md) · [横交圈轨道](../reassessment-149/top-1378.md) · [混合入射反查](../reassessment-149/full-1378.md) · [延拓复核](../reassessment-149/revangle-1378.md) · [相位复核](../reassessment-149/revroot-1378.md) · [交圈复核](../reassessment-149/revtop-1378.md) · [混合矩复核](../reassessment-149/revfull-1378.md) · [交接](../../CURRENT_STATE.md)
+
+第 1377 轮　[路线重审](../reassessment-149/decision-1377.md) · [近同测频率和夹层谱](../reassessment-149/packing-1377.md) · [封壁与真命中](../reassessment-149/seal-1377.md) · [固定核心的两种极限](../reassessment-149/rank-1377.md) · [连通实现和压力集中](../reassessment-149/physical-1377.md) · [横交闭圈与带权节线](../reassessment-149/public-1377.md) · [子午环带的代数检验](../reassessment-149/finite-1377.md) · [节线复核](../reassessment-149/refpublic-1377.md) · [三稿复核](../reassessment-149/refother-1377.md) · [固定核心复核](../reassessment-149/refrank-1377.md) · [交接](../../CURRENT_STATE.md)
+
+第 1376 轮　[反向审计](../reassessment-149/decision-1376.md) · [真场五量独立](../reassessment-149/jet-1376.md) · [口袋差场延拓](../reassessment-149/cone-1376.md) · [同模联合逼近](../reassessment-149/joint-1376.md) · [单束多轴直和](../reassessment-149/axes-1376.md) · [横交格图](../reassessment-149/grid-1376.md) · [独立口袋差场](../reassessment-149/jump-1376.md) · [交点处纯束极限](../reassessment-149/turning-1376.md) · [角谱代价](../reassessment-149/cost-1376.md) · [交接](../../CURRENT_STATE.md)
+
+第 1375 轮　[证明需求和路线取舍](../reassessment-149/decision-1375.md) · [单侧反演面积与紧性](../reassessment-149/inversion-1375.md) · [缩体的壁压振荡](../reassessment-149/thin-1375.md) · [窄锥外所有零帽](../reassessment-149/upstream-1375.md) · [有限欧氏移植刚性](../reassessment-149/transplant-1375.md) · [交接](../../CURRENT_STATE.md)
+
+第 1374 轮　[单束壁压模与光滑紧性](../reassessment-149/pressure-1374.md) · [有限指标及曲率平方判据](../reassessment-149/index-1374.md) · [材料的环带连通判据](../reassessment-149/neck-1374.md) · [交接](../../CURRENT_STATE.md)
+
+第 1373 轮　[正净空远幅闭包总表](../reassessment-149/classification-1373.md) · [三节域充要性与精确调双根](../reassessment-149/leaf-1373.md) · [临界压力双边估计](../reassessment-149/stability-1373.md) · [双隐藏整相反模型](../reassessment-149/hidden-1373.md) · [远处加材与全部有限角射流](../reassessment-149/jets-1373.md) · [交接](../../CURRENT_STATE.md)
+
+第 1372 轮　[同测全体的次序](../reassessment-149/chain-1372.md) · [第二根的刚体关系与零面](../reassessment-149/sheet-1372.md) · [第三根两侧的紧性分界](../reassessment-149/limit-1372.md) · [双环简单零的解析提升](../reassessment-149/construction-1372.md) · [交接](../../CURRENT_STATE.md)
+
+第 1371 轮　[固定核心与横交](../reassessment-149/core-1371.md) · [外包与单个谱值](../reassessment-149/saturate-1371.md) · [旧逼近淘汰](../reassessment-149/recovery-1371.md) · [临界实源的充要性](../reassessment-149/exception-1371.md) · [圆环特征象限与亚纯端](../reassessment-149/circular-1371.md) · [可变割线与临界值](../reassessment-149/cuts-1371.md) · [交接](../../CURRENT_STATE.md)
+
+第 1370 轮　[整壁收敛充要判据](../reassessment-149/trace-1370.md) · [单束场紧性](../reassessment-149/hard-1370.md) · [压力极限与对角项](../reassessment-149/loading-1370.md) · [两节域容量代价](../reassessment-149/rate-1370.md) · [指数谱代价](../reassessment-149/needle-1370.md) · [复零曲线闭路](../reassessment-149/curve-1370.md) · [轴端与圆环](../reassessment-149/axis-1370.md) · [交接](../../CURRENT_STATE.md)
+
+第 1369 轮　[第三根谱窗](../reassessment-149/separate-1369.md) · [两节域](../reassessment-149/screen-1369.md) · [三节域](../reassessment-149/cells-1369.md) · [实源与完整辐射](../reassessment-149/source-1369.md) · [可达壁压](../reassessment-149/access-1369.md) · [绕数与真投影](../reassessment-149/monodromy-1369.md) · [折叠与特征积分](../reassessment-149/fold-1369.md) · [内端指标](../reassessment-149/symbol-1369.md) · [计算反查](../reassessment-149/finite-1369.md) · [交接](../../CURRENT_STATE.md)
+
+第 1368 轮　[全项目战略重审](../reassessment-149/strategy-1368.md) · [两内球与口袋](../reassessment-149/two-1368.md) · [有限阶紧性](../reassessment-149/compact-1368.md) · [直接求根](../reassessment-149/direct-1368.md) · [复化缺口](../reassessment-149/fixed-1368.md) · [逼近反查与修正](../reassessment-149/model-1368.md) · [稀疏接头](../reassessment-149/join-1368.md) · [交接](../../CURRENT_STATE.md)
+
+第 1367 轮　[真实宽度](../reassessment-149/scale-1367.md) · [两端连线](../reassessment-149/rays-1367.md) · [精确二重与异测逼近](../reassessment-149/model-1367.md) · [壁压非零检验](../reassessment-149/flow-1367.md) · [换位极限](../reassessment-149/join-1367.md) · [公开性与口袋](../reassessment-149/cycle-1367.md) · [交接](../../CURRENT_STATE.md)
+
+第 1366 轮　[真实极点与差室](../reassessment-149/live-1366.md) · [固定球外波数](../reassessment-149/loss-1366.md) · [单根真件](../reassessment-149/double-1366.md) · [室内压力相角](../reassessment-149/flow-1366.md) · [严格余量](../reassessment-149/strict-1366.md) · [衰减外弧](../reassessment-149/join-1366.md) · [交接](../../CURRENT_STATE.md)
+
+第 1365 轮　[复核去重](../reassessment-149/review-1365.md) · [复椭圆](../reassessment-149/oval-1365.md) · [固定对谱穿越](../reassessment-149/stress-1365.md) · [入流接续](../reassessment-149/flow-1365.md) · [高度计数](../reassessment-149/select-1365.md) · [截面定量](../reassessment-149/forward-1365.md) · [抛物极限](../reassessment-149/tip-1365.md) · [交接](../../CURRENT_STATE.md)
+
+第 1364 轮　[五次方界](../reassessment-149/tube-1364.md) · [径向提升](../reassessment-149/reach-1364.md) · [多层复相位](../reassessment-149/rays-1364.md) · [模长乘积](../reassessment-149/product-1364.md) · [有向面积](../reassessment-149/turn-1364.md) · [双侧谱窗](../reassessment-149/stress-1364.md) · [入流终点](../reassessment-149/cross-1364.md) · [弯管汇合](../reassessment-149/bend-1364.md) · [交接](../../CURRENT_STATE.md)
+
+第 1363 轮　[抛物恒等式](../reassessment-149/budget-1363.md) · [无收窄截断](../reassessment-149/front-1363.md) · [远幅角窗](../reassessment-149/window-1363.md) · [高亏格内件](../reassessment-149/source-1363.md) · [两侧公开面](../reassessment-149/cross-1363.md) · [直孔全横模](../reassessment-149/modes-1363.md) · [交接](../../CURRENT_STATE.md)
+
+第 1362 轮　[收窄段截断](../reassessment-149/cut-1362.md) · [多中心阻断](../reassessment-149/global-1362.md) · [横向伸缩](../reassessment-149/stretch-1362.md) · [薄层余项](../reassessment-149/layer-1362.md) · [接触曲率](../reassessment-149/curvature-1362.md) · [多口传递](../reassessment-149/network-1362.md) · [全等差室](../reassessment-149/minimal-1362.md) · [交接](../../CURRENT_STATE.md)
+
+第 1361 轮　[两尺度压力首项](../reassessment-149/contact-1361.md) · [可见凸壁](../reassessment-149/visible-1361.md) · [凸零壁分类](../reassessment-149/polynomial-1361.md) · [平移修正](../reassessment-149/stress-1361.md) · [转动应力](../reassessment-149/shear-1361.md) · [同测方向乘积秩](../reassessment-149/rank-1361.md) · [交接](../../CURRENT_STATE.md)
+
+第 1360 轮　[十轮审查](../reassessment-149/review-1360.md) · [线性厚度](../reassessment-149/flat-1360.md) · [独占区传递](../reassessment-149/phase-1360.md) · [折回外壁](../reassessment-149/normal-1360.md) · [全频复弧](../reassessment-149/trace-1360.md) · [单条夹层变号](../reassessment-149/both-1360.md) · [任意细孔](../reassessment-149/mouth-1360.md) · [交接](../../CURRENT_STATE.md)
+
+第 1359 轮　[两实相双指数](../reassessment-149/band-1359.md) · [贯穿长孔](../reassessment-149/passage-1359.md) · [交圈全角检验](../reassessment-149/seam-1359.md) · [隐藏壁正测度](../reassessment-149/pocket-1359.md) · [主曲率配对](../reassessment-149/flux-1359.md) · [交接](../../CURRENT_STATE.md)
+
+第 1358 轮　[有限低模与复零集](../reassessment-149/cube-1358.md) · [实相三择](../reassessment-149/nodal-1358.md) · [椭球及外法线](../reassessment-149/quadric-1358.md) · [球面守恒](../reassessment-149/legendre-1358.md) · [密集凹陷](../reassessment-149/dent-1358.md) · [方向与重数](../reassessment-149/time-1358.md) · [隐壁控制](../reassessment-149/rejoin-1358.md) · [交接](../../CURRENT_STATE.md)
+
+第 1357 轮　[三列全排除](../reassessment-149/dark-1357.md) · [纯角模标量卷积](../reassessment-149/harmonic-1357.md) · [任意维两列误差](../reassessment-149/error-1357.md) · [三维联合微分](../reassessment-149/joint-1357.md) · [交接](../../CURRENT_STATE.md)
+
+第 1356 轮　[三列及线性核](../reassessment-149/three-1356.md) · [二倍频取等](../reassessment-149/ray-1356.md) · [平移极限与应力](../reassessment-149/stress-1356.md) · [大圆分类](../reassessment-149/pencil-1356.md) · [前后向读数](../reassessment-149/optical-1356.md) · [真实壁上的横向矩](../reassessment-149/wall-1356.md) · [交接](../../CURRENT_STATE.md)
+
+第 1355 轮　[五轮逆查](../reassessment-149/review-1355.md) · [整壁压力与大圆](../reassessment-149/drift-1355.md) · [角剖面刚性](../reassessment-149/angle-1355.md) · [相切频率球](../reassessment-149/cylinder-1355.md) · [内壁变化](../reassessment-149/shell-1355.md) · [口袋图的谱计数](../reassessment-149/cross-1355.md) · [无屏外场上界](../reassessment-149/body-1355.md) · [交接](../../CURRENT_STATE.md)
+
+第 1354 轮　[固定对的沿路净空积分](../reassessment-149/chain-1354.md) · [分散截面的双指数增长](../reassessment-149/fraction-1354.md) · [逐室限制](../reassessment-149/local-1354.md) · [斜锥与圆弧](../reassessment-149/cone-1354.md) · [反演与容量](../reassessment-149/conformal-1354.md) · [交接](../../CURRENT_STATE.md)
+
+第 1353 轮　[三口含对径对](../reassessment-149/third-1353.md) · [沿独立极入射](../reassessment-149/axis-1353.md) · [虚部主项](../reassessment-149/grow-1353.md) · [全角增长](../reassessment-149/small-1353.md) · [交接](../../CURRENT_STATE.md)
+
+第 1352 轮　[赤道消元及正孔径](../reassessment-149/equator-1352.md) · [多轴联合消元](../reassessment-149/split-1352.md) · [换支增长](../reassessment-149/type-1352.md) · [逆幂移位](../reassessment-149/shift-1352.md) · [扇区反演](../reassessment-149/laplace-1352.md) · [交接](../../CURRENT_STATE.md)
+
+第 1351 轮　[非对径任意相位](../reassessment-149/axes-1351.md) · [任意有限共相口](../reassessment-149/original-1351.md) · [单边实心圆桥](../reassessment-149/join-1351.md) · [子午临界点](../reassessment-149/exact-1351.md) · [交接](../../CURRENT_STATE.md)
+
+第 1350 轮　[逆审与后续](../reassessment-149/strategy-1350.md) · [任意对手的迎波公开](../reassessment-149/front-1350.md) · [无零反射管](../reassessment-149/collar-1350.md) · [解析内层](../reassessment-149/inward-1350.md) · [双侧变换](../reassessment-149/reflect-1350.md) · [收口腔全频](../reassessment-149/one-1350.md) · [只改原管](../reassessment-149/sphere-1350.md) · [交接](../../CURRENT_STATE.md)
+
+第 1349 轮　[连续截面](../reassessment-149/bundle-1349.md) · [水平圆盘](../reassessment-149/circle-1349.md) · [换件反射](../reassessment-149/paths-1349.md) · [偏心长颈](../reassessment-149/fixed-1349.md) · [多腔和辅口](../reassessment-149/real-1349.md) · [失谐降维](../reassessment-149/finite-1349.md) · [交接](../../CURRENT_STATE.md)
+
+第 1348 轮　[共同反射段的通量衰减](../reassessment-149/mass-1348.md) · [真实截面与反射](../reassessment-149/map-1348.md) · [共同射影概率](../reassessment-149/project-1348.md) · [解析偏移对的返回矩阵](../reassessment-149/lens-1348.md) · [交接](../../CURRENT_STATE.md)
+
+第 1347 轮　[共同相点及三域压力](../reassessment-149/rays-1347.md) · [位置检验与隐藏弯管](../reassessment-149/flight-1347.md) · [横截切换](../reassessment-149/switch-1347.md) · [共同反射段反查](../reassessment-149/load-1347.md) · [交接](../../CURRENT_STATE.md)
+
+第 1346 轮　[有限偏轴尾的分离](../reassessment-149/separate-1346.md) · [同腔多口与强口条件](../reassessment-149/isolate-1346.md) · [非对径强口沿一轴入射](../reassessment-149/strong-1346.md) · [交接](../../CURRENT_STATE.md)
+
+第 1345 轮　[三域多权与单频界](../reassessment-149/joint-1345.md) · [平面截口](../reassessment-149/chamber-1345.md) · [内缩后边圈](../reassessment-149/branch-1345.md) · [第三短口](../reassessment-149/connect-1345.md) · [交接](../../CURRENT_STATE.md)
+
+第 1344 轮　[任意倾角椭圆环的全频邻域](../reassessment-149/family-1344.md) · [交接](../../CURRENT_STATE.md)
+
+第 1343 轮　[多方向权与弯管](../reassessment-149/weights-1343.md) · [应力变形](../reassessment-149/deform-1343.md) · [单向控制](../reassessment-149/rank-1343.md) · [仿射与拓扑](../reassessment-149/shape-1343.md) · [真件折返反号](../reassessment-149/return-1343.md) · [曲率与真压](../reassessment-149/actual-1343.md) · [共同包络](../reassessment-149/envelope-1343.md) · [两极偶配](../reassessment-149/axis-1343.md) · [交接](../../CURRENT_STATE.md)
+
+第 1342 轮　[沿弦二变分](../reassessment-149/optics-1342.md) · [排除双焦点](../reassessment-149/caustic-1342.md) · [六参数直线族](../reassessment-149/kerr-1342.md) · [内壁自动首达](../reassessment-149/hemisphere-1342.md) · [交叠低模共同取点](../reassessment-149/pocket-1342.md) · [低频双点迹](../reassessment-149/wall-1342.md) · [交接](../../CURRENT_STATE.md)
+
+第 1341 轮　[逐矩守恒及两壁比较](../reassessment-149/transfer-1341.md) · [更小间距的全频例](../reassessment-149/ratio-1341.md) · [单壁高阶导数下界](../reassessment-149/spinor-1341.md) · [交叠谱计数](../reassessment-149/extend-1341.md) · [双点的无界振幅](../reassessment-149/phases-1341.md) · [交接](../../CURRENT_STATE.md)
+
+第 1340 轮　[出射旋量与相邻矩](../reassessment-149/spin-1340.md) · [无面积限制的全频例](../reassessment-149/slope-1340.md) · [二重夹层的方向](../reassessment-149/double-1340.md) · [异场口袋尺度](../reassessment-149/hidden-1340.md) · [对径双点调谐](../reassessment-149/pair-1340.md) · [五轮复核](../reassessment-149/review-1340.md) · [交接](../../CURRENT_STATE.md)
+
+第 1339 轮　[任意列平方和刚性](../reassessment-149/squares-1339.md) · [正核及局部稳定性](../reassessment-149/kernel-1339.md) · [单侧壁面检验](../reassessment-149/phase-1339.md) · [穿壁截面](../reassessment-149/section-1339.md) · [单孔全调谐](../reassessment-149/tune-1339.md) · [通量新旧条件](../reassessment-149/check-1339.md) · [交接](../../CURRENT_STATE.md)
+
+第 1338 轮　[旋转直线场通量](../reassessment-149/twist-1338.md) · [没有正向凸层的全频例](../reassessment-149/spiral-1338.md) · [内截面的正测度](../reassessment-149/inside-1338.md) · [低谱绕数和模长](../reassessment-149/vortex-1338.md) · [多孔球腔共振窗](../reassessment-149/build-1338.md) · [交接](../../CURRENT_STATE.md)
+
+第 1337 轮　[光滑壁压力环](../reassessment-149/smooth-1337.md) · [零面因子族](../reassessment-149/factors-1337.md) · [有限几何检验](../reassessment-149/certificate-1337.md) · [薄层扰动和公开壁](../reassessment-149/persistence-1337.md) · [统一频率计数及定位](../reassessment-149/frequency-1337.md) · [弯柱与外部场能量](../reassessment-149/bent-1337.md) · [交接](../../CURRENT_STATE.md)
+
+第 1336 轮　[压力势与严格谱差](../reassessment-149/potential-1336.md) · [真壁零线与同调](../reassessment-149/homology-1336.md) · [上轮环体排除](../reassessment-149/crown-1336.md) · [三维公因子和隐蔽区谱](../reassessment-149/divisor-1336.md) · [交圈涡线输运](../reassessment-149/transport-1336.md) · [固定柱与首半波](../reassessment-149/column-1336.md) · [交接](../../CURRENT_STATE.md)
+
+第 1335 轮　[逆查与嵌套几何检验](../reassessment-149/review-1335.md) · [可数接点的整条反射轨道](../reassessment-149/orbit-1335.md) · [去掉横截假设](../reassessment-149/tilts-1335.md) · [实外壁与解析半径](../reassessment-149/collar-1335.md) · [伸缩读数的不连续性](../reassessment-149/rough-1335.md) · [交接](../../CURRENT_STATE.md)
+
+第 1334 轮　[相反法向与有限接点全排除](../reassessment-149/split-1334.md) · [交接](../../CURRENT_STATE.md)
+
+第 1333 轮　[有限接点的分离与双反射](../reassessment-149/finite-1333.md) · [交接](../../CURRENT_STATE.md)
+
+第 1332 轮　[曲壁条带及中间接点](../reassessment-149/hyperbolic-1332.md) · [平坦反模型](../reassessment-149/strip-1332.md) · [平移加伸缩识别](../reassessment-149/dilation-1332.md) · [交接](../../CURRENT_STATE.md)
+
+第 1331 轮　[固定对的开盘命中与真实能量](../reassessment-149/closing-1331.md) · [无穷端配平及任意次数实不可约排除](../reassessment-149/newton-1331.md) · [交接](../../CURRENT_STATE.md)
+
+第 1330 轮　[整链复核与七阶界](../reassessment-149/review-1330.md) · [合并复根的斜率插值](../reassessment-149/cluster-1330.md) · [最小尺度模型和六次排除](../reassessment-149/null-1330.md) · [低次特征投影](../reassessment-149/quartic-1330.md) · [交接](../../CURRENT_STATE.md)
+
+第 1329 轮　[有限区域的零面分离](../reassessment-149/reflect-1329.md) · [未知内件的多接点](../reassessment-149/cone-1329.md) · [球反演与无镜面环体](../reassessment-149/inversion-1329.md) · [复扰动的延拓控制](../reassessment-149/perturb-1329.md) · [全频统一与近接二阶差](../reassessment-149/uniform-1329.md) · [交接](../../CURRENT_STATE.md)
+
+第 1328 轮　[虚时间越过核碰撞](../reassessment-149/wave-1328.md) · [解析原型的稳定性和小球下界](../reassessment-149/stability-1328.md) · [光滑法图的逐阶锁定](../reassessment-149/lock-1328.md) · [等宽管和一个伸缩标量](../reassessment-149/offset-1328.md) · [交接](../../CURRENT_STATE.md)
+
+第 1327 轮　[一般光滑体的位移实部识别](../reassessment-149/cosine-1327.md) · [非旋转体上的椭圆环带](../reassessment-149/general-1327.md) · [单个连通体的全阶逼近](../reassessment-149/body-1327.md) · [严格嵌套双壁高频下界](../reassessment-149/rigid-1327.md) · [交接](../../CURRENT_STATE.md)
+
+第 1326 轮　[共同通量的斜率奇性](../reassessment-149/flux-1326.md) · [公共列续路](../reassessment-149/column-1326.md) · [旋转楔估计](../reassessment-149/wedge-1326.md) · [精确选角](../reassessment-149/angle-1326.md) · [近六轮逆审](../reassessment-149/review-1326.md) · [交接](../../CURRENT_STATE.md)
+
+第 1325 轮　[任意轴距和相交时识别最右焦点](../reassessment-149/right-1325.md) · [换页后平行长轴的反射剖面](../reassessment-149/parallel-1325.md) · [交接](../../CURRENT_STATE.md)
+
+第 1324 轮　[有限 Laurent 截面的次数整除与同图条件](../reassessment-149/laurent-1324.md) · [外圆极点及全部大径移椭圆对](../reassessment-149/circle-1324.md) · [轴值延拓与镜像接力](../reassessment-149/mirror-1324.md) · [交接](../../CURRENT_STATE.md)
+
+第 1323 轮　[共焦截面的固定双环](../reassessment-149/confocal-1323.md) · [轴对称极限及大环的统一间隙](../reassessment-149/connect-1323.md) · [刚体曲线实读数及螺旋惯性](../reassessment-149/motions-1323.md) · [交接](../../CURRENT_STATE.md)
+
+第 1322 轮　[固定横交对的全位移核和惯性改变](../reassessment-149/displace-1322.md) · [交接](../../CURRENT_STATE.md)
+
+第 1321 轮　[非零角矩迫使高维零密度混合支撑](../reassessment-149/dimension-1321.md) · [三维强化至超过 2.54 维](../reassessment-149/physical-1321.md) · [交接](../../CURRENT_STATE.md)
+
+第 1320 轮　[仅在一处保留外露图](../reassessment-149/graph-1320.md) · [异向核分摊](../reassessment-149/packing-1320.md) · [对称截断与每尺度下界](../reassessment-149/endpoint-1320.md) · [五轮核查与十轮回看](../reassessment-149/review-1320.md) · [交接](../../CURRENT_STATE.md)
+
+第 1319 轮　[正交实相无限阶消失和必发散的密度负矩](../reassessment-149/flat-1319.md) · [交接](../../CURRENT_STATE.md)
+
+第 1318 轮　[公开面积或压力低次积分控制下的首根间隙](../reassessment-149/area-1318.md) · [无面积界的压力方向及密度](../reassessment-149/density-1318.md) · [异侧高压中心的任意阶衰减](../reassessment-149/cross-1318.md) · [交接](../../CURRENT_STATE.md)
+
+第 1317 轮　[无统一壁距的首根间隙](../reassessment-149/critical-1317.md) · [远幅角矩一致离零](../reassessment-149/support-1317.md) · [四相角指数与二阶核](../reassessment-149/holder-1317.md) · [交接](../../CURRENT_STATE.md)
+
+第 1316 轮　[公开压力方向强迫室内相近相位的质量](../reassessment-149/sector-1316.md) · [临界公开压力的有限射线](../reassessment-149/rays-1316.md) · [交接](../../CURRENT_STATE.md)
+
+第 1315 轮　[两相行列式和波数斜率](../reassessment-149/delay-1315.md) · [首根间隙与真实角通量](../reassessment-149/gap-1315.md) · [五轮核查](../reassessment-149/review-1315.md) · [交接](../../CURRENT_STATE.md)
+
+第 1314 轮　[隐藏镜面四个实迹和半室严格低谱](../reassessment-149/mirror-1314.md) · [交接](../../CURRENT_STATE.md)
+
+第 1313 轮　[双实相与两条边界谱](../reassessment-149/spectrum-1313.md) · [交接](../../CURRENT_STATE.md)
+
+第 1312 轮　[Pauli 次解及双壁 Robin 条件](../reassessment-149/pauli-1312.md) · [单件奇异测度恰识别正则零面](../reassessment-149/measures-1312.md) · [复压力的向量调和延拓](../reassessment-149/vector-1312.md) · [交接](../../CURRENT_STATE.md)
+
+第 1311 轮　[完整有向涡线与接入角](../reassessment-149/ends-1311.md) · [共同控制件与剩余重叠的整数链接](../reassessment-149/control-1311.md) · [交接](../../CURRENT_STATE.md)
+
+第 1310 轮　[符号转向、两个极点与全阶谱](../reassessment-149/turn-1310.md) · [球压及半径比 6](../reassessment-149/six-1310.md) · [十轮判断与五轮复核](../reassessment-149/review-1310.md) · [交接](../../CURRENT_STATE.md)
+
+第 1309 轮　[严格上侧非首根、双相和临界体积](../reassessment-149/window-1309.md) · [交接](../../CURRENT_STATE.md)
+
+第 1308 轮　[球迹放大强制两个分离的 Robin 低模](../reassessment-149/robin-1308.md) · [交接](../../CURRENT_STATE.md)
+
+第 1307 轮　[球外体积式与半波长折返](../reassessment-149/outside-1307.md) · [多层薄材料、重根和正核次序](../reassessment-149/order-1307.md) · [交接](../../CURRENT_STATE.md)
+
+第 1306 轮　[公共流体中的有向涡线](../reassessment-149/crossing-1306.md) · [镜像交圈与周期谱](../reassessment-149/bridge-1306.md) · [两壁自动等号与实探针](../reassessment-149/energy-1306.md) · [交接](../../CURRENT_STATE.md)
+
+第 1305 轮　[共同材料内一张球片的单实压力检验](../reassessment-149/real-1305.md) · [自由荷的端点障碍](../reassessment-149/sharp-1305.md) · [五轮逆审](../reassessment-149/review-1305.md) · [交接](../../CURRENT_STATE.md)
+
+第 1304 轮　[镜像对的一份实壁压与平面荷](../reassessment-149/mirror-1304.md) · [交接](../../CURRENT_STATE.md)
+
+第 1303 轮　[平面与抛物面上的截面容量费用](../reassessment-149/slices-1303.md) · [交接](../../CURRENT_STATE.md)
+
+第 1302 轮　[双源通量中的指定相位余量](../reassessment-149/beam-1302.md) · [交接](../../CURRENT_STATE.md)
+
+第 1301 轮　[壁压方向、复远幅与逐抛物面能量](../reassessment-149/pressure-1301.md) · [复远幅相位绕数与最优尾项](../reassessment-149/tail-1301.md) · [交接](../../CURRENT_STATE.md)
+
+第 1300 轮　[一般向量场的出射通量](../reassessment-149/flux-1300.md) · [面积比较与反查](../reassessment-149/weights-1300.md) · [五轮复核](../reassessment-149/review-1300.md) · [交接](../../CURRENT_STATE.md)
+
+第 1299 轮　[口袋实相平面的对称平方](../reassessment-149/factors-1299.md) · [交接](../../CURRENT_STATE.md)
+
+第 1298 轮　[局部差室稀薄与隐蔽近谱](../reassessment-149/thin-1298.md) · [交接](../../CURRENT_STATE.md)
+
+第 1297 轮　[差室两实相的乘积下界](../reassessment-149/product-1297.md) · [交接](../../CURRENT_STATE.md)
+
+第 1296 轮　[真件任意开球的强度刚性](../reassessment-149/intensity-1296.md) · [交接](../../CURRENT_STATE.md)
+
+第 1295 轮　[共同远幅不限时的两相压力与隐藏体积](../reassessment-149/volume-1295.md) · [共振检验与适用边界](../reassessment-149/review-1295.md) · [交接](../../CURRENT_STATE.md)
+
+第 1294 轮　[近实极点对应的收缩净空和谱窗](../reassessment-149/clearance-1294.md) · [交接](../../CURRENT_STATE.md)
+
+第 1293 轮　[几何退化下全部共振态及隐蔽区域的谱计数](../reassessment-149/modes-1293.md) · [交接](../../CURRENT_STATE.md)
+
+第 1292 轮　[固定对的真实共振窗与两相压力矩阵](../reassessment-149/pressure-1292.md) · [交接](../../CURRENT_STATE.md)
+
+第 1291 轮　[固定包围球内真实出射极点的统一估计](../reassessment-149/poles-1291.md) · [交接](../../CURRENT_STATE.md)
+
+第 1290 轮　[固定室小容量外领的两重近谱或压力放大](../reassessment-149/cluster-1290.md) · [全题逆审](../reassessment-149/strategy-1290.md) · [交接](../../CURRENT_STATE.md)
+
+第 1289 轮　[精确双壁约束下改动单屏并取得可达次临界闭面](../reassessment-149/screen-1289.md) · [交接](../../CURRENT_STATE.md)
+
+第 1288 轮　[单件压力的角度检验与正交扭转率](../reassessment-149/seam-1288.md) · [交接](../../CURRENT_STATE.md)
+
+第 1287 轮　[非负壁迹的截断估计与复试波相位恒等式](../reassessment-149/probe-1287.md) · [交接](../../CURRENT_STATE.md)
+
+第 1286 轮　[小分量外侧逼近与最弱实相的双指数增长](../reassessment-149/collar-1286.md) · [交接](../../CURRENT_STATE.md)
+
+第 1285 轮　[复斜率和仅用对角入射值的构造](../reassessment-149/slope-1285.md) · [证明入口与复查](../reassessment-149/review-1285.md) · [交接](../../CURRENT_STATE.md)
+
+第 1284 轮　[移动轴上复值平均零图的双侧增长矛盾](../reassessment-149/moving-1284.md) · [交接](../../CURRENT_STATE.md)
+
+第 1283 轮　[单条轴迹的零图唯一性和实图的二阶障碍](../reassessment-149/signal-1283.md) · [交接](../../CURRENT_STATE.md)
+
+第 1282 轮　[任意单调图的横向严格符号](../reassessment-149/positive-1282.md) · [交接](../../CURRENT_STATE.md)
+
+第 1281 轮　[两扁回转帽及全部同轴回转椭球极帽](../reassessment-149/oblate-1281.md) · [交接](../../CURRENT_STATE.md)
+
+第 1280 轮　[同轴可达极帽判别](../reassessment-149/poles-1280.md) · [十轮复核](../reassessment-149/strategy-1280.md) · [共上焦点的另一支和通量](../reassessment-149/axial-1280.md) · [交接](../../CURRENT_STATE.md)
+
+第 1279 轮　[两张椭球帽的焦集比较](../reassessment-149/twocaps-1279.md) · [交接](../../CURRENT_STATE.md)
+
+第 1278 轮　[临界二重交点与平方根奇性](../reassessment-149/critical-1278.md) · [交接](../../CURRENT_STATE.md)
+
+第 1277 轮　[局部椭球零迹的精确凸支撑公式](../reassessment-149/patch-1277.md) · [交接](../../CURRENT_STATE.md)
+
+第 1276 轮　[特征直线有限阶相切的穿越](../reassessment-149/tangent-1276.md) · [特征二重根与全部分支](../reassessment-149/ramified-1276.md) · [交接](../../CURRENT_STATE.md)
+
+第 1275 轮　[真实非解析点必有整条特征参数域上的阻碍](../reassessment-149/fiber-1275.md) · [单侧角延拓](../reassessment-149/oneside-1275.md) · [五轮复核](../reassessment-149/review-1275.md) · [交接](../../CURRENT_STATE.md)
+
+第 1274 轮　[复端环境延拓的单角判据](../reassessment-149/angle-1274.md) · [交接](../../CURRENT_STATE.md)
+
+第 1273 轮　[单触点任一非零解析关系使两行环境延拓](../reassessment-149/cauchy-1273.md) · [交接](../../CURRENT_STATE.md)
+
+第 1272 轮　[非脐双触迫使两壁满足互逆二次型](../reassessment-149/quadrics-1272.md) · [交接](../../CURRENT_STATE.md)
+
+第 1271 轮　[双接触开片的角方程与反演曲线](../reassessment-149/angular-1271.md) · [交接](../../CURRENT_STATE.md)
+
+第 1270 轮　[非脐起点整段零值须困在反演孔中](../reassessment-149/hole-1270.md) · [十轮总审](../reassessment-149/strategy-1270.md) · [交接](../../CURRENT_STATE.md)
+
+第 1269 轮　[单接点的开截面与整段二择](../reassessment-149/ruling-1269.md) · [交接](../../CURRENT_STATE.md)
+
+第 1268 轮　[退化接点的平面或球面无穷阶贴合](../reassessment-149/degenerate-1268.md) · [交接](../../CURRENT_STATE.md)
+
+第 1267 轮　[双接点的单零和三阶曲率条件](../reassessment-149/double-1267.md) · [交接](../../CURRENT_STATE.md)
+
+第 1266 轮　[一般固定体的三重及以上接触排除](../reassessment-149/triple-1266.md) · [交接](../../CURRENT_STATE.md)
+
+第 1265 轮　[后向响应跳变判据](../reassessment-149/back-1265.md) · [五轮中检](../reassessment-149/review-1265.md) · [交接](../../CURRENT_STATE.md)
+
+第 1264 轮　[对数曲率界下的场稳定性](../reassessment-149/log-1264.md) · [交接](../../CURRENT_STATE.md)
+
+第 1263 轮　[表面积趋零仍能达到全部增益](../reassessment-149/area-1263.md) · [交接](../../CURRENT_STATE.md)
+
+第 1262 轮　[指定闭集和固定对的压力矩极值](../reassessment-149/envelope-1262.md) · [交接](../../CURRENT_STATE.md)
+
+第 1261 轮　[封口域的轴对称谱须超多项式贴近](../reassessment-149/tuning-1261.md) · [十轮总审](../reassessment-149/strategy-1260.md) · [交接](../../CURRENT_STATE.md)
+
+第 1260 轮　[任意触轴回折针的前侧共振](../reassessment-149/chamber-1260.md) · [十轮全称逆审](../reassessment-149/strategy-1260.md) · [交接](../../CURRENT_STATE.md)
+
+第 1259 轮　[近正交弯桥的第二、第三角模](../reassessment-149/normal-1259.md) · [交接](../../CURRENT_STATE.md)
+
+第 1258 轮　[固定环体轴帽配对和两个特征极值](../reassessment-149/turn-1258.md) · [交接](../../CURRENT_STATE.md)
+
+第 1257 轮　[斜穿双锥中的任意小容量材料](../reassessment-149/cone-1257.md) · [交接](../../CURRENT_STATE.md)
+
+第 1256 轮　[局部斜直桥与容量差分](../reassessment-149/bridge-1256.md) · [交接](../../CURRENT_STATE.md)
+
+第 1255 轮　[单层实心条件与前侧控制](../reassessment-149/solid-1255.md) · [五轮中检](../reassessment-149/review-1255.md) · [交接](../../CURRENT_STATE.md)
+
+第 1254 轮　[1252–53 逐项复核](../reassessment-149/recovery-1254.md) · [固定 N、X 的向量流端点代价](../reassessment-149/vector-1254.md) · [交接](../../CURRENT_STATE.md)
+
+第 1251 轮　[实际散射功率的两壁配对与整数代价](../reassessment-149/route-1251.md) · [从出射方向追溯到真壁](../reassessment-149/paths-1251.md) · [交接](../../CURRENT_STATE.md)
+
+第 1250 轮　[轴上实信号和两个方位模检验](../reassessment-149/modes-1250.md) · [十轮反向总审](../reassessment-149/strategy-1250.md) · [交接](../../CURRENT_STATE.md)
+
+第 1249 轮　[极点材料逐尺度沿轴收尖](../reassessment-149/pole-1249.md) · [不同阶轴谐公因子复算](../reassessment-149/roots-1249.md) · [单实相精确轴针反模型](../reassessment-149/pin-1249.md) · [交接](../../CURRENT_STATE.md)
+
+第 1248 轮　[真三维子午带截断与双相接触](../reassessment-149/band-1248.md) · [交接](../../CURRENT_STATE.md)
+
+第 1247 轮　[任意平面极限接触的两阶公因子](../reassessment-149/ray-1247.md) · [交接](../../CURRENT_STATE.md)
+
+第 1246 轮　[平面无统一内壁正则的间隙候选](../reassessment-149/gap-1246-draft.md) · [任意尺度上的双相材料极限](../reassessment-149/window-1246.md) · [交接](../../CURRENT_STATE.md)
+
+第 1245 轮　[射影压力、零圈与整壁拓扑](../reassessment-149/line-1245.md) · [五轮增量复审](../reassessment-149/review-1245.md) · [交接](../../CURRENT_STATE.md)
+
+第 1244 轮　[压力等相闭线的对数核与曲率检验](../reassessment-149/level-1244.md) · [交接](../../CURRENT_STATE.md)
+
+第 1243 轮　[单实相失配与真实压力绕行](../reassessment-149/stationary-1243.md) · [交接](../../CURRENT_STATE.md)
+
+第 1242 轮　[截断后绕数的容量代价](../reassessment-149/cut-1242.md) · [交接](../../CURRENT_STATE.md)
+
+第 1241 轮　[跨相位符号室流量与谱](../reassessment-149/cells-1241.md) · [交接](../../CURRENT_STATE.md)
+
+第 1240 轮　[径向延拓与不等场口袋](../reassessment-149/visible-1240.md) · [十轮逆审及下一步](../reassessment-149/strategy-1240.md) · [交接](../../CURRENT_STATE.md)
+
+第 1239 轮　[双壁法向与斜向的共振失配](../reassessment-149/angles-1239.md) · [交接](../../CURRENT_STATE.md)
+
+第 1238 轮　[三维临界双壁排除大圆角谱](../reassessment-149/circle-1238.md) · [交接](../../CURRENT_STATE.md)
+
+第 1237 轮　[可变双远墙的真实单束传输](../reassessment-149/strip-1237.md) · [交接](../../CURRENT_STATE.md)
+
+第 1236 轮　[面积非零的无理分歧反模型](../reassessment-149/irrational-1236.md) · [交接](../../CURRENT_STATE.md)
+
+第 1235 轮　[选面边圈与不等场口袋](../reassessment-149/overlap-1235.md) · [五轮中检](../reassessment-149/review-1235.md) · [交接](../../CURRENT_STATE.md)
+
+第 1234 轮　[穿过相切的有限特征端](../reassessment-149/through-1234.md) · [交接](../../CURRENT_STATE.md)
+
+第 1233 轮　[双零图有界扇形末端](../reassessment-149/double-1233.md) · [交接](../../CURRENT_STATE.md)
+
+第 1232 轮　[有界外锥排除稀疏中心](../reassessment-149/sector-1232.md) · [交接](../../CURRENT_STATE.md)
+
+第 1231 轮　[稀疏出射远幅的中心和完整恢复](../reassessment-149/outgoing-1231.md) · [交接](../../CURRENT_STATE.md)
+
+第 1230 轮　[任意外出路径的正规球波缺项定理](../reassessment-149/fabry-1230.md) · [全称目标逆审与下一阶段](../reassessment-149/strategy-1230.md) · [交接](../../CURRENT_STATE.md)
+
+第 1229 轮　[正定二阶接触的跨阶谱和精确局部模型](../reassessment-149/cones-1229.md) · [交接](../../CURRENT_STATE.md)
+
+第 1228 轮　[二阶零压接触的真实光滑相除](../reassessment-149/divide-1228.md) · [交接](../../CURRENT_STATE.md)
+
+第 1227 轮　[固定真件的接壁方向和零压接触](../reassessment-149/touch-1227.md) · [交接](../../CURRENT_STATE.md)
+
+第 1226 轮　[光滑共同壁的分支消失与非解析点](../reassessment-149/smooth-1226.md) · [交接](../../CURRENT_STATE.md)
+
+第 1225 轮　[两极小孔下实际非零集连通](../reassessment-149/collar-1225.md) · [五轮回算与旧依赖复查](../reassessment-149/review-1225.md) · [交接](../../CURRENT_STATE.md)
+
+第 1224 轮　[真实孔迹、任意多口及退化谱隙](../reassessment-149/aperture-1224.md) · [交接](../../CURRENT_STATE.md)
+
+第 1223 轮　[原调谐的整条非零通路](../reassessment-149/ray-1223.md) · [球面点迹的实线段奇源](../reassessment-149/spokes-1223.md) · [交接](../../CURRENT_STATE.md)
+
+第 1222 轮　[单个连通厚壳的定量双相放大](../reassessment-149/four-1222.md) · [交接](../../CURRENT_STATE.md)
+
+第 1221 轮　[真件的三方向压力矩与上界](../reassessment-149/tensor-1221.md) · [交接](../../CURRENT_STATE.md)
+
+第 1220 轮　[十轮全称逆审与下一步](../reassessment-149/strategy-1220.md) · [任意固定对的壁压与局部体积](../reassessment-149/outlet-1220.md) · [独立管道的反馈排除](../reassessment-149/unequal-1219.md) · [交接](../../CURRENT_STATE.md)
+
+第 1219 轮　[近闭腔的真实出口压力排除](../reassessment-149/throat-1219.md) · [独立下口的任意孔径比和颈长比](../reassessment-149/unequal-1219.md) · [交接](../../CURRENT_STATE.md)
+
+第 1218 轮　[正号的共用链接类](../reassessment-149/charge-1218.md) · [任意失配时保留一侧全部整数周期](../reassessment-149/support-1218.md) · [交接](../../CURRENT_STATE.md)
+
+第 1217 轮　[两真件的互易穿越公式](../reassessment-149/crossing-1217.md) · [交接](../../CURRENT_STATE.md)
+
+第 1216 轮　[正则零弧的全壁循环与压力绕数](../reassessment-149/cycle-1216.md) · [交接](../../CURRENT_STATE.md)
+
+第 1215 轮　[五轮增量回算](../reassessment-149/review-1215.md) · [二维双图同步极点排除](../reassessment-149/escape-1215.md) · [实阻断与 Lean 代数核验](../reassessment-149/arc-1214.md) · [交接](../../CURRENT_STATE.md)
+
+第 1214 轮　[实阻断的双弧和严格 9/5 门槛](../reassessment-149/arc-1214.md) · [交接](../../CURRENT_STATE.md)
+
+第 1213 轮　[反号开片的分离及全阶例的实际失败](../reassessment-149/parity-1213.md) · [交接](../../CURRENT_STATE.md)
+
+第 1212 轮　[真壁孤立秩亏与全阶形式同切](../reassessment-149/drill-1212.md) · [交接](../../CURRENT_STATE.md)
+
+第 1211 轮　[反号实零集的双半径排除](../reassessment-149/opposite-1211.md) · [交接](../../CURRENT_STATE.md)
+
+第 1210 轮　[十轮全称逆审与闭路检验](../reassessment-149/strategy-1210.md) · [实落壁的负号限制](../reassessment-149/limit-1209.md) · [任意亏格的解析选件](../reassessment-149/mesh-1208.md) · [交接](../../CURRENT_STATE.md)
+
+第 1209 轮　[实落壁时消去正号相切](../reassessment-149/limit-1209.md) · [交接](../../CURRENT_STATE.md)
+
+第 1208 轮　[全壁延拓半径上限与最近点排除](../reassessment-149/mesh-1208.md) · [非旋转与符号复核](../reassessment-149/real-1207.md) · [两端路径的同伦限定](../reassessment-149/cusp-1206.md) · [交接](../../CURRENT_STATE.md)
+
+第 1207 轮　[三维实返回与非旋转环体](../reassessment-149/real-1207.md) · [交接](../../CURRENT_STATE.md)
+
+第 1206 轮　[两解共同尖点排除与固定环体](../reassessment-149/cusp-1206.md) · [Lean 核验记录](../reassessment-149/../../experiments/devcloud/README.md) · [交接](../../CURRENT_STATE.md)
+
+第 1205 轮　[五轮回算与独立估计](../reassessment-149/review-1205.md) · [任意拓扑解析逐件唯一](../reassessment-149/band-1205.md) · [局部双端传输](../reassessment-149/genus-1205.md) · [旋转件的全频候选](../reassessment-149/phase-1205.md) · [交接](../../CURRENT_STATE.md)
+
+第 1204 轮　[密集分支整壳与紧带逐件唯一](../reassessment-149/dense-1204.md) · [固定内壳的全正频率排除](../reassessment-149/all-1204.md) · [秩一返回的大环提升](../reassessment-149/lift-1204.md) · [交接](../../CURRENT_STATE.md)
+
+第 1203 轮　[复特征坐标与解析环面](../reassessment-149/null-1203.md) · [旋转壁的独立角模法](../reassessment-149/branch-1203.md) · [交接](../../CURRENT_STATE.md)
+
+第 1202 轮　[一份实压力的全等刚性](../reassessment-149/plane-1202.md) · [薄重叠与物理符号反查](../reassessment-149/slit-1202.md) · [交接](../../CURRENT_STATE.md)
+
+第 1201 轮　[全部等场口袋的有限选择与反向共壁](../reassessment-149/return-1201.md) · [阶段逆审](../reassessment-149/strategy-1200.md) · [交接](../../CURRENT_STATE.md)
+
+第 1200 轮　[十轮全称逆审及阶段转向](../reassessment-149/strategy-1200.md) · [穿过分离零片的真实细管网络](../reassessment-149/wire-1200.md) · [交接](../../CURRENT_STATE.md)
+
+第 1199 轮　[保留分离的场方向](../reassessment-149/cone-1199.md) · [任意原件的小容量增材](../reassessment-149/bead-1199.md) · [独立远端控制及局限](../reassessment-149/transfer-1199.md) · [交接](../../CURRENT_STATE.md)
+
+第 1198 轮　[真分支切断的场差下界](../reassessment-149/cut-1198.md) · [无净空的逐纤维估计](../reassessment-149/fiber-1198.md) · [穿原壁后的可达口袋](../reassessment-149/cross-1198.md) · [交接](../../CURRENT_STATE.md)
+
+第 1197 轮　[同一真壁的形导像](../reassessment-149/flux-1197.md) · [三维平移和指标障碍](../reassessment-149/index-1197.md) · [真空整图校正的几何代价](../reassessment-149/cost-1197.md) · [交接](../../CURRENT_STATE.md)
+
+第 1196 轮　[移动零图的全函数残差与归一失紧](../reassessment-149/residual-1196.md) · [交接](../../CURRENT_STATE.md)
+
+第 1195 轮　[有限检验和全体对手唯一同时实现](../reassessment-149/exact-1195.md) · [五轮回算](../reassessment-149/review-1195.md) · [交接](../../CURRENT_STATE.md)
+
+第 1194 轮　[失配小盒、非零分支连通与精确二择](../reassessment-149/join-1194.md) · [交接](../../CURRENT_STATE.md)
+
+第 1193 轮　[逐件锁定、二分和真实壁荷删除](../reassessment-149/choices-1193.md) · [交接](../../CURRENT_STATE.md)
+
+第 1192 轮　[共同核心、稀疏真空网与任意变数据](../reassessment-149/cover-1192.md) · [交接](../../CURRENT_STATE.md)
+
+第 1191 轮　[任意弧正交穿过非脐点](../reassessment-149/bend-1191.md) · [非正交直段任意实权与复权边界](../reassessment-149/weight-1191.md) · [交接](../../CURRENT_STATE.md)
+
+第 1190 轮　[十轮验收逆审](../reassessment-149/strategy-1190.md) · [直圆颈的平方半径限制](../reassessment-149/bore-1190.md) · [交接](../../CURRENT_STATE.md)
+
+第 1189 轮　[相位临界点及正亏格零面](../reassessment-149/tilt-1189.md) · [Legendre 整除引理](../reassessment-149/divisor-1189.md) · [正交直管的角平均](../reassessment-149/mean-1189.md) · [交接](../../CURRENT_STATE.md)
+
+第 1188 轮　[平面真对的孤立性及大环提升](../reassessment-149/isolated-1188.md) · [交接](../../CURRENT_STATE.md)
+
+第 1187 轮　[圆细管穿过附加零壁](../reassessment-149/crossing-1187.md) · [任意直线载荷的局部消去](../reassessment-149/axis-1187.md) · [交接](../../CURRENT_STATE.md)
+
+第 1186 轮　[临界两列损失与真实压力的交维](../reassessment-149/loss-1186.md) · [交接](../../CURRENT_STATE.md)
+
+第 1185 轮　[已命中一相时的体积与壁距下界](../reassessment-149/volume-1185.md) · [五轮复算与转向](../reassessment-149/review-1185.md) · [交接](../../CURRENT_STATE.md)
+
+第 1184 轮　[少一个低模的真空定量排除](../reassessment-149/phase-1184.md) · [移屏低正则迹补证](../reassessment-149/inset-1182.md) · [交接](../../CURRENT_STATE.md)
+
+第 1183 轮　[无屏真空增材的净距下界](../reassessment-149/vacuum-1183.md) · [交接](../../CURRENT_STATE.md)
+
+第 1182 轮　[内移正屏不能消去一阶远幅差](../reassessment-149/inset-1182.md) · [交接](../../CURRENT_STATE.md)
+
+第 1181 轮　[公开零片的容量与绝对压力判据](../reassessment-149/loading-1181.md) · [交接](../../CURRENT_STATE.md)
+
+第 1180 轮　[整室复场反号与逆向判据](../reassessment-149/mirror-1180.md) · [十轮逆审与五轮核算](../reassessment-149/strategy-1180.md) · [交接](../../CURRENT_STATE.md)
+
+第 1179 轮　[全部重数下的内部场放大](../reassessment-149/gain-1179.md) · [一般原型的局部伴随刚性](../reassessment-149/generic-1179.md) · [交接](../../CURRENT_STATE.md)
+
+第 1178 轮　[非零集连通性的双向稳定性判定](../reassessment-149/branch-1178.md) · [交接](../../CURRENT_STATE.md)
+
+第 1177 轮　[同测起点的反向增减分离](../reassessment-149/order-1177.md) · [减材稀网与同心球负例](../reassessment-149/limits-1177.md) · [交接](../../CURRENT_STATE.md)
+
+第 1176 轮　[双侧真实差室接枝](../reassessment-149/rooms-1176.md) · [严格嵌套的外壁响应](../reassessment-149/inside-1176.md) · [交接](../../CURRENT_STATE.md)
+
+第 1175 轮　[小非负实势的精确整区场合成](../reassessment-149/synthesis-1175.md) · [五轮核算与真空替换反查](../reassessment-149/review-1175.md) · [交接](../../CURRENT_STATE.md)
+
+第 1174 轮　[固定外壳内非负控制的定量对偶](../reassessment-149/bound-1174.md) · [交接](../../CURRENT_STATE.md)
+
+第 1173 轮　[固定远壳同号排除与整张测量球](../reassessment-149/annulus-1173.md) · [交接](../../CURRENT_STATE.md)
+
+第 1172 轮　[同测基准各一次连通增材的全角差商](../reassessment-149/branches-1172.md) · [只需下游固定柱的同相刚性](../reassessment-149/downstream-1172.md) · [交接](../../CURRENT_STATE.md)
+
+第 1171 轮　[正距双壁残差和不辐射余核](../reassessment-149/polar-1171.md) · [交接](../../CURRENT_STATE.md)
+
+第 1170 轮　[两处极值与通路必然退化](../reassessment-149/access-1170.md) · [十轮全称逆审及五轮核算](../reassessment-149/strategy-1170.md) · [交接](../../CURRENT_STATE.md)
+
+第 1169 轮　[一般稀疏长尾超越每个幂指数](../reassessment-149/shells-1169.md) · [局部容量和全部通道](../reassessment-149/capcuts-1169.md) · [两符号和第三列比较](../reassessment-149/third-1169.md) · [交接](../../CURRENT_STATE.md)
+
+第 1168 轮　[固定外壁发出的任意多条变号圈](../reassessment-149/rim-1168.md) · [交接](../../CURRENT_STATE.md)
+
+第 1167 轮　[双根夹层内的任意多链接](../reassessment-149/bridges-1167.md) · [交接](../../CURRENT_STATE.md)
+
+第 1166 轮　[同号合并与三维链环秩](../reassessment-149/links-1166.md) · [公开压力及开符号域的容量转移](../reassessment-149/charge-1166.md) · [交接](../../CURRENT_STATE.md)
+
+第 1165 轮　[轴向单束、任意固定核心的长尾排除](../reassessment-149/axis-1165.md) · [固定单件的公开压力转角检验](../reassessment-149/marks-1165.md) · [五轮实质复查](../reassessment-149/review-1165.md) · [交接](../../CURRENT_STATE.md)
+
+第 1164 轮　[真实侧壁下的两相传输及不定号能量](../reassessment-149/passage-1164.md) · [交接](../../CURRENT_STATE.md)
+
+第 1163 轮　[外切空球、真实压力方向及解析壁](../reassessment-149/touch-1163.md) · [强聚焦只能集中在有限个次线性尺度区域](../reassessment-149/bright-1163.md) · [交接](../../CURRENT_STATE.md)
+
+第 1162 轮　[固定对任意变截面的两实相严格比较](../reassessment-149/slices-1162.md) · [交接](../../CURRENT_STATE.md)
+
+第 1161 轮　[任意固定 N、X 的双实相截面下界](../reassessment-149/channel-1161.md) · [交接](../../CURRENT_STATE.md)
+
+第 1160 轮　[十轮全称逆审与后五轮复核](../reassessment-149/strategy-1160.md) · [三节点域全谱极限与单实相的两个符号](../reassessment-149/sign-1160.md) · [交接](../../CURRENT_STATE.md)
+
+第 1159 轮　[临界低谱的旧壁容量与三节点域分解](../reassessment-149/screening-1159.md) · [交接](../../CURRENT_STATE.md)
+
+第 1158 轮　[精确临界双本征模与任意小的外壁法导](../reassessment-149/aperture-1158.md) · [交接](../../CURRENT_STATE.md)
+
+第 1157 轮　[固定核心迫使任意同测对手的最弱实相超指数放大](../reassessment-149/escape-1157.md) · [交接](../../CURRENT_STATE.md)
+
+第 1156 轮　[固定孤立对每个实相的差室下界](../reassessment-149/exclusion-1156.md) · [交接](../../CURRENT_STATE.md)
+
+第 1155 轮　[曲面层的纯几何逐件唯一性](../reassessment-149/layers-1155.md) · [五轮实质复审与逐点选窗](../reassessment-149/review-1155.md) · [交接](../../CURRENT_STATE.md)
+
+第 1154 轮　[任意移动中心的极限和真实压力增长判据](../reassessment-149/translate-1154.md) · [交接](../../CURRENT_STATE.md)
+
+第 1153 轮　[单束与无原子角谱不可能形成零墙](../reassessment-149/atom-1153.md) · [交接](../../CURRENT_STATE.md)
+
+第 1152 轮　[同时为负的高斯能量区与单件检验](../reassessment-149/gaussian-1152.md) · [交接](../../CURRENT_STATE.md)
+
+第 1151 轮　[两组真实压力的全方向显式严格余量](../reassessment-149/width-1151.md) · [交接](../../CURRENT_STATE.md)
+
+第 1150 轮　[连通单体任意压力周期及去盘逼近](../reassessment-149/prescribe-1150.md) · [十轮全称逆审与阶段核查](../reassessment-149/strategy-1150.md) · [交接](../../CURRENT_STATE.md)
+
+第 1149 轮　[有限连通单体的全壁非零压力和拓扑周期](../reassessment-149/joint-1149.md) · [交接](../../CURRENT_STATE.md)
+
+第 1148 轮　[真实涡环的管壁替换与整周相位](../reassessment-149/wire-1148.md) · [交接](../../CURRENT_STATE.md)
+
+第 1147 轮　[全空间合成与唯一一条真实涡环](../reassessment-149/focus-1147.md) · [交接](../../CURRENT_STATE.md)
+
+第 1146 轮　[完整外域接近调制值 1 的闭线强极限](../reassessment-149/exterior-1146.md) · [交接](../../CURRENT_STATE.md)
+
+第 1145 轮　[全壁压力与等值闭线总长平方](../reassessment-149/tensor-1145.md) · [五轮复查及最小缺口](../reassessment-149/review-1145.md) · [交接](../../CURRENT_STATE.md)
+
+第 1144 轮　[五通道双共振的实压力回馈与回流排除](../reassessment-149/double-1144.md) · [交接](../../CURRENT_STATE.md)
+
+第 1143 轮　[五通道第二倍频适配与第三倍频障碍](../reassessment-149/third-1143.md) · [交接](../../CURRENT_STATE.md)
+
+第 1142 轮　[正射三通道局部分类和小斜射横流](../reassessment-149/normal-1142.md) · [固定室全重数严格损失及交叉复算](../reassessment-149/check-1142.md) · [交接](../../CURRENT_STATE.md)
+
+第 1141 轮　[隐藏壁和所有调和截面的整份辐射条件](../reassessment-149/transfer-1141.md) · [交接](../../CURRENT_STATE.md)
+
+第 1140 轮　[每个有界非零分支的调和角、全谱分离和局部变差](../reassessment-149/angle-1140.md) · [十轮全称逆审及五轮实质增量](../reassessment-149/strategy-1140.md) · [交接](../../CURRENT_STATE.md)
+
+第 1139 轮　[有限差室中返回流的双相行列式锐界](../reassessment-149/return-1139.md) · [交接](../../CURRENT_STATE.md)
+
+第 1138 轮　[周期单束双相非平壁的精确分岔](../reassessment-149/oblique-1138.md) · [两级解析权的真实读数](../reassessment-149/strip-1138.md) · [符号修正、独立复核和 Lean 范围](../reassessment-149/check-1138.md) · [交接](../../CURRENT_STATE.md)
+
+第 1137 轮　[沿壁传播与外部反射的共同限制](../reassessment-149/motion-1137.md) · [统一有限方向和解析环体的斜射反查](../reassessment-149/rings-1137.md) · [交接](../../CURRENT_STATE.md)
+
+第 1136 轮　[任意有界波长层的真压力和完整外部反射轨道](../reassessment-149/flight-1136.md) · [交接](../../CURRENT_STATE.md)
+
+第 1135 轮　[最大改动深度统一排除 N 与 X](../reassessment-149/both-1135.md) · [任意固定波长数的双侧解析延拓](../reassessment-149/inward-1135.md) · [真实压力切向正幂下界](../reassessment-149/power-1135.md) · [五轮实质增量和依赖逆审](../reassessment-149/review-1135.md) · [交接](../../CURRENT_STATE.md)
+
+第 1134 轮　[光滑参考壁、起伏双壁和非图形内件的半波长排除](../reassessment-149/smooth-1134.md) · [只用内壁位置的任意支撑帽指数界](../reassessment-149/rough-1134.md) · [交接](../../CURRENT_STATE.md)
+
+第 1133 轮　[解析外件的半波长邻域与整帽指数界](../reassessment-149/threshold-1133.md) · [交接](../../CURRENT_STATE.md)
+
+第 1132 轮　[不等幅原子与有限实中心多极](../reassessment-149/atoms-1132.md) · [传播谱与倏逝尾的两端检验](../reassessment-149/tail-1132.md) · [等幅双相场只剩水平镜面](../reassessment-149/balanced-1132.md) · [交接](../../CURRENT_STATE.md)
+
+第 1131 轮　[纯束解析外壁的无奇绕反查](../reassessment-149/collar-1131.md) · [交接](../../CURRENT_STATE.md)
+
+第 1130 轮　[十轮全称逆审及五轮增量](../reassessment-149/strategy-1130.md) · [任意指定零点的全局接触分布](../reassessment-149/measure-1130.md) · [改入射的同心球反查](../reassessment-149/sharp-1130.md) · [所有零片闭包的纯束选支](../reassessment-149/sign-1130.md) · [交接](../../CURRENT_STATE.md)
+
+第 1129 轮　[从任意实点继续后严格穿入或遇真奇点](../reassessment-149/crossing-1129.md) · [首触压力、严格开帽与不可延拓点](../reassessment-149/strict-1129.md) · [交接](../../CURRENT_STATE.md)
+
+第 1128 轮　[可积整球角谱与对向平面波的零面分类](../reassessment-149/density-1128.md) · [混合调制的有限光滑单屏](../reassessment-149/mixture-1128.md) · [交接](../../CURRENT_STATE.md)
+
+第 1127 轮　[指定实点与切向的接触圆](../reassessment-149/anchor-1127.md) · [几乎每条复横向射线上接到单个端点](../reassessment-149/landing-1127.md) · [交接](../../CURRENT_STATE.md)
+
+第 1126 轮　[共同零面与变动复直线族的阻隔](../reassessment-149/pencils-1126.md) · [交接](../../CURRENT_STATE.md)
+
+第 1125 轮　[局部环面片的实截面分离](../reassessment-149/sweep-1125.md) · [五轮增量复核与 Lean 边界](../reassessment-149/review-1125.md) · [交接](../../CURRENT_STATE.md)
+
+第 1124 轮　[一般三维公开壁弧的实平面截面障碍](../reassessment-149/slice-1124.md) · [交接](../../CURRENT_STATE.md)
+
+第 1123 轮　[至少两处移动真页的分支值](../reassessment-149/twice-1123.md) · [交接](../../CURRENT_STATE.md)
+
+第 1122 轮　[切换外壁零图与分歧阶整除](../reassessment-149/return-1122.md) · [交接](../../CURRENT_STATE.md)
+
+第 1121 轮　[独立有理参数的同轴双环体与共同提升](../reassessment-149/independent-1121.md) · [交接](../../CURRENT_STATE.md)
+
+第 1120 轮　[固定重数夹室的已知片相位谱检验](../reassessment-149/multiplicity-1120.md) · [全称逆审与五轮检查](../reassessment-149/strategy-1120.md) · [交接](../../CURRENT_STATE.md)
+
+第 1119 轮　[旋转方程的精确伴随核与任意水平弧](../reassessment-149/adjoint-1119.md) · [逆查及三维推论](../reassessment-149/audit-1119.md) · [交接](../../CURRENT_STATE.md)
+
+第 1118 轮　[真实三维同轴双环体的可达极点排除](../reassessment-149/torus-1118.md) · [交接](../../CURRENT_STATE.md)
+
+第 1117 轮　[有限转角的同支折线通道](../reassessment-149/turn-1117.md) · [交接](../../CURRENT_STATE.md)
+
+第 1116 轮　[三维旋转势下的直线双端排除](../reassessment-149/segment-1116.md) · [交接](../../CURRENT_STATE.md)
+
+第 1115 轮　[孤立本性奇点与非凸双壁实例](../reassessment-149/tract-1115.md) · [五轮增量复核与最短依赖](../reassessment-149/review-1115.md) · [交接](../../CURRENT_STATE.md)
+
+第 1114 轮　[有限角宽的无穷逆支和双端论证复核](../reassessment-149/sector-1114.md) · [交接](../../CURRENT_STATE.md)
+
+第 1113 轮　[有限外极点的双端 Laplace 排除](../reassessment-149/puncture-1113.md) · [交接](../../CURRENT_STATE.md)
+
+第 1112 轮　[有理大角环的 Borel 延拓与排除](../reassessment-149/rational-1112.md) · [交接](../../CURRENT_STATE.md)
+
+第 1111 轮　[两张零图的相遇与绕行差消失](../reassessment-149/collision-1111.md) · [交接](../../CURRENT_STATE.md)
+
+第 1110 轮　[从截面面积误差到单件谱判据](../reassessment-149/barriers-1110.md) · [十轮全称逆审与路线调整](../reassessment-149/strategy-1110.md) · [交接](../../CURRENT_STATE.md)
+
+第 1109 轮　[由两个截面判定非零分支相接](../reassessment-149/join-1109.md) · [交接](../../CURRENT_STATE.md)
+
+第 1108 轮　[截面逐相损失与缺球的几何量](../reassessment-149/sign-1108.md) · [交接](../../CURRENT_STATE.md)
+
+第 1107 轮　[全部材料内点的最优谱半径](../reassessment-149/optimal-1107.md) · [交接](../../CURRENT_STATE.md)
+
+第 1106 轮　[固定同测对的截面、真实压力与正算子](../reassessment-149/section-1106.md) · [交接](../../CURRENT_STATE.md)
+
+第 1105 轮　[双阶乘变换排除非凸等势双壁](../reassessment-149/cut-1105.md) · [独立支撑证明与单壁增长等号](../reassessment-149/support-1105.md) · [五轮增量检查](../reassessment-149/review-1105.md) · [交接](../../CURRENT_STATE.md)
+
+第 1104 轮　[有限波长带承压与双向非掠射俘获](../reassessment-149/rays-1104.md) · [交接](../../CURRENT_STATE.md)
+
+第 1103 轮　[公开斜壁、三种倾角与压力代价](../reassessment-149/tilt-1103.md) · [交接](../../CURRENT_STATE.md)
+
+第 1102 轮　[单壁真压双向正型与角向估计](../reassessment-149/type-1102.md) · [交接](../../CURRENT_STATE.md)
+
+第 1101 轮　[非凸等势双壁的复角压力增长](../reassessment-149/angular-1101.md) · [交接](../../CURRENT_STATE.md)
+
+第 1100 轮　[全称逆审及最小缺口](../reassessment-149/strategy-1100.md) · [参数无穷远增长限制的删除](../reassessment-149/growth-1100.md) · [交接](../../CURRENT_STATE.md)
+
+第 1099 轮　[参数内盘粘合与全部逆支的区分](../reassessment-149/sphere-1099.md) · [交接](../../CURRENT_STATE.md)
+
+第 1098 轮　[整函数与高次外极点的对数换支排除](../reassessment-149/turn-1098.md) · [交接](../../CURRENT_STATE.md)
+
+第 1097 轮　[有理参数极点对齐的必要条件](../reassessment-149/poles-1097.md) · [交接](../../CURRENT_STATE.md)
+
+第 1096 轮　[两张零图逐环延拓与任意次多项式排除](../reassessment-149/alternate-1096.md) · [交接](../../CURRENT_STATE.md)
+
+第 1095 轮　[无第二壁的压力下界](../reassessment-149/normal-1095.md) · [五轮增量和复核](../reassessment-149/review-1095.md) · [交接](../../CURRENT_STATE.md)
+
+第 1094 轮　[临界真压的外部双法线弦](../reassessment-149/chord-1094.md) · [交接](../../CURRENT_STATE.md)
+
+第 1093 轮　[半波长门槛和临界平行层](../reassessment-149/layer-1093.md) · [交接](../../CURRENT_STATE.md)
+
+第 1092 轮　[局部真压与法向第二零点](../reassessment-149/pressure-1092.md) · [交接](../../CURRENT_STATE.md)
+
+第 1091 轮　[一般真壁的局部压力与室体积](../reassessment-149/volume-1091.md) · [交接](../../CURRENT_STATE.md)
+
+第 1090 轮　[十轮全称逆审](../reassessment-149/strategy-1090.md) · [接触高度与双自由端](../reassessment-149/ends-1090.md) · [交接](../../CURRENT_STATE.md)
+
+第 1089 轮　[接触高度、调和测度和加权面积](../reassessment-149/contact-1089.md) · [交接](../../CURRENT_STATE.md)
+
+第 1088 轮　[含轴体的定点三高度排除](../reassessment-149/free-1088.md) · [单环的有限切口与有界性](../reassessment-149/finite-1088.md) · [平面无屏双图的增长限制](../reassessment-149/planar-1088.md) · [交接](../../CURRENT_STATE.md)
+
+第 1087 轮　[单环体标记高度与贴壁](../reassessment-149/collar-1087.md) · [一般 X 的同调与室内涡线](../reassessment-149/seam-1087.md) · [交接](../../CURRENT_STATE.md)
+
+第 1086 轮　[双大端绕轴与小端有界](../reassessment-149/wind-1086.md) · [交接](../../CURRENT_STATE.md)
+
+第 1085 轮　[五轮增量与最短复核清单](../reassessment-149/review-1085.md) · [有解析弧时的多项式必要条件](../reassessment-149/hull-1085.md) · [交接](../../CURRENT_STATE.md)
+
+第 1084 轮　[单环体的径向投影与绕轴排除](../reassessment-149/ends-1084.md) · [交接](../../CURRENT_STATE.md)
+
+第 1083 轮　[用静态周期估计实际换支](../reassessment-149/weight-1083.md) · [交接](../../CURRENT_STATE.md)
+
+第 1082 轮　[任意换支后的有限单端接触](../reassessment-149/contact-1082.md) · [交接](../../CURRENT_STATE.md)
+
+第 1081 轮　[环体无穷分支与单值约束](../reassessment-149/period-1081.md) · [交接](../../CURRENT_STATE.md)
+
+第 1080 轮　[十轮总审](../reassessment-149/strategy-1080.md) · [含轴体非零集连通与唯一性](../reassessment-149/axis-1080.md) · [双覆盖与逃逸](../reassessment-149/axiscover-1080.md) · [真端传递](../reassessment-149/ringtrace-1080.md) · [交接](../../CURRENT_STATE.md)
+
+第 1079 轮　[壁领分色与涡线端部](../reassessment-149/vortices-1079.md) · [比例恒匹配时的反射](../reassessment-149/reflect-1079.md) · [交接](../../CURRENT_STATE.md)
+
+第 1078 轮　[横交棱强制的完整零面切割](../reassessment-149/color-1078.md) · [无中心长屏排除](../reassessment-149/bare-1078.md) · [交接](../../CURRENT_STATE.md)
+
+第 1077 轮　[非零集连通的逐件唯一真场](../reassessment-149/open-1077.md) · [交接](../../CURRENT_STATE.md)
+
+第 1076 轮　[两份任意符号腔态](../reassessment-149/rooms-1076.md) · [实调谐与六阶交叉项](../reassessment-149/twoports-1076.md) · [固定球外观测闭包](../reassessment-149/closure-1076.md) · [交接](../../CURRENT_STATE.md)
+
+第 1075 轮　[简单腔的孔反馈](../reassessment-149/ports-1075.md) · [任意阶有限旋转的无界反查](../reassessment-149/cyclic-1075.md) · [五轮复查](../reassessment-149/review-1075.md) · [交接](../../CURRENT_STATE.md)
+
+第 1074 轮　[三维轴向纯束的统一自由壳界](../reassessment-149/axis-1074.md) · [交接](../../CURRENT_STATE.md)
+
+第 1073 轮　[交替峰的节点域代价](../reassessment-149/peaks-1073.md) · [任意平面内件外壳统一上界](../reassessment-149/uniform-1073.md) · [真空共形复零迹代价](../reassessment-149/complex-1073.md) · [交接](../../CURRENT_STATE.md)
+
+第 1072 轮　[远壁的出射壳代价](../reassessment-149/shell-1072.md) · [宽环纯束的内延伸限制](../reassessment-149/width-1072.md) · [交接](../../CURRENT_STATE.md)
+
+第 1071 轮　[第二根夹层涡数与符号指标](../reassessment-149/vortices-1071.md) · [负绕数反查](../reassessment-149/negative-1071.md) · [正势恰二重实现](../reassessment-149/positive-1071.md) · [交接](../../CURRENT_STATE.md)
+
+第 1070 轮　[十轮反向审计](../reassessment-149/strategy-1070.md) · [跨领域复查](../reassessment-149/literature-1070.md) · [连续单体的条件提升](../reassessment-149/lift-1070.md) · [交接](../../CURRENT_STATE.md)
+
+第 1069 轮　[真实远场的分区与独立拼装](../reassessment-149/decomposition-1069.md) · [同数据边界与相切短证](../reassessment-149/front-1069.md) · [偏置短屏仍最少两件](../reassessment-149/cylinder-1069.md) · [交接](../../CURRENT_STATE.md)
+
+第 1068 轮　[重大调整与反例核验表](../reassessment-149/restart-1068.md) · [开屏、厚化、偏置短屏](../reassessment-149/audit-focus-1068.md) · [解析调壁和有限旋转](../reassessment-149/audit-meridian-1068.md) · [分量下界及接管](../reassessment-149/audit-gap-1068.md) · [交接](../../CURRENT_STATE.md)
+
+第 1067 轮　[近接触实相商与有界八束局部反查](../reassessment-149/ratio-1067.md) · [交接](../../CURRENT_STATE.md)
+
+第 1066 轮　[向内逼近的公共因子至少二阶](../reassessment-149/contact-1066.md) · [交接](../../CURRENT_STATE.md)
+
+第 1065 轮　[非零分支的稳定隔离、零线排除与五轮逆审](../reassessment-149/stability-1065.md) · [交接](../../CURRENT_STATE.md)
+
+第 1064 轮　[由单件非零通路构造包含全部实现的真外壁](../reassessment-149/envelope-1064.md) · [交接](../../CURRENT_STATE.md)
+
+第 1063 轮　[公开实相压力移到闭交集的充要条件](../reassessment-149/public-1063.md) · [交接](../../CURRENT_STATE.md)
+
+第 1062 轮　[任意隐藏接触的可测压力分块与解析延拓代价](../reassessment-149/faces-1062.md) · [交接](../../CURRENT_STATE.md)
+
+第 1061 轮　[实横模、共同内谱与三次命中下界](../reassessment-149/real-1061.md) · [交接](../../CURRENT_STATE.md)
+
+第 1060 轮　[十轮全面重审及最小缺口](../reassessment-149/strategy-1060.md) · [交接](../../CURRENT_STATE.md)
+
+第 1059 轮　[任意光滑截面的三维列必须给出精确平面同测](../reassessment-149/section-1059.md) · [交接](../../CURRENT_STATE.md)
+
+第 1058 轮　[真实闭壁的相位、等相圈周期谱与最高绕数](../reassessment-149/periodic-1058.md) · [交接](../../CURRENT_STATE.md)
+
+第 1057 轮　[所有孔的虚压首项均零与真孔调谐](../reassessment-149/critical-1057.md) · [逐级多项式斜率和临界序列](../reassessment-149/polynomial-1057.md) · [交接](../../CURRENT_STATE.md)
+
+第 1056 轮　[多圆互送的排除](../reassessment-149/rings-1056.md) · [非平面长曲线及发送测度](../reassessment-149/curves-1056.md) · [连续变化的共焦椭圆截面及整圈接收](../reassessment-149/varying-1056.md) · [交接](../../CURRENT_STATE.md)
+
+第 1055 轮　[退化真外压的壁流恢复、三次反查及五轮逆审](../reassessment-149/pencil-1055.md) · [交接](../../CURRENT_STATE.md)
+
+第 1054 轮　[第二实相穿孔和非零分支的双模检验](../reassessment-149/holes-1054.md) · [交接](../../CURRENT_STATE.md)
+
+第 1053 轮　[固定端点与两件共同校正](../reassessment-149/endpoint-1053.md) · [退化零压、无散压力流和整壁迹](../reassessment-149/pin-1053.md) · [交接](../../CURRENT_STATE.md)
+
+第 1052 轮　[固定双件在整个公共外域的响应](../reassessment-149/exterior-1052.md) · [交接](../../CURRENT_STATE.md)
+
+第 1051 轮　[固定真件的全角割线与精确有限表](../reassessment-149/secants-1051.md) · [交接](../../CURRENT_STATE.md)
+
+第 1050 轮　[完整目标十轮逆审](../reassessment-149/strategy-1050.md) · [全部分布角行与局部二阶形导](../reassessment-149/angle-1050.md) · [交接](../../CURRENT_STATE.md)
+
+第 1049 轮　[精确保留原读数](../reassessment-149/center-1049.md) · [四点消元与有限余维图](../reassessment-149/kernel-1049.md) · [向外真件的精确二次读数族](../reassessment-149/deform-1049.md) · [交接](../../CURRENT_STATE.md)
+
+第 1048 轮　[固定正实轴及一致 Newton 误差](../reassessment-149/axis-1048.md) · [单件和公共荷的严格距离](../reassessment-149/public-1048.md) · [交接](../../CURRENT_STATE.md)
+
+第 1047 轮　[对任意对手唯一的面势逼近](../reassessment-149/unique-1047.md) · [初模连接必败](../reassessment-149/route-1047.md) · [交接](../../CURRENT_STATE.md)
+
+第 1046 轮　[双球调谐与真实压力反查](../reassessment-149/model-1046.md) · [面势转移及绝对荷](../reassessment-149/surface-1046.md) · [交接](../../CURRENT_STATE.md)
+
+第 1045 轮　[单壁、球根与分离多壁的压力反查](../reassessment-149/collar-1045.md) · [五轮复核](../reassessment-149/review-1045.md) · [交接](../../CURRENT_STATE.md)
+
+第 1044 轮　[共同超大场的连通分量与变净距](../reassessment-149/peak-1044.md) · [交接](../../CURRENT_STATE.md)
+
+第 1043 轮　[反向原子及真实壁荷代价](../reassessment-149/reverse-1043.md) · [交接](../../CURRENT_STATE.md)
+
+第 1042 轮　[正测试排除 859 型失控](../reassessment-149/witness-1042.md) · [只须避开真实密封流体](../reassessment-149/fill-1042.md) · [交接](../../CURRENT_STATE.md)
+
+第 1041 轮　[绝对相位与正源](../reassessment-149/phase-1041.md) · [公共域两份及真实上侧谱](../reassessment-149/outer-1041.md) · [三份差室和五个不交试函数](../reassessment-149/three-1041.md) · [交接](../../CURRENT_STATE.md)
+
+第 1040 轮　[单次数据和实际密封区双模](../reassessment-149/pocket-1040.md) · [十轮全审与反查](../reassessment-149/strategy-1040.md) · [交接](../../CURRENT_STATE.md)
+
+第 1039 轮　[亮侧反号场指数代价](../reassessment-149/cost-1039.md) · [移动薄层的局部反例](../reassessment-149/runge-1039.md) · [交接](../../CURRENT_STATE.md)
+
+第 1038 轮　[长走廊的真实压力](../reassessment-149/axial-1038.md) · [任意斜向与自由源反查](../reassessment-149/tilt-1038.md) · [真环的双覆盖](../reassessment-149/meridional-1038.md) · [去掉真环连接的最小宽度](../reassessment-149/cut-1038.md) · [交接](../../CURRENT_STATE.md)
+
+第 1037 轮　[公开亮侧去掉口袋项](../reassessment-149/light-1037.md) · [单符号公共场梯度](../reassessment-149/signed-1037.md) · [压力整流与相位缺陷](../reassessment-149/compact-1037.md) · [交接](../../CURRENT_STATE.md)
+
+第 1036 轮　[单屏数据最少两件](../reassessment-149/gap-1036.md) · [平屏端点](../reassessment-149/edge-1036.md) · [半线因子](../reassessment-149/factor-1036.md) · [起伏和全部反馈](../reassessment-149/ripple-1036.md) · [三维轴区](../reassessment-149/axis-1036.md) · [交接](../../CURRENT_STATE.md)
+
+第 1035 轮　[单屏接管必须有跨越整段的公开零壁](../reassessment-149/crossing-1035.md) · [五轮反查](../reassessment-149/review-1035.md) · [交接](../../CURRENT_STATE.md)
+
+第 1034 轮　[无源盘两条复零壁的刚性](../reassessment-149/disk-1034.md) · [交接](../../CURRENT_STATE.md)
+
+第 1033 轮　[非零外缘强制每个远环原样保留](../reassessment-149/locked-1033.md) · [交接](../../CURRENT_STATE.md)
+
+第 1032 轮　[固定对的指数压力矩反查](../reassessment-149/moment-1032.md) · [交接](../../CURRENT_STATE.md)
+
+第 1031 轮　[只控制第一件的迎波次序](../reassessment-149/order-1031.md) · [交接](../../CURRENT_STATE.md)
+
+第 1030 轮　[独立相似变换下的全频邻域](../reassessment-149/family-1030.md) · [十轮逆审](../reassessment-149/strategy-1030.md) · [交接](../../CURRENT_STATE.md)
+
+第 1029 轮　[任意两光滑参考体的统一高频门槛](../reassessment-149/all-1029.md) · [交接](../../CURRENT_STATE.md)
+
+第 1028 轮　[近正射与一个凸参考体](../reassessment-149/normal-1028.md) · [交接](../../CURRENT_STATE.md)
+
+第 1027 轮　[无限平柱端](../reassessment-149/flat-1027.md) · [仅在高区读数](../reassessment-149/rim-1027.md) · [交接](../../CURRENT_STATE.md)
+
+第 1026 轮　[赤道上游端与两次反射](../reassessment-149/upstream-1026.md) · [交接](../../CURRENT_STATE.md)
+
+第 1025 轮　[五轮逆审](../reassessment-149/review-1025.md) · [两侧分别指数大](../reassessment-149/outer-1025.md) · [薄层 Carleman](../reassessment-149/transfer-1025.md) · [单侧三球](../reassessment-149/oneway-1025.md) · [交接](../../CURRENT_STATE.md)
+
+第 1024 轮　[同一反射的曲率与相位](../reassessment-149/curvature-1024.md) · [交接](../../CURRENT_STATE.md)
+
+第 1023 轮　[由掠射差分消去整圈](../reassessment-149/phase-1023.md) · [反射读数](../reassessment-149/specular-1022.md) · [交接](../../CURRENT_STATE.md)
+
+第 1022 轮　[单束定点反射公式](../reassessment-149/specular-1022.md) · [交接](../../CURRENT_STATE.md)
+
+第 1021 轮　[双侧指数压力门槛](../reassessment-149/cap-1021.md) · [交接](../../CURRENT_STATE.md)
+
+第 1020 轮　[十轮逆审](../reassessment-149/strategy-1020.md) · [波长数按幂增长](../reassessment-149/power-1020.md) · [交接](../../CURRENT_STATE.md)
+
+第 1019 轮　[有孔零室的两相压力下界](../reassessment-149/lock-1019.md) · [交接](../../CURRENT_STATE.md)
+
+第 1018 轮　[周期模型及长壳斜射的返回流代价](../reassessment-149/oblique-1018.md) · [交接](../../CURRENT_STATE.md)
+
+第 1017 轮　[有限长屏第二实相与局部零壁排除](../reassessment-149/bands-1017.md) · [交接](../../CURRENT_STATE.md)
+
+第 1016 轮　[任意有限波长数的近壁对全频唯一性](../reassessment-149/grazing-1016.md) · [交接](../../CURRENT_STATE.md)
+
+第 1015 轮　[五轮反审与下一条路线](../reassessment-149/review-1015.md) · [同心四次界在纯束分离构造中可达](../reassessment-149/concentric-1015.md) · [交接](../../CURRENT_STATE.md)
+
+第 1014 轮　[同尺度纯束调谐与偏心四次界](../reassessment-149/sharp-1014.md) · [交接](../../CURRENT_STATE.md)
+
+第 1013 轮　[长圆截面环体的谱分裂和完整零面禁区](../reassessment-149/split-1013.md) · [交接](../../CURRENT_STATE.md)
+
+第 1012 轮　[真实连通单体、任意涡环及精确闭合流区](../reassessment-149/vortex-1012.md) · [交接](../../CURRENT_STATE.md)
+
+第 1011 轮　[单侧传播与双重不可达区](../reassessment-149/sign-1011.md) · [交接](../../CURRENT_STATE.md)
+
+第 1010 轮　[十轮策略与同测反向审计](../reassessment-149/strategy-1010.md) · [允许任意圆心、方向与固定宽度的控制件排除](../reassessment-149/transverse-1010.md) · [交接](../../CURRENT_STATE.md)
+
+第 1009 轮　[不预设幅度的两份困波体积和谱检验](../reassessment-149/traps-1009.md) · [交接](../../CURRENT_STATE.md)
+
+第 1008 轮　[双壁控制件的同步传播排除](../reassessment-149/controllers-1008.md) · [交接](../../CURRENT_STATE.md)
+
+第 1007 轮　[公共分量连通化的定量障碍](../reassessment-149/common-1007.md) · [交接](../../CURRENT_STATE.md)
+
+第 1006 轮　[一个共同远端反射体即足够](../reassessment-149/screen-1006.md) · [交接](../../CURRENT_STATE.md)
+
+第 1005 轮　[五轮反审与策略调整](../reassessment-149/review-1005.md) · [真单束的两壁单位模和任意多条零线](../reassessment-149/modulus-1005.md) · [交接](../../CURRENT_STATE.md)
+
+第 1004 轮　[纯平面波与共同远端环群的精确同测](../reassessment-149/focus-1004.md) · [交接](../../CURRENT_STATE.md)
+
+第 1003 轮　[保留真实复相位的壁荷矩阵与长链](../reassessment-149/matrix-1003.md) · [交接](../../CURRENT_STATE.md)
+
+第 1002 轮　[纯束压力两相对数系数的无界反查](../reassessment-149/spikes-1002.md) · [交接](../../CURRENT_STATE.md)
+
+第 1001 轮　[真实压力投影内部的对数系数](../reassessment-149/projection-1001.md) · [交接](../../CURRENT_STATE.md)
+
+第 1000 轮　[全称目标的反向审计和最小未决清单](../reassessment-149/strategy-1000.md) · [固定真实件的临界角模](../reassessment-149/translated-1000.md) · [交接](../../CURRENT_STATE.md)
+
+第 999 轮　[无对称真件的连续变截面与单束局部化](../reassessment-149/window-999.md) · [交接](../../CURRENT_STATE.md)
+
+第 998 轮　[无对称三维大环的任意单束唯一性](../reassessment-149/oblique-998.md) · [交接](../../CURRENT_STATE.md)
+
+第 997 轮　[真实环核的全角频率分解](../reassessment-149/threshold-997.md) · [无对称真场的统一能量](../reassessment-149/bound-997.md) · [交接](../../CURRENT_STATE.md)
+
+第 996 轮　[任意固定真件的逐片压力与容量矩阵](../reassessment-149/local-996.md) · [交接](../../CURRENT_STATE.md)
+
+第 995 轮　[三维大环截面的 Hausdorff 邻域](../reassessment-149/hull-995.md) · [五轮反查和转向](../reassessment-149/review-995.md) · [交接](../../CURRENT_STATE.md)
+
+第 994 轮　[无限柱出射通量及平面凸体单束唯一性](../reassessment-149/cylinder-994.md) · [交接](../../CURRENT_STATE.md)
+
+第 993 轮　[有限循环对称的非旋转细环管](../reassessment-149/period-993.md) · [交接](../../CURRENT_STATE.md)
+
+第 992 轮　[细截面环体与任意真实对手](../reassessment-149/thin-992.md) · [交接](../../CURRENT_STATE.md)
+
+第 991 轮　[真实固定双壁的去尾代价](../reassessment-149/gap-991.md) · [交接](../../CURRENT_STATE.md)
+
+第 990 轮　[十轮闭合审计与压力辐射秩](../reassessment-149/strategy-990.md) · [真空三维子午双环的单颗原子](../reassessment-149/meridian-proposal.md) · [交接](../../CURRENT_STATE.md)
+
+第 989 轮　[共同幺正因子的最小秩和唯一性](../reassessment-149/unitary-989.md) · [排除有限复中心后的任意维反模型](../reassessment-149/spectral-model-989.md) · [交接](../../CURRENT_STATE.md)
+
+第 988 轮　[同测空间的交换子和两件共享的谱关系](../reassessment-149/defect-988.md) · [交接](../../CURRENT_STATE.md)
+
+第 987 轮　[真实双壁同测的两极奇异入射与刚性](../reassessment-149/poles-987.md) · [交接](../../CURRENT_STATE.md)
+
+第 986 轮　[单个一阶出射导数的精确负指标](../reassessment-149/cutoff-986.md) · [交接](../../CURRENT_STATE.md)
+
+第 985 轮　[任意真实差室上的最小迹维数与低谱](../reassessment-149/weak-985.md) · [五轮反向核查](../reassessment-149/review-985.md) · [交接](../../CURRENT_STATE.md)
+
+第 984 轮　[角窗上全部入射测度与解析误差](../reassessment-149/aperture-984.md) · [交接](../../CURRENT_STATE.md)
+
+第 983 轮　[任意支撑点单列射流的原子读数](../reassessment-149/read-983.md) · [交接](../../CURRENT_STATE.md)
+
+第 982 轮　[有限幂增长下的出射场消去](../reassessment-149/growth-982.md) · [条带振荡卷积和有限指数模](../reassessment-149/strip-982.md) · [交接](../../CURRENT_STATE.md)
+
+第 981 轮　[一张辅助球片和半射线的完整外场辨识](../reassessment-149/probe-981.md) · [交接](../../CURRENT_STATE.md)
+
+第 980 轮　[十轮重审及最终证明逆审](../reassessment-149/strategy-980.md) · [交接](../../CURRENT_STATE.md)
+
+第 979 轮　[固定真单束的最小边界维数与低谱代价](../reassessment-149/channels-979.md) · [真壳边界消元与秩四最优性](../reassessment-149/graph-979.md) · [有限秩边界与实合同](../reassessment-149/local-979.md) · [已接入一相的全邻域障碍](../reassessment-149/oneside-979.md) · [交接](../../CURRENT_STATE.md)
+
+第 978 轮　[球面零片的纯束反射首项](../reassessment-149/focus-978.md) · [径向传递与亚纯排除](../reassessment-149/volterra-978.md) · [自由支的严格反足分离](../reassessment-149/antipode-978.md) · [交接](../../CURRENT_STATE.md)
+
+第 977 轮　[任意非脐零片的非实切片](../reassessment-149/offset-977.md) · [两件换壁消去球面例外](../reassessment-149/exchange-977.md) · [交接](../../CURRENT_STATE.md)
+
+第 976 轮　[固定真对的完整角算子反查](../reassessment-149/cayley-976.md) · [标架勘误与双向失配](../reassessment-149/frame-976.md) · [交接](../../CURRENT_STATE.md)
+
+第 975 轮　[双壁任意细变形下的精确有限阶反模型](../reassessment-149/degree-975.md) · [五轮逆审与未决缺口](../reassessment-149/review-975.md) · [交接](../../CURRENT_STATE.md)
+
+第 974 轮　[一阶压力复核与高阶矩的跨壁稳定性](../reassessment-149/transfer-974.md) · [交接](../../CURRENT_STATE.md)
+
+第 973 轮　[两件均无对称的失配检验](../reassessment-149/broken-973.md) · [复角移位的谱投影](../reassessment-149/shift-973.md) · [交接](../../CURRENT_STATE.md)
+
+第 972 轮　[纯束与两壁全部零阶投影](../reassessment-149/project-972.md) · [外赤道全纯角带](../reassessment-149/collar-972.md) · [非解析内壁的真 Herglotz 同测](../reassessment-149/herglotz-971.md) · [交接](../../CURRENT_STATE.md)
+
+第 971 轮　[非解析双环壳与失配开片](../reassessment-149/torus-971.md) · [交接](../../CURRENT_STATE.md)
+
+第 970 轮　[十轮总审及去重](../reassessment-149/strategy-970.md) · [倾斜平面一维共同零芽](../reassessment-149/slice-970.md) · [两实相的条件反射](../reassessment-149/reflect-970.md) · [交接](../../CURRENT_STATE.md)
+
+第 969 轮　[复端法导比的二维绝对连续性](../reassessment-149/ratio-969.md) · [交接](../../CURRENT_STATE.md)
+
+第 968 轮　[任意方向的主结论](../reassessment-149/disk-968.md) · [零长端与传递](../reassessment-149/end-968.md) · [无穷环上的能量](../reassessment-149/far-968.md) · [复面切片](../reassessment-149/surface-968.md) · [固定截面](../reassessment-149/escape-968.md) · [交接](../../CURRENT_STATE.md)
+
+第 967 轮　[整件载体与法导相位](../reassessment-149/whole-967.md) · [真球面分支二择](../reassessment-149/sphere-967.md) · [交接](../../CURRENT_STATE.md)
+
+第 966 轮　[外帽轮廓全频排除](../reassessment-149/cap-966.md) · [多帽联合与最大剩余凸集](../reassessment-149/atlas-966.md) · [交接](../../CURRENT_STATE.md)
+
+第 965 轮　[真内壁接触开片](../reassessment-149/rays-965.md) · [五轮逆审与双触反射](../reassessment-149/review-965.md) · [全局分离与驻波模型](../reassessment-149/model-964b.md) · [交接](../../CURRENT_STATE.md)
+
+第 964 轮　[全部临界接触的跨分量 Jensen 零质量](../reassessment-149/cusp-964.md) · [交接](../../CURRENT_STATE.md)
+
+第 963 轮　[从单个复点回到实零图](../reassessment-149/return-963.md) · [交接](../../CURRENT_STATE.md)
+
+第 962 轮　[任意真件的单相远图与两端共同延拓](../reassessment-149/readout-962.md) · [交接](../../CURRENT_STATE.md)
+
+第 961 轮　[一张不平的实远图确定实相](../reassessment-149/sheet-961.md) · [两端单相与小内件](../reassessment-149/small-961.md) · [交接](../../CURRENT_STATE.md)
+
+第 960 轮　[十轮全面逆审与最小缺口](../reassessment-149/strategy-960.md) · [正交圆实际二次首幅的连续性及单模冲突](../reassessment-149/trace-960.md) · [交接](../../CURRENT_STATE.md)
+
+第 959 轮　[双室精确二重与指定隐藏接触集](../reassessment-149/blind-959.md) · [交接](../../CURRENT_STATE.md)
+
+第 958 轮　[从一般出射场到常系数算子与有限平移](../reassessment-149/filter-958.md) · [交接](../../CURRENT_STATE.md)
+
+第 957 轮　[单个实投影与平移导数的可积性分类](../reassessment-149/twist-957.md) · [二重夹层的单模及壁上检验](../reassessment-149/plane-957.md) · [交接](../../CURRENT_STATE.md)
+
+第 956 轮　[固定球除法及无条件增长界](../reassessment-149/local-956.md) · [各向异性正权与角阶估计](../reassessment-149/weights-956.md) · [所有方向的有限阶点谱](../reassessment-149/all-atoms-956.md) · [轴向任意角导与横频分组](../reassessment-149/axatoms-956.md) · [交接](../../CURRENT_STATE.md)
+
+第 955 轮　[孤例逆审与严格分离证书](../reassessment-149/review-955.md) · [正入射硬圆盘及全方向真件邻域](../reassessment-149/axdisk-955.md) · [交接](../../CURRENT_STATE.md)
+
+第 954 轮　[切锥交叉列的极点与对数](../reassessment-149/poles-954.md) · [实轴次指数增长](../reassessment-149/type-954.md) · [有限平面波与光滑球谱的切锥排除](../reassessment-149/finite-954.md) · [交接](../../CURRENT_STATE.md)
+
+第 953 轮　[真场公共等值线上局部解的完整分类](../reassessment-149/fibers-953.md) · [单实标量的绝对截断及局部控制](../reassessment-149/scalar-953.md) · [交接](../../CURRENT_STATE.md)
+
+第 952 轮　[旋转硬屏及无对称真件的离轴排除](../reassessment-149/screen-952.md) · [扁椭球真实盘缘动量](../reassessment-149/rim-952.md) · [平面屏边缘紧含及凸对手排除](../reassessment-149/edge-952.md) · [交接](../../CURRENT_STATE.md)
+
+第 951 轮　[真实荷交叉乘积的单层内值](../reassessment-149/mixed-951.md) · [共轭荷乘子与漂移切向刚性](../reassessment-149/multiplier-951.md) · [交接](../../CURRENT_STATE.md)
+
+第 950 轮　[十轮战略重审与原题逆审](../reassessment-149/strategy-950.md) · [塌缩两面压力差与真实散射动量](../reassessment-149/sheets-950.md) · [交接](../../CURRENT_STATE.md)
+
+第 949 轮　[有界总绝对平均曲率下的硬集极限](../reassessment-149/hard-949.md) · [连通硬壁的指数曲率代价](../reassessment-149/tail-949.md) · [交接](../../CURRENT_STATE.md)
+
+第 948 轮　[体源逼近的曲率代价和薄支撑](../reassessment-149/support-948.md) · [交接](../../CURRENT_STATE.md)
+
+第 947 轮　[双根真空夹层的任意二阶相位误差](../reassessment-149/sharp-947.md) · [最优常数和有限线性判据的精确分界](../reassessment-149/norm-947.md) · [交接](../../CURRENT_STATE.md)
+
+第 946 轮　[公开壁混合通量与二阶读数](../reassessment-149/power-946.md) · [交接](../../CURRENT_STATE.md)
+
+第 945 轮　[五轮逆审与真场的解析理想](../reassessment-149/review-945.md) · [两实相的无穷小刚性](../reassessment-149/tangent-945.md) · [交接](../../CURRENT_STATE.md)
+
+第 944 轮　[任意公开光滑壁片上的两真场比较](../reassessment-149/smooth-944.md) · [交接](../../CURRENT_STATE.md)
+
+第 943 轮　[微分理想给绝对统一的有限法向阶](../reassessment-149/absolute-943.md) · [交接](../../CURRENT_STATE.md)
+
+第 942 轮　[一般严格嵌套的有限法向阶电流判据](../reassessment-149/finite-942.md) · [交接](../../CURRENT_STATE.md)
+
+第 941 轮　[互补横次的 Green 伴随式](../reassessment-149/adjoint-941.md) · [扭曲闭棱的三阶方程与全频开族](../reassessment-149/four-941.md) · [交接](../../CURRENT_STATE.md)
+
+第 940 轮　[十轮逆审、自由边界检验和非镜合双相模型](../reassessment-149/strategy-940.md) · [任意有理横交角的首共振最高导数](../reassessment-149/principal-940.md) · [交接](../../CURRENT_STATE.md)
+
+第 939 轮　[任意角分母的单点混合项排除与整数分类](../reassessment-149/integer-939.md) · [反射和半转合用，允许低阶非镜合](../reassessment-149/group-939.md) · [交接](../../CURRENT_STATE.md)
+
+第 938 轮　[横交单点零弦与非退化检验的上限](../reassessment-149/cord-938.md) · [交接](../../CURRENT_STATE.md)
+
+第 937 轮　[真实外场局部微分逆与变号障碍](../reassessment-149/vacuum-937.md) · [真壁移动和非负势的局部补偿排除](../reassessment-149/wall-937.md) · [交接](../../CURRENT_STATE.md)
+
+第 936 轮　[真壁刚体形导无限秩与复零割线](../reassessment-149/secant-936.md) · [交接](../../CURRENT_STATE.md)
+
+第 935 轮　[同一真件通过模态检验与真实射流](../reassessment-149/joint-935.md) · [五轮止损与光学反查](../reassessment-149/review-935.md) · [交接](../../CURRENT_STATE.md)
+
+第 934 轮　[保持整束的局部实势变化与无限秩响应](../reassessment-149/invisible-934.md) · [固定整束后分离内侧余解检验](../reassessment-149/rank-934.md) · [交接](../../CURRENT_STATE.md)
+
+第 933 轮　[保留真实有限射流，单独改变倾轴转动通量](../reassessment-149/rigid-933.md) · [交接](../../CURRENT_STATE.md)
+
+第 932 轮　[近极限厚度要求壁面真实压力电流无散](../reassessment-149/current-932.md) · [真件逼近势时的梯度缺损分布及法导峰值](../reassessment-149/defect-932.md) · [交接](../../CURRENT_STATE.md)
+
+第 931 轮　[真壁极限的外溢二阶矩与等号剖面](../reassessment-149/spill-931.md) · [交接](../../CURRENT_STATE.md)
+
+第 930 轮　[十轮重审与逆审](../reassessment-149/strategy-930.md) · [有界真件逐级精确射流](../reassessment-149/jets-930.md) · [球壁九矩、全频单相与混号](../reassessment-149/mix-930.md) · [有理角奇端点及解析双环体](../reassessment-149/ends-930.md) · [双室调谱设想](../reassessment-149/possible-930.md) · [交接](../../CURRENT_STATE.md)
+
+第 929 轮　[穿过横截复零线的薄层修正](../reassessment-149/tube-929.md) · [精确非负体势与有界真空逼近的门槛](../reassessment-149/match-929.md) · [交接](../../CURRENT_STATE.md)
+
+第 928 轮　[三维解析带的实势联合喷射控制，容许复零曲线](../reassessment-149/point-928.md) · [交接](../../CURRENT_STATE.md)
+
+第 927 轮　[有界逼近的解析性与退耦列的谱隙、能量缺损](../reassessment-149/core-927.md) · [交接](../../CURRENT_STATE.md)
+
+第 926 轮　[真实穿孔带的指数阻隔及固定屏参数的失败机制](../reassessment-149/band-926.md) · [交接](../../CURRENT_STATE.md)
+
+第 925 轮　[室内能量有界与单位临界法导下界等价](../reassessment-149/visibility-925.md) · [五轮逆审与 923 的 Lean 核验](../reassessment-149/review-925.md) · [交接](../../CURRENT_STATE.md)
+
+第 924 轮　[固定正厚核、严格 BV 与 Hausdorff 极限及双相内部代价](../reassessment-149/loss-924.md) · [交接](../../CURRENT_STATE.md)
+
+第 923 轮　[精确双根、任意有限真实 Cauchy 与全部指定远幅射流](../reassessment-149/exact-923.md) · [交接](../../CURRENT_STATE.md)
+
+第 922 轮　[固定任意外件及正净空，精确双根与整壁法导二列逼近](../reassessment-149/control-922.md) · [交接](../../CURRENT_STATE.md)
+
+第 921 轮　[任意几何及共振下同一经线微分与真实压力混合行](../reassessment-149/meridian-921.md) · [交接](../../CURRENT_STATE.md)
+
+第 920 轮　[刚体可达以后才有椭球的情形](../reassessment-149/move-920.md) · [十轮战略重审与逆向反查](../reassessment-149/strategy-920.md) · [交接](../../CURRENT_STATE.md)
+
+第 919 轮　[两列刚体词负指标的有限与无穷二分](../reassessment-149/dichotomy-919.md) · [X 的加权弱消失反查](../reassessment-149/reverse-919.md) · [交接](../../CURRENT_STATE.md)
+
+第 918 轮　[隐壁触交线，所有频率的原件真压力加权](../reassessment-149/seam-918.md) · [交接](../../CURRENT_STATE.md)
+
+第 917 轮　[同一固定对上三次转动突破全部常系数阶](../reassessment-149/rotation-917.md) · [交接](../../CURRENT_STATE.md)
+
+第 916 轮　[同一固定无对称对同时通过全部常系数阶](../reassessment-149/infinite-916.md) · [交接](../../CURRENT_STATE.md)
+
+第 915 轮　[任意饱和非共振基对上翻转所有预定有限阶](../reassessment-149/finite-915.md) · [五轮反审与止损](../reassessment-149/review-915.md) · [交接](../../CURRENT_STATE.md)
+
+第 914 轮　[同一真实内件多层完整实零壁、首层恰双根](../reassessment-149/levels-914.md) · [首层所有外相的定量分离](../reassessment-149/odd-914.md) · [交接](../../CURRENT_STATE.md)
+
+第 913 轮　[双侧隐壁局部变化、变方向和真实口袋](../reassessment-149/pockets-913.md) · [交接](../../CURRENT_STATE.md)
+
+第 912 轮　[任意小于首根的内件配精确重根解析外壁，严格反号](../reassessment-149/sign-912.md) · [四块投影与 Lean 回执](../reassessment-149/projection-912.md) · [交接](../../CURRENT_STATE.md)
+
+第 911 轮　[少两个低模时的严格正型与一般非正指标](../reassessment-149/inertia-911.md) · [交接](../../CURRENT_STATE.md)
+
+第 910 轮　[全称闭合逆审与下一阶段取舍](../reassessment-149/strategy-910.md) · [容量覆盖、有限接收点和非横截零点](../reassessment-149/cover-910.md) · [交接](../../CURRENT_STATE.md)
+
+第 909 轮　[固定光滑外壁的有限迹读数与净空下界](../reassessment-149/clearance-909.md) · [交接](../../CURRENT_STATE.md)
+
+第 908 轮　[两实相强极限下精确保持两种减项和任意有限复角射流](../reassessment-149/dual-908.md) · [交接](../../CURRENT_STATE.md)
+
+第 907 轮　[匹配全部发散项及复射流后仍能留下有界严格正差](../reassessment-149/bounded-907.md) · [两项扣除后的连续极限](../reassessment-149/limit-907.md) · [交接](../../CURRENT_STATE.md)
+
+第 906 轮　[对数发散的前向相位和等主项真反测](../reassessment-149/log-906.md) · [交接](../../CURRENT_STATE.md)
+
+第 905 轮　[固定球内两实相和精确匹配远尾首项的真件列](../reassessment-149/dipole-905.md) · [交接](../../CURRENT_STATE.md)
+
+第 904 轮　[任意固定件的严格外包变化与精确等尾](../reassessment-149/cone-904.md) · [交接](../../CURRENT_STATE.md)
+
+第 903 轮　[全相角全正阈值次序的严格嵌套真反测](../reassessment-149/tail-903.md) · [交接](../../CURRENT_STATE.md)
+
+第 902 轮　[不依赖 71 的双模环腔与正反投影闭路](../reassessment-149/annular-902.md) · [交接](../../CURRENT_STATE.md)
+
+第 901 轮　[逐条值直线上的负绕数闭线](../reassessment-149/lines-901.md) · [交接](../../CURRENT_STATE.md)
+
+第 900 轮　[全面重审与两项验收缺口](../reassessment-149/strategy-900.md) · [真实单束的有向投影及第四阶临界水平](../reassessment-149/chord-900.md) · [交接](../../CURRENT_STATE.md)
+
+第 899 轮　[直接重叠、真实延拓与局部谱数](../reassessment-149/visible-899.md) · [接收方向数的线性下界及一类最优投影](../reassessment-149/angles-899.md) · [交接](../../CURRENT_STATE.md)
+
+第 898 轮　[反向相切处的逐阶控制及原壁分部](../reassessment-149/cusp-898.md) · [交接](../../CURRENT_STATE.md)
+
+第 897 轮　[阻隔边缘的真实压力与直接交集容量](../reassessment-149/edge-897.md) · [交接](../../CURRENT_STATE.md)
+
+第 896 轮　[固定正厚度分离的双边代价与实接收角数](../reassessment-149/price-896.md) · [交接](../../CURRENT_STATE.md)
+
+第 895 轮　[任意支集分布何时给出严格外包壁](../reassessment-149/carrier-895.md) · [交接](../../CURRENT_STATE.md)
+
+第 894 轮　[螺旋微分与两壁出射列](../reassessment-149/screw-894.md) · [任意非零解芽的锐三角数界](../reassessment-149/orbit-894.md) · [交接](../../CURRENT_STATE.md)
+
+第 893 轮　[刚体远幅列与共振球上的假压力](../reassessment-149/motion-893.md) · [交接](../../CURRENT_STATE.md)
+
+第 892 轮　[实响应内积与真实辐射核的乘子障碍](../reassessment-149/real-892.md) · [交接](../../CURRENT_STATE.md)
+
+第 891 轮　[有限秩误差下的真荷识别和固定壁片稳定性](../reassessment-149/gram-891.md) · [交接](../../CURRENT_STATE.md)
+
+第 890 轮　[第 890 轮反向审计及真壁代表问题](../reassessment-149/strategy-890.md) · [交接](../../CURRENT_STATE.md)
+
+第 889 轮　[任意固定真壁的无限秩反对称型和远场样本精确保持](../reassessment-149/sensor-889.md) · [交接](../../CURRENT_STATE.md)
+
+第 888 轮　[全局唯一的真件也能满足任意指定有限阶的零帽条件](../reassessment-149/unique-888.md) · [交接](../../CURRENT_STATE.md)
+
+第 887 轮　[一个共同环境微扰及有限参数度数构造的限制](../reassessment-149/family-887.md) · [交接](../../CURRENT_STATE.md)
+
+第 886 轮　[真实单束任意预定有限阶的零帽相容与下一阶失配](../reassessment-149/jets-886.md) · [交接](../../CURRENT_STATE.md)
+
+第 885 轮　[固定闭载体的外域通道与 X 的镜像口袋](../reassessment-149/channel-885.md) · [交接](../../CURRENT_STATE.md)
+
+第 884 轮　[真实四环盲腔同时实现整圈零值、截面零流和参数谱正性](../reassessment-149/ring-884.md) · [交接](../../CURRENT_STATE.md)
+
+第 883 轮　[真实源零乘积与反射分区的严格谱门槛](../reassessment-149/strict-883.md) · [交接](../../CURRENT_STATE.md)
+
+第 882 轮　[不要求锁相的反射差、斜交角与分区谱](../reassessment-149/mirror-882.md) · [交接](../../CURRENT_STATE.md)
+
+第 881 轮　[掠入射压力极限、盘缘缺项及容量归一](../reassessment-149/graze-881.md) · [交接](../../CURRENT_STATE.md)
+
+第 880 轮　[第 880 轮全面反向审计和资源重分配](../reassessment-149/strategy-880.md) · [交接](../../CURRENT_STATE.md)
+
+第 879 轮　[同一真束通过全角慢区与两壁压力检验](../reassessment-149/test-879.md) · [交接](../../CURRENT_STATE.md)
+
+第 878 轮　[真压力的方向宽度和非掠入射薄片定理](../reassessment-149/single-878.md) · [交接](../../CURRENT_STATE.md)
+
+第 877 轮　[有内孔夹层的调制法导与真实出射导数](../reassessment-149/inside-877.md) · [交接](../../CURRENT_STATE.md)
+
+第 876 轮　[共同源重数、方向谱与单频投影](../reassessment-149/rank-876.md) · [交接](../../CURRENT_STATE.md)
+
+第 875 轮　[不同半径两频率球的交圈与第三根](../reassessment-149/circle-875.md) · [交接](../../CURRENT_STATE.md)
+
+第 874 轮　[一般非包含差室的一列法导投影单射](../reassessment-149/whole-874.md) · [交接](../../CURRENT_STATE.md)
+
+第 873 轮　[慢区 Newton 谱、有效体积和最优实坐标](../reassessment-149/newton-873.md) · [交接](../../CURRENT_STATE.md)
+
+第 872 轮　[真实非凸相交对的慢区缺角](../reassessment-149/test-872.md) · [两端口、谱隙与固定容器反查](../reassessment-149/guide-872.md) · [交接](../../CURRENT_STATE.md)
+
+第 871 轮　[每个相角区间的慢相位代价与实际两壁法导](../reassessment-149/slices-871.md) · [交接](../../CURRENT_STATE.md)
+
+第 870 轮　[反向验收与固定室的慢相位试验](../reassessment-149/strategy-870.md) · [交接](../../CURRENT_STATE.md)
+
+第 869 轮　[保留原交线与口袋的真件逼近及逐点固定反查](../reassessment-149/fixed-869.md) · [交接](../../CURRENT_STATE.md)
+
+第 868 轮　[任意源区内固定预置件和精确有限读数](../reassessment-149/finite-868.md) · [交接](../../CURRENT_STATE.md)
+
+第 867 轮　[任意第三根低于工作值的源区可逼近全部光学外场](../reassessment-149/transfer-867.md) · [交接](../../CURRENT_STATE.md)
+
+第 866 轮　[完整双模的正界面势消元和真实出射实现](../reassessment-149/response-866.md) · [交接](../../CURRENT_STATE.md)
+
+第 865 轮　[非包含近场检验及任意重数的口袋开口下界](../reassessment-149/cross-865.md) · [交接](../../CURRENT_STATE.md)
+
+第 864 轮　[任意间隙中用正势调出精确二重第二根](../reassessment-149/inversion-864.md) · [交接](../../CURRENT_STATE.md)
+
+第 863 轮　[正增加体积的逼近与整壁单射线条件等价](../reassessment-149/suffice-863.md) · [交接](../../CURRENT_STATE.md)
+
+第 862 轮　[任意局部链环、指定涡线绕向与无界非零分支](../reassessment-149/links-862.md) · [交接](../../CURRENT_STATE.md)
+
+第 861 轮　[正体积近透明与非空参考体的单射线例外](../reassessment-149/ray-861.md) · [交接](../../CURRENT_STATE.md)
+
+第 860 轮　[按固定一件与可变几何区分精确相等和闭包](../reassessment-149/strategy-860.md) · [交接](../../CURRENT_STATE.md)
+
+第 859 轮　[临界球中真实单束的固定二阶远幅无界](../reassessment-149/critical-859.md) · [交接](../../CURRENT_STATE.md)
+
+第 858 轮　[锁定源球的真件整壁逼近与有限近远场精确匹配](../reassessment-149/wall-858.md) · [交接](../../CURRENT_STATE.md)
+
+第 857 轮　[真实有限近场与远场数据的全局精确可达集](../reassessment-149/readings-857.md) · [交接](../../CURRENT_STATE.md)
+
+第 856 轮　[对称谱变形与真单束外场的精确有限插值](../reassessment-149/matrix-856.md) · [交接](../../CURRENT_STATE.md)
+
+第 855 轮　[超过第二根后真实单束的整段远区放大](../reassessment-149/resonance-855.md) · [交接](../../CURRENT_STATE.md)
+
+第 854 轮　[贴球上侧非首根、临界半球与两支失衡](../reassessment-149/sign-854.md) · [交接](../../CURRENT_STATE.md)
+
+第 853 轮　[任意变形内件的球迹与首模以外的共振](../reassessment-149/trace-853.md) · [交接](../../CURRENT_STATE.md)
+
+第 852 轮　[两壁真实复通量相等的反查](../reassessment-149/equal-852.md) · [交接](../../CURRENT_STATE.md)
+
+第 851 轮　[每个非凸外壁上的真实单束反号和精确零](../reassessment-149/array-851.md) · [连通球型内件的正权点列实现](../reassessment-149/cloud-851.md) · [交接](../../CURRENT_STATE.md)
+
+第 850 轮　[几何分析首周期与最终闭合逆审](../reassessment-149/strategy-850.md) · [交接](../../CURRENT_STATE.md)
+
+第 849 轮　[投影剩余量与同一束的光学条件](../reassessment-149/joint-849.md) · [交接](../../CURRENT_STATE.md)
+
+第 848 轮　[相位净流量、Newton 能量和双侧绕数](../reassessment-149/phase-848.md) · [交接](../../CURRENT_STATE.md)
+
+第 847 轮　[改变双频提升与几何正补偿](../reassessment-149/covariant-847.md) · [交接](../../CURRENT_STATE.md)
+
+第 846 轮　[双壁容量势与弱流跳跃](../reassessment-149/levels-846.md) · [交接](../../CURRENT_STATE.md)
+
+第 845 轮　[每个非凸壁的固定多极障碍](../reassessment-149/multipole-845.md) · [交接](../../CURRENT_STATE.md)
+
+第 844 轮　[双壁 Reilly 复核与调和张量投影](../reassessment-149/reilly-844.md) · [交接](../../CURRENT_STATE.md)
+
+第 843 轮　[压力抵消、严格下确界与非径向检验](../reassessment-149/cancel-843.md) · [交接](../../CURRENT_STATE.md)
+
+第 842 轮　[无面积全频估计和有符号真压力](../reassessment-149/lift-842.md) · [交接](../../CURRENT_STATE.md)
+
+第 841 轮　[出射体积分与完整压力](../reassessment-149/radial-841.md) · [最后出口的跳面项](../reassessment-149/hull-841.md) · [交接](../../CURRENT_STATE.md)
+
+第 840 轮　[最终闭合逆审](../reassessment-149/strategy-840.md) · [纯束双频代价](../reassessment-149/cost-840.md) · [轴上斜交表逐项实现](../reassessment-149/angles-840.md) · [交接](../../CURRENT_STATE.md)
+
+第 839 轮　[三张零面、轴切横交与斜交表](../reassessment-149/axis-839.md) · [交接](../../CURRENT_STATE.md)
+
+第 838 轮　[双解析环面与能流反查](../reassessment-149/obstruction-838.md) · [交接](../../CURRENT_STATE.md)
+
+第 837 轮　[有限平移闭曲面的延拓检验](../reassessment-149/surface-837.md) · [交接](../../CURRENT_STATE.md)
+
+第 836 轮　[正反运动到远端后的无载体能流判据](../reassessment-149/escape-836.md) · [交接](../../CURRENT_STATE.md)
+
+第 835 轮　[有限法向多极下的正定性与残差分类](../reassessment-149/jets-835.md) · [交接](../../CURRENT_STATE.md)
+
+第 834 轮　[无限角阶残差的三档精确分类](../reassessment-149/tail-834.md) · [交接](../../CURRENT_STATE.md)
+
+第 833 轮　[四维局部配对的完整基](../reassessment-149/four-833.md) · [交接](../../CURRENT_STATE.md)
+
+第 832 轮　[分离小管上不同圆周的四维上界](../reassessment-149/paired-832.md) · [实秩二与轴线几何](../reassessment-149/polarize-832.md) · [有限角阶方位引理](../reassessment-149/azimuth-832.md) · [分散点与行波线段](../reassessment-149/lines-832.md) · [交接](../../CURRENT_STATE.md)
+
+第 831 轮　[第一实相与恰三维的对称空间](../reassessment-149/circle-831.md) · [交替读数全消](../reassessment-149/alternating-831.md) · [对称误差及纯束检验](../reassessment-149/symmetric-831.md) · [交接](../../CURRENT_STATE.md)
+
+第 830 轮　[十轮重审与固定单束最短验收链](../reassessment-149/strategy-830.md) · [交接](../../CURRENT_STATE.md)
+
+第 829 轮　[有理横交的二面体与平行轴](../reassessment-149/dihedral-829.md) · [独立单点证明及双面盘对数积分](../reassessment-149/tangent-829.md) · [交接](../../CURRENT_STATE.md)
+
+第 828 轮　[夹层全谱与解析角密度](../reassessment-149/spectral-828.md) · [光滑角密度非零散射](../reassessment-149/phase-828.md) · [不散射时的频带补证](../reassessment-149/band-828.md) · [交接](../../CURRENT_STATE.md)
+
+第 827 轮　[由边界值的临界小量推出恒等与镜像排除](../reassessment-149/mirror-827.md) · [交接](../../CURRENT_STATE.md)
+
+第 826 轮　[固定内件下两相真零壁的锥点极限](../reassessment-149/neck-826.md) · [交接](../../CURRENT_STATE.md)
+
+第 825 轮　[全尺度短射线的有限线性证据](../reassessment-149/rays-825.md) · [交接](../../CURRENT_STATE.md)
+
+第 824 轮　[固定尺度下有限局部证据的完备性](../reassessment-149/scale-824.md) · [交接](../../CURRENT_STATE.md)
+
+第 823 轮　[有限零图的符号选择与自交扣除](../reassessment-149/panels-823.md) · [交接](../../CURRENT_STATE.md)
+
+第 822 轮　[仅内件二阶体积分的辐射比较](../reassessment-149/bulk-822.md) · [交接](../../CURRENT_STATE.md)
+
 第 821 轮　[单方向纯导数二范数与发散级数](../reassessment-149/weight-821.md) · [交接](../../CURRENT_STATE.md)
 
 第 820 轮　[十轮全审及固定单束反向检验](../reassessment-149/strategy-820.md) · [交接](../../CURRENT_STATE.md)

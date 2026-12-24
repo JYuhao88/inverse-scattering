@@ -1,0 +1,4 @@
+'InverseScattering.AngularBudget.transfers' depends on axioms: [propext, Quot.sound]
+'InverseScattering.AngularBudget.node' depends on axioms: [propext, Quot.sound]
+'InverseScattering.AngularBudget.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.AngularBudget.saving' depends on axioms: [propext, Classical.choice, Quot.sound]

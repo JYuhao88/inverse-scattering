@@ -1,0 +1,16 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Tue Dec 22 04:06:31 UTC 2026
+python experiments/certify_global_jet.py
+flint 0.9.0 bits 192
+Bessel u<=1, 1..12, >=12 proved [2.05000000000000000000000000000000000000000000000000000000 +/- 2.56e-58] midrange max [1.49024818934461342774032500444535005621269872988542196468 +/- 3.31e-57] tail [1.871436634853477241479710620747211609378012840783645 +/- 4.60e-52]
+Traceback (most recent call last):
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T040551Z-a5cb0809/src/experiments/certify_global_jet.py", line 133, in <module>
+    check(label,*map(arb,params.split()))
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T040551Z-a5cb0809/src/experiments/certify_global_jet.py", line 79, in check
+    assert beta*B<=26 and tr<=arb(7)/6 and (a0*a0-arb('1.04'))/ell>=g*g
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Exit code 1
+036b62d39262e0552eab9c6b1fff506c7b8e58fa857f8630ceb305066b6244d0  logs/run.log
+e56e72001d04607094bf84a4cd0c662b696498fadeb243af52047282603e8e2e  src/experiments/certify_global_jet.py

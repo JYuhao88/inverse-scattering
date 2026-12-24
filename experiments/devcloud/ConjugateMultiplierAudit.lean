@@ -1,0 +1,5 @@
+import InverseScattering.ConjugateMultiplier
+
+#print axioms InverseScattering.ConjugateMultiplier.leadingMinor
+#print axioms InverseScattering.ConjugateMultiplier.fastMode
+#print axioms InverseScattering.ConjugateMultiplier.polarize

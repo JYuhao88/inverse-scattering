@@ -1,0 +1,8 @@
+import InverseScattering.TraceCommutator
+
+#print axioms InverseScattering.TraceCommutator.form_symm
+#print axioms InverseScattering.TraceCommutator.double_identity
+#print axioms InverseScattering.TraceCommutator.kernel_bound
+#print axioms InverseScattering.TraceCommutator.double_bound
+#print axioms InverseScattering.TraceCommutator.diagonal_bound
+#print axioms InverseScattering.TraceCommutator.critical_value

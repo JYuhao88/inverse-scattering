@@ -1,0 +1,31 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Tue Dec 22 16:37:08 UTC 2026
+python experiments/gram_shell.py
+{'n': 72, 'm': 13, 'l': 12, 'steps': 88, 'count': 90, 'deg': 48, 'limit': 9, 'width': 0.14, 'equal': False}
+Traceback (most recent call last):
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T163632Z-6348411d/src/experiments/gram_shell.py", line 337, in <module>
+    run(parser.parse_args())
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T163632Z-6348411d/src/experiments/gram_shell.py", line 291, in run
+    z = project(v[:25],p,True)
+        ^^^^^^^^^^^^^^^^^^^^^^
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T163632Z-6348411d/src/experiments/gram_shell.py", line 189, in project
+    e,T = spectrum(z,p,False)
+          ^^^^^^^^^^^^^^^^^^^
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T163632Z-6348411d/src/experiments/gram_shell.py", line 151, in spectrum
+    s,w,Y,d1,M,D = frame(p.n,p.m,p.l)
+                   ^^^^^^^^^^^^^^^^^^
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T163632Z-6348411d/src/experiments/gram_shell.py", line 139, in frame
+    D = (2*(deg+1)*(x[:,None]*V-Vp)-4*x[:,None]*V)@H
+                    ~~~~~~~~~~~^~~
+ValueError: operands could not be broadcast together with shapes (32,12) (32,13) 
+Exit code 1
+0f94300ea17a869706707c0557a65126e1ddeb7d567b9a228a317cb9b923457a  logs/run.log
+831a9d617d3ab990b998483f64eff55bc1989c119f278e0053ba70e51e9dc079  src/experiments/gram_shell.py
+4fcddcc5859dc544acef605c0220e1e044b61ff8047db5b1eae6dda66556a462  src/experiments/spectral_torus.py
+581b4ac55f02367b166df707fdb717aa59a169e3d87854c360f54ec215988718  src/experiments/collar_joint.py
+121d3d235005b99a3f8085c5dcd16e36d92bd0775cd7edf5b6d32051368293b9  src/experiments/collar_star.py
+319ebd306185b32e6718a1438bd2a9d590f94b7ce96c3f61145388564d17f543  src/experiments/joint_torus.py
+99c96c3d6e6e75468178c2c73ed210b89fc268d96579cfdf044ab6bcc4ff7d28  src/experiments/torus_pair.py
+0598f239baad299228e8263548b331aa39da362d7e43e16cca18b03b8473fc4b  src/experiments/outer_layer.py
+1fe08ee1a60c092c11ea3bd1c37fd75819e2335319f4e8c44abf28da63739563  src/experiments/devcloud/collar-1439/20261222T160203Z-c3e85593.txt

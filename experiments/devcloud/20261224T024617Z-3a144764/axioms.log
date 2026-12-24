@@ -1,0 +1,3 @@
+'InverseScattering.CornerCuts.piece' depends on axioms: [propext, Quot.sound]
+'InverseScattering.CornerCuts.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.CornerCuts.planar' depends on axioms: [propext, Quot.sound]

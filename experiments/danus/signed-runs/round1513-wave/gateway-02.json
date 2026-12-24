@@ -1,0 +1,40 @@
+{
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "Give a complete weighted-sup proof of (B), explicitly bounding every lift/source and initial-data term in N(g) and N(g'), with constants independent of T. Then derive the Step 4 contraction inequality line by line, including the m(t)/sinh(t) and weight factors. Also state and prove a uniform ODE derivative bound sufficient for normal convergence of the angular and radial derivative series on the closed shells before applying analytic continuation.",
+    "verification_report": {
+      "summary": "The angular/Bessel reduction and the final slit-plane strategy are plausible, but the proof does not rigorously establish the finite-time boundary estimate on which the polynomial-growth conclusion depends. The subsequent contraction estimate is also asserted without the required norm calculation, so the main exclusion is not proved.",
+      "critical_errors": [],
+      "gaps": [
+        {
+          "location": "Step 3, finite time boundary estimate (B)",
+          "issue": "The claimed uniform-in-T estimate N(w_x(0,.)) <= C(1+N(g)+N(g')) is not actually derived. After the boundary lift is subtracted, the source contains the potential times the lift and the free-wave operator applied to the lift; these terms depend on g and g' and are not covered by the displayed bound N(F) <= (R^2+1)N(w)+C with an explained C. The argument also does not give the needed norm bounds for the lift, its initial data, or the endpoint derivative limits before absorbing the source term. Since (B) is the essential PDE estimate used later, this is a substantive gap."
+        },
+        {
+          "location": "Step 4, finite interval closure",
+          "issue": "The passage from (A), the polynomial-approximation derivative bound, and (B) to exp(-Bt)|g(t)| <= C exp(-(1-2 beta)t)(1+M(t)) is asserted rather than proved. In particular, the dependence of N(g') on the earlier supremum M(t), the conversion from the weighted N bound to the pointwise value of Im D#, and the powers of m(t), y=sinh(t), and exp(Bt) are not calculated. Without this calculation the claimed contraction M(T) <= max(M(t0),(1+M(T))/2) does not follow."
+        },
+        {
+          "location": "Step 1, angular continuation and coefficient estimates",
+          "issue": "The proof asserts that the factorial coefficient bounds and an unspecified 'polynomial in l' ODE estimate give normal convergence of C and D together with all fixed radial derivatives on both closed shells, and then invokes completeness to identify the sums with the H1 solution. No uniform derivative estimate or convergence argument at the endpoints is supplied. This is needed to justify that C,D are entire and that the boundary flux identity can be analytically continued, rather than merely being formal series manipulations."
+        }
+      ]
+    },
+    "undefined_symbols": [
+      "C+",
+      "F_ext(z,u)",
+      "V_r",
+      "j_l+i",
+      "j_{-l-1}",
+      "j_{l+1}",
+      "j_{l+1}(b)",
+      "w_tt",
+      "w_xx"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": false,
+  "verification_id": "409022becce22c19",
+  "verifier_dir": "/tmp/single-wave-review/danus-verifier-ii5nfkk0"
+}

@@ -1,226 +1,37 @@
 # 三维单平面波反散射唯一性 · 接管页
 
-2026-12-18，main 基线 f25306b2（第 88 轮）。先读 [AGENTS.md](AGENTS.md)、[原题](experiments/danus/single-wave-uniqueness/PROBLEM.md)，按需查 [旧研究索引](notes/audit-20261212/README.md) 和 [第 148 轮及以前交接原件](STATE_THROUGH_148.md)。无需旧会话。
+2026-12-24（UTC），main 归档 bb24e2d1（至第 1409 轮，已按检查点逐项核对）。研究进度以本页和后续检查点为准。先读 [AGENTS.md](AGENTS.md)、[原题](experiments/danus/single-wave-uniqueness/PROBLEM.md)，按需查 [旧研究索引](notes/audit-20261212/README.md) 和 [第 148 轮及以前交接原件](STATE_THROUGH_148.md)。[至 1465 的完整接管页](STATE_THROUGH_1465.md) 保留历史各轮入口。无需旧会话。
 
 **原题未决。** 任意给定 \(k>0,d\in S^2\) 实，同一束 \(e^{ikd\cdot x}\)，三维有界连通光滑声软体且外域连通，全方向复远场相同是否推出同域，或有精确反例。[630–631 两件均凸的纸笔证明](notes/reassessment-149/pair-631.md) 覆盖嵌套、相切和横交，尚待严审。[673 的纸笔定理](notes/reassessment-149/mixed-673.md) 还覆盖任一件绕某轴旋转且入射不平行该轴，与任意光滑对手。[705 新稿](output/pdf/angular-growth.pdf) 用单侧增长下级识别旋转性，轴向也有判据。剩余情形至少一件非凸，且任一旋转轴都平行于入射。一般严格嵌套缺排除物理外法导落入完整夹层迹空间，互不包含缺排除两侧同时弱拼接。等场直接只在无界公共外域。不得假定反例可变形或逼近临界几何。
 
-## 第 821 轮 · 当前交接
+## 第 1537 轮 · 复非零分支的内球与接触角域
 
-[单方向纯导数二范数与发散级数](notes/reassessment-149/weight-821.md)
+[取舍](notes/reassessment-149/decision-1537.md) · [内球](notes/reassessment-149/growth-1537.md) · [角域](notes/reassessment-149/cone-1537.md) · [低阶](notes/reassessment-149/low-1537.md)
 
-在已实际相接时，另一壁任意光滑。只用一张壁纯穿棱导数的二范数和对数凸权商的发散级数，推出整袋相同。撤去全部定量混合导和 Gevrey 幂次上界，含一般迭代对数例。未撤实际拼接，不得套到一切光滑壁。
+原题未决。固定真件的无界非零分支若只在退化点触壁，其首项公因子必须围出不含无限扇形的平面补域。压力至三阶只剩两种角域。Danus 签收内球，Lean 核过迭代和终点球。
 
-**第 822 轮**　回到固定严格嵌套。优先检验 816 的严格变差下界能否和只依赖测量、内件及单束的上界冲突。若只能重述守恒，换成 446、576 真压双列的独立排除。最迟 830 全审。
+下一项　沿实际无零通路定量估计完整压力的单中心加权距离，兼顾贴壁奇性和远处弱失配。
 
-## 第 820 轮 · 阶段记录
+## 第 1536 轮 · 任意远端、完整压力的紧性与合法返回
 
-[十轮全审及固定单束反向检验](notes/reassessment-149/strategy-820.md)
+[取舍](notes/reassessment-149/decision-1536.md) · [外域](notes/reassessment-149/compact-1536.md) · [远端](notes/reassessment-149/balls-1536.md) · [极限](notes/reassessment-149/limit-1536.md) · [正距](notes/reassessment-149/gap-1536.md) · [返回](notes/reassessment-149/return-1536.md) · [反查](notes/reassessment-149/audit-1536.md)
 
-重新核对 N 与 X 最短失败条件及 446、576 反模型。区分压力角矩与单纯长度、部分解析传递与真实装配、三轴条件与一般几何。暂缓仅消减参数例外或增加方向行数的研究。原题未决。
+原题未决。有限波数下，任意远伸的对手不能以低谱逃逸隐藏整侧近匹配。严格嵌套只要一处真内压非零点能沿非零场通向无穷远，全部外件均有统一压力正距离。趋零则可提取合法外件或有两类临界退化。
 
-**第 821 轮**　把单壁穿棱方向的要求降至纯导数二范数和一般权级数，用 818 薄层而非额外角向正则性。随后回到严格嵌套的真束。
+下一项　检查无界非零分支在内壁临界点的角域、尖端退化以及两实相首项的独立限制。
 
-## 第 819 轮 · 阶段记录
+## 第 1535 轮 · 任意双侧误差与完整室模的实际压力距离
 
-[任意法导的共焦双曲面零片](notes/reassessment-149/band-819.md) · [同时处理全部共焦实心椭球](notes/reassessment-149/solid-819.md)
+[取舍](notes/reassessment-149/decision-1535.md) · [外域](notes/reassessment-149/response-1535.md) · [拼接](notes/reassessment-149/glue-1535.md) · [距离](notes/reassessment-149/distance-1535.md) · [复核](notes/reassessment-149/audit-1535.md)
 
-沿 811 参数曲线除至多可数例外，真实单束不能在完整自由共焦薄带内有双曲面零片。联合谱投影保零，零数极限冻结的三个积分与二阶喷射矛盾。附证解析三轴族除可数参数外各实心共焦椭球同频重数至多一。DevCloud 精确核代数，解析部分未外审。
+原题未决。任意接触和隐藏口袋的两侧误差均为公开片上的有限测度。在本件真实外域作双线性测试，把体积分离传给整个压力空间。反向锥类有统一全波数正下界。
 
-**第 820 轮**　全面逆审，检验 811–819 对孤立方向、真实压力拼接和严格反例的实际覆盖。保留任意几何的新信息，降档仅能绕开可数例外或需精确共焦壁的路线。
+下一项　检验端点失配趋零列，处理逃向远方、近乎贴壁和室模变化，避免在相交情形误纳零模。
 
-## 第 818 轮 · 阶段记录
+## 恢复锚点
 
-[单壁临界和任意光滑薄层的对数积分](notes/reassessment-149/null-818.md)
+[1466 开放面和正则返回](notes/reassessment-149/decision-1466.md) · [1467 可数例外](notes/reassessment-149/decision-1467.md) · [1468 镜移谱界](notes/reassessment-149/decision-1468.md) · [1469 小球下界](notes/reassessment-149/decision-1469.md) · [1470 两袋反号](notes/reassessment-149/decision-1470.md) · [1471 极点匹配](notes/reassessment-149/decision-1471.md) · [1472 定尺度有限匹配](notes/reassessment-149/decision-1472.md) · [1473 临界壁压](notes/reassessment-149/decision-1473.md) · [1474 相反短扇](notes/reassessment-149/decision-1474.md) · [1475 强度与两极](notes/reassessment-149/decision-1475.md) · [1476 实谱与绞绕](notes/reassessment-149/decision-1476.md) · [1477 内零点](notes/reassessment-149/decision-1477.md) · [1478 逐室角谱](notes/reassessment-149/decision-1478.md) · [1479 复端掠射](notes/reassessment-149/decision-1479.md) · [1480 锁线四次](notes/reassessment-149/decision-1480.md) · [1481 粗糙双壁](notes/reassessment-149/decision-1481.md) · [1482 高频双件](notes/reassessment-149/decision-1482.md) · [1483 临界半球](notes/reassessment-149/decision-1483.md) · [1484 泄漏与符号](notes/reassessment-149/decision-1484.md) · [1485 全相与采样](notes/reassessment-149/decision-1485.md) · [1486 横向放置](notes/reassessment-149/decision-1486.md) · [1487 刚体压力](notes/reassessment-149/decision-1487.md) · [1488 互补弧](notes/reassessment-149/decision-1488.md) · [1489 单件半径](notes/reassessment-149/decision-1489.md) · [1490 同迹填充](notes/reassessment-149/decision-1490.md) · [1491 首根球屏](notes/reassessment-149/decision-1491.md) · [1492 分散主体](notes/reassessment-149/decision-1492.md) · [1493 真实压力三阶](notes/reassessment-149/decision-1493.md) · [1494 交集与口袋](notes/reassessment-149/decision-1494.md) · [1495 越球口袋与真实强度](notes/reassessment-149/decision-1495.md) · [1496 共振孔与夹层返回](notes/reassessment-149/decision-1496.md) · [1497 第二轴谱位分离](notes/reassessment-149/decision-1497.md) · [1498 任意面积幂与光滑填充](notes/reassessment-149/decision-1498.md) · [1499 三维小跳与单列拼袋](notes/reassessment-149/decision-1499.md) · [1500 到达角矩与交线亏格](notes/reassessment-149/decision-1500.md) · [1501 首碰切割与反号实投影](notes/reassessment-149/decision-1501.md) · [1502 双份流体的临界换号与链接数](notes/reassessment-149/decision-1502.md) · [1503 旋转隐壁与真实公开零弧](notes/reassessment-149/decision-1503.md) · [1504 角频率失衡与二重夹层的常强度](notes/reassessment-149/decision-1504.md) · [1505 公开壁片覆盖与反射](notes/reassessment-149/decision-1505.md) · [1506 合并角矩与首幅退化](notes/reassessment-149/decision-1506.md) · [1507 多方位及常模](notes/reassessment-149/decision-1507.md) · [1508 非连通论文及连接](notes/reassessment-149/decision-1508.md) · [1509 长接头及多权重](notes/reassessment-149/decision-1509.md) · [1510 横向界及去重](notes/reassessment-149/decision-1510.md) · [1511 正轴独立推导](notes/reassessment-149/decision-1511.md) · [1512 内点撤束与尺度更正](notes/reassessment-149/decision-1512.md) · [1513 临界树和球层](notes/reassessment-149/decision-1513.md) · [1514 有限标记管体](notes/reassessment-149/decision-1514.md) · [1515 光滑公图与旋转体](notes/reassessment-149/decision-1515.md) · [1516 有符号弧与隐藏孔](notes/reassessment-149/decision-1516.md) · [1517 真束开口代价](notes/reassessment-149/decision-1517.md) · [1518 压力与退缩](notes/reassessment-149/decision-1518.md) · [1519 内壁紧性](notes/reassessment-149/decision-1519.md) · [1520 真实端点与空层](notes/reassessment-149/decision-1520.md) · [1521 有号曲线与隐藏迹](notes/reassessment-149/decision-1521.md) · [1522 双材料角与共同压力](notes/reassessment-149/decision-1522.md) · [1523 单触横移](notes/reassessment-149/decision-1523.md) · [1524 独立叶](notes/reassessment-149/decision-1524.md) · [1525 定向增长](notes/reassessment-149/decision-1525.md) · [1526 指定高频件](notes/reassessment-149/decision-1526.md) · [1527 单向压力](notes/reassessment-149/decision-1527.md) · [1528 覆盖与通量](notes/reassessment-149/decision-1528.md) · [1529 任意平片](notes/reassessment-149/decision-1529.md) · [1530 负曲率薄壳](notes/reassessment-149/decision-1530.md) · [1531 覆盖阈值](notes/reassessment-149/decision-1531.md) · [1532 非调和权](notes/reassessment-149/decision-1532.md) · [1533 完整角矩](notes/reassessment-149/decision-1533.md) · [1534 变权平方](notes/reassessment-149/decision-1534.md)
 
-四维 Green 核给两条复特征线的零终值，用部分解析唯一性回到实口袋。单壁单方向传递可到 1+θ/π 及对数权 β≤θ/π。任意光滑全阶平坦而非零的口袋差，在单侧开角随尺度缩小的带内必须满足二范数对数积分有限。未证明同测令其发散。
+[接管与 1459 独立复核](notes/reassessment-149/decision-1459.md) · [1460 量词修正](notes/reassessment-149/decision-1460.md) · [1461 单侧实荷](notes/reassessment-149/decision-1461.md) · [1462 可测角](notes/reassessment-149/decision-1462.md) · [1463 趋优极限](notes/reassessment-149/decision-1463.md) · [1464 精确匹配](notes/reassessment-149/decision-1464.md) · [1465 有限端](notes/reassessment-149/decision-1465.md)
 
-**第 819 轮**　复核 811 参数族中允许任意法导的共焦零片排除，区分开片、完整椭球、联合谱和物理可达域。820 全审。
-
-## 第 817 轮 · 阶段记录
-
-[单壁穿棱方向逼近与临界短证](notes/reassessment-149/across-817.md)
-
-给定重叠胞真实相接，第一壁仅需穿棱一变量 Gevrey 界和沿另一变量至多三次混合导，第二壁任意光滑。两次实插值使真场差在靠第一壁二次距离处仍有指数界，严格次临界及 Beurling 临界时整袋传递。未由同测推出相接。
-
-**第 818 轮**　审查普通临界，特别验证四维 Green 核在复特征线终点的延拓及部分解析算子的唯一性。
-
-## 第 816 轮 · 阶段记录
-
-[同束辐射硬下界和六维刚体运动](notes/reassessment-149/cost-816.md)
-
-将旧平移矩阵接到 815 可恢复的变差。每一个严格外包都必须超过同一非零远幅阈值。给出全部平移、转动混合矩的测度预算，含公开拼接。811 整波不能与实际单束在一零片上匹配到小于二阶的误差。尚无普遍相反上界。
-
-**第 817 轮**　审查单壁仅一个穿棱方向具正则性时，两侧实相能否被强制传进同一口袋。最迟 820 全审。
-
-## 第 815 轮 · 阶段记录
-
-[非零闭值线的有向角矩恢复真压](notes/reassessment-149/loops-815.md)
-
-对任意真件，在每个趋零的正则模长取一阶有向角矩。梯度平方加权时得到仅在二维复零片上的有限测度。无权时再读同一矩的法距二阶项也能恢复实际复压力，含符号。开片相同本身不固定压力。
-
-**第 816 轮**　用已知平移耗散及真实远场给该测度硬下界，检查任意固定嵌套与横交。
-
-## 第 814 轮 · 阶段记录
-
-[完整复束排除临界闭棱](notes/reassessment-149/period-814.md)
-
-813 的漂移取反对称部后，对称势只依赖 (n+1)(n+2)。闭棱能量半正定或最大值判据覆盖所有阶数，包括三次首项恰有实常数解的扭转非凸族。两个实相在此不能同时存在。六条代数 DevCloud 单模块 Lean 通过，PDE 和造壁为纸笔。
-
-**第 815 轮**　切回任意严格嵌套，检验单束近零值闭曲线的定向矩能否同时反映完整零片、真实压力与辐射能量。
-
-## 第 813 轮 · 阶段记录
-
-[扭转横交弧的三阶共振](notes/reassessment-149/twisted-813.md)
-
-相同共焦零片不固定法导。改用任意两张真实光滑壁在公开交线的共同射流。在六十度及一百二十度上撤去平行标架、低阶平直条件，得到含扭转及截面弯曲的实二阶方程。未假设公共口袋内等场，旧直角首式不重复。
-
-**第 814 轮**　在整条闭棱上同时检验两个实相，消去所有可能横阶。寻找第一实相不矛盾时的严格分离。
-
-## 第 812 轮 · 阶段记录
-
-[排除所有共同紧闭壁与远端共焦根](notes/reassessment-149/closure-812.md)
-
-811 的两支精确正频率整波只能共有平面及两叶双曲面上的二维零片。用轴向角谱在小、中、大三个尺度排除共同椭球，得到共焦参数分离量。局部例外不能直接成为反例。仍未处理零片相同而真压不同的全局单束解。
-
-**第 813 轮**　从任意固定非凸对的真实纯束入手，考察共焦分离中开放零片与可达延拓的关系，严格区分相同零面和相同 Cauchy 数据。若只能重复平面或伸至无穷的阻断，切换至一般口袋两列的非局部约束。最迟 820 全审。
-
-## 第 811 轮 · 阶段记录
-
-[固定正频率下七阶双零面整波](notes/reassessment-149/lame-811.md)
-
-用两套 Lamé 分离解和两个非退化零条件，把 807 的七阶调和例外提升到固定任意 k 的精确整解。间距趋零时两实相的 Herglotz 密度平滑收敛至非零三阶和七阶球谐。仍是非紧零面及光滑入射。
-
-**第 812 轮**　分类这一族所有可能的共同闭壁，尤其共焦椭球。检验高径向根是否会在小参数极限发生精确重合。
-
-## 第 810 轮 · 阶段记录
-
-[十轮逆向审计与正频率重启](notes/reassessment-149/strategy-810.md)
-
-复查 801–809 并与 61、264、446、576 及 662 区分。低模定量化没有消灭真实共振像，停止单独优化。重启正频率共同零面构造，先试七阶例外是否能存活。
-
-**第 811 轮**　解析延拓两套 Lamé 波的共同零条件至正频率，核实入射谱，证明或反驳其能闭合为有界声软壁。
-
-## 第 809 轮 · 阶段记录
-
-[任意低根和共振下的通量双边比较](notes/reassessment-149/impedance-809.md)
-
-内向对手的正移位质量充分小且严格上侧开窗无根时，真实相对通量与低模加权、等号投影后的压力范数平方可双向控制。等号公共核仍精确退回完整迹匹配，不能单靠罚项消除。
-
-**第 810 轮**　全面反向复核 801–809 的实际覆盖和全部压力依赖，优先选择在精确同测点仍有内容的方向，保留反例支。
-
-## 第 808 轮 · 阶段记录
-
-[低模罚项、实际夹层与上方近模](notes/reassessment-149/modes-808.md)
-
-正移位提升分开完整低模、任意重精确共振及上方近模。实际差室频窗至多一根时，任意低谱和体积都得单束压力净空下界。上窗至多一根仍有带罚迹距离估计。精确同测仍可能使两实相同时落入共振像。
-
-**第 809 轮**　检验低阶谱罚项在真实共振像上能否与完整复压力冲突，避免在同测点退化的稳定性反复迭代。
-
-## 第 807 轮 · 阶段记录
-
-[净空压缩的代数限制与七阶真例外](notes/reassessment-149/contact-807.md)
-
-严格嵌套净空趋零，若极限内壁压 Hessian 满秩，其归一谱只在有限代数集，且另一实相至少七阶。构造 4/3 与 5/3 的调和多项式双列，证实七阶局部例外。DevCloud 定向 Lean 核五个代数步骤。未排除正净空或全部压缩。
-
-**第 808 轮**　以实际夹层的正移位提升替代双球体积，处理任意低根及共振重数。核查能量符号、穿出项和窗内自由度。
-
-## 第 806 轮 · 阶段记录
-
-[第一共振以上的两相下界与横交修正](notes/reassessment-149/balanced-806.md)
-
-单束前向、后向及内积给真实压力加权净空下界。允许缺失量接近双球门槛，带几何条件可略过门槛。横交时只加外伸容量。七页英文稿及复核已存入共轴目录。大夹层和双球退化仍可逃脱。
-
-**第 807 轮**　审计净空趋零的局部缩放，检验第二实相对壁压 Hessian 的代数限制，尤其七阶例外和任意次数的端点。
-
-## 第 805 轮 · 阶段记录
-
-[真实压力净空下界与正测度首项](notes/reassessment-149/response-805.md)
-
-任意内向变化的相对通量可用正移位能量代表，误差阶为缺失体积的三分之二次幂。给全部双角远幅的正测度展开，余项由测度质量的 5/3 次幂控制。细颈腔反驳纯缺失体积正下界。
-
-**第 806 轮**　用正负实相平衡去掉缺失体积必须趋零的假设，查跨第一共振的通量估计并扩充英文稿。
-
-## 第 804 轮 · 阶段记录
-
-[缺失体积、外伸容量及单侧远幅连续性](notes/reassessment-149/continuity-804.md)
-
-比较件固定光滑时，远幅差与局部 H¹ 差平方由缺失体积加带权外伸容量线性控制。允许比较件为有统一内球星形条件的变动族时，换用体积的三分之一次方及通常容量。对手不需几何紧性。结合 797 给非旋转固定件的同测小件统一排除区。
-
-**第 805 轮**　反向估计固定外件真实压力与内向缺失，检查细腔是否使纯体积逆界失效，整理独立稿。
-
-## 第 803 轮 · 阶段记录
-
-[小件的高角阶源配对、壁压与梯度集中](notes/reassessment-149/concentration-803.md)
-
-直接测试同测对手自身的零延拓总场，得到有限角阶的带符号源配对下界。若小件 Hausdorff 接近高阶旋转且场质量有界，则压力峰值至少倒距增长，每个 p>2 的梯度范数爆炸。另给质量发散的必需缺失体积。仍可能有临界集中或振幅爆炸。
-
-**第 804 轮**　对任意平滑比较件建立单侧体积与外伸容量控制的定量远幅连续性，检查允许未知对手共振和曲率退化的范围。
-
-## 第 802 轮 · 阶段记录
-
-[任意多层截面的统一谱余量](notes/reassessment-149/margin-802.md)
-
-任意固定参考件、任意相位及谱指标，底面谱乘相位质量与平移上界之间有统一相对余量。任意次折返只加不接底室段的体积代价。大谱值靠局部放大后调和多项式不能在平面解正频方程。复核 801 并补明返弦、常数和显式哑铃。仍不能保证存在使必要式失败的截面。
-
-**第 803 轮**　对非旋转固定外件的同测小件，以零延拓总场直接作高角阶测试，查 Hausdorff 近旋转时的强制压力代价。
-
-## 第 801 轮 · 阶段记录
-
-[横向压力等式、纯束消去与解析反查](notes/reassessment-149/cap-801.md)
-
-得到整族帽底与真实压力的负范数等式。一阶与二阶算子可精确消去原束。局部两列样本通过普通平移检验却违反新式。任意层须加返程项，给出真实压力公式、最长返弦控制和光滑 Herglotz 解析哑铃反查。DevCloud 定向 Lean 核六条代数，未核 PDE。
-
-**第 802 轮**　用固定参考场的有限消失阶估计整个投影上的压力，查任意薄小截面能否饱和平移界，允许折返。
-
-## 第 800 轮 · 阶段记录
-
-[末方向反向全审与统一倾角](notes/reassessment-149/strategy-800.md)
-
-复查两类几何、两种实辐射秩与 791–799，保留同一代表的两式和真实压力。796 逐点实倍数排除扩至任意非零倾角，阶数门槛统一。798 对固定外件的小对手仍缺独立限制。原题未决。
-
-**第 801 轮**　沿任意投影方向用一阶算子消去原束，检验图帽横向预解式、完整压力及多层余项，并以普通平移 Rellich 作对照。
-
-## 第 799 轮 · 阶段记录
-
-[横交口袋的单点压力、临界角和扩大室](notes/reassessment-149/pocket-799.md)
-
-两壁 Gevrey 阶至 1+θ/π 时单点压力全阶数据决定整袋四实列秩，含临界对数放宽。有重叠胞实际相接时一壁严格次临界即可传递。全光滑横交还得任意重叠胞子族的扩大室重数界。正交处 s>3/2 的局部严格反查没有全局纯束及辐射。
-
-**第 800 轮**　从最后一个方向全面反审 791–799，检查 673/705 的实际调用、旧口袋定理与新谱推理。决定下一项是否能在一般两件上产生必冲突条件。
-
-## 第 798 轮 · 阶段记录
-
-[任意同测填充体的旋转对称差下界](notes/reassessment-149/volume-798.md)
-
-固定无连续旋转对称的光滑件，任何同测填充体到所有旋转体及高阶循环体的对称差体积统一有正下界，任意实方向、正紧频带，无对手机制假设。一次固定无理角旋转的有限体矩也能检验。严格嵌套时直接作用在较大件上，横交含全部口袋。
-
-**第 799 轮**　核实非解析横交时共用重叠胞法导能否推到口袋，反查局部平坦例和更大室谱约束。800 全审。
-
-## 第 797 轮 · 阶段记录
-
-[有限单束读数统一分离高阶循环对手](notes/reassessment-149/cyclic-797.md)
-
-对固定无连续旋转对称的真件和正紧频带，前向值加固定有限球谐系数统一分离任意给定包围球内的高阶循环对手，无曲率、净距和共振条件。精确同测版本无需包围球。任意固定参考件若有无界阶数的不同同测对手，仅余共轴轴向。
-
-**第 798 轮**　将高字符估计改写为任意同测填充体的对称差体积下界，撤去精确离散旋转。之后回查 701 的非解析口袋，800 全审。
-
-## 第 796 轮 · 阶段记录
-
-[最大半径圆上的真实相位与离散轨道](notes/reassessment-149/phase-796.md)
-
-在共同高阶循环对称，外件处于光滑紧族、入射离轴的正紧频带上，完整夹层没有非零模的外法导逐点与真实压力共线。内件无需紧性、净距下限或重数界。精确匹配的对应小类原有更短排除，故不计为一般唯一性推进。
-
-**第 797 轮**　回到一般 X。检查各重叠胞压力核能否分别拼出更大的 Dirichlet 室，以及全阶相同在光滑非解析棱上何时传到口袋。800 前全面重审。
-
-## 长期记忆
-
-[第 812 轮交接原件](STATE_THROUGH_812.md) 保留缩页前的 1439 行，含 636 轮起的逐轮记录、旧证明与历次验证入口。此前记录见 [646 原件](STATE_THROUGH_646.md)。先读本页顶部，再按问题查阅[逐轮索引](notes/reassessment-149/README.md)、[八域文献](notes/reassessment-149/literature/README.md)、[十三方向](notes/reassessment-149/candidates.md)。不需要重载旧会话。
-
-* [460 反向验收](notes/reassessment-149/reverse-460.md)、[718 装配](notes/reassessment-149/walls-718.md)、[800 全审](notes/reassessment-149/strategy-800.md) 和 [810 全审](notes/reassessment-149/strategy-810.md)。精确同测只在无界公共外域直接给等场，不能合并有界口袋的两份解。最后一个方向也须排除。原题判定只接受全称证明或真实物理反例。
-* [446](notes/reassessment-149/false-446.md)、[576](notes/reassessment-149/coupling-576.md) 已能保住一个完整实相及若干物理条件。[427](notes/reassessment-149/rooms-427.md) 有任意重数。[809](notes/reassessment-149/impedance-809.md) 仍会在精确共振的压力像上同时归零。继续优先找对完整两相和全局纯束同时起作用的机制。
-* [双凸稿](output/pdf/convex-single-wave.pdf)、[角增长稿](output/pdf/angular-growth.pdf)、[截面稿](output/pdf/plane-sections.pdf)、[单束响应稿](output/pdf/inward-response.pdf) 及[稿件索引](papers/coaxial/README.md)。均为研究稿。投稿前独立复核证据与新颖性，如实披露 AI 贡献，未经用户确认不得发布。
-* [DevCloud 回执](experiments/devcloud/README.md) 中 [801](InverseScattering/CapPressure.lean) 及 [807](InverseScattering/ContactHarmonics.lean) 两次定向构建共十一条代数，未核 PDE。需实验或编译时沿用 AGENTS.md 的远端快照。两轮仅改写即转向，五轮无一般进展即重启，每十轮全面复审。
-
-## 工作区保护
-
-r821 为本阶段交接。r812a 保存短接管页和完整原件。r795 的 2116 项未跟踪归档中，除本页、逐轮索引和共轴论文索引外，2113 项已逐字节核对一致。三个跟踪文件仅增补审计索引、两条 Lean 入口与两条构建回执。原题及历史的既有跟踪补丁保持不变。第 796–812 轮新增 17 个检查点合计约 288 MiB。只在另一个空副本按[原恢复规则](STATE_THROUGH_148.md#工作区保护)恢复。未暂存、提交、推送或公开。
+工作树包含未提交研究。读 [研究地图](RESEARCH_MAP.md) 与 [索引](notes/reassessment-149/README.md) 近期条目。增量检查点在仓库 .git/research-checkpoints 内，按对应 RESTORE.md 只在新目录重建。已验证到 r1536，旧包勿删。重计算遵守 AGENTS.md。

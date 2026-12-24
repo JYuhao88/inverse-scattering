@@ -1,0 +1,3 @@
+'InverseScattering.WallCurrentPencil.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.WallCurrentPencil.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.WallCurrentPencil.twoCubics' depends on axioms: [propext, Classical.choice, Quot.sound]

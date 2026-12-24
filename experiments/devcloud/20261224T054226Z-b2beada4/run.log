@@ -1,0 +1,14 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Thu Dec 24 05:43:55 UTC 2026
+lake build InverseScattering.JetWindow
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✖ [851/956] Running Mathlib.Data.Nat.Cast.CharZero
+error: no such file or directory (error code: 2)
+  file: $HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/mathlib/Mathlib/Data/Nat/Cast/CharZero.lean
+✖ [956/956] Running InverseScattering.JetWindow
+error: InverseScattering/JetWindow.lean: bad import 'Mathlib.Data.Nat.Cast.CharZero'
+Some required targets logged failures:
+- Mathlib.Data.Nat.Cast.CharZero
+- InverseScattering.JetWindow
+error: build failed

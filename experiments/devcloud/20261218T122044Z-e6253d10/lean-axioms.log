@@ -1,0 +1,3 @@
+'InverseScattering.NullSecant.phaseConstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.NullSecant.tangentialZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.NullSecant.nonflat' depends on axioms: [propext, Classical.choice, Quot.sound]

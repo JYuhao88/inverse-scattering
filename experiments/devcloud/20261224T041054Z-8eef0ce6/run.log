@@ -1,0 +1,10 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Thu Dec 24 04:13:22 UTC 2026
+lake build InverseScattering.PeakSweep
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+⚠ [951/951] Built InverseScattering.PeakSweep (1.5s)
+warning: InverseScattering/PeakSweep.lean:3:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+Build completed successfully (951 jobs).

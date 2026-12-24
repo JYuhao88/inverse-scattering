@@ -1,0 +1,3 @@
+'InverseScattering.JumpLoss.holder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.JumpLoss.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.JumpLoss.flat' depends on axioms: [propext, Classical.choice, Quot.sound]

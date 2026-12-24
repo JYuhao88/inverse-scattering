@@ -1,0 +1,8 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Thu Dec 24 00:47:55 UTC 2026
+lake build InverseScattering.StreamDegree InverseScattering.BranchFilling
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [948/949] Built InverseScattering.StreamDegree (2.8s)
+✔ [949/949] Built InverseScattering.BranchFilling (3.1s)
+Build completed successfully (949 jobs).

@@ -1,0 +1,2 @@
+The isolated verifier CLI was stopped after repeated loopback connection failures. Retrying the same proposal using the project direct route with an explicit executable.
+2026-12-24T13:40:46.958887Z ERROR codex_api::endpoint::responses_websocket: failed to connect to websocket: IO error: Connection refused (os error 61), url: ws://localhost/

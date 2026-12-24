@@ -1,0 +1,4 @@
+'InverseScattering.BoundaryRecurrence.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.BoundaryRecurrence.incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.BoundaryRecurrence.initial_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.BoundaryRecurrence.next_moment' depends on axioms: [propext, Classical.choice, Quot.sound]

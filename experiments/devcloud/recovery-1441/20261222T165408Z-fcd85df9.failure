@@ -1,0 +1,27 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Tue Dec 22 16:54:49 UTC 2026
+python experiments/chord_recovery.py --limit 20
+{'n': 68, 'm': 12, 'l': 11, 'steps': 96, 'limit': 20, 'index': -1, 'wall': False}
+obj sameC_06 _40 _72 _wall best_06 _40 _72 _wall columnratio trueguard doubledguard gap condS cluster sT sJ grad R ell
+Traceback (most recent call last):
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T165408Z-fcd85df9/src/experiments/chord_recovery.py", line 99, in <module>
+    pr.run(parser.parse_args())
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T165408Z-fcd85df9/src/experiments/pure_recovery.py", line 142, in run
+    z = project(z,p)
+        ^^^^^^^^^^^^
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T165408Z-fcd85df9/src/experiments/pure_recovery.py", line 36, in project
+    raise ArithmeticError("shape")
+ArithmeticError: shape
+Exit code 1
+c5f609c7e90b0e6627fd0d20929f4a05ff52cab646970039d5c7b5fcbca184e4  logs/run.log
+2d5ee0623b1f7c5ba110bce900bb025bcb3310db2a4c69ae326628eb6d5b504a  src/experiments/pure_recovery.py
+f6f56195002eadabaf0933e05f00a1e412c8e6ba241bbd644274c2c0d505206d  src/experiments/gram_shell.py
+eac2467030d57a5198efb16507ed2301388bcdb80c2d8a88575d7d4dd2bbf249  src/experiments/devcloud/double-1440/20261222T164532Z-0c68a4fc.txt
+4fcddcc5859dc544acef605c0220e1e044b61ff8047db5b1eae6dda66556a462  src/experiments/spectral_torus.py
+581b4ac55f02367b166df707fdb717aa59a169e3d87854c360f54ec215988718  src/experiments/collar_joint.py
+121d3d235005b99a3f8085c5dcd16e36d92bd0775cd7edf5b6d32051368293b9  src/experiments/collar_star.py
+319ebd306185b32e6718a1438bd2a9d590f94b7ce96c3f61145388564d17f543  src/experiments/joint_torus.py
+99c96c3d6e6e75468178c2c73ed210b89fc268d96579cfdf044ab6bcc4ff7d28  src/experiments/torus_pair.py
+0598f239baad299228e8263548b331aa39da362d7e43e16cca18b03b8473fc4b  src/experiments/outer_layer.py
+e2709558cc20c3fd560a7539735093708933b1e3beef5af4e5d4b87621e662f7  src/experiments/chord_recovery.py

@@ -1,0 +1,4 @@
+import InverseScattering.PositiveDetuning
+
+#print axioms InverseScattering.PositiveDetuning.selectGap
+#print axioms InverseScattering.PositiveDetuning.weightedGap

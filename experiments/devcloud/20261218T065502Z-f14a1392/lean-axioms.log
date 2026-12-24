@@ -1,0 +1,4 @@
+'InverseScattering.ShiftedSphereMoments.transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ShiftedSphereMoments.evenMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ShiftedSphereMoments.oddMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ShiftedSphereMoments.trial' depends on axioms: [propext, Classical.choice, Quot.sound]

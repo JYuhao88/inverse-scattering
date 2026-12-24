@@ -1,0 +1,11 @@
+{
+  "project_id": "single-wave-uniqueness",
+  "fact_id": "18fecc40e54a8ea2",
+  "verification_id": "8c8a6113c67df7d9",
+  "verdict": "correct",
+  "author": "two-side-cell",
+  "fact_stored": true,
+  "danus_revision": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "exit_status": null,
+  "recovery": "Interrupted caller. No gateway stdout or exit status recovered. Matched statement and proof byte for byte to the native fact, and claim to verification.jsonl."
+}

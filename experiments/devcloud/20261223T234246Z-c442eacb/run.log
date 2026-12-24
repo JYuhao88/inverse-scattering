@@ -1,0 +1,15 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Wed Dec 23 23:43:25 UTC 2026
+python experiments/fold_arb_1494.py
+radius 4 up 51/10 down 28/5 N 66 tail errors 1/10000000000
+alpha 8/5 tail [2.3696330e-17 +/- 4.12e-25]
+a 12/5 mode side E [7.8132341 +/- 2.16e-8] 4ES [338.84361 +/- 1.02e-6]
+certified side Counter({'tangent': 6486, 'linear': 3474, 'value': 2089, 'region': 536, 'far': 85, 'quadratic': 16})
+alpha 13/5 tail [2.3696330e-17 +/- 4.12e-25]
+a 12/5 mode down E [9.9625262 +/- 2.00e-8] 4ES [270.08528 +/- 4.20e-6]
+certified down Counter({'quadratic': 723, 'tangent': 421, 'value': 145, 'region': 73, 'far': 16})
+alpha 13/5 tail [2.3696330e-17 +/- 4.12e-25]
+a 12/5 mode up E [9.9625262 +/- 2.00e-8] 4ES [270.08528 +/- 4.20e-6]
+certified up Counter({'quadratic': 15133, 'tangent': 2638, 'value': 636, 'region': 196, 'far': 35})
+ALL CONTACT REGIONS EXCLUDED

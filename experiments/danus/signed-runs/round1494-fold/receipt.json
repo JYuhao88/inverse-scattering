@@ -1,0 +1,14 @@
+{
+  "project_id": "single-wave-uniqueness",
+  "fact_id": "ce6bcffd7e190524",
+  "verification_id": "33806247dab28650",
+  "verdict": "correct",
+  "fact_stored": true,
+  "danus_revision": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "entry_point": "danus.gateway.server.fact_submit",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "effort": "high",
+  "predecessors": [],
+  "exit_status": 0
+}

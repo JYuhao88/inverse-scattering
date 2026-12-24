@@ -1,0 +1,20 @@
+{
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "80baef9739273f70",
+    "undefined_symbols": [
+      "P_{n−1}",
+      "U_+(0)",
+      "U_+(x)",
+      "f_{n−1}(γ)",
+      "f_{ε,j}",
+      "f_{ε,n}(0)",
+      "f_{ε,n}(γ_ε(x)",
+      "f_{ε,n−1}(γ_ε(x)"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": true,
+  "verification_id": "92b5e1c5b7d640ea",
+  "verifier_dir": "/tmp/single-wave-review/danus-verifier-7p7xdwws"
+}

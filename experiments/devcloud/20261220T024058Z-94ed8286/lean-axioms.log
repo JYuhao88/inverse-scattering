@@ -1,0 +1,2 @@
+'InverseScattering.CuspWeight.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.CuspWeight.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]

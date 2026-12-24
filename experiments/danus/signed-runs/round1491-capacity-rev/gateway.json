@@ -1,0 +1,16 @@
+{
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "b0c3966b10686d30",
+    "undefined_symbols": [
+      "P_B",
+      "R<=1",
+      "R>=1",
+      "b_{m+1}",
+      "c_{m+1}"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": true,
+  "verification_id": "cedd2a139e3ba975"
+}

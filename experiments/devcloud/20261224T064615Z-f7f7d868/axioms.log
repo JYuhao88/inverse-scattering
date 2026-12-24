@@ -1,0 +1,3 @@
+'InverseScattering.PolygonRigidity.realEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.PolygonRigidity.complexEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.PolygonRigidity.offsets' depends on axioms: [propext, Classical.choice, Quot.sound]

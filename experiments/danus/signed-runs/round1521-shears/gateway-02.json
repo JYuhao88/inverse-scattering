@@ -1,0 +1,23 @@
+{
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "02b54720501c1e7d",
+    "undefined_symbols": [
+      "D_3",
+      "D_{b+1}",
+      "E_b+(exp(aC_T)",
+      "M_{b+1}",
+      "SL(2,Z)",
+      "V_{b+1}",
+      "aC_T",
+      "dA_v",
+      "dA_w",
+      "dA_z",
+      "dA_{u/R}"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": true,
+  "verification_id": "56e6ca7b91606d91",
+  "verifier_dir": "/tmp/single-wave-review/danus-verifier-to1_7ga4"
+}

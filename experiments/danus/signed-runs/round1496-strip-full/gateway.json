@@ -1,0 +1,24 @@
+{
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "d22ac0521474d4be",
+    "undefined_symbols": [
+      "E_i+",
+      "E_{i+1}",
+      "E_{i-l}",
+      "F_xx",
+      "F_xxs",
+      "J_x",
+      "T_{m+1}",
+      "bf_1",
+      "f_{i+2}",
+      "f_{i,xx}",
+      "f_{i,x}",
+      "h_x",
+      "h_xs"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": true,
+  "verification_id": "6ab96185a4c06ddf"
+}

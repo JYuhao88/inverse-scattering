@@ -1,0 +1,3 @@
+'InverseScattering.PoleContraction.rowImage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.PoleContraction.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.PoleContraction.shellMargin' depends on axioms: [propext, Classical.choice, Quot.sound]

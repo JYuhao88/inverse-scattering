@@ -1,0 +1,2 @@
+'InverseScattering.component_injection_of_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.same_farField_one_region' depends on axioms: [propext, Classical.choice, Quot.sound]

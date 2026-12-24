@@ -1,0 +1,22 @@
+{
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "error",
+    "error": "HTTP Error 504: Gateway Timeout",
+    "undefined_symbols": [
+      "B+",
+      "LP_l(z)",
+      "U_d",
+      "U_dd",
+      "U_dd+h",
+      "W+",
+      "j_l+B",
+      "j_l+i",
+      "y_64",
+      "y_65"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": false,
+  "verification_id": null
+}

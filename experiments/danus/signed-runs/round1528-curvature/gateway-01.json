@@ -1,0 +1,44 @@
+{
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "Add a complete sphere-contact argument for a compact regular level set and the curvature sign convention. Extend the graph/curvature formulas continuously to t=0 and t=1, prove the boundary limiting lambda is nonnegative, and rerun the tangent-ball barrier with a justified limiting boundary condition. Finally, state the collar-versus-compact-set argument that converts the distance estimate into c min(h,1-h).",
+    "verification_report": {
+      "summary": "The interior graph calculation and viscosity-barrier argument are plausible, but the proof does not complete the passage from interior positivity to a uniform boundary-distance estimate. It also leaves the positive-curvature seed and the final conversion to min(h,1-h) insufficiently justified. Under the strict rule, these gaps force rejection.",
+      "critical_errors": [],
+      "gaps": [
+        {
+          "location": "Positive-curvature seed paragraph",
+          "issue": "The proof asserts a positive value of lambda by comparing a closed level surface with an enclosing sphere, but it does not establish that the relevant level set is a compact closed regular surface or show the orientation/sign calculation at the farthest-point contact that gives both principal curvatures (and hence the smaller one) positive. Those facts need to be supplied from the maximum principle, the nonvanishing gradient, and an explicit sphere comparison."
+        },
+        {
+          "location": "Boundary tangent-ball paragraph",
+          "issue": "The preceding annulus comparison was set up with the outer sphere strictly inside W (R less than the distance to the boundary), whereas the new tangent ball has its radius-R sphere touching the boundary, where lambda is not defined in the statement. The proof does not justify a continuous nonnegative extension of the level curvatures to the boundary from the C4 regularity and nonzero gradient, nor does it give the limiting boundary argument needed to ensure lambda-phi has nonnegative boundary data and that an interior negative minimum is the only possibility. Thus the claimed uniform linear lower bound near either boundary is not proved."
+        },
+        {
+          "location": "Final conversion to the stated estimate",
+          "issue": "The proof only states a lower bound proportional to distance from the boundary and then says bounded first derivatives of h give the assertion. It must explicitly split a fixed boundary collar and the remaining compact set, use h <= ||grad h||_infinity dist(.,partial O) and 1-h <= ||grad h||_infinity dist(.,partial I) in the respective collars, and combine this with the interior positive minimum."
+        }
+      ]
+    },
+    "undefined_symbols": [
+      "(x,t)",
+      "D_xf",
+      "Df_{11}",
+      "f_{111}",
+      "f_{11}",
+      "f_{122}",
+      "f_{1t}",
+      "f_{221}",
+      "f_{i1}",
+      "f_{ij}",
+      "f_{it1}",
+      "f_{it}",
+      "f_{tt}"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": false,
+  "verification_id": "4e8bfb81d06a4d6f",
+  "verifier_dir": "/tmp/single-wave-review/danus-verifier-t59pkt1q"
+}

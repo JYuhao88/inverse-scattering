@@ -1,0 +1,2 @@
+'InverseScattering.BackscatterQuadratic.discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.BackscatterQuadratic.regularZero' depends on axioms: [propext, Classical.choice, Quot.sound]

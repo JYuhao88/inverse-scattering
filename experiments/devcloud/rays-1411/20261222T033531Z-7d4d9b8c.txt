@@ -1,0 +1,50 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Tue Dec 22 03:36:00 UTC 2026
+python experiments/certify_shell_rays.py
+python-flint 0.9.0 prec 192
+input 20261222T031438Z-17a2f34f.txt 02379f61ae37e4338a0ec6d6f4c1a66115228fc105f47bc97cf532cbaf78ee69
+map 17a2f34f 0
+angle leaves 53
+angle leaves 18
+angle [-0.20 +/- 2.00e-3] leaves 11 7 16
+proved 17a2f34f 0 0
+map 17a2f34f 1
+angle leaves 55
+angle leaves 25
+ray rejected 0 ('Goursat', 14814, 65536, [+/- 1.55e-4])
+angle [0.88 +/- 1.60e-3] leaves 11 7 11
+proved 17a2f34f 1 1
+map 17a2f34f 2
+angle leaves 58
+angle leaves 16
+ray rejected 0 ('Goursat', 11633, 65536, [+/- 3.19e-5])
+angle [0.80 +/- 2.89e-3] leaves 15 7 18
+proved 17a2f34f 2 1
+input 20261222T031710Z-44ddb4e4.txt 7d257fed69f1001f1b17ef7c0b8dca4d590959c89b200861555fcede8331fe6c
+map 44ddb4e4 0
+angle leaves 58
+angle leaves 20
+ray rejected 0 ('Goursat', 10522, 65536, [+/- 5.19e-5])
+ray rejected 1 ('Goursat', 12910, 65536, [+/- 7.98e-5])
+angle [-1.26 +/- 4.78e-3] leaves 11 9 15
+proved 44ddb4e4 0 -1
+map 44ddb4e4 1
+angle leaves 70
+angle leaves 35
+ray rejected 0 ('Goursat', 17146, 65536, [+/- 2.08e-4])
+angle [0.82 +/- 6.09e-3] leaves 11 6 11
+proved 44ddb4e4 1 1
+map 44ddb4e4 2
+angle leaves 80
+angle leaves 17
+ray rejected 0 ('Goursat', 14316, 65536, [+/- 1.39e-4])
+ray rejected 1 ('outside', 20971, 65536, [+/- 8.05e-3])
+angle [-1.28 +/- 6.84e-3] leaves 15 10 16
+proved 44ddb4e4 2 -1
+proved count 6
+Exit code 0
+535f3a7963cd2fb4b0f76c9fa5969782e3c04b4ab60e4a87604e28dae57b459c  logs/run.log
+4e070dc7a127c4dac781d61cd403fd1a5b5124fd35fe844dcc2f42166dd58c5a  src/experiments/certify_shell_rays.py
+02379f61ae37e4338a0ec6d6f4c1a66115228fc105f47bc97cf532cbaf78ee69  src/experiments/devcloud/whole-1410/20261222T031438Z-17a2f34f.txt
+7d257fed69f1001f1b17ef7c0b8dca4d590959c89b200861555fcede8331fe6c  src/experiments/devcloud/whole-1410/20261222T031710Z-44ddb4e4.txt

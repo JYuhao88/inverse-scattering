@@ -1,0 +1,48 @@
+{
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "Replace the uncited large-order asymptotic by a specific fact_id or external theorem. Prove the uniform coercivity lemma in full, including the spherical-harmonic sign split, rescaling across radii, boundary-term convergence, and the spectral gap. Then write out the expansion of T(t phi+v,t phi+v), control the cross terms uniformly, and derive the eps and infimum estimates with an explicit small/large R case split.",
+    "verification_report": {
+      "summary": "The conclusion is not established by the supplied proof. The capacity-potential opening is only sketched, and the central uniform coercivity lemma and the final reduction from the dual norm to the capacity deficit contain substantial omitted limiting and algebraic arguments. The proof also uses an uncited 'standard large order asymptotics' assertion, triggering Hard Prohibition P5.",
+      "critical_errors": [
+        {
+          "location": "Spherical-harmonic DtN asymptotics",
+          "issue": "Hard Prohibition P5: vague gesture at classical result without specific citation. The estimate Re(h_l'(a)/h_l(a)) = -(l+1)/a + O(1), claimed uniformly in a, is justified only by 'the standard large order asymptotics' (with a similarly unproved recurrence estimate); it must be replaced by a specific signed fact_id or a verifiable external theorem citation."
+        }
+      ],
+      "gaps": [
+        {
+          "location": "Capacity-potential paragraph",
+          "issue": "The proof invokes the exterior Dirichlet principle, the explicit ball potential, and the whole-space Sobolev inequality without supplying the needed variational and normalization calculations. In particular, it does not show in the text why the homogeneous gradient bound yields the full H^1(B) estimate ||Z||_{H^1(B)} <= C sqrt(g) uniformly, which is the step used to conclude g <= C eps^2."
+        },
+        {
+          "location": "Coercivity on the volume-orthogonal complement",
+          "issue": "The asserted estimate Re T(v,v) >= c||v||_{H^1}^2 - C||Pi_L gamma v||_{L^2}^2 is not proved. The contradiction sentence does not specify the counterexample inequalities, the choice of a fixed L and constants, or the uniform high-harmonic sign decomposition needed to pass from the DtN asymptotics to this estimate."
+        },
+        {
+          "location": "Compactness contradiction in the coercivity paragraph",
+          "issue": "The passage through varying radii and radial rescaling omits the identification of the rescaled forms, preservation of orthogonality to the first eigenfunction, and convergence of the boundary terms. Lower semicontinuity and strong trace convergence alone do not establish the claimed gradient-energy inequality or that the gradient norms of the counterexamples vanish; those are the facts required for the contradiction."
+        },
+        {
+          "location": "Spectral-gap step",
+          "issue": "The assertion that the second Dirichlet eigenvalue is strictly above one is used to force the limit to vanish, but no proof of the required spherical-Bessel root bound (or of the stated angular-degree monotonicity and radial-root comparison) is supplied."
+        },
+        {
+          "location": "Decomposition u=t phi+v",
+          "issue": "The displayed bound ||v||_{H^1}^2 + (pi-a)_+|t|^2 <= C(sqrt(e)+(a-pi)_+) is asserted without expanding Re T(u,u) and proving the uniform estimates for the non-Hermitian cross terms and the finite-harmonic boundary contribution. The claim that the cross terms are just constant-normal-derivative multiples of the boundary average is not enough to derive the displayed inequality or its uniform constants."
+        },
+        {
+          "location": "Final test with |w| and infimum step",
+          "issue": "The implications from the test inequality to eps^2 <= C R and then to the claimed estimate after taking the infimum are only stated. The proof needs explicit absorption using the lower bound on |t|, the relation between |pi^2/a^2-1| and |a-pi|, the e<=1 case split, and an argument with approximate minimizers if eta is not attained."
+        }
+      ]
+    },
+    "undefined_symbols": [
+      "P_B"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": false,
+  "verification_id": "d462710559c82193"
+}

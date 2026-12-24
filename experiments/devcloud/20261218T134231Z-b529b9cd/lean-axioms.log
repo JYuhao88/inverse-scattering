@@ -1,0 +1,3 @@
+'InverseScattering.TangentSpectrum.poleCoefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.TangentSpectrum.columnChange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.TangentSpectrum.rateGap' depends on axioms: [propext, Classical.choice, Quot.sound]

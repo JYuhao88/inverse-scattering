@@ -1,0 +1,19 @@
+{
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "8039b1af1eaf60b6",
+    "undefined_symbols": [
+      "M_d",
+      "R_ee+2R_et",
+      "R_tt",
+      "T_e",
+      "T_e+R_tt",
+      "T_ee",
+      "s_+"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": true,
+  "verification_id": "c7b075f65aa1ffc4",
+  "verifier_dir": "/tmp/single-wave-review/danus-verifier-zhfgsici"
+}

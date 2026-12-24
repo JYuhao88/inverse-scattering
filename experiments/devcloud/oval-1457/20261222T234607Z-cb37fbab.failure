@@ -1,0 +1,25 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Tue Dec 22 23:46:49 UTC 2026
+python experiments/certify_oval_level.py
+inertia 0 [1, 1, 2, 2]
+inertia 1 [0, 0, 1, 1]
+level 0 [-1.124081174e-9 +/- 3.43e-19] norm2 [1.393034362141e-6 +/- 2.93e-19] dual [9.432842497490e-6 +/- 4.68e-19] error [3.176533086570e-8 +/- 5.94e-21]
+variation [-15.699206269742388975 +/- 3.81e-19] [3.836556860955995617 +/- 2.66e-19] [0.3248494948027 +/- 1.25e-14]
+level 1 [-1.118569141e-9 +/- 1.73e-19] norm2 [1.386961700634e-6 +/- 2.68e-19] dual [9.412259178331e-6 +/- 4.52e-19] error [3.162685244185e-8 +/- 5.54e-21]
+variation [-15.682414876954214230 +/- 5.12e-19] [-3.949420080266667666 +/- 3.13e-19] [0.3241537907947 +/- 1.68e-14]
+offset/radius [0.48516591134 +/- 1.57e-12]
+offset/radius [1.95541794817 +/- 6.39e-12]
+Traceback (most recent call last):
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T234607Z-cb37fbab/src/experiments/certify_oval_level.py", line 150, in <module>
+    if __name__=="__main__":check()
+                            ^^^^^^^
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T234607Z-cb37fbab/src/experiments/certify_oval_level.py", line 148, in check
+    assert offset<rad
+           ^^^^^^^^^^
+AssertionError
+Exit code 1
+519ea68546922d24ee97d58f2984ba038b8ca756a97b6739c9b989df4d8f0d88  logs/run.log
+b542e015af68f3218ba75177b524c2c7a3b4c88901b8efa53448a5c64ad177c0  src/experiments/certify_oval_level.py
+ec4920aa1c25c8ab1a2c34fadbb7b9ea968827a66f5750adb389d2e5707cb933  src/experiments/oval_wall.py
+99c96c3d6e6e75468178c2c73ed210b89fc268d96579cfdf044ab6bcc4ff7d28  src/experiments/torus_pair.py

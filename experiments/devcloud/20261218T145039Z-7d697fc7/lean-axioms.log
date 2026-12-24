@@ -1,0 +1,5 @@
+'InverseScattering.NullEnd.changeDistance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.NullEnd.tube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.NullEnd.shiftedPhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.NullEnd.mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.NullEnd.dyadicContradiction' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'InverseScattering.DepthCompatibility.normalJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.DepthCompatibility.contactJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.DepthCompatibility.principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.DepthCompatibility.curlWitness' depends on axioms: [propext, Classical.choice, Quot.sound]

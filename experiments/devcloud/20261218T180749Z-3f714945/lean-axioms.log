@@ -1,0 +1,2 @@
+'InverseScattering.PhaseDefect.proportional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.PhaseDefect.slope' depends on axioms: [propext, Classical.choice, Quot.sound]

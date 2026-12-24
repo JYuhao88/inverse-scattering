@@ -1,0 +1,15 @@
+{
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "03037938b0cae2fc",
+    "undefined_symbols": [
+      "B_{c r}(x)",
+      "B_{d/2}(x)",
+      "B_{r/2}(y)"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": true,
+  "verification_id": "e836d8f6087d6653",
+  "verifier_dir": "/tmp/single-wave-review/danus-verifier-gr92t93_"
+}

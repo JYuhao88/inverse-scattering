@@ -1,0 +1,4 @@
+'InverseScattering.RingPeriods.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.RingPeriods.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.RingPeriods.regularize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.RingPeriods.affine_chart' depends on axioms: [propext, Classical.choice, Quot.sound]

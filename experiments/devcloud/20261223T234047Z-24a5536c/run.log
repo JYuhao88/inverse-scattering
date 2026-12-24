@@ -1,0 +1,38 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Wed Dec 23 23:41:30 UTC 2026
+python experiments/fold_search_1494.py
+$HOME/research-compute/inverse-scattering/runs/20261223T234047Z-24a5536c/src/experiments/angled_jet_1489.py:85: RuntimeWarning: divide by zero encountered in scalar divide
+  return min([(x/a-e,0.),(z/c-e,1.e8)]+[((x+h*(y+h*z))/(a+h*(b+h*c))-e,h) for h in hs.real[np.isreal(hs)] if h>0])
+side 2.0 -742.04217 3.70067 -3.8 2450713630476463.0
+up 2.0 3.28852 1.75499 0.0 0.19462
+down 2.0 12.10665 1.45566 0.0 0.0
+$HOME/research-compute/inverse-scattering/runs/20261223T234047Z-24a5536c/src/experiments/angled_jet_1489.py:85: RuntimeWarning: invalid value encountered in scalar divide
+  return min([(x/a-e,0.),(z/c-e,1.e8)]+[((x+h*(y+h*z))/(a+h*(b+h*c))-e,h) for h in hs.real[np.isreal(hs)] if h>0])
+side 2.1 -568.11521 3.71173 -4.76 2420802299126539.0
+up 2.1 2.43985 1.98208 0.0 0.19524
+down 2.1 7.90904 1.69381 0.0 0.0
+side 2.2 -415.26615 2.34499 6.04 1343077352450810.8
+up 2.2 1.75222 2.06915 0.0 0.19789
+down 2.2 5.09503 1.93124 0.0 0.0
+side 2.3 -416.21997 2.69282 -3.68 4629350808548538.0
+up 2.3 1.17628 2.30067 0.0 0.20305
+down 2.3 3.19362 2.16995 0.0 0.0
+side 2.35 -247.41909 2.98702 4.84 1871137331753457.8
+up 2.35 0.91892 2.48053 0.0 0.20705
+down 2.35 2.48618 2.35391 0.0 0.0
+side 2.4 -267.26575 4.09169 -4.28 9247334649590098.0
+up 2.4 0.67853 2.57864 0.0 0.21247
+down 2.4 1.90016 2.57864 0.0 0.0
+side 2.45 -172.2654 4.08162 3.04 4326240426303254.0
+up 2.45 0.45309 2.56857 0.0 0.21969
+down 2.45 1.41261 2.82075 0.0 0.0
+side 2.5 -167.48179 2.69952 5.32 2299685822764981.5
+up 2.5 0.24096 2.69952 0.0 0.22881
+down 2.5 1.00614 3.07778 0.0 0.0
+side 2.55 -121.00958 3.35361 6.52 3016370418000520.0
+up 2.55 0.04059 2.72318 0.0 0.24109
+down 2.55 0.66649 3.22753 0.0 0.0
+side 2.6 -47.62391 1.88833 -3.2 3941954236484686.0
+up 2.6 -0.13349 1.76224 0.0 0.28208
+down 2.6 0.38206 3.52746 0.0 0.0

@@ -1,0 +1,4 @@
+import InverseScattering.EdgeResonance
+
+#print axioms InverseScattering.EdgeResonance.projectedEquation
+#print axioms InverseScattering.EdgeResonance.classify

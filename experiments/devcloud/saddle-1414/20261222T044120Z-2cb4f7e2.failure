@@ -1,0 +1,19 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Tue Dec 22 04:41:58 UTC 2026
+python experiments/saddle_phase.py
+Traceback (most recent call last):
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T044120Z-2cb4f7e2/src/experiments/saddle_phase.py", line 107, in <module>
+    trial(R,n)
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T044120Z-2cb4f7e2/src/experiments/saddle_phase.py", line 83, in trial
+    lat,c=profile(a,b,s,R,184)
+          ^^^^^^^^^^^^^^^^^^^^
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T044120Z-2cb4f7e2/src/experiments/saddle_phase.py", line 66, in profile
+    th=2*pi*np.arange(96)/96
+         ^^
+NameError: name 'pi' is not defined
+Exit code 1
+d1acdaccd6c9c4d3df289d8f86f009998c13c6dbb89122771b9eb02f3711b894  logs/run.log
+99eab9b51c08f6db2b8f43c7130bcca105bdf2c95ff79743030d72ebfdda8f75  src/experiments/saddle_phase.py
+aa3b21f0ea5645acf3958a14b5ca77ec69c4956e4947a9835a19274c403e917f  src/experiments/saddle_torus.py
+93d155550750917cff530ff6dc7c7fb655eeba344fed5477d14466b42ddc5605  src/experiments/saddle_scan.py

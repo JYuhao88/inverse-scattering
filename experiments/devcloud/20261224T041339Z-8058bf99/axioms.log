@@ -1,0 +1,3 @@
+'InverseScattering.PeakSweep.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.PeakSweep.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.PeakSweep.count' depends on axioms: [propext, Classical.choice, Quot.sound]

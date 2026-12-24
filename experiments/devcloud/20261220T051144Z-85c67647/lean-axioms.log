@@ -1,0 +1,2 @@
+'InverseScattering.DoubleTrace.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.DoubleTrace.transport' depends on axioms: [propext, Classical.choice, Quot.sound]

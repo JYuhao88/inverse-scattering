@@ -1,0 +1,92 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Tue Dec 22 13:40:25 UTC 2026
+python experiments/certify_disk_gate.py
+precision 100 N 23
+even 38 1824
+even 39 2061
+even 40 2291
+even 41 2500
+even 42 2774
+even 43 3017
+even 44 3263
+even 45 3402
+even 46 3541
+even 47 3598
+even 48 3598
+even 49 3545
+even 50 3459
+even 51 3355
+even 52 3209
+even 53 3103
+even 54 3203
+even 55 3698
+even 56 4175
+even 57 4635
+even 58 5043
+even 59 5410
+even 60 5733
+pressure 1 27
+pressure 2 29
+pressure 3 24
+pressure 4 26
+pressure 5 20
+pressure 6 18
+pressure 7 21
+pressure 8 32
+pressure 9 32
+pressure 10 28
+pressure 11 24
+pressure 12 26
+pressure 13 26
+pressure 14 26
+pressure 15 40
+pressure 16 42
+pressure 17 46
+pressure 18 46
+pressure 19 55
+pressure 20 69
+pressure 21 71
+pressure 22 74
+pressure 23 87
+pressure 24 109
+pressure 25 120
+pressure 26 137
+pressure 27 173
+pressure 28 213
+pressure 29 277
+pressure 30 419
+pressure 31 242
+pressure 32 249
+pressure 33 256
+pressure 34 276
+pressure 35 320
+pressure 36 356
+pressure 37 388
+pressure 38 419
+pressure 39 484
+pressure 40 549
+pressure 41 594
+pressure 42 674
+pressure 43 840
+pressure 44 993
+pressure 45 1282
+pressure 46 869
+pressure 47 931
+pressure 48 1050
+pressure 49 1129
+pressure 50 1187
+pressure 51 1247
+pressure 52 1314
+pressure 53 1405
+pressure 54 1650
+pressure 55 1794
+pressure 56 1897
+pressure 57 1987
+pressure 58 2106
+pressure 59 2491
+pressure 60 2777
+verified
+Exit code 0
+a0aacc82126353bf4d5b17092b43ff816f14a51a2906f0c2267570a012692f9b  logs/run.log
+f2e4bf367f2062d00d9fa701ba288128ca4cc0c960318dee024dd10173fc4ac0  src/experiments/certify_disk_gate.py

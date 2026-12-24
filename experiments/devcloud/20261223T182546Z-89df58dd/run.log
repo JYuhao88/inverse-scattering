@@ -1,0 +1,21 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Wed Dec 23 18:26:25 UTC 2026
+lake build InverseScattering.ChamberSectors
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✖ [886/886] Building InverseScattering.ChamberSectors (1.8s)
+trace: .> LEAN_PATH=$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/Cli/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/batteries/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/Qq/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/aesop/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/proofwidgets/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/importGraph/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/LeanSearchClient/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/plausible/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/mathlib/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/runs/20261223T182546Z-89df58dd/src/.lake/build/lib/lean $HOME/research-compute/inverse-scattering/tools/lean-4.35.0-linux/bin/lean $HOME/research-compute/inverse-scattering/runs/20261223T182546Z-89df58dd/src/InverseScattering/ChamberSectors.lean -o $HOME/research-compute/inverse-scattering/runs/20261223T182546Z-89df58dd/src/.lake/build/lib/lean/InverseScattering/ChamberSectors.olean -i $HOME/research-compute/inverse-scattering/runs/20261223T182546Z-89df58dd/src/.lake/build/lib/lean/InverseScattering/ChamberSectors.ilean -c $HOME/research-compute/inverse-scattering/runs/20261223T182546Z-89df58dd/src/.lake/build/ir/InverseScattering/ChamberSectors.c --setup $HOME/research-compute/inverse-scattering/runs/20261223T182546Z-89df58dd/src/.lake/build/ir/InverseScattering/ChamberSectors.setup.json --json
+warning: InverseScattering/ChamberSectors.lean:3:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+error: InverseScattering/ChamberSectors.lean:53:2: linarith failed to find a contradiction
+v V c : ℝ
+hv : v ≤ 2.006
+hvar : V ≤ 41e-5
+hc : 0.93645 ≤ c
+hs : v / (2 * (15 / 14)) ≥ c - 0.343 * V - 168e-6
+⊢ False
+failed
+Some required targets logged failures:
+- InverseScattering.ChamberSectors
+error: build failed

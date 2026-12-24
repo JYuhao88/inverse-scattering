@@ -1,0 +1,11 @@
+Source HEAD f25306b2657aaafd714737b93e3ab6bff9fd50fd plus the synchronized working tree
+[compute-host]
+Tue Dec 22 01:51:09 UTC 2026
+python experiments/high_assist.py
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T015032Z-2ebb3fae/src/experiments/high_assist.py", line 91
+    Y=dx.imag
+IndentationError: unexpected indent
+Exit code
+1
+cbdd5476372495109c74cbb70082f22965e49fee5a9708dc7de6d6193b0bf681  logs/run.log
+51fff62686625c5d24f4e4390b8d0c1c6eef3327e45ae8b86bad53356869d2df  src/experiments/high_assist.py

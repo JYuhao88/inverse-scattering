@@ -1,0 +1,4 @@
+'InverseScattering.GrazingQuartic.symbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.GrazingQuartic.chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.GrazingQuartic.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.GrazingQuartic.noGerm' depends on axioms: [propext, Classical.choice, Quot.sound]

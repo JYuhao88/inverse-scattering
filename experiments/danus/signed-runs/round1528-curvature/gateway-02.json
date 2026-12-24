@@ -1,0 +1,25 @@
+{
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "7b1f1f6a7492f4d8",
+    "undefined_symbols": [
+      "(x,t)",
+      "D_xf",
+      "Df_{11}",
+      "f_{111}",
+      "f_{11}",
+      "f_{122}",
+      "f_{1t}",
+      "f_{221}",
+      "f_{i1}",
+      "f_{ij}",
+      "f_{it1}",
+      "f_{it}",
+      "f_{tt}"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": true,
+  "verification_id": "6eb4303de270c2ce",
+  "verifier_dir": "/tmp/single-wave-review/danus-verifier-0zv85umo"
+}

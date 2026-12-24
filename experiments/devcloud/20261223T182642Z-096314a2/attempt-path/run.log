@@ -1,0 +1,7 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Wed Dec 23 18:27:27 UTC 2026
+lake build InverseScattering.ChamberSectors
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [892/892] Built InverseScattering.ChamberSectors (1.6s)
+Build completed successfully (892 jobs).

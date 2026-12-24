@@ -1,0 +1,42 @@
+{
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "Remove the unidentified bottom-draft citations or replace them with a precise signed fact_id/external theorem. Prove atom elimination by ordering the finite zero set and inductively cancelling earlier atoms. State and prove the localized one-sided boundary lemma with an explicit Fourier decomposition, then justify the simultaneous weak-L2 subsequence and coefficient identification in the Blaschke argument.",
+    "verification_report": {
+      "summary": "The jump/Volterra strategy is plausible, but the proof does not meet the strict verification standard. It invokes an unidentified prior draft for a substantive point-mass exclusion, and several key reductions are only sketched rather than justified from the stated abstract hypotheses.",
+      "critical_errors": [
+        {
+          "location": "Section I, first paragraph, and Section II finite-point elimination",
+          "issue": "The proof relies on ‘1517 底口稿第七节’ and especially ‘底口稿 (20)’ as substantive mathematical sources, but gives no identifiable paper/theorem statement or signed fact_id. Consequently the cited point-mass exclusion (and the imported construction of q) cannot be checked or applied under the abstract hypotheses. A self-contained argument or a verifiable external reference is required."
+        }
+      ],
+      "gaps": [
+        {
+          "location": "Section II, paragraph beginning ‘有限点由底口稿 (20) 排除’",
+          "issue": "From (3), the displayed atom term cannot be ‘directly read’ at an arbitrary isolated point while the terms from all earlier atoms remain in the Volterra sum. The proof must order the finitely many points and give an induction (using analyticity/vanishing of the accumulated earlier contribution) to isolate each atom before concluding its mass is zero."
+        },
+        {
+          "location": "The ‘边值事实’ proof, after the almost-analytic Stokes argument",
+          "issue": "The passage from rapid decay of the positive Fourier coefficients of the localized measure χm to ‘扣掉光滑正频密度’ and a reflected one-sided finite measure M is asserted without constructing the decomposition or checking the Fourier-sign conventions. Since this boundary fact is the essential step for the full-support singular case, the missing derivation is a substantive gap."
+        },
+        {
+          "location": "The ‘边值事实’ proof, Blaschke-factorization paragraph",
+          "issue": "The weak-L2 subsequence argument is abbreviated: it does not explicitly establish that the selected subsequence gives coefficientwise limits for both factors simultaneously and that all Fourier coefficients of M equal those of the L1 product GH. Those details are needed to justify the claimed absolute continuity of M."
+        }
+      ]
+    },
+    "undefined_symbols": [
+      "(y,y)",
+      "(z,y)",
+      "K_{xx}(x,y)",
+      "g_r",
+      "g_r(w)",
+      "mu_{\\rm sing}"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": false,
+  "verification_id": "90fb4674ccd136f1",
+  "verifier_dir": "/tmp/single-wave-review/danus-verifier-t7ihlvjl"
+}

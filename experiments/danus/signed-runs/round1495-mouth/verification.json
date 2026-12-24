@@ -1,0 +1,8 @@
+{
+  "verification_report": {
+    "summary": "The proof is sequentially coherent and establishes the claimed estimate. The capacity cutoffs, zero-extension subharmonic bound, local energy estimates, resolvent conjugation, weighted summation, and dualization are compatible with arbitrary bounded open A and do not require connectedness. No external-paper or fact-graph references occur, and no hard prohibition is triggered.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct"
+}

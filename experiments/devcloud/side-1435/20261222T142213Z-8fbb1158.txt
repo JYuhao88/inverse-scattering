@@ -1,0 +1,69 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Tue Dec 22 14:22:50 UTC 2026
+python experiments/certify_disk_side.py
+precision 112 N 24
+side 1 22
+side 2 14
+side 3 8
+side 4 8
+side 5 6
+side 6 4
+side 7 4
+side 8 4
+side 9 4
+side 10 4
+side 11 2
+side 12 2
+side 13 2
+side 14 2
+side 15 2
+side 16 2
+side 17 2
+side 18 2
+side 19 2
+side 20 2
+side 21 2
+side 22 1
+side 23 1
+side 24 1
+side 25 1
+side 26 1
+side 27 1
+side 28 1
+side 29 1
+side 30 1
+side 31 1
+side 32 1
+side 33 1
+side 34 1
+side 35 1
+side 36 1
+side 37 1
+side 38 1
+side 39 1
+side 40 1
+side 41 1
+side 42 1
+side 43 1
+side 44 1
+side 45 1
+side 46 1
+side 47 1
+side 48 1
+side 49 1
+side 50 1
+side 51 1
+side 52 1
+side 53 1
+side 54 1
+side 55 1
+side 56 1
+side 57 1
+side 58 1
+side 59 1
+side 60 1
+verified
+Exit code 0
+27029820b2f23d5b85f0f3e43d9db8a9b7da4dda18be0690ac00222bf5444816  logs/run.log
+baa308b812834c2927e3192b188a0a681721dbeb99cae4b4ca0b2316f5d7ed14  src/experiments/certify_disk_side.py

@@ -1,0 +1,4 @@
+import InverseScattering.BackscatterQuadratic
+
+#print axioms InverseScattering.BackscatterQuadratic.discriminant
+#print axioms InverseScattering.BackscatterQuadratic.regularZero

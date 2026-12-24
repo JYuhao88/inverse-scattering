@@ -1,0 +1,8 @@
+{
+  "verification_report": {
+    "summary": "The proof is sequentially valid. The zero-extension measure construction, uniform energy bound, interior zero gradient estimate, logarithmic differential inequality, and cutoff argument are justified under the stated hypotheses. No external-paper references or prohibited problem-file citations occur, and the statement is self-contained.",
+    "critical_errors": [],
+    "gaps": []
+  },
+  "verdict": "correct"
+}

@@ -1,0 +1,2 @@
+'InverseScattering.DefectAbsorption.outgoing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.DefectAbsorption.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]

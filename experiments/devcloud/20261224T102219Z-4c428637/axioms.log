@@ -1,0 +1,4 @@
+'InverseScattering.ContactFactorial.merge' depends on axioms: [propext, Quot.sound]
+'InverseScattering.ContactFactorial.many' depends on axioms: [propext, Quot.sound]
+'InverseScattering.ContactFactorial.manyShifted' depends on axioms: [propext, Quot.sound]
+'InverseScattering.ContactFactorial.twoShifted' depends on axioms: [propext, Quot.sound]

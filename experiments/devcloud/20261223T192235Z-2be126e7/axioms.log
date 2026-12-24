@@ -1,0 +1,4 @@
+'InverseScattering.PublicWallFlux.flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.PublicWallFlux.skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.PublicWallFlux.rotated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.PublicWallFlux.radiation' depends on axioms: [propext, Classical.choice, Quot.sound]

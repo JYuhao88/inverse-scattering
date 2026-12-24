@@ -1,0 +1,3 @@
+'InverseScattering.ScrewPencil.coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ScrewPencil.oneAxis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ScrewPencil.commutator' depends on axioms: [propext, Classical.choice, Quot.sound]

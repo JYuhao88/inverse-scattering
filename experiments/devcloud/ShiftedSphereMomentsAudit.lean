@@ -1,0 +1,6 @@
+import InverseScattering.ShiftedSphereMoments
+
+#print axioms InverseScattering.ShiftedSphereMoments.transverse
+#print axioms InverseScattering.ShiftedSphereMoments.evenMoment
+#print axioms InverseScattering.ShiftedSphereMoments.oddMoment
+#print axioms InverseScattering.ShiftedSphereMoments.trial

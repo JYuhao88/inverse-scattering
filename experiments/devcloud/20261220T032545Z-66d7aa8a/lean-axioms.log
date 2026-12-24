@@ -1,0 +1,2 @@
+'InverseScattering.ArcMoment.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ArcMoment.strictBound' depends on axioms: [propext, Classical.choice, Quot.sound]

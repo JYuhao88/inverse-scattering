@@ -1,0 +1,15 @@
+{
+  "project_id": "single-wave-uniqueness",
+  "fact_id": "2e751824a880e33b",
+  "verification_id": "ab08ff421d820ce4",
+  "verdict": "correct",
+  "fact_stored": true,
+  "danus_revision": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "entry_point": "danus.gateway.server.fact_submit",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "effort": "high",
+  "predecessors": [],
+  "exit_status": 0,
+  "scope": "Only the abstract analytic vanishing lemma for the indexed bound 2^(-j). The manuscript supplies its own proof for exponential decay in angular order. The gateway flagged N+, X_N, X_N(ζ), g_{j_N}, r_N+ in the text. The verifier reported no gaps. This is neither Lean verification nor acceptance of the PDE hypotheses."
+}

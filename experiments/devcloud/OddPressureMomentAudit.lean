@@ -1,0 +1,5 @@
+import InverseScattering.OddPressureMoment
+#print axioms InverseScattering.OddPressureMoment.weightPos
+#print axioms InverseScattering.OddPressureMoment.weightSucc
+#print axioms InverseScattering.OddPressureMoment.finitePrefix
+#print axioms InverseScattering.OddPressureMoment.oddEscape

@@ -1,0 +1,16 @@
+Source HEAD f25306b2657aaafd714737b93e3ab6bff9fd50fd plus the synchronized working tree
+[compute-host]
+Fri Dec 18 06:55:04 UTC 2026
+lake build InverseScattering.ShiftedSphereMoments
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✖ [910/910] Building InverseScattering.ShiftedSphereMoments (1.4s)
+trace: .> LEAN_PATH=$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/Cli/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/batteries/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/Qq/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/aesop/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/proofwidgets/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/importGraph/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/LeanSearchClient/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/plausible/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/mathlib/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/runs/20261218T065430Z-20e8e9bf/src/.lake/build/lib/lean $HOME/research-compute/inverse-scattering/tools/lean-4.35.0-linux/bin/lean $HOME/research-compute/inverse-scattering/runs/20261218T065430Z-20e8e9bf/src/InverseScattering/ShiftedSphereMoments.lean -o $HOME/research-compute/inverse-scattering/runs/20261218T065430Z-20e8e9bf/src/.lake/build/lib/lean/InverseScattering/ShiftedSphereMoments.olean -i $HOME/research-compute/inverse-scattering/runs/20261218T065430Z-20e8e9bf/src/.lake/build/lib/lean/InverseScattering/ShiftedSphereMoments.ilean -c $HOME/research-compute/inverse-scattering/runs/20261218T065430Z-20e8e9bf/src/.lake/build/ir/InverseScattering/ShiftedSphereMoments.c --setup $HOME/research-compute/inverse-scattering/runs/20261218T065430Z-20e8e9bf/src/.lake/build/ir/InverseScattering/ShiftedSphereMoments.setup.json --json
+error: InverseScattering/ShiftedSphereMoments.lean:32:2: ring failed, ring expressions not equal
+A B D M S H e c : ℝ
+dilation : 2 * (D + e * B) = H * S
+mass : M = H * S
+expand : M = D - c * A + 2 * e * B
+⊢ -(D * 2) + c * A * 2 + H * S * 2 - e * B * 4 = 0
+Some required targets logged failures:
+- InverseScattering.ShiftedSphereMoments
+error: build failed

@@ -1,0 +1,22 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Wed Dec 23 22:16:28 UTC 2026
+python experiments/pole_contact_1491.py
+ball 6.43 min (24, np.float64(-1.086), np.float64(0.9), 0) nonpos [(0, np.float64(-0.27), np.float64(0.899), 0), (23, np.float64(-0.544), np.float64(0.905), 0), (24, np.float64(-1.086), np.float64(0.9), 0)]
+ball 7.0 min (24, np.float64(-0.899), np.float64(0.824), 0) nonpos [(23, np.float64(-0.555), np.float64(0.856), 0), (24, np.float64(-0.899), np.float64(0.824), 0)]
+ball 8.0 min (24, np.float64(0.093), 0, 0) nonpos []
+ball 9.0 min (24, np.float64(0.69), 0, 0) nonpos []
+ball 11.0 min (24, np.float64(0.564), 0, 0) nonpos []
+ball 13.0 min (24, np.float64(0.549), 0, 0) nonpos []
+side 6.43 min (5, np.float64(-0.232), np.float64(0.871), 0) nonpos [(4, np.float64(-0.23), np.float64(0.9), 0), (5, np.float64(-0.232), np.float64(0.871), 0)]
+side 7.0 min (4, np.float64(0.029), 0, 0) nonpos []
+side 8.0 min (4, np.float64(0.377), 0, 0) nonpos []
+side 9.0 min (4, np.float64(0.591), 0, 0) nonpos []
+side 11.0 min (4, np.float64(0.814), 0, 0) nonpos []
+side 13.0 min (3, np.float64(0.908), 0, 0) nonpos []
+end 6.43 min (24, np.float64(-1.086), np.float64(0.315), 0) nonpos [(0, np.float64(-0.27), np.float64(0.895), 0), (22, np.float64(-0.201), np.float64(0.592), 0), (23, np.float64(-0.765), np.float64(0.4), 0), (24, np.float64(-1.086), np.float64(0.315), 0)]
+end 7.0 min (24, np.float64(-0.899), np.float64(0.556), 1) nonpos [(23, np.float64(-0.534), np.float64(0.549), 1), (24, np.float64(-0.899), np.float64(0.556), 1)]
+end 8.0 min (24, np.float64(0.093), 0, 0) nonpos []
+end 9.0 min (24, np.float64(0.69), 0, 0) nonpos []
+end 11.0 min (24, np.float64(0.564), 0, 0) nonpos []
+end 13.0 min (24, np.float64(0.549), 0, 0) nonpos []

@@ -1,0 +1,2 @@
+'InverseScattering.GaugeTails.upperTailMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.GaugeTails.subadditive' depends on axioms: [propext, Classical.choice, Quot.sound]

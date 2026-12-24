@@ -1,0 +1,4 @@
+'InverseScattering.MeridianGap.pairedTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.MeridianGap.constantTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.MeridianGap.splitModes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.MeridianGap.cost' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'InverseScattering.AngularContact.slit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.AngularContact.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.AngularContact.gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.AngularContact.budget' depends on axioms: [propext, Classical.choice, Quot.sound]

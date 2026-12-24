@@ -1,0 +1,4 @@
+'InverseScattering.ProjectedChamber.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ProjectedChamber.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ProjectedChamber.numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ProjectedChamber.negative' depends on axioms: [propext, Classical.choice, Quot.sound]

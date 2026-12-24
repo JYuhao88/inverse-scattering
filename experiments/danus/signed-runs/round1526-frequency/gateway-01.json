@@ -1,0 +1,13 @@
+{
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "3bea295f660e6ada",
+    "undefined_symbols": [
+      "N+"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": true,
+  "verification_id": "869a3b5dd8a7a361",
+  "verifier_dir": "/tmp/single-wave-review/danus-verifier-_yoi0uaa"
+}

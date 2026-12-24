@@ -1,0 +1,27 @@
+Source HEAD f25306b2657aaafd714737b93e3ab6bff9fd50fd plus the synchronized working tree
+[compute-host]
+Tue Dec 22 01:52:13 UTC 2026
+python experiments/high_assist.py
+fields objective fit mixed_norm pure_fit TV l2 ratio probe gap guard rho condI condO sA sT speed penalty sJ grad step
+source 2 ['3.0', '5', '1', '23.0', 'True'] 9 0.2 0.9 13
+test 2 0.0003 0.2 0.9 13
+Traceback (most recent call last):
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T015136Z-af59a2a2/src/experiments/high_assist.py", line 185, in <module>
+    control(e,.2,.9,13)
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T015136Z-af59a2a2/src/experiments/high_assist.py", line 169, in control
+    z=hp.search(z,p)
+      ^^^^^^^^^^^^^^
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T015136Z-af59a2a2/src/experiments/high_pair.py", line 165, in search
+    T,r,J,v=measured(z,p)
+            ^^^^^^^^^^^^^
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T015136Z-af59a2a2/src/experiments/high_assist.py", line 133, in fit
+    A=np.vstack((np.column_stack((G,-Q[:,1:])),np.column_stack((np.zeros((k,2)),p.gamma*np.eye(k)))))
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$HOME/research-compute/inverse-scattering/tools/python/lib64/python3.12/site-packages/numpy/_core/shape_base.py", line 290, in vstack
+    return _nx.concatenate(arrs, 0, dtype=dtype, casting=casting)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 73 and the array at index 1 has size 15
+Exit code
+1
+1ed8935b55b3fe1c3b8b62e26132c6898f5b701659af42bd565c0b1a52595b90  logs/run.log
+670793542a2dc1df42d898b765a8ed0a672f23054550866fd3b010742f5fa1f2  src/experiments/high_assist.py

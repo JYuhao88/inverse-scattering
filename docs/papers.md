@@ -4,6 +4,13 @@
 
 The 26 saved PDFs include successive drafts. A source link identifies the corresponding TeX entry point. The PDFs have not been rebuilt for this backup.
 
+## Markdown manuscripts and proof notes · 新增文稿
+
+- [Two components under one plane wave · 两分量非唯一性候选构造](two-components.md) links the proof, its dependencies, the conditional minimum number of components and the internal review.
+- [Elliptic sections under axial incidence · 椭圆截面实心环](../papers/elliptic-rings/axial-uniqueness.md) covers coaxial solid tori with elliptical sections, including circles.
+- [Symmetry manuscript review · 旋转识别依赖审查](../papers/coaxial/review-960.md) records the hypotheses used in the angular growth argument.
+- [Complete research index · 逐轮研究稿](history.md) includes drafts, corrections and numerical records.
+
 ## Individual studies
 
 | Study | Manuscript | Source |

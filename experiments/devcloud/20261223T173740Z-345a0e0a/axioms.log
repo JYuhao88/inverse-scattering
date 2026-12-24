@@ -1,0 +1,6 @@
+'InverseScattering.TraceCommutator.form_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.TraceCommutator.double_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.TraceCommutator.kernel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.TraceCommutator.double_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.TraceCommutator.diagonal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.TraceCommutator.critical_value' depends on axioms: [propext, Classical.choice, Quot.sound]

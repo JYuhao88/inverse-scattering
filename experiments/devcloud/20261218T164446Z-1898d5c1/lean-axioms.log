@@ -1,0 +1,3 @@
+'InverseScattering.TwoPhaseTrap.killMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.TwoPhaseTrap.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.TwoPhaseTrap.schur' depends on axioms: [propext, Classical.choice, Quot.sound]

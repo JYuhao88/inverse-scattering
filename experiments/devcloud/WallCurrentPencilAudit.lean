@@ -1,0 +1,5 @@
+import InverseScattering.WallCurrentPencil
+
+#print axioms InverseScattering.WallCurrentPencil.quadratic
+#print axioms InverseScattering.WallCurrentPencil.cubic
+#print axioms InverseScattering.WallCurrentPencil.twoCubics

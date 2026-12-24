@@ -1,0 +1,57 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Thu Dec 24 10:45:30 UTC 2026
+lake build InverseScattering.AngularBudget
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✖ [792/792] Building InverseScattering.AngularBudget (1.5s)
+trace: .> LEAN_PATH=$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/Cli/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/batteries/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/Qq/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/aesop/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/proofwidgets/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/importGraph/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/LeanSearchClient/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/plausible/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/mathlib/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/runs/20261224T104451Z-b21b3e6d/src/.lake/build/lib/lean $HOME/research-compute/inverse-scattering/tools/lean-4.35.0-linux/bin/lean $HOME/research-compute/inverse-scattering/runs/20261224T104451Z-b21b3e6d/src/InverseScattering/AngularBudget.lean -o $HOME/research-compute/inverse-scattering/runs/20261224T104451Z-b21b3e6d/src/.lake/build/lib/lean/InverseScattering/AngularBudget.olean -i $HOME/research-compute/inverse-scattering/runs/20261224T104451Z-b21b3e6d/src/.lake/build/lib/lean/InverseScattering/AngularBudget.ilean -c $HOME/research-compute/inverse-scattering/runs/20261224T104451Z-b21b3e6d/src/.lake/build/ir/InverseScattering/AngularBudget.c --setup $HOME/research-compute/inverse-scattering/runs/20261224T104451Z-b21b3e6d/src/.lake/build/ir/InverseScattering/AngularBudget.setup.json --json
+error: InverseScattering/AngularBudget.lean:27:2: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  g ≥ 0
+  f ≥ 0
+  e ≥ 0
+  30*e - f - g ≤ 0
+  c ≥ 0
+  b ≥ 0
+  b ≥ 0
+  b + e - 2*f ≥ 0
+  a ≥ 1
+  a - b - c ≥ 0
+  a - b - c + e - g ≥ 0
+  4*a - b - c - 108*e ≤ 2
+where
+ a := ↑m
+ b := ↑d
+ c := ↑k
+ e := ↑r
+ f := ↑large
+ g := ↑j
+error: InverseScattering/AngularBudget.lean:35:32: Unknown identifier `mul_sum`
+error: InverseScattering/AngularBudget.lean:35:63: Unknown identifier `smul_eq_mul`
+error: InverseScattering/AngularBudget.lean:36:2: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  j ≥ 0
+  i ≥ 0
+  g ≥ 0
+  f ≥ 0
+  e ≥ 0
+  d ≥ 0
+  c ≥ 0
+  b ≥ 1
+  b - c + d + e + f + g ≤ 1
+  a ≥ 0
+  a + b ≥ 1
+  4*a - f - 4*i - 108*j ≤ 2
+where
+ a := ↑n
+ b := ↑(Fintype.card V)
+ c := ↑(∑ i, 4 * m i)
+ d := ↑(∑ x, 4 * u x)
+ e := ↑(∑ x, 108 * r x)
+ f := ↑(∑ x, L x)
+ g := ↑(Fintype.card V • 3)
+ i := ↑(∑ v, u v)
+ j := ↑(∑ v, r v)
+Some required targets logged failures:
+- InverseScattering.AngularBudget
+error: build failed

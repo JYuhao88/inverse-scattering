@@ -1,6 +1,28 @@
 # Verification and recovery · 验证与恢复
 
-[Home](../README.md) · [中文](../README.zh-CN.md) · [Proof guide](proof-guide.md) · [Research history](history.md)
+[Home](../README.md) · [中文](../README.zh-CN.md) · [Manuscripts](papers.md) · [History](history.md)
+
+## 24 December 2026 · Public snapshot
+
+The workspace was read on **2026-12-24 13:49:06 UTC**. The [handoff](../CURRENT_STATE.md) records round 1537. The [SHA-256 manifest](snapshot-20261224.sha256) covers 18,972 research files, including code, experiment results, positive and negative checks, and the 26 PDFs. The workspace homepage is preserved as [README.round88.md](../README.round88.md). The public guides have their own Git history.
+
+**Working drafts · 在研稿** The files below were present after the latest registered round. They may change as the research continues.
+
+- [green-1538.md](../notes/reassessment-149/green-1538.md)
+- [shadow-1538.md](../notes/reassessment-149/shadow-1538.md)
+- [tube-1538.md](../notes/reassessment-149/tube-1538.md)
+- [wall-1538.md](../notes/reassessment-149/wall-1538.md)
+
+The publication copy replaces machine identifiers, local home paths and temporary verifier addresses in 350 new records. All 367 entries in the new SHA256SUMS files matched before this step. We updated 62 checksum lists for the public copies. [Original and published digests](publication-changes.tsv) identify every such change. Source code, mathematical notes, proof statements and numerical results retain their original content. The archive omits build caches, private Git metadata and credentials.
+
+To verify the research files in a fresh directory, run
+
+```sh
+git clone --branch snapshot-20261224 --single-branch https://github.com/JYuhao88/inverse-scattering.git inverse-scattering-20261224
+(cd inverse-scattering-20261224 && shasum -a 256 -c docs/snapshot-20261224.sha256)
+```
+
+本次公开快照登记到第 1537 轮。上列在研文稿尚未完成当轮登记。散列校验只检查文件完整性。Lean 模块、Danus 事实及计算机辅助步骤的适用范围请参照各轮的证据说明。
 
 ## Scope of mathematical checks
 
@@ -14,7 +36,7 @@ The [experiment receipts](../experiments/devcloud/README.md) record both success
 
 Lean and mathlib are pinned by [lean-toolchain](../lean-toolchain), [lakefile.toml](../lakefile.toml) and [lake-manifest.json](../lake-manifest.json). Project-specific execution instructions are in [AGENTS.md](../AGENTS.md). The launcher presumes access to the research environment. Copies of dependency caches and remote environments are outside this backup. No new PDE verification or full build was performed during archiving.
 
-## What was saved
+## Historical snapshot · 18 December 2026
 
 The snapshot was read on **2026-12-18 at 11:43:21 UTC+8**. The file list and file contents were reread before sealing the snapshot. The live workspace remains independent.
 
@@ -25,7 +47,7 @@ The snapshot was read on **2026-12-18 at 11:43:21 UTC+8**. The file list and fil
 | [archive/archon-shell](https://github.com/JYuhao88/inverse-scattering/tree/archive/archon-shell) | Historical worktree tip `cf085438`. Its seven additional commits plus 185 original main commits preserve all 192 original reachable commits. |
 | [archive/checkpoints](https://github.com/JYuhao88/inverse-scattering/tree/archive/checkpoints) | 756 checkpoint directories with checksums and 35 supporting files. Repeated tar entries are deduplicated. Includes drafts, patches, manifests, selected typesetting artifacts and recovery code. |
 
-The snapshot includes local source files, the 26 saved PDFs, notes and experiment records. The four extra JSON outputs are `candidate.json`, `full_seed_results.json`, `pair_results.json` and `refined_pair.json` under `experiments/`. Local build trees (`.lake`), Python and Ruff caches, Git hooks, host configuration, reflogs and credentials are excluded from the copy procedure. Original commit author information, historical paths and internal calculation records are retained. Keep the repository private pending a separate publication review.
+The snapshot includes local source files, the 26 saved PDFs, notes and experiment records. The four extra JSON outputs are `candidate.json`, `full_seed_results.json`, `pair_results.json` and `refined_pair.json` under `experiments/`. Local build trees (`.lake`), Python and Ruff caches, Git hooks, host configuration, reflogs and credentials are excluded from the copy procedure. Original commit author information, historical paths and internal calculation records are retained. This description concerns the historical backup.
 
 ## Recover an independent working copy
 
@@ -55,4 +77,4 @@ Use the [checkpoint IDs](https://github.com/JYuhao88/inverse-scattering/blob/arc
 
 ## 中文说明
 
-需要原始研究目录时，使用标签 `snapshot-r821`，再按上面的 SHA-256 清单逐文件验证。需要逐轮暂存记录时，使用 `archive/checkpoints` 分支的恢复脚本，在新的目录中恢复。归档包含旧工作树的独立提交历史和本地可见的研究记录。主会话仍在原目录运行，后续进展不会自动同步到本仓库。
+需要第 821 轮原始研究目录时，使用标签 `snapshot-r821`，再按上面的 SHA-256 清单逐文件验证。需要逐轮暂存记录时，使用 `archive/checkpoints` 分支的恢复脚本，在新的目录中恢复。归档包含旧工作树的独立提交历史和本地可见的研究记录。主会话仍在原目录运行，后续进展不会自动同步到本仓库。

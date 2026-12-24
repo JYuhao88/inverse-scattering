@@ -1,0 +1,18 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Tue Dec 22 23:47:52 UTC 2026
+python experiments/certify_oval_level.py
+inertia 0 [1, 1, 2, 2]
+inertia 1 [0, 0, 1, 1]
+level 0 [-1.141967900e-9 +/- 2.53e-19] norm2 [1.88738935716e-7 +/- 3.68e-19] dual [2.160758744590e-6 +/- 8.09e-19] error [1.66678957651e-9 +/- 1.48e-21]
+variation [-15.699206269761759609 +/- 4.64e-19] [3.836556860959118072 +/- 3.78e-19] [0.0790573670005 +/- 4.72e-14]
+level 1 [-1.136377548e-9 +/- 2.00e-19] norm2 [1.87918851626e-7 +/- 3.93e-19] dual [2.156058756277e-6 +/- 7.27e-19] error [1.65954640639e-9 +/- 4.57e-21]
+variation [-15.682414876973692940 +/- 4.90e-19] [-3.949420080267687192 +/- 1.23e-19] [0.0788985101766 +/- 3.22e-14]
+offset/radius [0.07127969878 +/- 2.79e-12]
+offset/radius [0.28728946473 +/- 8.89e-12]
+certified level and transverse rank under stated error bounds
+Exit code 0
+93a36edfc22d4eb85409b4fdc6d2785919b03088568cea64e925f33fb0145b37  logs/run.log
+051f9f66830e3b893339db59e4a7cf3a312a91f68a4cc9ef9f3a1ff75231067c  src/experiments/certify_oval_level.py
+ec4920aa1c25c8ab1a2c34fadbb7b9ea968827a66f5750adb389d2e5707cb933  src/experiments/oval_wall.py
+99c96c3d6e6e75468178c2c73ed210b89fc268d96579cfdf044ab6bcc4ff7d28  src/experiments/torus_pair.py

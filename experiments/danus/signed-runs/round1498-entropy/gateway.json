@@ -1,0 +1,31 @@
+{
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "Add a rigorous argument that, for each nontrivial sign part, the set of radii on which it vanishes identically on the centered circle has measure zero (using unique continuation after establishing the relevant PDE for the zero extension), and handle any exceptional/zero-energy radii separately. Only then derive the reciprocal-length differential inequality and integrate it.",
+    "verification_report": {
+      "summary": "The proof is not accepted under the strict sequential-verification rule. The nodal-circle argument uses an unjustified almost-everywhere positivity assertion for the arc lengths; the subsequent reciprocal-length differential inequality therefore is not established as written. No external-paper or fact-graph references were used.",
+      "critical_errors": [
+        {
+          "location": "Interior zero estimate, paragraph beginning \"Every Z-centered circle for r≤r0 has a zero\"",
+          "issue": "The statement \"Thus l>0 a.e.\" does not follow merely from every centered circle having a zero. For a sign part f, l can be zero when f vanishes identically on the whole circle, and the proof gives no argument that the radii with this behavior have measure zero (or a separate treatment for them). The next step divides by l_+ and l_- and applies a reciprocal-length bound, so the displayed differential inequality for (log(I_+ I_-))' is not justified as written."
+        }
+      ],
+      "gaps": [
+        {
+          "location": "Interior zero estimate, Poincare/arc-length step",
+          "issue": "A repair must explicitly invoke and justify the needed unique-continuation/coarea argument (or handle zero-energy circles separately) to show that each nontrivial sign part has nonzero arcs for almost every radius. The proof currently skips this essential derivation before using l_+^{-1} and l_-^{-1}."
+        }
+      ]
+    },
+    "undefined_symbols": [
+      "C+",
+      "iu_y",
+      "l_++l",
+      "u_x+iu_y"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": false,
+  "verification_id": "d331381f4ec4f516"
+}

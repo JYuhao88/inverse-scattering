@@ -1,0 +1,15 @@
+{
+  "project_id": "single-wave-uniqueness",
+  "fact_id": "f27fca14795f16ad",
+  "verification_id": "d0afbaf3b3a35e81",
+  "verdict": "correct",
+  "fact_stored": true,
+  "danus_revision": "6d92e8d415933ca2ef52fd1a4da73fdfcd418f1c",
+  "entry_point": "danus.gateway.server.fact_submit",
+  "codex_route": "direct",
+  "model": "gpt-6-astra",
+  "effort": "high",
+  "predecessors": [],
+  "exit_status": 0,
+  "attempts": "The first and second local verifier launches exited 2 before any proposal reached the gateway. The second retained service log showed missing FastAPI. The successful third call used the same checkout with a separate offline venv and cached cryptography 50.0.2. The gateway flagged P+ as an undefined symbol in N minus P plus the sum of Euler characteristics."
+}

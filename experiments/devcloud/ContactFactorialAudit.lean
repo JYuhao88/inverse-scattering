@@ -1,0 +1,5 @@
+import InverseScattering.ContactFactorial
+#print axioms InverseScattering.ContactFactorial.merge
+#print axioms InverseScattering.ContactFactorial.many
+#print axioms InverseScattering.ContactFactorial.manyShifted
+#print axioms InverseScattering.ContactFactorial.twoShifted

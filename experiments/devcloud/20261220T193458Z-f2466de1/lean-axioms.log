@@ -1,0 +1,5 @@
+'InverseScattering.TwistedRayFlux.twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.TwistedRayFlux.curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.TwistedRayFlux.angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.TwistedRayFlux.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.TwistedRayFlux.weight' depends on axioms: [propext, Classical.choice, Quot.sound]

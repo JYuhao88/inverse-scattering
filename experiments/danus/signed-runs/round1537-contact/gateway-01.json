@@ -1,0 +1,16 @@
+{
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "error",
+    "error": "HTTP Error 500: Internal Server Error",
+    "undefined_symbols": [
+      "B_{c r}(x)",
+      "B_{d/2}(x)",
+      "B_{r/2}(y)"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": false,
+  "verification_id": null,
+  "verifier_dir": "/tmp/single-wave-review/danus-verifier-8pzsf4xx"
+}

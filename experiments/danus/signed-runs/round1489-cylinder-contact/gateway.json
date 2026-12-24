@@ -1,0 +1,46 @@
+{
+  "gateway_result": {
+    "accepted": false,
+    "verdict": "wrong",
+    "repair_hints": "Supply a valid Bessel-series remainder argument (including term-ratio checks and the explicit rational inequality), prove the complete ordering of the disk Dirichlet radial eigenvalues used in the cylinder spectrum, and give rigorous H_0^1/zero-extension and mode-independence arguments for Q. Either prove or remove the assertion about bounded common fluid components.",
+    "verification_report": {
+      "summary": "The geometric contact reduction is plausible, but the proof does not establish the required cylinder spectral bound rigorously. In particular, the Bessel lower bounds are attributed to an alternating-series argument without checking the needed remainder monotonicity, and several functional-analytic and spectral steps are only asserted. Therefore the proof fails the strict zero-gap acceptance rule.",
+      "critical_errors": [
+        {
+          "location": "Cylinder-bound paragraph beginning 'For lower bounds put t=x^2/4'",
+          "issue": "The claimed lower bounds for 8 J_2(x)/x^2 and for 2 J_1(3.83)/3.83 are not justified by the alternating-series theorem as written. On the stated range the initial terms are not decreasing (for example, t/3 can exceed 1, and the first J_1 terms likewise increase), so the theorem cannot be invoked without a separate tail-sign and monotonicity argument. These estimates are essential to proving the first J_1 zero exceeds 3.83 and hence to the cylinder eigenvalue contradiction."
+        }
+      ],
+      "gaps": [
+        {
+          "location": "Opening paragraph, sentence 'We assert no agreement in bounded common fluid components'",
+          "issue": "This is an unsupported assertion; no argument is given for why agreement cannot occur in a bounded common fluid component."
+        },
+        {
+          "location": "Construction of Q and the Dirichlet modes",
+          "issue": "The claim that the real and imaginary parts belong to H_0^1(Q) is not established. The boundary of Q can contain intersections of the two walls, and the brief reference to truncating positive and negative parts does not prove the required trace, integrability, or zero-extension properties."
+        },
+        {
+          "location": "Independence of the two real modes",
+          "issue": "The step saying a real phase cannot vanish on the whole single-body exterior because the field is a plane wave plus a decaying correction is only asserted. A concrete asymptotic or radiation argument is needed to rule out a constant complex phase."
+        },
+        {
+          "location": "Separation-of-variables cylinder comparison",
+          "issue": "The statement that higher angular orders increase the radial quotient is used to cover every radial mode but is not proved. The Rolle argument mentioned only compares the second J_0 zero with a J_1 zero and does not by itself establish the full ordering needed for all angular orders and radial indices."
+        },
+        {
+          "location": "Bessel estimates at 3.83",
+          "issue": "The strict rational bound 'greater than 1/10000 by rational arithmetic' is merely asserted, with no displayed finite calculation or tail estimate. Because this bound is the step separating 3.83 from the first J_1 zero, the omitted verification is material."
+        }
+      ]
+    },
+    "undefined_symbols": [
+      "U_d",
+      "U_dd",
+      "U_rho"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": false,
+  "verification_id": "fae0867cc82959c9"
+}

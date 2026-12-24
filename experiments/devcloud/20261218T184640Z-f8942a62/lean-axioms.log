@@ -1,0 +1,3 @@
+'InverseScattering.SphericalAperture.firstMode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.SphericalAperture.secondMode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.SphericalAperture.realPole' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,5 +1,7 @@
 # Single-wave uniqueness with local analytic equatorial data
 
+**Round 960.** [Scope and proof dependencies](review-960.md) for the angular growth paper, the screen comparison and the single real projection test. The new criteria concern rotations about an incident-parallel axis. They leave the axial uniqueness question open.
+
 **Round 806.** [Single-wave response to inward changes of a sound-soft obstacle](../../output/pdf/inward-response.pdf) gives a pressure-weighted clearance bound, a positive measure expansion and a two-phase estimate allowing the first resonance. [Source](inward-response.tex) and [internal review](review-806.md).
 
 **Round 787.** The [five-page draft on plane sections](../../output/pdf/plane-sections.pdf) bounds the area of each distant transverse section of the filled union in terms of one enclosing sphere. The argument allows arbitrary smooth obstacles and leaves general uniqueness open. [Source](plane-sections.tex) and [internal review](review-787.md).

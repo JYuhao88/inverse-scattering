@@ -1,0 +1,2 @@
+'InverseScattering.EdgeResonance.projectedEquation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.EdgeResonance.classify' depends on axioms: [propext, Classical.choice, Quot.sound]

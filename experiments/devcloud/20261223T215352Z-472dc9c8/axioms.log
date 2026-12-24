@@ -1,0 +1,4 @@
+'InverseScattering.CylinderContact.noContact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.CylinderContact.contactElimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.CylinderContact.radialConstants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.CylinderContact.cylinderThird' depends on axioms: [propext, Classical.choice, Quot.sound]

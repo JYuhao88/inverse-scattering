@@ -1,0 +1,15 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Wed Dec 23 21:52:26 UTC 2026
+python experiments/angled_arb_1489.py
+radius 4 up 51/10 down 28/5 N 66 tail errors 1/100000000000
+alpha 5/2 tail [1.4506291e-12 +/- 2.67e-21]
+a 53/20 mode side E [9.2181148 +/- 1.93e-9] 4ES [242.16476 +/- 3.01e-6]
+certified side Counter({'tangent': 8088, 'linear': 6748, 'value': 1475, 'region': 805, 'far': 54, 'quadratic': 1})
+alpha 7/2 tail [1.4506291e-12 +/- 2.67e-21]
+a 53/20 mode down E [11.425178 +/- 4.98e-7] 4ES [218.88293 +/- 1.78e-6]
+certified down Counter({'quadratic': 1319, 'tangent': 492, 'region': 95, 'value': 91, 'far': 14})
+alpha 16/5 tail [1.4506291e-12 +/- 2.67e-21]
+a 53/20 mode up E [10.548191 +/- 2.33e-7] 4ES [216.50936 +/- 2.71e-6]
+certified up Counter({'quadratic': 5997, 'tangent': 2048, 'value': 569, 'region': 155, 'far': 34})
+ALL CONTACT REGIONS EXCLUDED

@@ -1,0 +1,4 @@
+'InverseScattering.TwoModeTransmission.threeControls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.TwoModeTransmission.stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.TwoModeTransmission.scaledRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.TwoModeTransmission.symmetrize' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,16 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Tue Dec 22 15:24:24 UTC 2026
+python experiments/certify_shell_pairing.py
+a b c tau r [0.704804705259230 +/- 3.41e-16] [6.987990012438817 +/- 3.84e-16] [-42.1409746497713 +/- 6.08e-14] [0.1008594322551489 +/- 5.68e-17] [0.77551362731686 +/- 1.31e-15]
+Traceback (most recent call last):
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T152346Z-451a53a5/src/experiments/certify_shell_pairing.py", line 88, in <module>
+    print("samples",[(x,tuple(v.str(6) for v in cert(A(x)/10))) for x in range(11)],flush=True)
+                                                ^^^^^^^^^^^^^
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T152346Z-451a53a5/src/experiments/certify_shell_pairing.py", line 71, in cert
+    assert V[0].contains(0)
+           ^^^^^^^^^^^^^^^^
+AssertionError
+Exit code 1
+c3858ead9a1e6527e2bb449e00ab7005846c1fd43cc596e7a60e14b627b703bb  logs/run.log
+599c0fada9022461f2338eda65ff014f13307add505717391651d2beefe06550  src/experiments/certify_shell_pairing.py

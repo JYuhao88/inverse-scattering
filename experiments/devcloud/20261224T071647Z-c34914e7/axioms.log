@@ -1,0 +1,2 @@
+'InverseScattering.ShearGap.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.ShearGap.absorption' depends on axioms: [propext, Classical.choice, Quot.sound]

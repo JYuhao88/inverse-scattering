@@ -2,6 +2,8 @@
 
 [中文主页](../README.zh-CN.md) · [English](../README.md) · [论文目录](papers.md) · [验证范围](verification.md)
 
+[最新研究地图](../RESEARCH_MAP.md) · [两分量构造与证据边界](two-components.md) · [关键结果](../KEY_RESULTS.md) · [待解决的缺口](../OPEN_GAPS.md)
+
 ## 实验与验收条件
 
 从[原始问题](../experiments/danus/single-wave-uniqueness/PROBLEM.md)出发。两件必须使用同一个实波数、同一实入射方向和同一平面波。全方向复远场相等只能先推出无界公共外域上的场相等。若公共外域另有有界分量，应分别说明场如何延拓。一般命题要求排除每一对不同的合法障碍物，或者构造满足全部物理条件的一对反例。
@@ -30,4 +32,4 @@
 
 [第 820 轮重审](../notes/reassessment-149/strategy-820.md)将剩余工作分为两个问题。嵌套时需要排除外件的真实复法向导数落在夹层所有本征模态的法向迹空间中。互不包含时需要排除同一个公共场能分别与两个障碍物的外域解相接。相切、隐藏区域和多重共振要保留各自条件。
 
-[第 821 轮](../notes/reassessment-149/weight-821.md)讨论已经实际相接时的延拓判据。[下一步研究计划](../CURRENT_STATE.md)指向严格嵌套时的变差下界。查阅更早论证时，可对照[证明依赖图](../notes/reassessment-149/graph.md)、[反模型索引](../notes/reassessment-149/models.md)和[文献核查](../notes/reassessment-149/literature/README.md)。
+[第 821 轮](../notes/reassessment-149/weight-821.md)讨论已经实际相接时的延拓判据。[第 821 轮研究计划](https://github.com/JYuhao88/inverse-scattering/blob/snapshot-r821/CURRENT_STATE.md)指向严格嵌套时的变差下界。查阅更早论证时，可对照[证明依赖图](../notes/reassessment-149/graph.md)、[反模型索引](../notes/reassessment-149/models.md)和[文献核查](../notes/reassessment-149/literature/README.md)。

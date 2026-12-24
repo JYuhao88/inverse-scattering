@@ -1,0 +1,32 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Tue Dec 22 16:38:00 UTC 2026
+python experiments/gram_shell.py
+{'n': 72, 'm': 13, 'l': 12, 'steps': 88, 'count': 90, 'deg': 48, 'limit': 9, 'width': 0.14, 'equal': False}
+project 3.585143545881064e-05 z [20.795829880457017, 0.7065381079877758, 3.024924316732653, -0.001129278676099139, -0.003892455940531371, -0.044997617795804835, 0.01243678764473152, -0.1626878712672255, -0.09305169069723179, -0.11510796780385493, -0.4565530105203124, 0.08823147487121939, 0.0014238791640430611, 0.15720910106805513, -0.17337205493307956, -0.0018293302253142099, -0.019384101574054062, 0.06634324926154342, -0.012057534652890466, -0.036811088597712815, -0.003509692372820146, -0.003992591559481711, -0.019636895184910252, 0.015206663456190225, -0.0036361054037242282]
+Traceback (most recent call last):
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T163719Z-19536484/src/experiments/gram_shell.py", line 337, in <module>
+    run(parser.parse_args())
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T163719Z-19536484/src/experiments/gram_shell.py", line 294, in run
+    a = measure(z,c,p)
+        ^^^^^^^^^^^^^^
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T163719Z-19536484/src/experiments/gram_shell.py", line 217, in measure
+    q,dq,H,q0,cond = read(z,c,p)
+                     ^^^^^^^^^^^
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T163719Z-19536484/src/experiments/gram_shell.py", line 212, in read
+    return layer(x,y,dx,dy,p.steps,t,W,c)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$HOME/research-compute/inverse-scattering/runs/20261222T163719Z-19536484/src/experiments/gram_shell.py", line 106, in layer
+    table = allq[:,1:]@W
+            ~~~~~~~~~~^~
+ValueError: matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 90 is different from 71)
+Exit code 1
+631ac66fd446401849c6514988cb9e79b5f90246c2ef19b17afb7216f5b66ef8  logs/run.log
+ddaf3a0ca11f86be61164e040eaaf5a63eeb8dd6e5134647732f07bfddc08583  src/experiments/gram_shell.py
+4fcddcc5859dc544acef605c0220e1e044b61ff8047db5b1eae6dda66556a462  src/experiments/spectral_torus.py
+581b4ac55f02367b166df707fdb717aa59a169e3d87854c360f54ec215988718  src/experiments/collar_joint.py
+121d3d235005b99a3f8085c5dcd16e36d92bd0775cd7edf5b6d32051368293b9  src/experiments/collar_star.py
+319ebd306185b32e6718a1438bd2a9d590f94b7ce96c3f61145388564d17f543  src/experiments/joint_torus.py
+99c96c3d6e6e75468178c2c73ed210b89fc268d96579cfdf044ab6bcc4ff7d28  src/experiments/torus_pair.py
+0598f239baad299228e8263548b331aa39da362d7e43e16cca18b03b8473fc4b  src/experiments/outer_layer.py
+1fe08ee1a60c092c11ea3bd1c37fd75819e2335319f4e8c44abf28da63739563  src/experiments/devcloud/collar-1439/20261222T160203Z-c3e85593.txt

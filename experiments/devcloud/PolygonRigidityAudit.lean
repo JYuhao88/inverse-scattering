@@ -1,0 +1,4 @@
+import InverseScattering.PolygonRigidity
+#print axioms InverseScattering.PolygonRigidity.realEdges
+#print axioms InverseScattering.PolygonRigidity.complexEdges
+#print axioms InverseScattering.PolygonRigidity.offsets

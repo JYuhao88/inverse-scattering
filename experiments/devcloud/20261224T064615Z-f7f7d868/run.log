@@ -1,0 +1,14 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Thu Dec 24 06:48:16 UTC 2026
+lake build InverseScattering.PolygonRigidity
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+⚠ [1927/1927] Built InverseScattering.PolygonRigidity (12s)
+warning: InverseScattering/PolygonRigidity.lean:29:61: This simp argument is unused:
+  sum_const_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sum_add_distrib, ← sum_mul, hl, zero_mul, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Build completed successfully (1927 jobs).

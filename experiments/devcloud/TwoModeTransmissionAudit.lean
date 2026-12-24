@@ -1,0 +1,6 @@
+import InverseScattering.TwoModeTransmission
+
+#print axioms InverseScattering.TwoModeTransmission.threeControls
+#print axioms InverseScattering.TwoModeTransmission.stationary
+#print axioms InverseScattering.TwoModeTransmission.scaledRow
+#print axioms InverseScattering.TwoModeTransmission.symmetrize
