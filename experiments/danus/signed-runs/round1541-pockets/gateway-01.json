@@ -1,0 +1,23 @@
+{
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "8498db32f438073d",
+    "undefined_symbols": [
+      "H_v",
+      "H_v(y)",
+      "H_v(y+z)",
+      "J<=1",
+      "M<=1",
+      "Q+",
+      "S+",
+      "S<=0",
+      "S<=1",
+      "T_P(f/S)",
+      "W>=0"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": true,
+  "verification_id": "13c714a27b42b794",
+  "verifier_dir": "/tmp/single-wave-review"
+}

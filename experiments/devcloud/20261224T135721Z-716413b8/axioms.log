@@ -1,0 +1,3 @@
+'InverseScattering.YukawaCapacity.quadraticLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.YukawaCapacity.coercivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseScattering.YukawaCapacity.capacityBound' depends on axioms: [propext, Classical.choice, Quot.sound]

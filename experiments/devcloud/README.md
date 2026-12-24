@@ -488,7 +488,7 @@ The [first-round full build](20261212T030919Z-bc163a6e/run.log) completed 4,057 
 
 ## 1–2 December 2026
 
-These runs completed on `orbenchtest` (`VM-208-8-tencentos`, Linux x86-64) on 2026-12-01 and 2026-12-02. The original snapshots and reports are under `~/research-compute/inverse-scattering/runs/<run-id>/src` and `logs`, respectively. The archived files were checked byte-for-byte by SHA-256 against the remote logs. To verify an archive copy, run `shasum -a 256 -c SHA256SUMS` from this directory.
+These runs completed on `orbenchtest` (`[compute-host]`, Linux x86-64) on 2026-12-01 and 2026-12-02. The original snapshots and reports are under `~/research-compute/inverse-scattering/runs/<run-id>/src` and `logs`, respectively. The archived files were checked byte-for-byte by SHA-256 against the remote logs. To verify an archive copy, run `shasum -a 256 -c SHA256SUMS` from this directory.
 
 | Check | Remote run | Outcome |
 |---|---|---|
@@ -659,3 +659,13 @@ The [initial build](20261224T113302Z-40f2c625/run.log) used an unknown subtracti
 ## Round 1537
 
 [NodalGrowthChain](../../InverseScattering/NodalGrowthChain.lean) passed the [targeted build](20261224T134117Z-540a442d/run.log) and [both axiom checks](20261224T134117Z-540a442d/axioms.log) on orbenchtest. The [module and audit hashes](20261224T134117Z-540a442d/source-sha256) and [log checksums](20261224T134117Z-540a442d/SHA256SUMS) matched. The [two declarations](NodalGrowthChainAudit.lean) give a local growth iteration with a fixed travel budget and an interior ball from a terminal value and a Lipschitz bound. For [the real phase argument](../../notes/reassessment-149/growth-1537.md) take g equal to the m-th root of the absolute value, q equal to the m-th root of the growth factor, and B at least \(C/(q-1)\). The analytic estimates and the labels of angular components remain paper arguments.
+
+## Round 1539
+
+The [floating probe](20261224T135231Z-a84bcd84/run.log) and [linear program](20261224T135359Z-d76d6c61/run.log) suggested the mixture in the [kernel proof](../../notes/reassessment-149/kernel-1539.md). Both are exploratory. The [first Arb attempt](20261224T135536Z-ece32c29/run.log) with its [original script](20261224T135536Z-ece32c29/initial.py.txt) missed the second derivative bound near a knot. The [corrected script](../yukawa_arb_1539.py) passed with [128-bit Arb](20261224T135653Z-deed5e47/run.log). The [first rational attempt](20261224T135823Z-9d3fe5cd/run.log) with [this script](20261224T135823Z-9d3fe5cd/initial.py.txt) had too coarse a tail bound. The [second exact script](../yukawa_exact_1539.py) verified the improved numerator bound and [passed](20261224T135938Z-d35b0b0b/run.log) using integer Bernstein subdivision and rational Taylor estimates. Both final scripts include the mass, determinant and capacity comparisons.
+
+[YukawaCapacity](../../InverseScattering/YukawaCapacity.lean) passed its [targeted Linux build](20261224T135721Z-716413b8/run.log) and [three axiom queries](20261224T135721Z-716413b8/axioms.log). The declarations check the final quadratic inequalities given the analytic inputs. The [paper application](../../notes/reassessment-149/pair-1539.md) additionally uses positive definiteness, screened potentials, outgoing fields and the two-sign volume bound. All seven runs used orbenchtest. Archived source and log checksums matched.
+
+## Round 1541
+
+The [first source](20261224T141726Z-3e35faab/initial.lean.txt) left the quadratic estimate open in the [initial build](20261224T141726Z-3e35faab/run.log). [PocketCoercivity](../../InverseScattering/PocketCoercivity.lean) with the intermediate quadratic bound separated and the reciprocal written as a fraction passed its [targeted build](20261224T141847Z-030e626b/run.log) and [four axiom queries](20261224T141847Z-030e626b/axioms.log). [Source hashes](20261224T141847Z-030e626b/source-sha256) and [receipt checksums](20261224T141847Z-030e626b/SHA256SUMS) matched. The [paper audit](../../notes/reassessment-149/audit-1541.md) also checks the archived [radial density certificate](20261213T035831Z-d7698666/run.log) against its current source. The kernel interpolation, physical gluing and PDE estimates remain outside the Lean declarations.

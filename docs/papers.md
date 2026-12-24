@@ -1,5 +1,7 @@
 # Manuscripts · 论文目录
 
+[Results by topic · 结论总览](results/README.md) · [Timeline · 逐轮查证](results/rounds.md) · [Corrections · 修订](results/corrections.md)
+
 [Home](../README.md) · [中文](../README.zh-CN.md) · [Proof guide](proof-guide.md) · [Coaxial revision notes](../papers/coaxial/README.md)
 
 The 26 saved PDFs include successive drafts. A source link identifies the corresponding TeX entry point. The PDFs have not been rebuilt for this backup.

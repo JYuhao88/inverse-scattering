@@ -2,9 +2,26 @@
 
 [Home](../README.md) · [中文](../README.zh-CN.md) · [Manuscripts](papers.md) · [History](history.md)
 
-## 24 December 2026 · Public snapshot
+## Results edition · 24 December 2026, round 1541
 
-The workspace was read on **2026-12-24 13:52:18 UTC**. The [handoff](../CURRENT_STATE.md) records round 1538. The [SHA-256 manifest](snapshot-20261224.sha256) covers 18,974 research files, including code, experiment results, positive and negative checks, and the 26 PDFs. The workspace homepage is preserved as [README.round88.md](../README.round88.md). The public guides have their own Git history.
+[Results by topic](results/README.md) · [Chronology](results/rounds.md) · [Revision register](results/corrections.md) · [Current handoff](../CURRENT_STATE.md)
+
+The update from round 1538 to [round 1541](../notes/reassessment-149/decision-1541.md) uses the checkpoint at **14:20:28 UTC**. Its [incremental manifest](delta-r1541.sha256) adds 81 paths and replaces eight. That makes **19,055 research files** with digests across both manifests. Docs and the bilingual landing pages are versioned separately by Git.
+
+The [change log](changes-r1541.tsv) pairs the original and published SHA-256 digests for 16 files with machine names or paths normalized and nine accompanying checksum lists. All 31 entries in these nine lists were checked against the source files and again against the public files. The changed logs retain the mathematical results. The [original manifest](snapshot-20261224.sha256) applies on its own to the tag below.
+
+To check this edition at the repository root, use the later digest for each path that appears in both lists.
+
+```sh
+awk '{p=substr($0,67); rows[p]=$0} END {for(p in rows) print rows[p]}' \
+  docs/snapshot-20261224.sha256 docs/delta-r1541.sha256 | shasum -a 256 -c -
+```
+
+第 1541 轮的公开增量覆盖第 1539–1541 轮。两份清单按路径合并，重复路径用后一份的摘要。签收、计算和纸笔论证各自的范围请查[新三轮原稿](rounds-1539-1541.md)。文件一致性检查不评价数学正确性。
+
+## 24 December 2026 · Historical snapshot at round 1538
+
+The workspace was read on **2026-12-24 13:52:18 UTC**. The [handoff](https://github.com/JYuhao88/inverse-scattering/blob/snapshot-r1538/CURRENT_STATE.md) records round 1538. The [SHA-256 manifest](snapshot-20261224.sha256) covers 18,974 research files, including code, experiment results, positive and negative checks, and the 26 PDFs. The workspace homepage is preserved as [README.round88.md](../README.round88.md). The public guides have their own Git history.
 
 The publication copy replaces machine identifiers, local home paths and temporary verifier addresses in 350 new records. All 367 entries in the new SHA256SUMS files matched before this step. We updated 62 checksum lists for the public copies. [Original and published digests](publication-changes.tsv) identify every such change. Source code, mathematical notes, proof statements and numerical results retain their original content. The archive omits build caches, private Git metadata and credentials.
 

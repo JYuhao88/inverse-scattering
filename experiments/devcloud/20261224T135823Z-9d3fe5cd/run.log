@@ -1,0 +1,12 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Thu Dec 24 13:58:55 UTC 2026
+python experiments/yukawa_exact_1539.py
+Taylor degree 350 uniform errors < 1/1000000000000
+Bernstein leaf count, covered length, deepest split 17 32 8
+Traceback (most recent call last):
+  File "$HOME/research-compute/inverse-scattering/runs/20261224T135823Z-9d3fe5cd/src/experiments/yukawa_exact_1539.py", line 87, in <module>
+    require(last<goal[i])
+  File "$HOME/research-compute/inverse-scattering/runs/20261224T135823Z-9d3fe5cd/src/experiments/yukawa_exact_1539.py", line 12, in require
+    raise ArithmeticError("exact check failed")
+ArithmeticError: exact check failed

@@ -1,0 +1,8 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Thu Dec 24 14:00:14 UTC 2026
+python experiments/yukawa_exact_1539.py
+Taylor degree 350 uniform errors < 1/1000000000000
+Bernstein leaf count, covered length, deepest split 17 32 8
+kernel profile and its first two derivatives enclosed
+PASS at k cap <= 41/50

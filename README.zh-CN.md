@@ -2,13 +2,34 @@
 
 [English](README.md) · [原始问题](experiments/danus/single-wave-uniqueness/PROBLEM.md) · [证明导读](docs/proof-guide.md) · [论文目录](docs/papers.md) · [研究历史](docs/history.md) · [验证与恢复](docs/verification.md)
 
-**截至第 1538 轮，2026 年 12 月 24 日。一般情形仍未解决。**
+**截至第 1541 轮，2026 年 12 月 24 日。一般情形仍未解决。**
 
 给定任意波数 $k>0$ 和入射方向 $d$，用同一束平面波照射两个三维声软障碍物。两者均有界、连通、边界光滑且外域连通。如果所有观测方向上的复远场相同，两个障碍物是否一定相同？
 
 一个满足全部条件的反例即可否定命题。对事先固定的两个候选体，证明几乎每个方向能区分它们，仍留下特定方向恰好同测的可能。
 
-[最新登记](notes/reassessment-149/decision-1538.md) · [研究地图](RESEARCH_MAP.md) · [关键结果](KEY_RESULTS.md) · [未决问题](OPEN_GAPS.md) · [快照范围及在研稿](docs/verification.md)
+[最新登记](notes/reassessment-149/decision-1541.md) · [研究地图](RESEARCH_MAP.md) · [关键结果](KEY_RESULTS.md) · [未决问题](OPEN_GAPS.md) · [快照范围及在研稿](docs/verification.md)
+
+## 研究结论目录
+
+[**44 条主题结论与公式**](docs/results/README.md) · [**第 1–1541 轮逐轮查阅**](docs/results/rounds.md) · [**修订和撤回**](docs/results/corrections.md)
+
+| 想了解什么 | 可以从哪条结论读起 |
+| --- | --- |
+| [A　已覆盖的几何条件](docs/results/README.md#a) | 双凸体、单件旋转对称、高频邻域、任意拓扑的有限频带稠密性、单件与交集的容量条件 |
+| [B　任意固定异对](docs/results/README.md#b) | 无界公共外域、至少二重的差室、嵌套的整壁法导等式、相交时的双侧弱拼接 |
+| [C　反例条件逐项对照](docs/results/README.md#c) | 特制入射、分离反射体、有限匹配和精确复远场的区别 |
+| [D　撤去辅助入射](docs/results/README.md#d) | 小压力前提、极值、内壁起皱、为何未得到光滑连通反例 |
+| [E　零集与压力稳定性](docs/results/README.md#e) | 低幂反模型、临界零点、全体夹层模的定量压力下界 |
+| [Danus 命题与核验记录](docs/results/danus.md) | 1,583 条早期入图记录、122 条退回记录和 1,405 份后续提案。保留重试与旧稿，分开核对 |
+
+### 最近三轮
+
+- [1539](notes/reassessment-149/pair-1539.md) 给出单件充分条件 $k\operatorname{cap}(\overline I)\le41/50$，另一件可任意。球的 Newton 容量按半径归一。
+- [1540](notes/reassessment-149/pair-1540.md) 在该容量条件下，给严格嵌套时整壁物理压力到全部夹层模的正距离。
+- [1541](notes/reassessment-149/overlap-1541.md) 对互不包含的两件，若闭交集连同所有隐藏流体闭包的 $k$ 倍容量不超过 $2/3$，则可辨识。无隐藏口袋时阈值为 $89/100$。
+
+三项均为含计算机辅助步骤或依赖这些步骤的候选结果。适用条件和核验范围见[结论总览](docs/results/README.md)。
 
 ## 一个共同反射体与两个实体分量
 
@@ -29,4 +50,4 @@
 
 论文和笔记记录了有 AI 参与的纸笔推导，仍待独立同行核验。[Lean 源码](InverseScattering/) 和 [运算记录](experiments/devcloud/README.md) 只支持相应的具体步骤。阅读历史结论时请继续检查后续修正。
 
-本仓库是独立备份，原研究工作区可能已有更新。本次发布的[文件校验清单](docs/snapshot-20261224.sha256)与历史版本分别保存。第 821 轮的原始文件见 [snapshot-r821](https://github.com/JYuhao88/inverse-scattering/tree/snapshot-r821)。截至第 821 轮的历史检查点另存于 [archive/checkpoints](https://github.com/JYuhao88/inverse-scattering/tree/archive/checkpoints)。恢复时请使用全新目录。
+本仓库是独立备份，原研究工作区可能已有更新。保存了[第 1538 轮快照清单](docs/snapshot-20261224.sha256)和[第 1541 轮增量清单](docs/delta-r1541.sha256)，校验方法见[恢复说明](docs/verification.md)。第 821 轮的原始文件见 [snapshot-r821](https://github.com/JYuhao88/inverse-scattering/tree/snapshot-r821)。截至第 821 轮的历史检查点另存于 [archive/checkpoints](https://github.com/JYuhao88/inverse-scattering/tree/archive/checkpoints)。恢复时请使用全新目录。

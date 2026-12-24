@@ -951,3 +951,15 @@
 ### 1538　单中心加权压力与任意法线再入
 
 [单中心下界](notes/reassessment-149/decision-1538.md)通过固定件正频与零频 Green 核比较，给沿路径和任意法线再入的完整压力下界。粗真件版本控制远端立体角，保持正则入口的统一排除。
+
+### 1539　单件容量 0.82 与任意对手
+
+[能量定理](notes/reassessment-149/estimate-1539.md) 用屏蔽势与正定修正核直接控制任意零边界的填充容量。[核证书](notes/reassessment-149/kernel-1539.md) 与[任意对手](notes/reassessment-149/pair-1539.md) 将单件界从 0.616 提到 0.82。
+
+### 1540　任意形状的响应与完整压力下界
+
+[归一化压力距离](notes/reassessment-149/pair-1540.md) 对严格外件真实全压和相交对双侧弱拼接分开。输入为[单件响应](notes/reassessment-149/uniform-1540.md)、[单相位原理](notes/reassessment-149/phase-1540.md)及[总荷容量界](notes/reassessment-149/flux-1540.md)。
+
+### 1541　互不包含异对的交集与隐藏流体
+
+[两件同时任意大](notes/reassessment-149/overlap-1541.md)将两侧各两份体积与[有符号口袋估计](notes/reassessment-149/optical-1541.md)合并，容许非横截接触和任意多隐藏分支。

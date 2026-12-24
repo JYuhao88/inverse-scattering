@@ -1,0 +1,15 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Thu Dec 24 13:56:09 UTC 2026
+python experiments/yukawa_arb_1539.py
+nu, alpha, a0 3/5 357/800 1229471/99000000
+midpoint maxima [0.24445211291331806636518422661581130353 +/- 3.92e-39] [0.12364720460680431690618457554398034567 +/- 9.94e-40] [0.15173165296108510318640675034716121676 +/- 3.25e-39]
+third derivative bound 318898339/204800000 [1.5571207958984375000000000000000000000 +/- 7.57e-39]
+whole compact interval [0.24451252388186030482677665958307820142 +/- 1.45e-39] [0.12372166357450436934130271696260688923 +/- 4.16e-39] [0.15249196584970738712195362534716121676 +/- 3.70e-39]
+tail maxima bounded by [0.077323185701553348612172141583906289789 +/- 8.02e-40] [0.076869329642538833715304303539597657244 +/- 7.76e-40] [0.086141560232126941685765215176979882862 +/- 4.58e-40]
+Traceback (most recent call last):
+  File "$HOME/research-compute/inverse-scattering/runs/20261224T135536Z-ece32c29/src/experiments/yukawa_arb_1539.py", line 78, in <module>
+    check(mx[i] < num(u) and tail[i] < u, f"bound {i}")
+  File "$HOME/research-compute/inverse-scattering/runs/20261224T135536Z-ece32c29/src/experiments/yukawa_arb_1539.py", line 18, in check
+    raise ArithmeticError(message)
+ArithmeticError: bound 2

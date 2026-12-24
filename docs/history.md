@@ -2,7 +2,9 @@
 
 [中文主页](../README.zh-CN.md) · [Proof guide](proof-guide.md) · [Manuscripts](papers.md) · [Recovery](verification.md)
 
-[Live research log](../notes/reassessment-149/README.md) · [Latest registered round](../notes/reassessment-149/decision-1538.md) · [Two components](two-components.md) · [Open gaps](../OPEN_GAPS.md)
+[By topic · 数学结论](results/README.md) · [By round · 逐轮结论](results/rounds.md) · [Danus](results/danus.md) · [Corrections · 修订](results/corrections.md)
+
+[Live research log](../notes/reassessment-149/README.md) · [Latest registered round](../notes/reassessment-149/decision-1541.md) · [Two components](two-components.md) · [Open gaps](../OPEN_GAPS.md)
 
 ## Milestones · 阅读顺序
 
@@ -18,7 +20,8 @@
 | 811–821 | [共焦曲面](../notes/reassessment-149/band-819.md) · [全审](../notes/reassessment-149/strategy-820.md) · [穿棱导数](../notes/reassessment-149/weight-821.md) | Special geometries and conditional continuation. The general case remains open. |
 | 990–1068 | [Two components](two-components.md) · [Audit](../notes/reassessment-149/restart-1068.md) | Single-wave construction with a separated common reflector and a minimum-component claim for particular data. |
 | 1489–1494 | [Contact](../notes/reassessment-149/decision-1489.md) · [Capacity](../notes/reassessment-149/decision-1491.md) · [Overlap](../notes/reassessment-149/decision-1494.md) | Computer-assisted results under geometric restrictions. |
-| 1508–1538 | [Literature comparison](../notes/reassessment-149/decision-1508.md) · [Latest](../notes/reassessment-149/decision-1538.md) | Further work on connectedness and the geometry of zero sets. |
+| 1508–1538 | [Literature comparison](../notes/reassessment-149/decision-1508.md) · [Weighted pressure](../notes/reassessment-149/decision-1538.md) | Further work on connectedness and the geometry of zero sets. |
+| 1539–1541 | [One body](../notes/reassessment-149/pair-1539.md) · [Nested pressure](../notes/reassessment-149/pair-1540.md) · [Overlap](../notes/reassessment-149/overlap-1541.md) | Capacity criteria for one body or for the overlap and hidden pockets. |
 
 ## Find a round · 逐轮索引
 
@@ -40,6 +43,7 @@ These lists group numbered notes by filename and link the corresponding manuscri
 - [1300–1399](rounds-1300-1399.md) · 685 notes
 - [1400–1499](rounds-1400-1499.md) · 889 notes
 - [1500–1538](rounds-1500-1538.md) · 302 notes
+- [1539–1541](rounds-1539-1541.md) · 15 notes
 
 Additional notes without a round suffix
 
@@ -49,4 +53,4 @@ Additional notes without a round suffix
 
 ## Handoffs · 历次交接
 
-[148](../STATE_THROUGH_148.md) · [156](../STATE_THROUGH_156.md) · [163](../STATE_THROUGH_163.md) · [168](../STATE_THROUGH_168.md) · [174](../STATE_THROUGH_174.md) · [186](../STATE_THROUGH_186.md) · [197](../STATE_THROUGH_197.md) · [211](../STATE_THROUGH_211.md) · [234](../STATE_THROUGH_234.md) · [246](../STATE_THROUGH_246.md) · [264](../STATE_THROUGH_264.md) · [282](../STATE_THROUGH_282.md) · [300](../STATE_THROUGH_300.md) · [329](../STATE_THROUGH_329.md) · [365](../STATE_THROUGH_365.md) · [414](../STATE_THROUGH_414.md) · [440](../STATE_THROUGH_440.md) · [467](../STATE_THROUGH_467.md) · [486](../STATE_THROUGH_486.md) · [515](../STATE_THROUGH_515.md) · [530](../STATE_THROUGH_530.md) · [555](../STATE_THROUGH_555.md) · [646](../STATE_THROUGH_646.md) · [812](../STATE_THROUGH_812.md) · [821](https://github.com/JYuhao88/inverse-scattering/blob/snapshot-r821/CURRENT_STATE.md) · [1465](../STATE_THROUGH_1465.md) · [1538](../CURRENT_STATE.md)
+[148](../STATE_THROUGH_148.md) · [156](../STATE_THROUGH_156.md) · [163](../STATE_THROUGH_163.md) · [168](../STATE_THROUGH_168.md) · [174](../STATE_THROUGH_174.md) · [186](../STATE_THROUGH_186.md) · [197](../STATE_THROUGH_197.md) · [211](../STATE_THROUGH_211.md) · [234](../STATE_THROUGH_234.md) · [246](../STATE_THROUGH_246.md) · [264](../STATE_THROUGH_264.md) · [282](../STATE_THROUGH_282.md) · [300](../STATE_THROUGH_300.md) · [329](../STATE_THROUGH_329.md) · [365](../STATE_THROUGH_365.md) · [414](../STATE_THROUGH_414.md) · [440](../STATE_THROUGH_440.md) · [467](../STATE_THROUGH_467.md) · [486](../STATE_THROUGH_486.md) · [515](../STATE_THROUGH_515.md) · [530](../STATE_THROUGH_530.md) · [555](../STATE_THROUGH_555.md) · [646](../STATE_THROUGH_646.md) · [812](../STATE_THROUGH_812.md) · [821](https://github.com/JYuhao88/inverse-scattering/blob/snapshot-r821/CURRENT_STATE.md) · [1465](../STATE_THROUGH_1465.md) · [1538](https://github.com/JYuhao88/inverse-scattering/blob/snapshot-r1538/CURRENT_STATE.md) · [1541](../CURRENT_STATE.md)

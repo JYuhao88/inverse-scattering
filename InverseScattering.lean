@@ -657,3 +657,5 @@ public import InverseScattering.AngularBudget
 public import InverseScattering.HolomorphicSamples
 public import InverseScattering.GaugeTails
 public import InverseScattering.NodalGrowthChain
+public import InverseScattering.YukawaCapacity
+import InverseScattering.PocketCoercivity

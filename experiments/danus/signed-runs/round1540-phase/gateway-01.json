@@ -1,0 +1,13 @@
+{
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "27c0b6a564173b52",
+    "undefined_symbols": [
+      "TV(B)"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": true,
+  "verification_id": "dbfa278406ed7d83",
+  "verifier_dir": "/tmp/single-wave-review"
+}

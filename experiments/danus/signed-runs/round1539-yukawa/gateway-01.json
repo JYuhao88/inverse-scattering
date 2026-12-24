@@ -1,0 +1,18 @@
+{
+  "gateway_result": {
+    "accepted": true,
+    "fact_id": "e9b645e180980e2b",
+    "undefined_symbols": [
+      "B+",
+      "D_beta(eta_beta)",
+      "G_nu",
+      "G_out",
+      "G_out(x)",
+      "J+"
+    ]
+  },
+  "codex_route": "direct",
+  "fact_stored": true,
+  "verification_id": "a33f1d2993d72efa",
+  "verifier_dir": "/tmp/single-wave-review"
+}

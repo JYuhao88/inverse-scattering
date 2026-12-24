@@ -2,7 +2,7 @@
 
 [中文导读](README.zh-CN.md) · [Problem statement](experiments/danus/single-wave-uniqueness/PROBLEM.md) · [Proof guide](docs/proof-guide.md) · [Manuscripts](docs/papers.md) · [Research log](docs/history.md) · [Verification and recovery](docs/verification.md)
 
-**Open problem · Research snapshot through round 1538 · 24 December 2026**
+**Open problem · Research snapshot through round 1541 · 24 December 2026**
 
 Can one sound-soft obstacle be distinguished from every other by illuminating it with a single plane wave? In three dimensions, fix any positive wavenumber $k$ and unit direction $d$. The measurement is the **complex far-field pattern in every observation direction**. The obstacles are bounded, connected, smooth domains with connected exteriors.
 
@@ -13,7 +13,28 @@ $$
 
 The connected case remains open. The AI-assisted manuscripts await independent review. Lean verifies selected steps.
 
-[Latest registered round](notes/reassessment-149/decision-1538.md) · [Research map](RESEARCH_MAP.md) · [Key results](KEY_RESULTS.md) · [Open gaps](OPEN_GAPS.md)
+[Latest registered round](notes/reassessment-149/decision-1541.md) · [Research map](RESEARCH_MAP.md) · [Key results](KEY_RESULTS.md) · [Open gaps](OPEN_GAPS.md)
+
+## Results directory
+
+[**44 results by topic with equations (中文)**](docs/results/README.md) · [**Rounds 1–1541**](docs/results/rounds.md) · [**Corrections and withdrawals**](docs/results/corrections.md)
+
+| Topic | What to check |
+| --- | --- |
+| [A · Sufficient conditions](docs/results/README.md#a) | Convexity, rotational symmetry, high frequencies, density on bounded bands, capacity and overlap |
+| [B · Fixed pairs](docs/results/README.md#b) | The unbounded common exterior, hidden fluid pockets, Dirichlet multiplicity and full Cauchy data |
+| [C · Counterexamples with modified hypotheses](docs/results/README.md#c) | Which constructions change the illumination, connectedness or measurement |
+| [D · Removing auxiliary waves](docs/results/README.md#d) | Small pressure, compactness, oscillating walls and loss of regularity |
+| [E · Zero sets and pressure stability](docs/results/README.md#e) | Critical zeros, low-exponent countermodels and explicit separation from every shell mode |
+| [Danus statements and reviews](docs/results/danus.md) | 1,583 early graph entries, 122 returned attempts and 1,405 later proposals, including revisions and retries |
+
+### Latest candidate results
+
+Newtonian capacity is normalized by $\operatorname{cap}(\overline B_R)=R$. These arguments use computer-assisted estimates and still need independent mathematical review.
+
+- [1539](notes/reassessment-149/pair-1539.md) compares a single body satisfying $k\operatorname{cap}(\overline I)\le41/50$ with an arbitrary admissible competitor.
+- [1540](notes/reassessment-149/pair-1540.md) gives an explicit pressure gap from the full shell eigenspace for strictly nested pairs under the same inner-body hypothesis.
+- [1541](notes/reassessment-149/overlap-1541.md) covers non-containing pairs if $k$ times the capacity of the closed intersection together with the closure of all hidden fluid pockets is at most $2/3$. With no pockets the threshold is $89/100$.
 
 ## A common reflector and the connected case
 
@@ -34,6 +55,6 @@ The [two-component proof drafts](docs/two-components.md) propose identical compl
 - [Manuscript catalog](docs/papers.md) lists the new Markdown manuscripts and pairs each of the 26 saved PDFs with a TeX entry point. Many are successive drafts of the same study.
 - [Research history](docs/history.md) links the round indexes, dated handoffs, [literature map](notes/reassessment-149/literature/README.md) and [alternative models](notes/reassessment-149/models.md).
 - [Lean modules](InverseScattering/) and [validation receipts](experiments/devcloud/README.md) distinguish algebraic checks from the remaining analytic arguments.
-- [Recovery instructions](docs/verification.md) cover the [December 24 manifest](docs/snapshot-20261224.sha256), the original [working tree](https://github.com/JYuhao88/inverse-scattering/tree/snapshot-r821), [checkpoint archive](https://github.com/JYuhao88/inverse-scattering/tree/archive/checkpoints) and [Archon history](https://github.com/JYuhao88/inverse-scattering/tree/archive/archon-shell).
+- [Recovery instructions](docs/verification.md) cover the [round 1538 manifest](docs/snapshot-20261224.sha256), the [round 1541 update](docs/delta-r1541.sha256), the original [working tree](https://github.com/JYuhao88/inverse-scattering/tree/snapshot-r821), [checkpoint archive](https://github.com/JYuhao88/inverse-scattering/tree/archive/checkpoints) and [Archon history](https://github.com/JYuhao88/inverse-scattering/tree/archive/archon-shell).
 
 This public snapshot is independent of the live research workspace. The [original round 88 overview](https://github.com/JYuhao88/inverse-scattering/blob/snapshot-r821/README.md) is preserved verbatim in the tag.

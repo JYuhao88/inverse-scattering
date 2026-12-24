@@ -1,0 +1,21 @@
+Source HEAD bb24e2d1ca9184793cb313f4ea275b86e96a0e2a plus the synchronized working tree
+[compute-host]
+Thu Dec 24 14:18:08 UTC 2026
+lake build InverseScattering.PocketCoercivity
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✖ [931/931] Building InverseScattering.PocketCoercivity (2.4s)
+trace: .> LEAN_PATH=$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/Cli/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/batteries/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/Qq/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/aesop/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/proofwidgets/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/importGraph/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/LeanSearchClient/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/plausible/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/cache/c243d5f810bddb86018b258694e1df8e76679d98da77a9398a94cfb0a09cff78/packages/mathlib/.lake/build/lib/lean:$HOME/research-compute/inverse-scattering/runs/20261224T141726Z-3e35faab/src/.lake/build/lib/lean $HOME/research-compute/inverse-scattering/tools/lean-4.35.0-linux/bin/lean $HOME/research-compute/inverse-scattering/runs/20261224T141726Z-3e35faab/src/InverseScattering/PocketCoercivity.lean -o $HOME/research-compute/inverse-scattering/runs/20261224T141726Z-3e35faab/src/.lake/build/lib/lean/InverseScattering/PocketCoercivity.olean -i $HOME/research-compute/inverse-scattering/runs/20261224T141726Z-3e35faab/src/.lake/build/lib/lean/InverseScattering/PocketCoercivity.ilean -c $HOME/research-compute/inverse-scattering/runs/20261224T141726Z-3e35faab/src/.lake/build/ir/InverseScattering/PocketCoercivity.c --setup $HOME/research-compute/inverse-scattering/runs/20261224T141726Z-3e35faab/src/.lake/build/ir/InverseScattering/PocketCoercivity.setup.json --json
+error: InverseScattering/PocketCoercivity.lean:44:2: linarith failed to find a contradiction
+S B C T δ : ℝ
+hS : 0 ≤ S
+hd : δ ≤ 8e-2
+ht : T ≤ 1.687 + 0.648 * (13 * S - 5 * B) / 12
+hk : 1.5 * S ^ 2 + C ≤ 1.040 * S ^ 2 + δ * (S + 0.91 * S ^ 2) + (1.687 - δ) * S ^ 2 / 6.4 + 1.6 * T
+hs : 0 ≤ (8e-2 - δ) * S
+hr : 0 ≤ (8e-2 - δ) * S ^ 2
+a✝ : 5.4 < C + 0.432 * B
+⊢ False
+failed
+Some required targets logged failures:
+- InverseScattering.PocketCoercivity
+error: build failed

@@ -1,0 +1,4 @@
+import InverseScattering.YukawaCapacity
+#print axioms InverseScattering.YukawaCapacity.quadraticLoss
+#print axioms InverseScattering.YukawaCapacity.coercivity
+#print axioms InverseScattering.YukawaCapacity.capacityBound
