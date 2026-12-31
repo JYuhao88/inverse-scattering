@@ -1,0 +1,3 @@
+9 escaping isolated pairs: both signs, positive trace and nonzero complex Jacobian
+sector normalized numerator for all |x|<=1/2: [1e+0 +/- 0.501]
+cyclic norm-product tests at four ramification orders

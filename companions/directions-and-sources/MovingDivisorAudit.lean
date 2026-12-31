@@ -1,0 +1,11 @@
+import InverseScattering.MovingDivisor
+#print axioms InverseScattering.MovingDivisor.double_phase
+#print axioms InverseScattering.MovingDivisor.squared_reciprocal
+#print axioms InverseScattering.MovingDivisor.numerator_bound
+#print axioms InverseScattering.MovingDivisor.numerator_strict
+#print axioms InverseScattering.MovingDivisor.sector_scale
+#print axioms InverseScattering.MovingDivisor.cutoff_area
+#print axioms InverseScattering.MovingDivisor.circle_direction
+#print axioms InverseScattering.MovingDivisor.mass_gap
+#print axioms InverseScattering.MovingDivisor.green_gap
+#print axioms InverseScattering.MovingDivisor.volume_pack
