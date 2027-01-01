@@ -4,7 +4,16 @@
 
 [Home](../README.md) · [中文](../README.zh-CN.md) · [Proof guide](proof-guide.md) · [Coaxial revision notes](../papers/coaxial/README.md)
 
-The 26 saved PDFs include successive drafts. A source link identifies the corresponding TeX entry point. The PDFs have not been rebuilt for this backup.
+## Preprints · 2027 年 1 月 1 日
+
+**Yuhao Jiang** · [Release v1.0](https://github.com/JYuhao88/inverse-scattering/releases/tag/v1.0) · [BibTeX](../papers/citations.bib) · [Verification scope](../companions/directions-and-sources/README.md)
+
+1. [Exceptional directions for a single incident wave with a variable sound-soft competitor](../papers/exceptional-directions/paper.pdf) · [TeX](../papers/exceptional-directions/main.tex)
+2. [A support obstruction for modulated Helmholtz sources](../papers/modulated-helmholtz/paper.pdf) · [TeX](../papers/modulated-helmholtz/main.tex)
+
+## Earlier archive · 2026 年 12 月
+
+The 26 PDFs in the December archive include successive drafts. Each source link identifies the corresponding TeX entry point. The historical PDFs are preserved as archived.
 
 ## Markdown manuscripts and proof notes · 新增文稿
 

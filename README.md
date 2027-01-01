@@ -2,7 +2,22 @@
 
 [中文导读](README.zh-CN.md) · [Problem statement](experiments/danus/single-wave-uniqueness/PROBLEM.md) · [Proof guide](docs/proof-guide.md) · [Manuscripts](docs/papers.md) · [Research log](docs/history.md) · [Verification and recovery](docs/verification.md)
 
-**Open problem · Research snapshot through round 1541 · 24 December 2026**
+## Preprints by Yuhao Jiang
+
+**Independent Researcher** · 1 January 2027 · [Release v1.0](https://github.com/JYuhao88/inverse-scattering/releases/tag/v1.0) · [BibTeX](papers/citations.bib)
+
+| Manuscript | Files | Main result |
+| --- | --- | --- |
+| **[Exceptional directions for a single incident wave with a variable sound-soft competitor](papers/exceptional-directions/paper.pdf)** | [TeX](papers/exceptional-directions/main.tex) · 10 pp. | For a fixed reference obstacle and wavenumber, the exceptional incident directions have Hausdorff dimension at most one. The competitor may vary with the direction. |
+| **[A support obstruction for modulated Helmholtz sources](papers/modulated-helmholtz/paper.pdf)** | [TeX](papers/modulated-helmholtz/main.tex) · 4 pp. | A support obstruction for modulated volume sources in dimensions two and higher, with a uniform residual bound for real modulations in a compact annulus. |
+
+[Reading guide](papers/README.md) · [Lean and Arb checks](companions/directions-and-sources/README.md) · [Checksums](papers/SHA256SUMS)
+
+Both are AI-assisted preprints awaiting independent peer review. The first permits exceptional directions. The second concerns volume sources. The question below remains open.
+
+## The problem and research archive
+
+**Research snapshot through round 1541 · 24 December 2026**
 
 Can one sound-soft obstacle be distinguished from every other by illuminating it with a single plane wave? In three dimensions, fix any positive wavenumber $`k`$ and unit direction $`d`$. The measurement is the **complex far-field pattern in every observation direction**. The obstacles are bounded, connected, smooth domains with connected exteriors.
 
@@ -54,7 +69,7 @@ The [two-component proof drafts](docs/two-components.md) propose identical compl
 
 ## Navigate the repository
 
-- [Manuscript catalog](docs/papers.md) lists the new Markdown manuscripts and pairs each of the 26 saved PDFs with a TeX entry point. Many are successive drafts of the same study.
+- [Manuscript catalog](docs/papers.md) lists the new Markdown manuscripts and pairs each of the 26 archived PDFs with a TeX entry point. Many are successive drafts of the same study.
 - [Research history](docs/history.md) links the round indexes, dated handoffs, [literature map](notes/reassessment-149/literature/README.md) and [alternative models](notes/reassessment-149/models.md).
 - [Lean modules](InverseScattering/) and [validation receipts](experiments/devcloud/README.md) distinguish algebraic checks from the remaining analytic arguments.
 - [Recovery instructions](docs/verification.md) cover the [round 1538 manifest](docs/snapshot-20261224.sha256), the [round 1541 update](docs/delta-r1541.sha256), the original [working tree](https://github.com/JYuhao88/inverse-scattering/tree/snapshot-r821), [checkpoint archive](https://github.com/JYuhao88/inverse-scattering/tree/archive/checkpoints) and [Archon history](https://github.com/JYuhao88/inverse-scattering/tree/archive/archon-shell).

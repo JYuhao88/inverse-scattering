@@ -1,0 +1,669 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=29mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amsthm,amssymb}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\N}{\mathbb N}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\companion}{\href{https://github.com/JYuhao88/inverse-scattering/tree/715157c3d6ad851c06c4dd388f4e54bd684c4ad2/companions/directions-and-sources}{the companion code (commit \texttt{715157c})}}
+\author{Yuhao Jiang\\[2pt]\small Independent Researcher\\[-1pt]\small\texttt{jyh764790374@gmail.com}}
+\date{\small Preprint v1.0 \enspace\textperiodcentered\enspace 1 January 2027}
+\hypersetup{pdfauthor={Yuhao Jiang},pdftitle={Exceptional directions for a single incident wave with a variable sound-soft competitor},pdfsubject={Research preprint, version 1.0}}
+\title{Exceptional directions for a single incident wave\\ with a variable sound-soft competitor}
+\newcommand{\Sph}{\mathbb S^2}
+\newcommand{\hd}{\dim_{\mathrm H}}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\cU}{\mathcal U}
+\newcommand{\cV}{\mathcal V}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\cQ}{\mathcal Q}
+\newcommand{\vol}{\operatorname{vol}}
+\begin{document}
+\maketitle
+\begin{abstract}
+Fix a bounded connected smooth sound-soft obstacle in three dimensions
+with connected exterior, and fix a positive wavenumber. We consider the
+directions of incidence for which some other obstacle of the same class
+has the same full complex far field. The competing obstacle may be chosen
+separately at each direction. We prove that this exceptional set has
+Hausdorff dimension at most one. The argument uses common hypersurface
+factors of the outgoing and conjugate fields on complex lines of incident
+directions. A trace over the common factors rules out moving zero surfaces.
+To treat competitors contained in the reference obstacle we propagate
+solutions to common open sets and separate the remaining candidates in
+volume. The assertion allows exceptional single directions.
+\end{abstract}
+
+\section{Statement and distinctions}
+Let $\cD$ be the class of bounded, nonempty, connected open sets $D$ in
+$\R^3$ with $C^\infty$ boundary and connected exterior
+$X_D=\R^3\setminus\overline D$. Fix $k>0$. For $d\in\Sph$ write
+\[
+ U_D(x,d)=e^{\ii k d\cdot x}+u_D^s(x,d),\qquad
+ (\Delta+k^2)U_D=0\ \text{in }X_D,\qquad U_D|_{\partial D}=0.
+\]
+The scattered field $u_D^s$ is outgoing in the Sommerfeld sense.
+Write $F_D(\omega,d)$ for the coefficient of $e^{\ii k|x|}/|x|$ at
+infinity, where $\omega=x/|x|$. All equalities of far fields below
+include the complex phase and hold for every observation direction.
+
+\begin{theorem}\label{t:main}
+For each $O\in\cD$ and $k>0$ the set
+\[
+ B(O,k)=\big\{d\in\Sph:\ \exists D\in\cD,\ D\ne O,\
+                F_D(\cdot,d)=F_O(\cdot,d)\big\}
+\]
+has Hausdorff dimension at most one. No common size, curvature or
+topological bound is imposed on the competitors.
+\end{theorem}
+
+For a fixed pair, the classical spectral argument of Schiffer
+(see \cite{CK}) gives only finitely many incident directions of equality.
+Liu \cite[Theorem 2.1]{Liu} gives a probabilistic formulation for a
+preassigned pair. An uncountable union of finite sets may cover the sphere.
+The issue here is to take the union over the second obstacle \emph{before}
+discarding directions. The null set is allowed to depend on $O$.
+If even one exceptional pair exists, simultaneous rotation of the
+obstacles and the incident direction produces a pair at every direction.
+Thus the theorem does not settle uniqueness for a prescribed single wave
+over all pairs.
+
+There are two other distinctions. Diao and Lu \cite{DL} obtain
+simultaneous discrimination of a finite-dimensional radial class using
+random pairs of illumination and observation directions. Here the data
+are a complete angular pattern for one illumination, and the reference
+obstacle is fixed. Prescribed-wave examples outside our shape class
+include the separated common reflector of Wu and Yang \cite{WY}
+and the piecewise smooth Dirichlet examples with reentrant corners in
+Diao, Liu and Tao \cite[Theorem 1.4 and Remark 1.3]{DLT}. The hypotheses
+on connectivity and boundary smoothness in Theorem~\ref{t:main} should
+therefore be kept in view when comparing the statements.
+
+The exterior Dirichlet problem, Rellich's lemma, unique continuation,
+Green's representation and mixed reciprocity are used in their usual
+forms \cite{CK}. We use local factorization of holomorphic germs,
+Weierstrass preparation and the basic theory of analytic hypersurfaces
+\cite{Chirka}. Section~\ref{s:traces} gives the trace argument explicitly
+because common zeros may escape to infinity in the complex parameter.
+Sections~\ref{s:graphs} and \ref{s:extend} treat the two roles of
+analyticity separately. The last section handles possible contact and
+the varying geometry.
+
+\section{Traces over common hypersurfaces}\label{s:traces}
+For holomorphic functions $F,G$, neither identically zero on the
+connected domain in question, let $D$ denote their common divisor.
+Locally it consists of common irreducible factors of codimension one,
+each counted with the lesser multiplicity. This prescription is
+independent of local defining units. It omits lower-dimensional
+coincidences. On a product $P\times\C$ use $z$ for the last coordinate.
+If $F(x,0)\ne0$ for $x\in P$, then the fibre $D_x$ is locally finite in
+$z$, counted with the orders of the restrictions of local defining
+functions. No such restriction is identically zero.
+
+The next statement is a special case of Ueda's reciprocal power
+sum lemma \cite[Lemma~3]{Ueda}. The locally uniform tail bound below
+gives his condition $(C_m)$. We include a cutoff proof to make the
+role of multiplicities explicit.
+
+\begin{lemma}[Reciprocal traces]\label{l:trace}
+Let $P$ be a complex domain and $D$ an effective divisor on $P\times\C$
+contained, including multiplicities, in the zero divisor of $F$. Assume
+$F(x,0)\ne0$ and, locally uniformly in $x$,
+\[
+        |F(x,z)|\le C\exp(C(1+|z|)^\rho)
+\]
+for a fixed $\rho>0$. For every integer $m>\rho$,
+$T_m(x)=\sum_{z\in D_x} z^{-m}$ is holomorphic.
+\end{lemma}
+\begin{proof}
+On compact base sets a disc about zero is free of roots. Jensen's formula
+at zero with radius $2R$ bounds the number of fibre points in $|z|\le R$
+by $O(R^\rho)$ for $R\ge1$. The tail beyond $R$ is $O(R^{\rho-m})$ by
+dyadic summation. Choose a smooth cutoff $\chi$ equal to one on the
+unit disc and zero off the disc of radius two. The sum with summands
+$\chi(z/R)z^{-m}$ is continuous by local Weierstrass preparation and
+continuity of polynomial roots with multiplicity. Indeed finitely many
+small circles isolate all relevant roots over each fixed base point and
+the compact remainder stays free of roots nearby.
+
+Restrict to a coordinate disc in the base, with coordinate $s$ and a
+slightly larger concentric disc compactly contained in the domain.
+Restrictions of local divisor equations still define the fibre lists,
+as they divide the restriction of $F$ and $F(s,0)\ne0$.
+On a closed subdisc, away from finitely many branch values for fixed $R$,
+the entries in $|z|\le2R$ are locally holomorphic branches $z_j(s)$
+with multiplicity. To see this, use Weierstrass polynomials on finitely
+many smaller cylinders covering the relevant compact piece, and the
+discriminants of their reduced polynomials. Identically coincident
+branches retain their weights.
+
+Writing $\dd A$ for area measure, we claim on the smaller disc $P_0$ that
+\begin{equation}\label{e:area}
+  \int_{P_0}\sum_{|z_j|\le2R}|z_j'(s)|^2\dd A(s)=O(R^{\rho+2}).
+\end{equation}
+Constant branches contribute zero. By the area formula on the
+nonconstant branches the left side is bounded by the integral over
+$|z|\le2R$ of the number of zeros of $F(\cdot,z)$ in $P_0$, with
+multiplicity. One can partition the regular, noncritical part into
+countably many injective pieces to apply the formula. At each such
+preimage the order of $F$ is at least the branch weight. With $s_0$
+the centre, Jensen on the larger disc bounds the count for almost every
+$z$ by $C_1(C_2 R^\rho-\log|F(s_0,z)|)$. The exceptional zeros of
+$F(s_0,\cdot)$ form a discrete set. The area mean of the logarithm on
+$|z|\le2R$ is at least $\log|F(s_0,0)|$. This proves \eqref{e:area}.
+
+By Cauchy--Schwarz and the fibre count the integral of
+$\sum_{|z_j|\le2R}|z_j'|$ is $O(R^{\rho+1})$. Only the cutoff contributes
+to the antiholomorphic derivative of the sum. Its contribution per entry
+is at most $C R^{-m-1}|z_j'|$ on the annulus. The resulting $L^1$ bound
+is $O(R^{\rho-m})$. The derivative is also the distributional derivative,
+since boundary integrals around the finitely many excluded points vanish
+upon shrinking the circles for fixed $R$. The locally uniform limit is
+therefore holomorphic on each coordinate disc. Continuity and iterated
+Cauchy integration give joint holomorphy.
+\end{proof}
+
+\begin{lemma}[Rotating sector]\label{l:sector}
+For $a\in\C\setminus\{0\}$ suppose $A_\pm(w,t)$ are holomorphic for
+$|w|<r$, $t\in\C$, with $|A_\pm|\le C\exp(C|t|)$ there. The functions
+\[
+       F_\pm(w,t)=\exp(\pm at/w)+w A_\pm(w,t)
+\]
+have no common hypersurface germ over $0<|w|<\delta$, for some
+$\delta>0$. The choice is uniform for fixed $r,C$ and a fixed
+positive lower bound on $|a|$.
+\end{lemma}
+\begin{proof}
+Shrink the disc so $|F_+(w,0)|\ge1/2$. At a common zero,
+\[
+ e^{|\Re(at/w)|}\le C|w|e^{C|t|},\qquad
+ |t|\ge L(w)=C^{-1}\log(1/(C|w|))>1 .
+\]
+Consequently $|\Re(at/w)|\le |at/w|/2$ after another shrinking.
+For $z=x+\ii y=at/w$ this implies
+$\Re(-z^{-2})=(y^2-x^2)/|z|^4\ge 1/(2|z|^2)$.
+Let $D$ be the common divisor. Lemma~\ref{l:trace} with $\rho=1$
+on the punctured disc gives a holomorphic function
+\[
+             H(w)=\sum_{t\in D_w} -\left(\frac{w}{at}\right)^2 .
+\]
+Jensen applied to $F_+(w,\cdot)$ bounds the count through $R\ge1$
+by $C_a R/|w|$. Dyadic summation from $L(w)$ gives
+$|H(w)|\le C'_a |w|/L(w)$. Hence $H$ extends by zero at zero.
+Its real part is nonnegative and has an interior minimum. The strict
+sign of every summand now forces every fibre to be empty.
+\end{proof}
+
+\begin{remark}
+Isolated coincidences really occur. For $A_+=A_-=-t$ take
+$w_j^2=a(-1)^j/(\ii\pi j)$ and $t_j=(-1)^j/w_j$ for $j\ge1$.
+Both equations hold. Their product condition gives $(wt)^2=1$,
+and along each resulting branch the exponential equation has isolated
+solutions. Counting all coincident zeros in $H$ would give spurious
+positive values.
+\end{remark}
+
+\begin{lemma}[Propagation of absence of moving factors]\label{l:prop}
+Let $P$ be a connected domain in $\C^p$. Suppose $F,G$ are holomorphic
+on $P\times\C$, and $F$ has finite order in the last variable on
+each compact base set, with order allowed to depend on that set.
+Assume the common divisor misses every fibre above an open real box in
+$P\cap\R^p$. Then each local common hypersurface component is a cylinder
+over a spatial hypersurface, independent of the last variable.
+\end{lemma}
+\begin{proof}
+If a component lies over points where $F(x,\cdot)$ vanishes identically,
+it lies in $\{F(x,b)=0\}\times\C$ for any fixed $b$ for which
+$F(\cdot,b)$ is nontrivial. Local factorization gives the assertion for it.
+Otherwise choose a point $(x_1,t_1)$ on the component with
+$F(x_1,b)\ne0$ for some $b$. The complement of $\{F(\cdot,b)=0\}$ is
+path connected, as can be seen by detours in complex lines in small balls.
+It contains a smaller real box of the kind in the hypothesis. Take a
+connected relatively compact neighbourhood of a path from this box to
+$x_1$ inside that complement. On its closure one finite order suffices.
+For all integers $m$ above this order, Lemma~\ref{l:trace} applied with
+$z=t-b$ gives holomorphic traces. They vanish on a real subbox and hence
+everywhere on the neighbourhood.
+
+At $x_1$ choose one such integer $M$. The meromorphic function
+\[
+              \sum_{z\in D_{x_1}} \frac{z^{-M}}{1-\lambda/z}
+\]
+uses the shifted fibre coordinates. The series converges normally
+off its discrete poles by the same tail bound. Its Taylor coefficients
+at zero all vanish, but the entry $t_1-b$ gives a pole which cannot
+cancel, since repeated entries have positive multiplicity. This
+contradiction proves the lemma.
+\end{proof}
+
+\section{Rigidity of a moving zero graph}\label{s:graphs}
+Put $\cQ=\{d\in\C^3:d\cdot d=1\}$, using the complex bilinear product.
+The exterior solution of $O$ extends holomorphically in $d\in\cQ$
+by applying the continuous exterior Dirichlet solution operator to
+the incident trace. On real compact subsets of $X_O$ this family is
+locally bounded, as are its spatial derivatives. A \emph{continued
+family} on a connected open $X\subset\R^3$ containing the far region
+will mean a Helmholtz solution $\cV(x,d)$ for all $d\in\cQ$, holomorphic
+in $d$, bounded on compact products, and equal to $U_O$ in the far
+region. Its existence in an extension beyond $X_O$ will be proved only
+under the hypothesis of Lemma~\ref{l:domain}.
+
+\begin{lemma}\label{l:finite}
+For any continued family and any complex line $d(t)=d_0+t\zeta$ in
+$\cQ$, $\zeta\ne0$, the two fields
+\[
+ V_+(x,t)=\cV(x,d(t)),\qquad
+ V_-(x,t)=\overline{\cV(x,\overline{d(t)})}\quad (x\text{ real})
+\]
+extend jointly holomorphically to a common connected complex
+neighbourhood of $X$ times $\C$. They have only cylindrical common
+hypersurface components there, independent of $t$.
+\end{lemma}
+\begin{proof}
+We supply the growth details needed to apply Lemma~\ref{l:prop}.
+On a real ball where a Helmholtz solution is defined, it extends to
+a complex ball at the same centre with radius a fixed fraction of the
+real radius and bound by a constant times its real supremum.
+Indeed multiply by a smooth cutoff equal to one on the inner half ball
+and represent by the free fundamental solution. Derivatives of the
+solution in the commutator are integrated by parts onto the kernel and
+cutoff. The kernel $e^{\ii k\sqrt{(x-y)^2}}/(4\pi\sqrt{(x-y)^2})$
+has an analytic branch near the centre uniformly for $y$ in the
+cutoff annulus. The fraction can be taken independent of $t$, since
+$k$ is fixed. Smaller complex balls with real centres glue on
+intersections by uniqueness on their real parts. This proves joint
+holomorphy, including for $V_-$ by first conjugating at real $x$.
+
+Fix a closed ball strictly outside a fixed sphere enclosing $O$.
+On the ball the incident fields are bounded by $C\exp(C|t|)$.
+The same bound holds for the scattered Cauchy data on the sphere
+by exterior well-posedness, and thus for the scattered fields on the
+ball by Green's representation. The local complex extension above
+preserves the bound on a smaller starting ball. Write $V_\pm=
+\sum_{j\ge0}v_j(x)t^j$. Cauchy's estimate on circles of radius $j$
+there gives $|v_j|\le C^{j+1}/j!$. On any compact complex base set
+the unit circle instead gives $|v_j|\le C_K$. Propagate the first
+bound along finite overlapping complex ball chains by the three-circles
+inequality on lines through ball centres. At each step choose concentric
+balls with the smallest in the previously controlled region, the largest
+compactly contained and the intermediate one covering the next centre.
+The exponent of the factorial is multiplied by a strictly positive
+interpolation weight at each step. A finite cover gives on each compact
+set $|v_j|\le C_K^{j+1}/(j!)^{\eta_K}$ for some $\eta_K>0$.
+Summation, splitting at a large multiple of $(1+|t|)^{1/\eta_K}$,
+gives the required finite order.
+
+It remains to find a real open set above which the divisor is absent.
+For a real unit vector $n$ put $x=n/w$, initially $w>0$ small.
+In the sphere representation the distance to a source point $y$ is
+\[
+ w^{-1}\sqrt{1-2w n\cdot y+w^2|y|^2}.
+\]
+The root equals one at zero. Subtracting $1/w$ leaves an analytic
+bounded function there. The incoming representation for the conjugate
+field uses the opposite sign of $\ii k$. Factoring out
+$e^{\pm\ii k/w}$ from the kernels and their $y$-normal derivatives
+leaves $w$ times bounded analytic functions. Thus for either sign
+\[
+ e^{\mp\ii k/w}V_\pm(n/w,t)
+ =e^{\pm\ii k(d(t)\cdot n-1)/w}+w A_\pm(w,t),
+ \qquad |A_\pm(w,t)|\le C e^{C|t|}.
+\]
+The right sides extend to the entire small punctured complex $w$-disc.
+This formula continues the real-radius germ, with no conjugation of $w$.
+
+On a real cap choose $|\zeta\cdot n|$ bounded below by a positive
+constant. Shift $t$ by the bounded value for which $d(t)\cdot n=1$.
+Lemma~\ref{l:sector} applies uniformly with $a=\ii k\zeta\cdot n$.
+A common factor through a real far point would restrict to a common
+nonunit on its radial slice. It cannot vanish identically on the slice,
+since the first normalized field is nonzero at the shifted origin
+and is entire in $t$. This proves absence over a real far box.
+Lemma~\ref{l:prop} completes the proof.
+\end{proof}
+
+\begin{proposition}\label{p:graphs}
+For a continued family on $X$, outside a set of real directions of
+Hausdorff dimension at most one, every smooth two-dimensional patch in
+$X$ on which $\cV(\cdot,d)$ vanishes consists of zeros for \emph{all}
+directions.
+\end{proposition}
+\begin{proof}
+First consider a real analytic zero graph $x_3=g(d,y)$, $y=(x_1,x_2)$,
+on a product of a real direction patch and an open rectangle. Complexify
+it in local coordinates compatible with conjugation. Both the field
+and its reflected conjugate vanish on the complexified graph by the
+identity theorem. At any real $d_0$ choose a real orthonormal tangent
+basis $e_1,e_2$. The lines $d_0+t(e_1\pm\ii e_2)$ lie in $\cQ$.
+On each line the graph gives a common hypersurface by division by its
+monic linear equation in $x_3$. Lemma~\ref{l:finite} makes it constant
+in $t$. The two directions span the complex tangent plane, so the graph
+is independent of $d$. Connectedness of $\cQ$ and the identity theorem
+now give vanishing for every direction.
+
+For the reduction to such graphs use countably many coordinate boxes
+in real direction and space, permitting permutations of spatial axes.
+Choose boxes where one real component has strictly one-signed
+$x_3$ derivative and opposite signs on the two end faces. On a smaller
+product this determines a unique real analytic zero graph. Evaluate
+the other component on the graph. If it is nontrivial on the product,
+choose one interior $y$ for which it is nontrivial in $d$. All directions
+for which it vanishes on an open part of the graph must belong to the
+zero set of this nontrivial real analytic function of $d$, by analyticity
+in $y$. This set has dimension at most one. Indeed at any zero of finite
+order some derivative of one order less vanishes with nonzero gradient,
+and the resulting regular curves admit countable covers. If the other
+component is identically zero on the product, the preceding paragraph
+applies.
+
+These boxes cover all regular points of smooth zero patches, since a
+nonzero component gradient determines a graph containing that patch
+locally. Regular points are dense in each patch. Vanishing of the field
+and its gradient on a relatively open piece would give zero Cauchy
+data and hence the zero solution, contrary to the incident field.
+Continuity deals with the remaining points.
+\end{proof}
+
+In $X_O$ itself there are no common zeros for all directions.
+For $x\in X_O$ the outgoing Dirichlet Green function with pole $x$
+has far field $U_O(x,-\omega)/(4\pi)$ by mixed reciprocity.
+Vanishing would contradict its pole by Rellich uniqueness and continuation
+in $X_O\setminus\{x\}$. This assertion is deliberately restricted to
+the physical exterior.
+
+\section{Simultaneous continuation from a large set}\label{s:extend}
+We give the real-variable input explicitly to keep track of arbitrary,
+possibly nonmeasurable, sets of directions.
+
+For comparison, Xie \cite[Theorem~2.1]{Xie} gives a sublevel
+estimate on real balls using logarithmic Hausdorff content. We give
+a direct slicing proof for the dimension range needed here.
+
+\begin{lemma}\label{l:poly}
+Let $E\subset\R^2$ be bounded with $\hd E>1$ and $L\subset\C^2$
+compact. For some $C\ge1$ and every polynomial $P$ of total degree
+at most $n$, $n\ge1$,
+\[
+                       \sup_L |P|\le C^n\sup_E|P|.
+\]
+\end{lemma}
+\begin{proof}
+Pass to the compact closure $K$ without changing the supremum.
+Choose $1<s<\hd K$ and $0<\alpha<s-1$. By Frostman's lemma
+\cite{Mattila} there is a probability $\mu$ supported by $K$ with
+$\mu(B(x,r))\le C r^s$. Dyadic summation gives finite $(1+\alpha)$-energy,
+where $I_\beta(\nu)=\iint|x-y|^{-\beta}\dd\nu(x)\dd\nu(y)$.
+
+For a unit vector $\theta$ and intercept $b$ use the measures
+$\mu_{\theta,b,h}=(2h)^{-1}\mathbf 1_{\{|\theta\cdot x-b|<h\}}\mu$
+for $0<h<1$. Integrate over normalized directions and Lebesgue measure
+on a fixed interval containing all relevant intercepts. The integral
+of their masses is one. The integral of their $\alpha$-energies
+is uniformly bounded by $C I_{1+\alpha}(\mu)$, since the common interval
+of intercepts has length at most $2h$ and the fraction of directions
+with $|\theta\cdot(x-y)|<2h$ is at most
+$C\min(1,h/|x-y|)$. The integral of squared masses is therefore bounded
+as well by boundedness of $K$.
+
+Discard masses below a sufficiently small constant, then energies above
+a sufficiently large constant. Markov and Cauchy--Schwarz leave a set
+of parameter pairs of uniformly positive measure with mass bounded below
+and energy bounded above. The limsup along $h=1/j$ still has positive
+measure, by finiteness of the parameter measure. Fubini gives a fixed
+direction and a positive-measure set $B$ of intercepts. At each such
+intercept, normalized weak subsequential limits are probabilities on
+the corresponding line section of $K$, with uniformly bounded
+$\alpha$-energy by lower semicontinuity.
+
+Choose orthogonal coordinates $(a,b)$ along and across these lines.
+For each section probability restrict to points where its
+$\alpha$-potential is at most twice the uniform energy bound and
+renormalize. At least half the mass remains. The new measure $\nu$
+has mass at most $Cr^\alpha$ in any complex disc of radius $r$, by
+centring at a retained point and doubling the radius. Thus
+$\int\log^-|a-z|\dd\nu(a)$ is uniformly bounded in $z\in\C$ by
+integration of the disc bound. On any bounded target set of complex
+$a'$ this gives
+\[
+       \log|a'-z|\le C+\int\log|a-z|\dd\nu(a)
+\]
+uniformly for bounded $z$, and the same holds for large $z$ by comparing
+distances directly. Factor the polynomial in $a$ and sum the inequalities
+for its roots, treating identically zero restrictions separately.
+This gives a bound $C_1^n\sup_K|P|$ for bounded complex $a'$ and
+$b\in B$. Repeat in $b$ with normalized Lebesgue measure on $B$,
+which has a uniform linear disc bound. This proves the assertion.
+\end{proof}
+
+\begin{lemma}\label{l:growth}
+Let $b_j$ be entire functions on $\C^2$ with
+$\sup_L |b_j|\le C_L A^j$ on every compact $L$, where $A$ is
+independent of $L$. If $|b_j(z)|\le C(z) B^j$ on $E$ as in
+Lemma~\ref{l:poly}, $B>0$, then
+$\limsup_j(\sup_L|b_j|)^{1/j}\le B$ on each compact $L$.
+The conclusion holds uniformly for finite arrays at level $j$ if
+the assumed bounds hold uniformly over each array.
+\end{lemma}
+\begin{proof}
+Group $E$ by integer upper bounds on $C(z)$. One group still has
+dimension greater than one by countable stability, so take the constant
+uniform there. On a polydisc containing that group and $L$, truncate
+the Taylor series at degree $\lfloor\epsilon j\rfloor$. For radii
+$R_0<R_1$ the tail on the inner polydisc is bounded by
+\[
+ C_{R_1}A^j\sum_{n>\lfloor\epsilon j\rfloor}(n+1)(R_0/R_1)^n .
+\]
+Choose $R_1$ so large that its upper $j$th-root limit is less than $B$.
+The polynomial estimate increases the upper limit to at most
+$C^\epsilon B$, with $C$ independent of $R_1,\epsilon$. Let
+$\epsilon\downarrow0$. This proof also applies to arrays. In particular
+any entire function vanishing on the group is zero, by using the same
+function for every $j$ and allowing arbitrarily small $B$.
+\end{proof}
+
+\begin{lemma}\label{l:domain}
+Let $X$ be a connected real open set containing the far region. If
+for $d$ in a subset of $\Sph$ of dimension greater than one the far
+germ of $U_O(\cdot,d)$ extends as a single-valued Helmholtz solution
+to $X$, a continued family exists on $X$.
+\end{lemma}
+\begin{proof}
+Choose an orthonormal frame and use the entire parametrization
+\[
+ d(z)=(\sin z_1\cos z_2,\sin z_1\sin z_2,\cos z_1).
+\]
+Away from the two real poles, countably many bounded real boxes suffice.
+Some box contains a preimage set $E$ of dimension greater than one
+because the parametrization is Lipschitz on each compact box.
+Start with the known family on a ball in the far region. At a point
+already reached, expand in the three spatial coordinates. Its Taylor
+coefficients of total order $j$ are entire functions of $z$ and satisfy
+a common $C_L A^j$ bound as in Lemma~\ref{l:growth} by the local
+Helmholtz estimate in Lemma~\ref{l:finite}. For parameters in $E$ the
+coefficients are those of the given real-domain solutions by uniqueness.
+If a real ball of radius $r$ about the point is relatively compact in
+$X$, the same estimate on that ball gives the better pointwise
+bound $C(z)(c r)^{-j}$, where $c>0$ is fixed after passing to a
+smaller complex polydisc.
+
+There are $\binom{j+2}{2}$ multiindices of order $j$.
+The array estimate of Lemma~\ref{l:growth} therefore gives normal
+convergence on every smaller polydisc, locally uniformly in the parameter. The field continues as
+a solution there. On overlaps the continuations agree for $E$ by
+single-valuedness, hence agree for all $z$ by the last assertion
+of Lemma~\ref{l:growth}. Along a compact path take $r$ less than
+its distance to the complement of $X$. The same $r$ is available
+at every new centre, so a finite number of steps suffices.
+
+Repeat for the three choices of polar axis. At any $d\in\cQ$ at
+least one coordinate differs from both $1$ and $-1$. Taking it as
+$d_3$, solve $\cos z_1=d_3$ with $\sin z_1\ne0$ and
+$e^{\ii z_2}=(d_1+\ii d_2)/\sin z_1$. The quotient is nonzero
+by $d_1^2+d_2^2=1-d_3^2$. Local holomorphic inverses exist.
+Different choices agree for the same $d$ in the far region and
+therefore throughout $X$ by spatial unique continuation. This
+gives the claimed family.
+\end{proof}
+
+\section{Competitors selected after the direction}
+\begin{proof}[Proof of Theorem~\ref{t:main}]
+Write $G$ for the unbounded component of $X_D\cap X_O$.
+Equality of far fields implies $U_D=U_O$ on $G$ by Rellich's lemma
+and unique continuation. No equality on hidden components is used.
+
+\paragraph{Competitors extending outside $O$.}
+If $D\not\subset O$, then $D\cap X_O$ is nonempty since smooth
+domains are interiors of their closures. In $X_O$ join a far point
+to a point of this intersection by a path. At the first meeting
+with $\overline D$ there is a small smooth boundary patch of $D$
+in $X_O$ whose exterior side is connected locally and meets $G$.
+Thus $U_O$ vanishes on the patch. Apply Proposition~\ref{p:graphs}
+on $X_O$. Outside its exceptional set the patch would consist of
+common zeros for all directions, excluded by the Green function
+argument. This disposes of all such $D$ simultaneously.
+
+\paragraph{Graphs for contained competitors.}
+It remains to consider $I\subsetneq O$, possibly touching $\partial O$.
+Cover the candidates by countably many normal graph charts, each with
+a compact smooth reference boundary $M$ and tubular radius $a>0$.
+In a chart every boundary is a graph $f_I$ with $|f_I|<a/4$,
+the material is below the graph and the exterior above. The sets
+outside the tube are fixed. To justify countability, embed all
+candidates in a large box and choose for each a smooth defining
+function equal to signed distance near the wall, negative inside,
+and a fixed positive constant near the boundary of the box. Each
+such function has a $C^1$ neighbourhood in which zeros have the
+claimed description by strict normal monotonicity and the sign away
+from the wall. Separability of $C^1$ on the box gives a countable
+subcover of the chosen functions.
+
+Fix one chart. Use countably many smooth graphs $g$ dense in the
+uniform topology among continuous graphs with $|g|<a/2$, and write
+$J_g$ for the corresponding domain. Define
+\[
+ E_g=\{d:\ \text{some matching }I\text{ in the chart has }
+                              f_I<g\text{ everywhere}\}.
+\]
+Discard $\bigcup_{\hd E_g\le1}E_g$. For every remaining index
+with $\hd E_g>1$ the exterior $X_{J_g}$ has a continued family
+by Lemma~\ref{l:domain}. Indeed each witnessing field $U_I$ is
+defined there and agrees with the far germ. The intersection of two
+of these exteriors is the exterior of the higher of the two graphs,
+which is connected. In tube coordinates, a continuous piecewise
+linear reparametrization of the normal intervals takes the reference
+graph to their maximum and fixes the tube endpoints. Hence the families
+glue by their far germs to a family on
+\[
+                 X=\bigcup_{\hd E_g>1} X_{J_g}.
+\]
+If there is no remaining match in the chart, nothing is required.
+For a retained match $(I,d_I)$ choose $\epsilon_n\downarrow0$ small
+enough that the dense list contains graphs $g_n$ with
+$\|g_n-(f_I+2\epsilon_n)\|_\infty<\epsilon_n$. Then $d_I\in E_{g_n}$
+for every $n$. Since $d_I$ survived the discard, $\hd E_{g_n}>1$.
+Every point of $X_I$ belongs to $X_{J_{g_n}}$ for all sufficiently
+large $n$, so $X_I\subset X$. By connectedness,
+$\cV(\cdot,d_I)=U_I(\cdot,d_I)$ on $X_I$.
+Each point in $\partial I\cap X$ is therefore a zero on a local
+boundary patch for that direction. After discarding the exceptional
+set of Proposition~\ref{p:graphs} for this one $X$, every such point
+is a zero for every direction. We make no claim on $\partial X$.
+
+\paragraph{Separation in volume.}
+Let $(I,d_I)$ and $(J,d_J)$ be retained matches in this chart.
+Suppose $W=X_I\cap J$ is nonempty. The field $U_I(\cdot,d_I)$
+has zero trace on $\partial W\cap\partial I$. Any other boundary
+point $x$ lies in $\partial J\cap X_I\subset\partial J\cap X$.
+There $\cV(x,d_J)=0$ by continuity from $X_J$ and the boundary
+condition for $U_J(\cdot,d_J)$. The conclusion above for the
+retained direction $d_J$ gives $\cV(x,d)=0$ for every real $d$.
+In particular $U_I(x,d_I)=\cV(x,d_I)=0$. This argument requires
+no far-field equality for $J$ at $d_I$. The field is nontrivial
+in $W$ by connectedness of $X_I$ and continuation from the incident
+wave at infinity. For a nonzero real component $v$ its restriction
+lies in $H^1_0(W)$ even for irregular contacts. Indeed
+$\operatorname{sgn}(v)(|v|-\epsilon)_+$ has compact support in $W$
+by continuity up to the boundary and converges in $H^1$ by the
+chain rule and vanishing of the weak gradient a.e. on the zero
+level. Mollify inside $W$ for the final approximation.
+
+Testing the equation with $v$ and using Sobolev on its zero extension
+gives, for the whole-space Sobolev constant $C_S$,
+\[
+  0<\|v\|_2 \le |W|^{1/3}\|v\|_6
+       \le |W|^{1/3} C_S\|\nabla v\|_2
+       = |W|^{1/3} C_S k \|v\|_2 .
+\]
+Thus $|W|\ge (C_S k)^{-3}$. For distinct regular open sets at least
+one of the two ordered open differences is nonempty. The indicators
+of all retained competitors in the chart are uniformly separated in
+the separable space $L^1(O)$ and hence form a countable set.
+
+\paragraph{One contained competitor.}
+Fix $I\subsetneq O$ and use the nonempty open set $W_0=X_I\cap O$.
+Here $G=X_O$ and $U_I$ vanishes on $\partial O\cap X_I$ whenever
+there is a match. The same truncation argument places the restriction
+in the full complex Dirichlet eigenspace at $k^2$ on $W_0$. This space
+is finite dimensional by zero extension and compact embedding on a
+bounding ball. The restrictions for any finite list of distinct matching
+directions are linearly independent. A linear relation would continue
+to $X_I$, making a finite sum of the incident plane waves outgoing.
+An entire outgoing Helmholtz solution is zero, and restriction to a
+line with pairwise distinct directional projections gives independence
+by the Vandermonde determinant. This proves finiteness for each $I$.
+
+There are only countably many charts. All discarded sets have dimension
+at most one, and the retained matches contribute at most countably
+many directions. Countable stability of Hausdorff dimension finishes
+the proof.
+\end{proof}
+
+\paragraph{Scope of verification and use of AI.}
+OpenAI Codex assisted substantially with mathematical development,
+proof revision, manuscript preparation and verification code.
+The module \texttt{MovingDivisor} in \companion{} checks scalar
+identities and inequalities used in the sector, area and separation
+arguments. The accompanying Arb script tests explicit isolated
+coincidences. The divisor, analytic continuation, scattering and
+dimension arguments remain mathematical proofs outside Lean.
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{Chirka} E. M. Chirka, \emph{Complex Analytic Sets},
+Kluwer, 1989.
+\bibitem{CK} D. Colton and R. Kress,
+\emph{Inverse Acoustic and Electromagnetic Scattering Theory},
+4th ed., Springer, 2019.
+\bibitem{DLT} H. Diao, H. Liu and L. Tao,
+Geometric rigidity and flexibility in inverse obstacle scattering from a
+single far-field pattern, \href{https://arxiv.org/abs/2612.39303v2}{arXiv:2612.39303v2} (2026).
+\bibitem{DL} H. Diao and Y. Lu,
+Uniqueness and Lipschitz stability in inverse obstacle scattering from
+finitely many random far-field measurements,
+\href{https://arxiv.org/abs/2612.47789}{arXiv:2612.47789} (2026).
+\bibitem{Liu} H. Liu, Solving Schiffer's problem in inverse scattering
+theory almost surely, \allowbreak\href{https://arxiv.org/abs/2408.10132v2}{arXiv:2408.10132v2} (2024).
+\bibitem{Mattila} P. Mattila, \emph{Geometry of Sets and Measures
+in Euclidean Spaces: Fractals and Rectifiability},
+Cambridge University Press, 1995.
+\bibitem{Ueda} T. Ueda, Analytic families of entire functions of finite order,
+\emph{J. Math. Kyoto Univ.} \textbf{25} (1985), 255--267.
+\href{https://doi.org/10.1215/kjm/1250521108}{doi:10.1215/kjm/1250521108}.
+\bibitem{WY} C. Wu and J. Yang, Nonuniqueness in inverse scattering from
+a single plane wave: I. Schiffer's problem,
+\href{https://arxiv.org/abs/2612.38266v2}{arXiv:2612.38266v2} (2026).
+\bibitem{Xie} S. Xie, Observability inequalities for heat equations with
+critical log-type Hausdorff content,
+\href{https://arxiv.org/abs/2612.09649}{arXiv:2612.09649} (2026).
+\end{thebibliography}
+\end{document}

@@ -2,7 +2,22 @@
 
 [English](README.md) · [原始问题](experiments/danus/single-wave-uniqueness/PROBLEM.md) · [证明导读](docs/proof-guide.md) · [论文目录](docs/papers.md) · [研究历史](docs/history.md) · [验证与恢复](docs/verification.md)
 
-**截至第 1541 轮，2026 年 12 月 24 日。一般情形仍未解决。**
+## Yuhao Jiang 的两篇预印本
+
+**独立研究者** · 2027 年 1 月 1 日 · [下载 v1.0](https://github.com/JYuhao88/inverse-scattering/releases/tag/v1.0) · [引用两篇论文](papers/citations.bib)
+
+| 论文 | 文件 | 主要结果 |
+| --- | --- | --- |
+| **[单束入射下允许竞争障碍物变化的例外方向](papers/exceptional-directions/paper.pdf)** | [TeX](papers/exceptional-directions/main.tex) · 10 页 | 固定参考障碍物和波数，竞争障碍物可随入射方向改变。全部例外方向组成的集合的 Hausdorff 维数至多为 1。 |
+| **[调制 Helmholtz 体源的支撑障碍](papers/modulated-helmholtz/paper.pdf)** | [TeX](papers/modulated-helmholtz/main.tex) · 4 页 | 二维及以上可测集上的支撑限制，以及实调制频率落在紧环域时的统一残差下界。 |
+
+[预印本导读](papers/README.md) · [Lean 与 Arb 验证范围](companions/directions-and-sources/README.md) · [文件校验](papers/SHA256SUMS)
+
+两稿已披露 AI 辅助情况，均待独立同行评审。第一篇允许个别方向例外，第二篇研究体源。下述原题仍未解决。
+
+## 原题与研究档案
+
+**研究记录截至 2026 年 12 月 24 日第 1541 轮。**
 
 给定任意波数 $`k\gt 0`$ 和入射方向 $`d`$，用同一束平面波照射两个三维声软障碍物。两者均有界、连通、边界光滑且外域连通。如果所有观测方向上的复远场相同，两个障碍物是否一定相同？
 

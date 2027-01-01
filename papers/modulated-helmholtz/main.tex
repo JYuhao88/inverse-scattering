@@ -1,0 +1,268 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=29mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amsthm,amssymb}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\N}{\mathbb N}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\companion}{\href{https://github.com/JYuhao88/inverse-scattering/tree/715157c3d6ad851c06c4dd388f4e54bd684c4ad2/companions/directions-and-sources}{the companion code (commit \texttt{715157c})}}
+\author{Yuhao Jiang\\[2pt]\small Independent Researcher\\[-1pt]\small\texttt{jyh764790374@gmail.com}}
+\date{\small Preprint v1.0 \enspace\textperiodcentered\enspace 1 January 2027}
+\hypersetup{pdfauthor={Yuhao Jiang},pdftitle={A support obstruction for modulated Helmholtz sources},pdfsubject={Research preprint, version 1.0}}
+\title{A support obstruction for modulated Helmholtz sources}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let $W$ be a bounded measurable subset of $\R^n$ of positive measure, $n\geq2$.
+We show that if an $H^2(\R^n)$ function vanishes almost everywhere off $W$,
+its Helmholtz image cannot be the restriction to $W$ of a nonconstant
+exponential, extended by zero. A symmetrized product of a translation and
+a rotation proves the obstruction without regularity assumptions on $W$.
+For real modulations in a compact annulus we obtain a uniform lower bound
+on the residual of order $|W|^{1/2}$. For open sets with null boundary
+and connected exterior we deduce nonvanishing of the Fourier transform of
+the indicator somewhere on each off-centre sphere. This also rules out
+transparency to a plane wave for a constant change in the zeroth-order
+coefficient with unchanged principal part.
+\end{abstract}
+
+\section{The support problem}
+A far-field measurement of a compactly supported volume source samples its
+Fourier transform on a sphere. Modulating the source translates that sphere.
+In the plane, Hovsepyan and Vogelius \cite{HV1,HV} relate scattering to
+a shifted-circle criterion. For a circle of centre $c$ and radius $k>0$,
+\cite[Theorem~3.1]{HV} excludes identical Fourier vanishing for bounded
+planar domains when $|c|\ge k$ and for strictly convex ones when
+$0<|c|<k$. For finite unions of bounded convex polytopes with disjoint
+interiors, Kolountzakis and Spyridakis \cite[Theorem~1.1]{KS} exclude
+even complex spheres of arbitrary centre and nonzero complex radius.
+We study a support question in which the field itself must vanish
+off the source set.
+This distinction matters when the complement has bounded components.
+
+Use the bilinear dot product on $\C^n$, write
+$L=\Delta+k^2$, $k>0$, and let $p_\zeta(x)=\exp(\ii\zeta\cdot x)$.
+All equations on $\R^n$ are distributional. Set
+\[
+ \mathcal D(W)=\{f\in H^2(\R^n;\C): f=0\ \text{a.e. on }\R^n\setminus W\}.
+\]
+In particular, no identification of this space with the closure of
+smooth functions supported in the interior of $W$ is required.
+
+\begin{theorem}\label{t:main}
+Suppose $n\geq2$, $W\subset\R^n$ is bounded and measurable,
+and $|W|>0$. If $f\in\mathcal D(W)$ satisfies
+\[
+                    Lf=\mathbf 1_W p_\zeta,\qquad \zeta\in\C^n,
+\]
+then $\zeta=0$.
+\end{theorem}
+
+The proof uses three types of formally self-adjoint operators that commute
+with $L$. The first two reduce the problem to a real modulation. The last
+operator maps the resulting plane wave to a nonzero purely imaginary multiple
+of itself. This is compatible with formal self-adjointness because the
+plane wave is outside $L^2(\R^n)$. The simultaneous support condition on
+$f$ and $Lf$ lets us exploit the mismatch.
+
+\section{Transfer identities}
+Write $\langle u,v\rangle=\int u\bar v$, linear in the first entry.
+When only one factor has compact support, a smooth second factor can be
+cut off outside a neighbourhood of that support.
+
+\begin{lemma}\label{l:support}
+If $f\in\mathcal D(W)$, every weak derivative through order two vanishes
+almost everywhere on $W^c$.
+\end{lemma}
+\begin{proof}
+For $u\in H^1(\R^n;\R)$ take $\eta\in C_c^\infty(\R)$ equal to the identity
+near zero. The functions $\epsilon\eta(u/\epsilon)$ converge in $L^2$ to zero
+by domination by $C|u|$. Their weak gradients are
+$\eta'(u/\epsilon)\nabla u$, which converge in $L^2$ to
+$\mathbf 1_{\{u=0\}}\nabla u$. This limit vanishes by uniqueness of the
+distributional gradient. Apply the result to both real components of $f$,
+then to each component of their first derivatives.
+\end{proof}
+
+\begin{lemma}\label{l:transfer}
+Let $S$ be a smooth-coefficient, formally self-adjoint differential
+operator of order at most two which commutes with $L$ on test functions.
+For $f\in\mathcal D(W)$ the number $I_S=\langle Sf,Lf\rangle$ is real.
+Put $p=p_\zeta$, $\lambda=k^2-\zeta\cdot\zeta$, and
+$r=Lf-\mathbf 1_Wp$. Then
+\begin{equation}\label{e:transfer}
+ \bar\lambda I_S
+ = \int_W p\overline{Sp}+\langle r,Sp\rangle
+                  +\bar\lambda\langle Sf,r\rangle .
+\end{equation}
+\end{lemma}
+\begin{proof}
+For compactly supported smooth $f$, moving $S$ and $L$ across the pairing
+and commuting them gives $I_S=\langle Lf,Sf\rangle$. Mollification in a
+fixed larger ball passes this identity to compactly supported $H^2$ functions.
+The approximants need not vanish off $W$. For $f$ itself, Lemma~\ref{l:support}
+gives
+\[
+ I_S=\langle Sf,p\rangle+\langle Sf,r\rangle
+     =\langle f,Sp\rangle+\langle Sf,r\rangle .
+\]
+Since $LSp=SLp=\lambda Sp$, multiplication by $\bar\lambda$ replaces
+the first term on the right by $\langle Lf,Sp\rangle$. Substitution
+gives \eqref{e:transfer}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{t:main}]
+Here $r=0$. For $S=1$, \eqref{e:transfer} gives
+$\bar\lambda I_1=\int_W|p|^2>0$, so $\lambda$ is real and nonzero.
+Taking $S=-\ii\partial_j$ yields
+$\lambda I_S=\bar\zeta_j\int_W |p|^2$. Hence every $\zeta_j$ is real.
+
+If $\zeta\ne0$, rotate coordinates so $\zeta=\tau e_n$ with $\tau>0$.
+Define
+\[
+       D=\partial_1,\qquad Y=x_1\partial_n-x_n\partial_1,
+       \qquad S=YD+DY .
+\]
+Both $Y$ and $D$ are divergence-free real vector fields and commute with
+the Laplacian. In particular $S$ is formally self-adjoint and commutes
+with $L$. The transverse coordinate exists because $n\ge2$. We have
+$Dp=0$ and $Yp=\ii\tau x_1 p$, so $Sp=\ii\tau p$. Equation
+\eqref{e:transfer} becomes $\lambda I_S=-\ii\tau |W|$, which is impossible.
+\end{proof}
+
+\section{A uniform residual estimate}
+\begin{theorem}\label{t:gap}
+Fix $R>0$, $0<m\le M$ and $n\ge2$. There is $c=c(n,R,m,M)>0$
+such that whenever $W\subset B_R(0)$ is measurable, $0<k\le M$,
+and $\zeta\in\R^n$ satisfies $m\le|\zeta|\le M$, one has
+\[
+ c |W|^{1/2}\ \le\
+ \inf_{f\in\mathcal D(W)}\|Lf-\mathbf 1_W p_\zeta\|_{L^2(\R^n)}
+ \ \le\ |W|^{1/2}.
+\]
+For $|\zeta|=k$ the infimum is exactly $|W|^{1/2}$.
+\end{theorem}
+\begin{proof}
+First, for $f$ supported in $\overline B_R$,
+\begin{equation}\label{e:graph}
+               \|f\|_{H^2}\le C(n,R,M)\|Lf\|_2 .
+\end{equation}
+Otherwise take a sequence of unit $H^2$ norm with right-hand side tending
+to zero and $k_j\to k_*\in[0,M]$. By compact embedding on a larger ball
+a subsequence converges in $L^2(\R^n)$. The Laplacians then converge
+in $L^2$ as well, hence the functions converge in $H^2$ by Plancherel.
+The Fourier transform of the limit is supported on $|\xi|=k_*$, a null
+set, contradicting the normalization.
+
+Use the rotated operator $S$ from the proof above. Its coefficients on
+$B_R$ and \eqref{e:graph} give $\|Sf\|_2\le C'\|Lf\|_2$ uniformly.
+Let $a=|W|^{1/2}$, $b=\|r\|_2$. By Lemma~\ref{l:support} the residual
+vanishes off $W$. Taking imaginary parts in \eqref{e:transfer} gives
+\[
+     ma^2\le Ma b+M^2 C'(a+b)b .
+\]
+For $0\le b\le a$ and $a>0$ this gives
+$b\ge ma/(M+2M^2C')$. If $b>a$ the same claim holds with constant
+at most one. The upper bound uses $f=0$. At $|\zeta|=k$ we also have
+$\langle Lf,p\rangle=\langle f,Lp\rangle=0$, so Cauchy--Schwarz on $W$
+gives $b\ge a$.
+\end{proof}
+
+The estimate is for a residual in the volume with an exact support
+constraint. A small far field alone does not supply a small residual
+of this kind. Cutting a radiating field off at the boundary can create
+surface distributions.
+
+\section{Consequences and sharp distinctions}
+We use the outgoing fundamental solution, Rellich uniqueness and the
+standard far-field formula for compact sources, as in \cite{CK}.
+In dimension $n\ge2$ the far field of the outgoing solution of $Lf=g$
+is a nonzero constant times $\widehat g(k\omega)$, with
+$\widehat g(\xi)=\int g(x)e^{-\ii\xi\cdot x}\dd x$.
+
+\begin{corollary}
+Let $W$ be bounded, nonempty and open with $|\partial W|=0$ and
+$\R^n\setminus\overline W$ connected. For $c\in\R^n\setminus\{0\}$
+and $k>0$, $\widehat{\mathbf 1_W}$ cannot vanish identically on
+$c+k\mathbb S^{n-1}$.
+\end{corollary}
+\begin{proof}
+Otherwise $g=\mathbf 1_W e^{-\ii c\cdot x}$ has zero outgoing far field.
+The outgoing volume potential $f$ is locally $H^2$ by elliptic regularity.
+It vanishes in the open exterior by Rellich uniqueness and continuation.
+The boundary is null, so $f$ is in $\mathcal D(W)$. This contradicts
+Theorem~\ref{t:main} with $\zeta=-c$.
+\end{proof}
+
+\begin{corollary}
+A bounded Lipschitz inclusion $W$ with connected exterior, interior
+wavenumber $k>0$ and exterior wavenumber $\tau>0$, $k\ne\tau$, scatters
+every incident plane wave if the traces of the field and of its
+unweighted normal derivative agree across the interface. The normal
+traces are taken weakly with respect to the same unit normal.
+\end{corollary}
+\begin{proof}
+If the far field vanished, the total field $u$ would equal
+$p=e^{\ii\tau d\cdot x}$ throughout the exterior. The interface conditions
+give the global distributional equation
+\[
+  (\Delta+k^2)(u-p)=(\tau^2-k^2)\mathbf 1_W p.
+\]
+The difference has compact support and belongs to $H^2$ by the equation
+and Plancherel. Divide by $\tau^2-k^2$ and apply Theorem~\ref{t:main}.
+\end{proof}
+
+\paragraph{Why the restrictions matter.}
+In one dimension take $W=(0,2\pi/k)$ and extend
+\[
+ \frac{e^{2\ii kx}-\cos(kx)-2\ii\sin(kx)}{-3k^2}
+\]
+by zero. The values and first derivatives vanish at both ends, and
+$Lf=e^{2\ii kx}$ inside. For zero modulation in dimension three, take
+a positive $R$ with $\tan(kR)=kR$. With $j_0(s)=\sin(s)/s$,
+the function $k^{-2}(1-j_0(k|x|)/j_0(kR))$ on $B_R$, extended by zero,
+is $H^2$ and satisfies $Lf=\mathbf 1_{B_R}$. Finally, if the exterior
+has bounded components, Rellich uniqueness alone says nothing about
+the field in those components.
+
+\paragraph{Sound-soft obstacles.}
+If a Dirichlet total field is extended by zero into its obstacle, its
+Helmholtz image is a surface distribution given by its normal derivative.
+For distinct obstacles the difference of such extensions generally retains
+surface terms, even under equality of the exterior fields. The $H^2$
+transfer above cannot be applied to that difference. In particular the
+transmission corollary does not decide single-wave obstacle uniqueness.
+
+\paragraph{Verification and use of AI.}
+OpenAI Codex assisted substantially with the mathematical arguments,
+manuscript preparation and verification code. The module
+\texttt{SpinTest} in \companion{} checks the algebra of the two
+operator transfers under the stated pairing identities and related scalar
+eliminations. The support, regularity and scattering arguments are analytic
+proofs outside that formalization.
+
+\begin{thebibliography}{9}
+\bibitem{CK} D. Colton and R. Kress,
+\emph{Inverse Acoustic and Electromagnetic Scattering Theory},
+4th ed., Springer, 2019. \href{https://doi.org/10.1007/978-3-030-30351-8}{doi:10.1007/978-3-030-30351-8}.
+\bibitem{HV1} N. Hovsepyan and M. S. Vogelius,
+Scattering of plane waves,
+\href{https://arxiv.org/abs/2509.19716}{arXiv:2509.19716} (2025).
+\bibitem{HV} N. Hovsepyan and M. S. Vogelius,
+Scattering of plane waves and a modified Pompeiu criterion,
+\href{https://arxiv.org/abs/2610.30329}{arXiv:2610.30329} (2026).
+\bibitem{KS} M. N. Kolountzakis and E. Spyridakis,
+Curves in the Fourier zeros of polytopal regions and the Pompeiu problem,
+\href{https://arxiv.org/abs/2404.03405}{arXiv:2404.03405} (2024).
+\end{thebibliography}
+\end{document}
