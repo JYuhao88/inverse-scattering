@@ -1,0 +1,637 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[top=26mm,bottom=26mm,left=28mm,right=28mm,headheight=15pt,headsep=8mm,footskip=13mm]{geometry}
+\usepackage{amsmath,amsthm,amssymb,xcolor,tikz,fancyhdr}
+\usepackage[unicode,colorlinks=true]{hyperref}
+\definecolor{ink}{HTML}{122F46}
+\definecolor{sea}{HTML}{006C69}
+\definecolor{ice}{HTML}{E4F3F1}
+\definecolor{clay}{HTML}{A24622}
+\definecolor{fog}{HTML}{DDE5EA}
+\hypersetup{linkcolor=sea,citecolor=sea,urlcolor=sea,pdfauthor={Yuhao Jiang},pdftitle={Exponential shape instability in sound-soft scattering through a thin neck}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}YUHAO JIANG\quad / \quad INVERSE SCATTERING}
+\fancyhead[R]{\small\sffamily\color{sea}RESEARCH DRAFT\quad 0.1}
+\fancyfoot[L]{\small\color{ink}Thin-neck scattering\quad $\cdot$\quad 2 January 2027}
+\fancyfoot[R]{\sffamily\color{sea}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4.4pt plus 0.8pt minus 1pt}
+\setlength{\emergencystretch}{2em}\raggedbottom
+\newcommand{\shead}[2]{\par\noindent{\color{sea}\sffamily\small\bfseries #1}\quad{\color{ink}\Large\bfseries #2}\par\vspace{3pt}}
+\newcommand{\lead}[1]{\par{\bfseries\color{ink}#1}\enspace}
+\newcommand{\R}{\mathbb R}\newcommand{\Sph}{\mathbb S^2}
+\newcommand{\eps}{\varepsilon}\newcommand{\ii}{\mathrm i}
+\newcommand{\dd}{\,\mathrm d}\newcommand{\HH}{\mathcal H}
+\newcommand{\VV}{\mathcal V}\newcommand{\T}{\mathcal T}
+\newcommand{\cD}{\mathcal D}\newcommand{\Gi}{\Gamma}
+\newcommand{\la}{\langle}\newcommand{\ra}{\rangle}
+\newcommand{\norm}[1]{\left\lVert #1\right\rVert}
+\newcommand{\pair}[2]{\la #1,#2\ra}
+\newcommand{\Dzero}{D_{0,\eps}}\newcommand{\Done}{D_{1,\eps}}
+\newcommand{\e}{\mathrm e}\newcommand{\dH}{d_{\rm H}}\newcommand{\op}{\operatorname}
+\newcommand{\smallnote}[1]{\par{\small\color{ink}#1}\par}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\capsketch}[4]{%
+\begin{scope}[shift={(#1,0)}]
+\fill[ice] (-.36,-1.13) rectangle (6.15,1.13);
+\fill[ink,rounded corners=3pt] (.34,-1.03) rectangle (6,1.03);
+\fill[ice] (0,-.44) -- (.34,-.44) .. controls (.34,-.23) and (.45,-.115) .. (.73,-.115)
+-- (3.65,-.115) -- (3.65,.115) -- (.73,.115) .. controls (.45,.115) and (.34,.23) .. (.34,.44) -- (0,.44) -- cycle;
+\ifnum#2=0
+\fill[ice] (3.63,-.115) -- (3.91,-.115) .. controls (4.06,-.115) and (4.06,.115) .. (3.91,.115) -- (3.63,.115) -- cycle;
+\else
+\fill[ice] (3.63,-.115) -- (3.88,-.115) .. controls (4.08,-.115) and (4.12,-.19) .. (4.12,-.36)
+ .. controls (4.12,-.93) and (5.63,-.93) .. (5.63,0)
+ .. controls (5.63,.93) and (4.12,.93) .. (4.12,.36)
+ .. controls (4.12,.19) and (4.08,.115) .. (3.88,.115) -- (3.63,.115) -- cycle;
+\fi
+\draw[white,thin] (.78,.27) -- (.78,.62) (3.65,.27) -- (3.65,.62);
+\draw[white,<->] (.78,.5) -- (3.65,.5) node[midway,fill=ink,inner sep=2pt] {$L$};
+\draw[sea,->,very thick] (-.29,0) -- (1.36,0);
+\draw[clay,very thick] (3.65,-.16) -- (3.65,.16);
+\node[white] at (2.18,-.6) {#3};
+\node[anchor=west,ink] at (-.36,1.5) {#4};
+\end{scope}}
+\linespread{1.065}\selectfont
+\begin{document}
+\vspace*{2mm}
+{\color{ink}\LARGE\bfseries Exponential shape instability in sound-soft\\[4pt]
+scattering through a thin neck\par}
+\vspace{7pt}
+{\large Yuhao Jiang}\qquad{\small Independent Researcher\quad $\cdot$\quad
+\href{mailto:jyh764790374@gmail.com}{jyh764790374@gmail.com}}\par
+{\small\sffamily\color{clay}Working paper for independent review\quad / \quad Substantial AI assistance disclosed on p.~8}
+\vspace{8pt}
+
+\lead{Abstract.}How much of a cavity can one recover from a single plane wave?
+We compare two smooth three-dimensional Dirichlet obstacles whose exteriors
+share a narrow passage. In one the passage ends in a cap. In the other it
+opens into a chamber of fixed volume. We derive a leading term for the
+difference of the full complex far fields. The signal is exponentially small
+in the ratio of neck length to radius, uniformly in both angles and over a
+fixed frequency band. Its coefficient is a product of two background normal
+derivatives and a strictly positive geometric constant. The construction
+lies inside a small ball where one-wave uniqueness holds. It also gives
+discontinuity of shape recovery at the data of a fixed smooth body when
+arbitrarily narrow passages are admitted.
+\begin{center}
+\begin{tikzpicture}[x=1.065cm,y=1.18cm,font=\small\sffamily]
+\capsketch{0}{0}{radius $\eps$}{\bfseries A\quad Capped passage}
+\capsketch{7}{1}{radius $\eps$}{\bfseries B\quad Open chamber}
+\end{tikzpicture}
+\end{center}
+\vspace{-4pt}
+\smallnote{\textbf{Figure 1.} Axial sections, with the passage widened for visibility.
+Dark material is sound-soft. Pale fluid is connected to infinity in both cases.
+The terminal regions beyond the orange cuts are different.}
+\vspace{6pt}
+
+\lead{Main result in brief.}Write $F_j(\hat x,d;k)$ for the radiating
+coefficient of the chamber ($j=1$) or cap ($j=0$) under incidence from
+direction $d$. For the family constructed below and $k$ in any prescribed
+compact positive band, after fixing a sufficiently small common size,
+\begin{equation}\label{eq:rate}
+  c\,\eps^3\e^{-2\alpha L/\eps}
+  \le |F_1(\hat x,d;k)-F_0(\hat x,d;k)|
+  \le C\,\eps^3\e^{-2\alpha L/\eps}.
+\end{equation}
+Here $\alpha$ is the first positive zero of $J_0$. The shape difference
+stays bounded below in volume and in Hausdorff distance. The fixed size
+and $L>0$ are chosen before $\eps$ tends to zero.
+
+\lead{Scope.}Each pair has distinct data. The general single-wave uniqueness
+question remains open. This construction uses one straight neck and no
+tuned cavity resonance.
+
+\lead{Reading guide.}Sections 1--3 isolate the common aperture response.
+Sections 4--6 determine the much smaller difference between the two ends
+without subtracting approximate solutions. Section 7 treats inverse recovery.
+Appendices A and B give a separate conditional test for pairs whose
+walls stay a positive distance apart.
+\newpage
+\shead{01}{Geometry of the two obstacles}
+Use coordinates $(y,z)\in\R^2\times\R$ and the unit disk $S\subset\R^2$.
+For a smooth bounded open solid $D$ with connected exterior let $U_D^d$ solve
+$(\Delta+k^2)U=0$ outside $\bar D$ with $U=0$ on $\partial D$. Our
+normalization is
+\[
+ U_D^d(x)=\e^{\ii k d\cdot x}+
+        \frac{\e^{\ii k |x|}}{|x|}F_D(\hat x,d;k)+O(|x|^{-2}),
+ \qquad \hat x=x/|x|.
+\]
+The scattered wave is outgoing. We take $d,\hat x\in\Sph$ and
+$k\in K=[k_-,k_+]\subset(0,\infty)$.
+
+\lead{The uncut body.}Choose a smooth ball-like solid $P\Subset B_R(0)$,
+flat at the origin, locally occupying $z>0$. A segment along its inward
+normal of length $L$ ends well inside $P$. Beyond this segment leave room
+for a fixed smooth ball-like chamber $Q$ lying in $z>0$ in its own coordinates
+with a flat lower face at zero. Arrange $\overline Q+Le_z\Subset P$.
+One can flatten small polar patches of two balls and take the smaller
+ball sufficiently small. Scale the entire configuration once so that
+$k_+R<1/2$ and the condition in Lemma~\ref{lem:small} holds.
+
+\lead{The common inlet.}In coordinates scaled by $\eps$ at the origin, join
+the half-space $Z<0$ across the disk $|Y|<2$ to a unit cylinder beginning
+at $Z=h$. Choose a fixed smooth bevel. In meridian section it turns from
+the plane to the cylinder, decreasing the radius from 2 to 1. For example,
+integrate the unit tangent $(-\cos\theta,\sin\theta)$ in $(r,Z)$ with
+$\theta$ increasing smoothly from $0$ to $\pi/2$, flat to all orders at
+the endpoints. Normalize the horizontal displacement to one. This fixes
+$h$. Follow the bevel by the straight fluid neck
+\[
+        y\in\eps S,\qquad h\eps<z<h\eps+L .
+\]
+The solid is removed on the fluid side, including across all open joining disks.
+
+\lead{The two ends.}From the last neck section use
+$(Y,t)=(y/\eps,(z-h\eps-L)/\eps)$. End 0 is a fixed smooth blind cap $E_0$
+of radius at most one with a straight initial collar, closing before $t=1$.
+A flattened round end joined smoothly to the cylinder suffices. End 1
+continues the unit cylinder to $t=1$, uses the reversed bevel and opens
+at $t=1+h$ into $(1+h)e_z+\eps^{-1}Q$. Call it $E_{1,\eps}$.
+Write $E_1$ for its local limit, with the translated upper half-space in
+place of the chamber. Thus $E_0\subset E_{1,\eps}$.
+
+Both solids have smooth boundaries diffeomorphic to a sphere and
+connected interiors and exteriors. Each indentation replaces a disk by a smooth embedded
+disk, with no other wall contact. A fixed ball inside the translated chamber
+lies in the capped solid for every sufficiently small $\eps$. Its center
+and a point on the far chamber wall give, respectively, fixed positive
+lower bounds for the solid and boundary Hausdorff distances. In particular
+for some $\delta>0$ independent of $\eps$,
+\[
+ \min\{\dH(\overline{\Dzero},\overline{\Done}),
+           \dH(\partial\Dzero,\partial\Done)\}\ge\delta .
+\]
+We use the maximum of the two directed point-to-set distances. The two
+boundaries still coincide away from the end. This differs from a positive
+minimum distance between the walls.
+
+\newpage
+\shead{02}{A uniform estimate at the mouth}
+For the uncut obstacle put $q_d=-\partial_z U_P^d(0)$,
+where the derivative is on the fluid side. Dependence on $k$ is implicit.
+The symbol $D_{j,\eps}$ denotes the solid with end $j$.
+
+\begin{theorem}\label{th:main}
+For the construction of Section 1 there are constants $a_*>0$ and $b_*>0$
+depending only on the scaled junctions, with
+\begin{align}
+ F_j-F_P&=\eps^3 q_d q_{-\hat x}\,(a_*+o(1)),\quad j=0,1,\label{eq:one}\\
+ F_1-F_0&=\eps^3\e^{-2\alpha L/\eps}q_d q_{-\hat x}\,(b_*+o(1)).
+ \label{eq:two}
+\end{align}
+All errors are uniform on $K\times\Sph\times\Sph$.
+Both solids have uniformly bounded surface area. The volume of their
+symmetric difference tends to $|Q|>0$.
+\end{theorem}
+
+The geometric assertions follow by scaling. The straight tube adds
+$2\pi\eps L$ in area, the bevels and cap add $O(\eps^2)$, and the chamber
+is translated with a disk of radius $2\eps$ removed from its wall.
+
+\begin{lemma}\label{lem:small}
+By the fixed scaling in Section 1 we may ensure $\inf_{k,d}|q_d|>0$.
+Extend fields by zero through their respective solids. Then
+\[
+       w_j=U_{D_{j,\eps}}^d-U_P^d,\qquad
+       \norm{w_j}_{H^1(B_R)}\le C\eps^{3/2}.
+\]
+\end{lemma}
+
+\begin{proof}
+Let $T_k$ be the outgoing Dirichlet-to-Neumann map on $\Gi=\partial B_R$
+with increasing radial derivative. On degree $\ell$ its eigenvalue $t_\ell$
+satisfies $R t_0=-1+\ii x$ and $R t_\ell=-\ell-1+r_\ell$ for
+$x=kR$, where $r_1=x^2/(1-\ii x)$ and
+$r_\ell=x^2/(2\ell-1-r_{\ell-1})$ for $\ell\ge2$.
+These follow by the spherical Hankel recurrence. Hence $|r_\ell|\le x^2$
+for $0\le x\le 1/2$, $\Re T_k\le-1/R$ in form sense, and $T_k\to T_0$
+in trace operator norm as $k\to0$ at fixed radius.
+
+For a position vector $X$ and $v\in H^1(B_R)$, integrating $\op{div}(X|v|^2)$ gives
+$2\norm{v}_2^2\le R\norm{v}_{L^2(\Gi)}^2+R^2\norm{\nabla v}_2^2$.
+Thus the form
+\[
+  A_k(u,v)=\int_{B_R}(\nabla u\cdot\nabla\bar v-k^2u\bar v)
+          -\pair{T_k u}{\bar v}_{\Gi}
+\]
+is uniformly coercive even before restricting to functions zero in a solid.
+Here dualities are bilinear, and conjugation is written explicitly.
+For a fixed unscaled body the boundary load is
+$(\partial_r-T_k)\e^{\ii k d\cdot X}$.
+At frequency tending to zero it converges uniformly in $d$ to $1/R$
+in the dual trace space. Coercivity gives convergence of total fields to
+the harmonic potential with values zero on the body and one at infinity.
+Local boundary regularity gives $C^1$ convergence near the flat patch,
+also by odd reflection. Hopf's lemma gives a positive limiting $q$.
+Scaling down the fixed geometry makes all effective frequencies small.
+
+For $v\in H^1(B_R)$ zero in $D_{j,\eps}$,
+subtract the equation for the uncut body using Green's formula on its
+exterior. The incident loads cancel. With $A_\eps=\{|y|<2\eps,z=0\}$,
+\begin{equation}\label{eq:defect}
+ A_k(w_j,v)=\int_{A_\eps} q_d(y)\bar v\,\dd y,\qquad
+ q_d(y)=-\partial_z U_P^d(y,0).
+\end{equation}
+Indeed the outward normal of the old fluid points into $P$. The trace
+vanishes on the rest of its wall. The fixed planar trace estimate
+$H^1(B_R)\to L^4(A_\eps)$ has a constant independent of $\eps$ by restriction
+from a fixed interior disk. The right side is bounded by
+$C\eps^{3/2}\norm v_{H^1}$. Test with $v=w_j$ to conclude Lemma~\ref{lem:small}.\end{proof}
+
+\newpage
+\shead{03}{The static inlet problem}
+\lead{Blow-up at the inlet.}Let $M$ be the lower half-space joined by the
+scaled bevel to a semi-infinite unit cylinder. Write $\cD^{1,2}_0(M)$
+for the gradient-norm closure of $C^\infty_c(M)$, extended by zero.
+On this smooth domain it consists of $L^6$ functions with square-integrable
+gradient and zero wall trace. Indeed, radial cutoffs at distance $r$ have
+gradient $O(1/r)$, so the derivative of the cutoff costs at most a constant
+times the $L^6$ norm on the annulus. Local zero-trace approximation then
+applies. Put $A=\{|Y|<2,Z=0\}$. There is a unique real $V$ such that
+\begin{equation}\label{eq:V}
+ V\in\cD^{1,2}_0(M),\qquad
+ \int_M\nabla V\cdot\nabla v=\int_A v\qquad(v\in\cD^{1,2}_0(M)).
+\end{equation}
+The functional is bounded by local trace and Sobolev inequalities. Testing
+the negative part and using the strong minimum principle for a nonzero
+nonnegative superharmonic function gives $V>0$ in the interior, in
+particular on the cylinder section at $Z=h$.
+
+Set $v_{j,\eps}(X)=w_j(\eps X)/\eps$ for $X=(Y,Z)$. Lemma~\ref{lem:small}
+bounds its gradient in $L^2$ and its $L^6$ norm on $B_{R/\eps}$.
+Extracting weak local $H^1$ limits of the zero extensions therefore gives
+an element of $\cD^{1,2}_0(M)$. Each compact part of the scaled inlet
+eventually agrees with $M$. Testing \eqref{eq:defect} with
+$v(x)=\eps\varphi(x/\eps)$ for compactly supported smooth $\varphi$ in
+$M$ and dividing by $\eps^3$ gives \eqref{eq:V} with load $q_d$. The
+mass term has factor $(k\eps)^2$. Consequently
+\begin{equation}\label{eq:conv}
+ v_{j,\eps}\rightharpoonup q_d V \quad\text{locally in }H^1,\qquad
+ f_j^d(Y):=\eps^{-1} U_{D_{j,\eps}}^d(\eps Y,h\eps)
+       \longrightarrow q_d V(Y,h)\quad\text{in }L^2(S).
+\end{equation}
+The trace convergence uses compactness on a fixed neighborhood, with
+zero extension. The same holds on $A$ for $v_{j,\eps}$. To see uniformity,
+take any sequences of directions and frequencies, extract convergent
+subsequences, and use continuous dependence of $q_d(y)$ in the fixed
+patch. This argument applies to the limits below as well.
+
+\lead{Two different readings of the inlet.}The integral over the mouth
+and the first-mode coefficient at the cylinder entrance play distinct roles.
+Writing $\phi_1$ for the positive, unit $L^2$ ground state on $S$, define
+\[
+     A_0=\int_A V=\int_M |\nabla V|^2>0,\qquad
+     m=\int_S V(Y,h)\phi_1(Y)\,\dd Y>0 .
+\]
+The equality follows by testing \eqref{eq:V} with $V$. The first number
+governs the change due to the opening itself. The second tells how much
+of the incident wave excites the slowest decaying mode in the tube.
+No information from the remote end enters either number.
+
+\newpage
+\shead{04}{Transmission through the cylinder}
+Let $\phi_n$ be a real orthonormal Dirichlet eigenbasis on $S$ with
+eigenvalues $\alpha_n^2$ in increasing order, counting multiplicity.
+Thus $\phi_1>0$, $\alpha_1=\alpha$ and $\alpha_2>\alpha$.
+Use the real trace space $\HH$ and its dual, complexified for the fields,
+\[
+  \norm f_{\HH}^2=\sum_n\alpha_n|f_n|^2,\qquad
+  \norm g_{\HH'}^2=\sum_n\alpha_n^{-1}|g_n|^2,\quad
+  f_n=\int_S f\phi_n .
+\]
+These are the natural traces for a cylinder with a zero lateral wall.
+On a collar of length $a>0$ the least gradient energy with one trace
+prescribed and the other free is $\sum_n\alpha_n\tanh(a\alpha_n)|f_n|^2$,
+by separate one-dimensional minimization. Requiring zero at the other end
+replaces $\tanh$ by $\coth$. This proves both the trace estimate and a
+bounded lifting. In particular $f_j^d$ in \eqref{eq:conv} are bounded in
+$\HH$ using the first unit length of the scaled neck.
+
+\lead{Exact transfer.}Set $T=L/\eps$, $\kappa=k\eps$ and
+$\gamma_n=(\alpha_n^2-\kappa^2)^{1/2}$. In scaled neck coordinates
+$(Y,s)=(y/\eps,z/\eps-h)$ divide the total field by $\eps$.
+With endpoint traces $f,g$ its $n$th mode is
+\[
+   f_n\frac{\sinh(\gamma_n(T-s))}{\sinh(\gamma_n T)}
+   +g_n\frac{\sinh(\gamma_n s)}{\sinh(\gamma_n T)}.
+\]
+The two outward derivatives are $C_\eps f-B_\eps g$ and
+$C_\eps g-B_\eps f$. The operators $\HH\to\HH'$ are diagonal with
+\[
+    C_{\eps,n}=\gamma_n\coth(\gamma_n T),\qquad
+    B_{\eps,n}=\gamma_n/\sinh(\gamma_n T).
+\]
+Writing $\Lambda\phi_n=\alpha_n\phi_n$ and
+$\Pi f=f_1\phi_1$, we have in operator norm
+\begin{equation}\label{eq:transfer}
+ C_\eps\longrightarrow\Lambda,\qquad
+ \e^{\alpha T} B_\eps\longrightarrow 2\alpha\Pi .
+\end{equation}
+Indeed divide the multiplier by $\alpha_n$. The first mode satisfies
+$(\alpha-\gamma_1)T=O(\eps)$ and the remaining modes in the second
+limit are $O(\exp(-(\alpha_2-\alpha)T/2))$.
+
+\lead{Terminal response.}On $E_{j,\eps}$ (with $E_{0,\eps}=E_0$), take
+$H^1$ functions zero on the wall, free on the entrance section, with
+trace $\tau$. For $b\in\HH'$ solve for $u$ by
+\begin{equation}\label{eq:tail}
+ \int_{E_{j,\eps}}(\nabla u\cdot\nabla v-\kappa^2uv)
+       +\pair{C_\eps\tau u}{\tau v}=\pair b{\tau v},
+ \qquad R_{j,\eps} b=\tau u .
+\end{equation}
+We first work over the reals. The resulting symmetric response extends
+complex linearly. At the joint the sum of the outward normal derivatives
+is zero. Thus $g=R_{j,\eps}B_\eps f$, and the load seen at the front of
+the neck is exactly
+\begin{equation}\label{eq:G}
+       G_{j,\eps}f=C_\eps f-B_\eps R_{j,\eps}B_\eps f .
+\end{equation}
+\newpage
+\shead{05}{Why changing the end is detectable}
+\begin{lemma}\label{lem:response}
+The operators $R_{j,\eps}:\HH'\to\HH$ are uniformly bounded.
+Define $R_j$ by the static version of \eqref{eq:tail} on $E_j$, with
+$\kappa=0$ and $C_\eps$ replaced by $\Lambda$. Then
+\[
+ r_{j,\eps}:=\pair{\phi_1}{R_{j,\eps}\phi_1}\longrightarrow
+ r_j:=\pair{\phi_1}{R_j\phi_1},\qquad 0<r_0<r_1 .
+\]
+\end{lemma}
+\begin{proof}
+\emph{A bound independent of the chamber size.}
+Attach the straight neck $(-T,0)\times S$ in end coordinates, filling it
+by the solution with traces $0,\tau u$. Extend by zero at the far cut
+and across all material. In physical coordinates this is an $H^1_0(B_R)$
+function. In scaled variables its energy
+$\int(|\nabla u|^2-\kappa^2 u^2)$ on the combined domain is exactly the
+left side of \eqref{eq:tail} with $v=u$. This follows from the cylinder
+formula at the right endpoint. The Dirichlet inequality on the containing
+ball bounds it below by $1-(kR/\pi)^2$ times the full gradient energy.
+The latter controls both the end gradient and $\norm{\tau u}_{\HH}^2$
+by the collar calculation. This proves existence for each bounded end
+and the uniform response bound. The same zero extension and the
+three-dimensional Sobolev inequality bound the end $L^6$ norm uniformly
+for bounded loads.
+
+\emph{Passage to the static problem.}
+On the limit end use the completion of compactly supported smooth
+functions up to the entrance, zero near the remaining wall, in the norm
+\[
+ \left(\int_{E_j}|\nabla u|^2+\norm{\tau u}_{\HH}^2\right)^{1/2}.
+\]
+It consists of finite-gradient $L^6$ functions with zero wall trace.
+For clarity, attach the decaying cylindrical extension with modes
+$(\tau u)_n\e^{\alpha_n t}$ for $t<0$. This gives the Sobolev bound.
+Conversely, even reflection in the entrance plane, local Dirichlet
+approximation on the resulting smooth doubled domain and radial cutoffs
+give density. The trace estimate controls convergence at the cut.
+Thus the static form is coercive in this space.
+
+For load $\phi_1$, take a subsequence weakly in local $H^1$ up to the
+entrance and weakly in $\HH$ for the trace. On every fixed bounded set
+the end eventually agrees with its limit. The bounds just proved put the
+limit in the indicated space. Test first with compact support. The mass
+term vanishes locally and \eqref{eq:transfer} identifies the trace term.
+Density and uniqueness give the asserted scalar convergence, also along
+varying frequencies in $K$.
+
+\emph{Strict comparison.}The maximum of
+$2\pair{\phi_1}{\tau u}-\int|\nabla u|^2-\norm{\tau u}_{\HH}^2$ is $r_j$.
+It is positive by a nonzero trace test with positive pairing, scaled down.
+Extension by zero from $E_0$ to $E_1$ preserves this functional. Equality
+would make the extended maximizer harmonic on the connected larger end
+and zero on an open subset. Unique continuation would force it to vanish.
+\end{proof}
+
+
+\newpage
+\shead{06}{An exact formula for the difference}
+Use the bilinear Green identity, with no conjugation. Let $u$ have incident
+direction $d$ and $v$ direction $-\hat x$, possibly for different bodies.
+On a large sphere with increasing radial normal, the flux is
+\begin{equation}\label{eq:flux}
+ \int(u\partial_r v-v\partial_r u)
+       =4\pi\bigl(F_u(\hat x,d)-F_v(-d,-\hat x)\bigr).
+\end{equation}
+Here $F_u,F_v$ refer to their respective scattering configurations.
+The plane--plane integral vanishes by regularity, and the outgoing--outgoing
+term vanishes by radiation and constancy in the radius. The cross terms
+are the exterior representation formula with fundamental solution
+$\e^{\ii k|x|}/(4\pi |x|)$. For the same body the inner flux is zero,
+giving $F_v(-d,-\hat x)=F_v(\hat x,d)$ by reciprocity.
+
+\lead{The common term.}Apply \eqref{eq:flux} in the exterior of $P$ to
+the indented and uncut fields, respectively. Only the mouth contributes.
+Since the outward derivative of the uncut fluid there is $-q_{-\hat x}(y)$,
+\[
+ 4\pi(F_j-F_P)=\int_{A_\eps} U_{D_{j,\eps}}^d(y,0)\,q_{-\hat x}(y)\,\dd y .
+\]
+The old field is zero on this disk. Using \eqref{eq:conv} at the aperture
+yields \eqref{eq:one} with $a_*=A_0/(4\pi)>0$.
+
+\lead{The end-dependent term.}Cut the common fluid at the front of the
+straight neck. Its outward normal there points down the neck. The two
+physical normal derivatives are $-G_{j,\eps} f_j$ since the amplitude and
+length scalings cancel. The trace itself is $\eps f_j$ and the area element
+is $\eps^2\dd Y$. For $u=U_{\Done}^d$, $v=U_{\Dzero}^{-\hat x}$ this gives
+\begin{align}
+ 4\pi(F_1-F_0)
+ &=\eps^3\pair{(G_{0,\eps}-G_{1,\eps})f_1^d}{f_0^{-\hat x}}\notag\\
+ &=\eps^3\pair{B_\eps f_0^{-\hat x}}
+               {(R_{1,\eps}-R_{0,\eps}) B_\eps f_1^d}.
+ \label{eq:exact}
+\end{align}
+Symmetry of each end response and \eqref{eq:G} cancel the entire common
+operator $C_\eps$. This cancellation precedes all approximations.
+
+With $m$ as in Section 3, the uniform $\HH$ bound,
+\eqref{eq:conv} and \eqref{eq:transfer} imply
+$\e^{\alpha T}B_\eps f_j^d\to 2\alpha m q_d\phi_1$ in $\HH'$.
+Lemma~\ref{lem:response} then gives \eqref{eq:two} with
+\[
+ \boxed{\displaystyle b_*=\frac{\alpha^2 m^2}{\pi}(r_1-r_0)>0.}
+\]
+This completes Theorem~\ref{th:main}. The two passages of the first mode
+produce the factor $\e^{-2\alpha L/\eps}$. Subtracting the two expansions
+in \eqref{eq:one} alone would give only $o(\eps^3)$.
+
+\lead{A check on the observable.}Both normal derivatives cancel in a
+ratio of the complex data. In particular, uniformly in the two directions,
+\[
+ \lim_{\eps\downarrow 0}\e^{2\alpha L/\eps}
+       \frac{F_1-F_0}{F_0-F_P}=\frac{b_*}{a_*}>0 .
+\]
+Reversing the two ends in the numerator reverses the sign. Identical
+terminations would make the right side of \eqref{eq:exact} vanish exactly.
+\newpage
+\linespread{1.0}\selectfont
+\shead{07}{Implications for shape recovery}
+\lead{Uniqueness and instability in the same class.}
+Fix one $k\in K$ and one $d$. For smooth obstacles in $B_R$ with connected
+exteriors, $kR<\pi$ gives one-wave uniqueness \cite{CS}.
+For clarity, equal data identify the two total fields only on the
+unbounded common exterior $G$ by Rellich's lemma. Extend each field by
+zero in its solid. Each vanishes on $\partial G$ by continuity. Setting
+it to zero also in $G$ gives a function $w\in H^1_0(B_R)$, since the
+extended field is Lipschitz on bounded sets and vanishes at the cut.
+Testing its own exterior equation with $\bar w$ gives
+$\|\nabla w\|_2^2=k^2\|w\|_2^2$. Hence $w=0$ by the first eigenvalue of
+the ball. Different smooth solids would leave an open part of one exterior
+inside the other solid. Vanishing there contradicts unique continuation.
+
+On this injective class the inverse is discontinuous at $F_P$. Indeed
+\eqref{eq:one} gives convergence to $F_P$ even uniformly in all angles
+and frequencies, while $\dH(\overline{\Done},\bar P)$ stays positive.
+The same is true of the boundary distance and the volume difference.
+For the two indented bodies, \eqref{eq:rate} gives an even smaller data
+difference at fixed positive shape distance. If the noise level in the
+supremum norm is at least half this difference, the data midpoint is
+consistent with either body. Every reconstruction from that midpoint
+incurs at least half the Hausdorff separation for one of the two bodies.
+
+\lead{Relation to previous work.}Di Cristo and Rondi \cite{DR} treat
+exponential instability in inverse scattering via a covering argument.
+Sincich and Sini \cite{SS} obtain local logarithmic stability with one
+incident wave under geometric assumptions. Here the degenerating
+parameter is a passage radius, while the shape distance stays macroscopic.
+The wall curvature grows like $1/\eps$ in the cylinder. The static
+junction functional is related to thin-handle spectral perturbation
+\cite{AFT}. A straight neck also produces an exponential scale in
+resonance widths \cite{DGM}. Our observable is the real-frequency
+difference of two far fields. The two bodies share an exterior wall patch.
+The argument gives no separation result for disjoint walls.
+
+\lead{Status and assistance.}This review draft was developed and written
+with substantial assistance from OpenAI Codex. The proof awaits independent
+human review. No end-to-end formal verification or priority claim is made.
+
+\begingroup\small\setlength{\parskip}{0pt}
+\renewcommand{\refname}{\large\color{ink}References}
+\begin{thebibliography}{9}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
+\bibitem{CS} D. Colton and B. D. Sleeman.
+\href{https://doi.org/10.1093/imamat/31.3.253}{Uniqueness theorems for the inverse problem of acoustic scattering}.
+\emph{IMA J. Appl. Math.} 31 (1983), 253--259.
+\bibitem{DR} M. Di Cristo and L. Rondi.
+\href{https://doi.org/10.1088/0266-5611/19/3/313}{Examples of exponential instability for inverse inclusion and scattering problems}.
+\emph{Inverse Problems} 19 (2003), 685--701.
+\bibitem{SS} E. Sincich and M. Sini.
+\href{https://doi.org/10.3934/ipi.2008.2.301}{Local stability for soft obstacles by a single measurement}.
+\emph{Inverse Probl. Imaging} 2 (2008), 301--315.
+\bibitem{AFT} L. Abatangelo, V. Felli and S. Terracini.
+\href{https://doi.org/10.1016/j.jfa.2013.11.019}{On the sharp effect of attaching a thin handle on the spectral rate of convergence}.
+\emph{J. Funct. Anal.} 266 (2014), 3632--3684.
+\bibitem{DGM} T. Duyckaerts, A. Grigis and A. Martinez.
+\href{https://doi.org/10.1215/00127094-3644795}{Resonance widths for general Helmholtz resonators with straight neck}.
+\emph{Duke Math. J.} 165 (2016), 2793--2810.
+\end{thebibliography}
+\endgroup
+\newpage
+\linespread{1.065}\selectfont
+\shead{A}{A conditional criterion for separated walls}
+The examples above agree near most of the exterior boundary. A different
+question is whether a prescribed incident wave can also give exponentially
+close data with a fixed gap between \emph{all} points of the two walls.
+This appendix records a sufficient test motivated by a many-aperture
+resonator. It is independent of Theorem~\ref{th:main}. Existence of a
+family satisfying the test is an open step in this draft.
+
+Fix $k=1$, one $d$, $0<a<b$, $\sigma=a/b$ and $\ell_*=-\log\sigma$.
+Consider smooth admissible pairs $I_N\subset B_a$, $O_N$ bounded by
+$r=b+h_N(\omega)$ with the ball center inside. Pull all traces back by
+the radial graph. Write
+\[
+ y_N(\omega)=U_{I_N}^d((b+h_N(\omega))\omega),\qquad
+ D_N=F_{I_N}(\cdot,d;1)-F_{O_N}(\cdot,d;1).
+\]
+Let $WY_{lm}=\sigma^lY_{lm}$ on spherical harmonics. The expression
+$O_*(s_N)$ allows a fixed polynomial factor in $N$.
+
+\lead{Conditional proposition.}Suppose the following three estimates
+hold along an unbounded sequence of integers, with constants independent
+of $N$ and $c_0>0$:
+\begin{align}
+ \|h_N\|_{C^2}+\|y_N\|_{H^{1/2}}&=O_*(\sigma^N),\label{eq:a1}\\
+ \|Wy_N\|_{H^{1/2}}&=O_*(\sigma^{2N}),\label{eq:a2}\\
+ \Re\left(4\pi D_N(d)-2\ii\int_{\Sph}D_N\overline{F_{O_N}}\right)
+    &\ge c_0\sqrt N\,\sigma^{2N}.\label{eq:a3}
+\end{align}
+The integral uses surface measure. Then for $1\le p\le\infty$ and
+arbitrary measurable $E_N\subset\Sph$ with $|E_N|\ge m_0>0$,
+\begin{equation}\label{eq:a4}
+ \lim_{N\to\infty}N^{-1}\log\|D_N\|_{L^p(E_N)}=-2\ell_* .
+\end{equation}
+Here $N$ is an index of the assumed family. No relation between $N$
+and the smallest geometric length is assumed. In particular, this test
+does not identify the index $N$ with the aspect ratio in Theorem~\ref{th:main}.
+
+\lead{Proof, upper estimate.}Let $S_h$ send a Dirichlet trace on the
+graph to its purely outgoing far field. Then $D_N=S_{h_N}y_N$ since
+the incidents cancel and $U_{O_N}^d$ vanishes on the graph. For small
+$h$,
+\[
+ \|S_h-S_0\|_{H^{1/2}\to C^0}\le C\|h\|_{C^2}.
+\]
+Indeed fix an enclosing sphere and pull back by a radial displacement
+cut off before that sphere. The variational operators with the exact
+outer DtN map differ in $H^1\to(H^1)^*$ norm by $O(\|h\|_{C^2})$.
+On functions of zero inner trace the reference operator is invertible
+by exterior Dirichlet uniqueness and the Fredholm alternative (the
+sphere DtN has negative real part at high orders). A fixed bounded
+trace lifting and the inverse identity give the same bound on the
+outer trace. The map from there to the far field is smoothing, as
+quantified next.
+\newpage
+\shead{B}{From a point reading to a set of angles}
+For a sphere of fixed radius $s$ the outgoing multiplier is
+$(-\ii)^{l+1}/h_l^{(1)}(s)$ with $h_l^{(1)}$ the spherical Hankel function.
+Its modulus is at most $C_s\exp(-l\log l+C_s l)$ for $l\ge 1$. For example,
+\[
+ |s h_l^{(1)}(s)|^2=\sum_{j=0}^l
+ \frac{(l+j)!}{(l-j)!}\binom{2j}{j}(2s)^{-2j}.
+\]
+To check the identity, the left side is a polynomial in $1/s$ by the
+Hankel recurrence, with constant term one. For $Q=1-l(l+1)/s^2$ it
+satisfies $w'''+4Qw'+2Q'w=0$ by the radial equation. Matching powers gives
+the displayed coefficients. The last term suffices for the bound.
+
+Thus $\|S_0 y\|_\infty\le C\|Wy\|_{H^{1/2}}$ by the harmonic addition
+formula, and \eqref{eq:a1}--\eqref{eq:a2} give
+$\|D_N\|_\infty=O_*(\sigma^{2N})$. The same enclosing sphere and the
+uniform trace bound give, for the degree-$J$ projection $P_J$,
+\[
+  \|(1-P_J)D_N\|_\infty\le C\exp(-J\log J+CJ).
+\]
+Since $\|F_{O_N}\|_2$ is bounded by the same pullback argument applied
+to the incident trace, \eqref{eq:a3} and
+$\|P_ND_N\|_\infty\le (N+1)\|D_N\|_2/\sqrt{4\pi}$ imply
+$\|D_N\|_2\ge c N^{-1/2}\sigma^{2N}$. This avoids a point evaluation
+estimate on unrestricted $L^2$ functions.
+
+\lead{Restriction to moving sets.}For any spherical polynomial $p_J$ of
+degree at most $J$ and any measurable $E$ of area at least $m_0/2$,
+\[
+ \|p_J\|_\infty\le C_{m_0}^{J+1}\|p_J\|_{L^\infty(E)} .
+\]
+Indeed, on a circle a set of length $\eta>0$ has at least half its
+length in some semicircle. Outside any null exception pick $2J+1$
+points there, separated by $\eta/(10J+5)$, by successively deleting
+neighborhoods. Multiply a trigonometric polynomial by $\e^{\ii Jt}$.
+For the resulting degree-$2J$ polynomial in $\e^{\ii t}$ the ordered
+Lagrange denominators are at least
+$(c\eta/(J+1))^{2J}i!(2J-i)!$, $0\le i\le 2J$. The numerators are at
+most $2^{2J}$. Summing proves the circle bound. In spherical angles the
+polynomial has degree at most $J$ in each variable. Fubini gives a set
+of polar angles of length bounded below with longitudinal sections of
+length bounded below, since surface measure has density at most one.
+Apply the circle bound first in longitude, then in polar angle.
+
+Choose $J=\lceil A N/\log N\rceil$ with $A>2\ell_*$. On a subset of
+$E_N$ of area at least $m_0/2$, $|D_N|\le(2/m_0)^{1/p}\|D_N\|_{L^p(E_N)}$.
+Apply the polynomial bound there to $P_JD_N$. The cost is $\e^{o(N)}$,
+and the amplified tail is $o(N^{-1/2}\sigma^{2N})$. The whole-sphere
+lower bound now proves \eqref{eq:a4}. \hfill$\square$
+\end{document}

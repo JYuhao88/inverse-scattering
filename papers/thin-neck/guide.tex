@@ -1,0 +1,128 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[top=26mm,bottom=26mm,left=28mm,right=28mm,headheight=15pt,headsep=8mm,footskip=13mm]{geometry}
+\usepackage{amsmath,amsthm,amssymb,xcolor,tikz,fancyhdr}
+\usepackage[unicode,colorlinks=true]{hyperref}
+\definecolor{ink}{HTML}{122F46}
+\definecolor{sea}{HTML}{006C69}
+\definecolor{ice}{HTML}{E4F3F1}
+\definecolor{clay}{HTML}{A24622}
+\definecolor{fog}{HTML}{DDE5EA}
+\hypersetup{linkcolor=sea,citecolor=sea,urlcolor=sea,pdfauthor={Yuhao Jiang},pdftitle={Exponential shape instability in sound-soft scattering through a thin neck}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}YUHAO JIANG\quad / \quad INVERSE SCATTERING}
+\fancyhead[R]{\small\sffamily\color{sea}RESEARCH DRAFT\quad 0.1}
+\fancyfoot[L]{\small\color{ink}Thin-neck scattering\quad $\cdot$\quad 2 January 2027}
+\fancyfoot[R]{\sffamily\color{sea}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4.4pt plus 0.8pt minus 1pt}
+\setlength{\emergencystretch}{2em}\raggedbottom
+\newcommand{\shead}[2]{\par\noindent{\color{sea}\sffamily\small\bfseries #1}\quad{\color{ink}\Large\bfseries #2}\par\vspace{3pt}}
+\newcommand{\lead}[1]{\par{\bfseries\color{ink}#1}\enspace}
+\newcommand{\R}{\mathbb R}\newcommand{\Sph}{\mathbb S^2}
+\newcommand{\eps}{\varepsilon}\newcommand{\ii}{\mathrm i}
+\newcommand{\dd}{\,\mathrm d}\newcommand{\HH}{\mathcal H}
+\newcommand{\VV}{\mathcal V}\newcommand{\T}{\mathcal T}
+\newcommand{\cD}{\mathcal D}\newcommand{\Gi}{\Gamma}
+\newcommand{\la}{\langle}\newcommand{\ra}{\rangle}
+\newcommand{\norm}[1]{\left\lVert #1\right\rVert}
+\newcommand{\pair}[2]{\la #1,#2\ra}
+\newcommand{\Dzero}{D_{0,\eps}}\newcommand{\Done}{D_{1,\eps}}
+\newcommand{\e}{\mathrm e}\newcommand{\dH}{d_{\rm H}}\newcommand{\op}{\operatorname}
+\newcommand{\smallnote}[1]{\par{\small\color{ink}#1}\par}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\capsketch}[4]{%
+\begin{scope}[shift={(#1,0)}]
+\fill[ice] (-.36,-1.13) rectangle (6.15,1.13);
+\fill[ink,rounded corners=3pt] (.34,-1.03) rectangle (6,1.03);
+\fill[ice] (0,-.44) -- (.34,-.44) .. controls (.34,-.23) and (.45,-.115) .. (.73,-.115)
+-- (3.65,-.115) -- (3.65,.115) -- (.73,.115) .. controls (.45,.115) and (.34,.23) .. (.34,.44) -- (0,.44) -- cycle;
+\ifnum#2=0
+\fill[ice] (3.63,-.115) -- (3.91,-.115) .. controls (4.06,-.115) and (4.06,.115) .. (3.91,.115) -- (3.63,.115) -- cycle;
+\else
+\fill[ice] (3.63,-.115) -- (3.88,-.115) .. controls (4.08,-.115) and (4.12,-.19) .. (4.12,-.36)
+ .. controls (4.12,-.93) and (5.63,-.93) .. (5.63,0)
+ .. controls (5.63,.93) and (4.12,.93) .. (4.12,.36)
+ .. controls (4.12,.19) and (4.08,.115) .. (3.88,.115) -- (3.63,.115) -- cycle;
+\fi
+\draw[white,thin] (.78,.27) -- (.78,.62) (3.65,.27) -- (3.65,.62);
+\draw[white,<->] (.78,.5) -- (3.65,.5) node[midway,fill=ink,inner sep=2pt] {$L$};
+\draw[sea,->,very thick] (-.29,0) -- (1.36,0);
+\draw[clay,very thick] (3.65,-.16) -- (3.65,.16);
+\node[white] at (2.18,-.6) {#3};
+\node[anchor=west,ink] at (-.36,1.5) {#4};
+\end{scope}}
+\font\zh="Songti SC" at 11.6pt
+\font\zhsm="Songti SC" at 10pt
+\font\zhh="Heiti SC" at 13pt
+\font\zhtt="Heiti SC" at 21pt
+\font\zhs="Heiti SC" at 10pt
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip=0pt plus 1pt
+\hypersetup{pdftitle={Thin-neck scattering | Chinese reading guide}}
+\newcommand{\sectcn}[2]{\par\vspace{6pt}{\small\sffamily\bfseries\color{sea}#1}\quad{\zhh\color{ink}#2}\par}
+\newcommand{\hhcn}[1]{{\zhs\color{sea}#1}}
+\fancyhead[R]{\small\sffamily\color{sea}READER'S GUIDE\quad / \quad 0.1}
+\begin{document}
+\zh\baselineskip=18.2pt
+{\zhs\color{sea}中文导读\quad / \quad 三维声软障碍物反散射}\par
+\vspace{3pt}
+{\zhtt\color{ink}一条细通道能让多大的空腔难以辨认？}\par
+{\small\sffamily Yuhao Jiang \quad / \quad 2 January 2027\hfill\href{https://github.com/JYuhao88/inverse-scattering/releases/tag/shape-instability-v0.1}{GitHub \(\nearrow\)}}\par
+\vspace{2pt}
+{\zhsm\color{clay}供同行讨论。OpenAI Codex 实质性参与了推导和写作，全文尚待独立人工核读。}\par
+
+\sectcn{01}{一个可以唯一识别、却很难稳定重建的例子}
+设想两块外形相同的声软材料，各有一条半径为 $\eps$、长度为 $L$ 的直通道。左边的通道很快封口，右边的通道连着一个体积固定的大空腔。两件材料都连成一体，边界光滑，流体都能通向无穷远处。右边的空腔也在流体中，声波可以进入。
+\begin{center}
+\begin{tikzpicture}[x=1.06cm,y=1.1cm,font=\zhs]
+\capsketch{0}{0}{半径 $\eps$}{甲\quad 通道末端封口}
+\capsketch{7}{1}{半径 $\eps$}{乙\quad 通道通向大空腔}
+\end{tikzpicture}
+\end{center}
+\vspace{-6pt}
+{\zhsm\color{ink}剖面示意。深色为材料，浅色为流体。橙线标出同一段直通道的末端。图中放大了孔径。}\par
+
+\sectcn{02}{同一束平面波，两种大小悬殊的信号}
+把未开孔的原物体记作 $P$。用 $F_P,F_0,F_1$ 分别表示原物体、甲、乙在同一频率和入射方向下的复远场。先选定一个有界正频段，再把整组物体按同一比例缩小到满足文中的条件。此后固定通道长度和空腔大小，只令半径 $\eps$ 趋于零。正文定理 1 给出
+\[
+\begin{aligned}
+   \text{\zhsm 开孔相对于原物体的信号}\quad
+       & |F_0-F_P| \asymp \eps^3 ,\\[3pt]
+   \text{\zhsm 更换末端产生的额外信号}\quad
+       & |F_1-F_0| \asymp \eps^3 \exp(-2\alpha L/\eps).
+\end{aligned}
+\]
+其中 $\alpha\simeq 2.4048$ 是零阶贝塞尔函数 $J_0$ 的第一个正零点。符号 $\asymp$ 表示两侧之比有与孔径无关的正上下界。估计对频段内所有入射及观测方向一致。
+
+\sectcn{03}{为什么会出现两次指数衰减？}
+声软管壁要求声场为零。孔径足够小时，管中最慢衰减的横向模式走完整段，也只剩约 $\exp(-\alpha L/\eps)$ 的量级。末端发生的变化要在外面被看见，信号还须传回来。两次传递产生了式中的因子 $2$。严格计算见英文稿第 7 页公式（11）。
+
+{\zhsm\color{sea}即使精确数据能确定物体，微小的测量误差也可能掩盖一个体积固定的空腔。}\par
+\newpage
+\zh\baselineskip=18pt
+{\zhs\color{sea}审阅建议\quad / \quad 已给出的推导与尚待检验的条件}\par
+\vspace{4pt}
+{\zhtt\color{ink}从哪几步检查这篇稿子？}\par
+
+\sectcn{01}{先分清两个不同的极限}
+{\zhh\color{ink}固定目标。}拿有空腔的乙与未开孔的 $P$ 比较。乙的远场趋于 $F_P$，但空腔中心附近一直有一个固定大小的球缺少材料。因而两件的 Hausdorff 距离和体积差都不会趋于零。整体尺寸满足小球唯一性条件 $kR<\pi$。若允许孔径任意缩小，从精确远场恢复形状的逆映射在 $F_P$ 处仍不连续。
+
+{\zhh\color{ink}成对比较。}甲和乙具有共同入口，两者的开孔主项相同。正文先精确消去这一项，再计算远小于它的末端差异。哪怕测量全部方向的复远场，两件的信号差仍会指数衰减，但对每个足够小的正孔径都严格非零。
+
+\sectcn{02}{最值得复核的三个环节}
+\hhcn{第 3 至 4 页\quad 入口放大。}在固定截球上把两个场分别补零，方程之差只在原壁的小圆盘上留下一份载荷。请检查能量界 $O(\eps^{3/2})$ 如何给出缩放后的有限能量极限，以及首个横向模式的系数是否确实非零。
+
+\hhcn{第 5 至 6 页\quad 末端响应。}在放大的坐标中，大腔趋于半空间。请检查变分问题的强制常数是否与腔的尺度无关，并核实零延拓与唯一延拓能否推出 $r_1>r_0$。严格不等式决定主项会不会相消。
+
+\hhcn{第 7 页\quad 复远场差。}公式（11）使用不取复共轭的格林恒等式，第二个入射方向取 $-\hat x$。请特别核对法向、$4\pi$ 的归一化和 $\eps^3$ 的来源。普通的开孔渐近展开精度不足以直接相减。
+
+\sectcn{03}{原项目的更强几何要求放在附录}
+正文两件共用大部分外壁。虽然两件的 Hausdorff 距离有正下界，它们的壁面最近距离仍为零。附录 A、B 另讨论内外壁处处相隔固定距离的构造。若能同时验证（12）至（14）三项估计，就能推出任何面积有统一正下界的观测区域上的指数衰减率。附录保留了这三个假设，多孔共振构造能否全部满足它们仍待复核。
+
+\sectcn{04}{结论的边界}
+本例的通道曲率随 $1/\eps$ 增长。若要求统一的最小几何尺度或曲率上限，本例就不再适用。文中也没有解决任意大小、任意光滑形状的单波唯一性。希望听取关于末端响应极限及相关既有工作的意见。
+
+{\zhsm\color{sea}英文稿\quad \href{https://github.com/JYuhao88/inverse-scattering/releases/download/shape-instability-v0.1/Jiang-thin-neck-v0.1.pdf}{Exponential shape instability in sound-soft scattering through a thin neck}}\par
+\end{document}
